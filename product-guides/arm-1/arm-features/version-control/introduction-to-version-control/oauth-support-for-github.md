@@ -1,16 +1,15 @@
----
-description: >-
-  Note: OAuth is currently supported only for GitHub Cloud repositories. GitHub
-  Enterprise repositories must use Standard access type.
----
-
 # OAuth Support for GitHub
+
+{% hint style="info" %}
+OAuth is supported for repositories hosted on <a href="http://github.com" target="_blank">github.com</a>, including GitHub Enterprise Cloud. Repositories on GitHub Enterprise Server or on a <a href="http://ghe.com" target="_blank">ghe.com</a> subdomain (data residency) must use the Standard access type.
+{% endhint %}
 
 ## Register a GitHub Repository in ARM Using OAuth
 
 ### Overview
 
-GitHub OAuth allows ARM to securely connect to GitHub repositories **without using Personal Access Tokens (PATs)**.\
+GitHub OAuth allows ARM to securely connect to GitHub repositories **without using Personal Access Tokens (PATs)**.
+
 This method improves security by allowing scoped access and managed authentication through GitHub.
 
 ***

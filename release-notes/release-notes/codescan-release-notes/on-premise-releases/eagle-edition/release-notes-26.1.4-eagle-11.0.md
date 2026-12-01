@@ -17,7 +17,7 @@ Component details are listed in their corresponding sections within this documen
 
 ## Application Enhancements
 
-### 1. Salesforce OAuth Client Credentials Authentication for the On-Premise Connector
+### Salesforce OAuth Client Credentials Authentication
 
 The on-premise connector now supports authenticating to Salesforce using the OAuth Client Credentials flow, replacing the legacy SOAP `login()` username/password method.
 
@@ -57,11 +57,11 @@ If you do not use those settings, no action is needed.
 
 ### Before You Start
 
-| Prerequisite            | Comment                                                                                                                                                                                                                                                                                                                                                            |
-| ----------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| 26.1.4+ (Self-Hosted)   | Earlier versions do not support the new method. Check with your administrator before starting.                                                                                                                                                                                                                                                                     |
-| Your existing ECA       | You will need the Consumer Key and Consumer Secret. If you do not have an app yet, see <a href="vscode-file://vscode-app/c:/Users/YanaBabanska/AppData/Local/Programs/cursor/resources/app/out/vs/code/electron-sandbox/workbench/workbench.html#creating-a-new-connected-app-optional" target="_blank">Creating a New Connected App</a> at the end of this guide. |
-| Salesforce admin access | Editing app policies requires the _Customize Application_ permission.                                                                                                                                                                                                                                                                                              |
+| Prerequisite            | Comment                                                                                                                                                                                                                                                                                                                               |
+| ----------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 26.1.4+ (Self-Hosted)   | Earlier versions do not support the new method. Check with your administrator before starting.                                                                                                                                                                                                                                        |
+| Your existing ECA       | You will need the Consumer Key and Consumer Secret. If you do not have an app yet, see [Creating a New Connected App](https://knowledgebase.autorabit.com/release-notes/release-notes/codescan-release-notes/on-premise-releases/eagle-edition/release-notes-26.1.4-eagle-11.0#creating-a-new-eca-optional) at the end of this guide. |
+| Salesforce admin access | Editing app policies requires the _Customize Application_ permission.                                                                                                                                                                                                                                                                 |
 
 ### Step 1 — Verify the Run As User
 
@@ -90,7 +90,7 @@ Also confirm that **Enable Client Credentials Flow** is ticked on the app. Witho
 If you already have these values stored from your existing integration, you can reuse them directly.
 
 {% hint style="info" %}
-Treat the Consumer Secret like a password. See the section below on <a href="vscode-file://vscode-app/c:/Users/YanaBabanska/AppData/Local/Programs/cursor/resources/app/out/vs/code/electron-sandbox/workbench/workbench.html#keeping-the-secret-out-of-your-repository" target="_blank">keeping it out of your repository</a>.
+Treat the Consumer Secret like a password. See the section below on [keeping it out of your repository](https://knowledgebase.autorabit.com/release-notes/release-notes/codescan-release-notes/on-premise-releases/eagle-edition/release-notes-26.1.4-eagle-11.0#keeping-the-secret-out-of-your-repository).
 {% endhint %}
 
 ### Step 3 — Copy Your My Domain URL
@@ -147,18 +147,18 @@ Command-line values override the file, so you can leave `salesforce.clientSecret
 
 ### Troubleshooting guidance
 
-| Error message                                                        | Possible reason/Next steps                                                                                                                                                                                                                                                                              |
-| -------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `no client credentials user enabled`                                 | No Run As user is set on the Connected App. Return to <a href="vscode-file://vscode-app/c:/Users/YanaBabanska/AppData/Local/Programs/cursor/resources/app/out/vs/code/electron-sandbox/workbench/workbench.html#step-1--verify-the-run-as-user" target="_blank">Step 1</a>.                             |
-| `client_credentials grant type not enabled`                          | _Enable Client Credentials Flow_ is not ticked on your app. Edit the app in App Manager and enable it.                                                                                                                                                                                                  |
-| `invalid_client_id` or `invalid_client`                              | The Consumer Key or Consumer Secret is wrong. Copy them again from Manage Consumer Details. Note that Salesforce can take a few minutes to activate changes.                                                                                                                                            |
-| `invalid_grant` with `login.salesforce.com` or `test.salesforce.com` | You have used a generic login endpoint. Use your org's own My Domain address — <a href="vscode-file://vscode-app/c:/Users/YanaBabanska/AppData/Local/Programs/cursor/resources/app/out/vs/code/electron-sandbox/workbench/workbench.html#step-3--copy-your-my-domain-url" target="_blank">Step 3</a>.   |
-| `Unexpected characters after the domain`                             | Remove anything after the domain name. The setting should end at `.my.salesforce.com`.                                                                                                                                                                                                                  |
-| `Connection refused` or `UnknownHostException`                       | CodeScan could not reach the address at all. Check the My Domain URL is spelled correctly and that your build server can reach Salesforce — a proxy or firewall rule may be blocking it.                                                                                                                |
-| `Falling back to username/password authentication`                   | One of the three new settings is missing or empty, so CodeScan fell back to the old method. Check all three are present and spelled correctly.                                                                                                                                                          |
-| No Salesforce messages at all, and coverage is missing               | The test runner was skipped before it tried to connect. See <a href="vscode-file://vscode-app/c:/Users/YanaBabanska/AppData/Local/Programs/cursor/resources/app/out/vs/code/electron-sandbox/workbench/workbench.html#when-to-turn-on-debug-logging" target="_blank">When to Turn On Debug Logging</a>. |
-| Everything succeeds but coverage and test figures are still missing  | Check that the Run As user has permission to run Apex tests and read test and coverage results. A user that can sign in but cannot read results produces exactly this symptom.                                                                                                                          |
-| Your new settings appear to be ignored entirely                      | If a file named `StoredCredential` exists in a `.oauth` folder where you run the scanner, it takes priority over these settings. Delete it and run again.                                                                                                                                               |
+| Error message                                                        | Possible reason/Next steps                                                                                                                                                                                                                                                        |
+| -------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `no client credentials user enabled`                                 | No Run As user is set on the Connected App. Return to [Step 1](https://knowledgebase.autorabit.com/release-notes/release-notes/codescan-release-notes/on-premise-releases/eagle-edition/release-notes-26.1.4-eagle-11.0#step-1-verify-the-run-as-user).                           |
+| `client_credentials grant type not enabled`                          | _Enable Client Credentials Flow_ is not ticked on your app. Edit the app in App Manager and enable it.                                                                                                                                                                            |
+| `invalid_client_id` or `invalid_client`                              | The Consumer Key or Consumer Secret is wrong. Copy them again from Manage Consumer Details. Note that Salesforce can take a few minutes to activate changes.                                                                                                                      |
+| `invalid_grant` with `login.salesforce.com` or `test.salesforce.com` | You have used a generic login endpoint. Use your org's own My Domain address — [Step 3.](https://knowledgebase.autorabit.com/release-notes/release-notes/codescan-release-notes/on-premise-releases/eagle-edition/release-notes-26.1.4-eagle-11.0#step-3-copy-your-my-domain-url) |
+| `Unexpected characters after the domain`                             | Remove anything after the domain name. The setting should end at `.my.salesforce.com`.                                                                                                                                                                                            |
+| `Connection refused` or `UnknownHostException`                       | CodeScan could not reach the address at all. Check the My Domain URL is spelled correctly and that your build server can reach Salesforce — a proxy or firewall rule may be blocking it.                                                                                          |
+| `Falling back to username/password authentication`                   | One of the three new settings is missing or empty, so CodeScan fell back to the old method. Check all three are present and spelled correctly.                                                                                                                                    |
+| No Salesforce messages at all, and coverage is missing               | The test runner was skipped before it tried to connect.                                                                                                                                                                                                                           |
+| Everything succeeds but coverage and test figures are still missing  | Check that the Run As user has permission to run Apex tests and read test and coverage results. A user that can sign in but cannot read results produces exactly this symptom.                                                                                                    |
+| Your new settings appear to be ignored entirely                      | If a file named `StoredCredential` exists in a `.oauth` folder where you run the scanner, it takes priority over these settings. Delete it and run again.                                                                                                                         |
 
 ### Known Exception
 
@@ -172,7 +172,7 @@ If you do not yet have a Connected App or ECA, follow these steps to create one:
 
 [Set Up External Client Apps](https://developer.salesforce.com/docs/platform/accsdk/guide/acc-sdk-setup-auth-external.html)
 
-Then continue from <a href="vscode-file://vscode-app/c:/Users/YanaBabanska/AppData/Local/Programs/cursor/resources/app/out/vs/code/electron-sandbox/workbench/workbench.html#step-1--verify-the-run-as-user" target="_blank">Step 1</a> above.
+Then continue from [Step 1](https://knowledgebase.autorabit.com/release-notes/release-notes/codescan-release-notes/on-premise-releases/eagle-edition/release-notes-26.1.4-eagle-11.0#step-1-verify-the-run-as-user) above.
 
 ### Need Help?
 

@@ -2,7 +2,7 @@
 
 ### CodeScan Self-Hosted Editions
 
-Our latest CodeScan Self-Hosted release is the Eagle Edition v11 (26.1.4), released in November 2026. Please refer to the Release Notes for Eagle Edition 11.0 Release Notes for complete documentation.
+Our latest CodeScan Self-Hosted release is the Eagle Edition v11 (26.1.4), released in November 2026. Please refer to the Release Notes for [Eagle Edition 11.0 Release Notes](https://knowledgebase.autorabit.com/release-notes/release-notes/codescan-release-notes/on-premise-releases/eagle-edition/release-notes-26.1.4-eagle-11.0) for complete documentation.
 
 Our Eagle Editions are designed for those customers who run newer versions of SonarQube.
 

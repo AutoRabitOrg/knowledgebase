@@ -4,6 +4,46 @@
 
 {% @mailchimp/mailchimpSubscribe cta="Sign up to receive Guard updates!" listId="a085e26e7e" %}
 
+### Guard 26.2.8
+
+Release date: 2 December 2026
+
+#### Enhancements
+
+##### Review user access faster in large orgs
+
+User Security Overview and Permission Explorer load object permissions much faster in orgs with many users and permission sets. Permission Explorer also returns results faster when you select many object accesses at once.
+
+##### See accurate Risky Changes counts on the Org Dashboard
+
+The Risky Changes widget now counts every change from the last 30 days by risk level, so its numbers match the Executive Report. Orgs with a high volume of changes may see higher numbers than before, because the widget previously counted no more than 10,000 changes.
+
+##### Faster nightly user monitoring
+
+Nightly User Activity Monitoring snapshots and Drift Policy evaluations complete faster and more reliably in large orgs, including after a large number of users change at once. User Overview exports of large orgs also complete faster.
+
+Rows in the User Overview export are now ordered by Salesforce user ID instead of username. In Drift Policy evaluation details, users listed for a decreased count are now in user ID order.
+
+##### Clearer loading in user and site selectors
+
+The Users dropdown in User Security Overview loads more quickly when you scroll or search, and shows a loading indicator while more users load. The Allowed Users picker in Authorization Policies is faster too. When you start a new Digital Experience Assessment scan, the site list shows that it is loading instead of appearing empty.
+
+#### Bug Fixes
+
+##### Revert permission set assignments reliably
+
+Change log import no longer fails when an Authorization Policy removes a permission set from many unauthorized users. Guard records each confirmed removal as Reverted. Any removal that doesn't complete stays open and is retried on the next import.
+
+##### See the login map in User Security Overview
+
+The login location map in User Security Overview displays correctly again.
+
+##### Clearer sign-in for SSO users
+
+When a user who signs in through SSO tries to sign in with a username and password, Guard now shows the standard invalid-credentials message instead of an unexpected error. For security, the message doesn't indicate that the account uses SSO.
+
+
+
 ## Guard 26.2.7
 
 **Release date:** 18 November 2026

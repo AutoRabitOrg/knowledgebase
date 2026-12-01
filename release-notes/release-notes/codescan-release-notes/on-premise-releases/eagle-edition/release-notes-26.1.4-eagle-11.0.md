@@ -26,7 +26,7 @@ Salesforce is retiring the SOAP `login()` call. New SOAP `login()` calls are alr
 Impact on Existing Customers
 
 * No immediate action required. Existing `salesforce.username` / `salesforce.password` configurations continue to work exactly as before.
-* Instances still using username/password authentication now log a deprecation warning advising migration to a Connected App or OAuth file.
+* Instances still using username/password authentication now log a deprecation warning advising migration to OAuth flow.
 * Customers should plan to migrate ahead of the 1 June 2027 Salesforce deadline.
 
 {% hint style="info" %}

@@ -91,6 +91,7 @@
           * [Release Notes 4.2](release-notes/release-notes/codescan-release-notes/cloud-releases/prior-versions/release-notes-4/release-notes-4.2.md)
     * [Self-Hosted Releases](release-notes/release-notes/codescan-release-notes/on-premise-releases/README.md)
       * [Eagle Edition](release-notes/release-notes/codescan-release-notes/on-premise-releases/eagle-edition/README.md)
+        * [Release Notes 26.1.4 Eagle 11.0](release-notes/release-notes/codescan-release-notes/on-premise-releases/eagle-edition/release-notes-26.1.4-eagle-11.0.md)
         * [Release Notes 26.1.3 Eagle 10.0](release-notes/release-notes/codescan-release-notes/on-premise-releases/eagle-edition/release-notes-26.1.3-eagle-10.0.md)
         * [Release Notes 26.1.2 Eagle 9.0](release-notes/release-notes/codescan-release-notes/on-premise-releases/eagle-edition/release-notes-26.1.2-eagle-9.0.md)
         * [Release Notes 26.1.1 Eagle 8.0](release-notes/release-notes/codescan-release-notes/on-premise-releases/eagle-edition/release-notes-26.1.1-eagle-8.0.md)

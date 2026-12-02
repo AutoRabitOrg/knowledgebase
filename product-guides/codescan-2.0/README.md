@@ -1,6 +1,24 @@
 ---
-hidden: true
-noIndex: true
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: true
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: true
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
+  anchors:
+    visible: true
 ---
 
 # CodeScan 2.0
@@ -41,7 +59,7 @@ Suggested fixes reach your developers in two ways: as a patch they apply themsel
 * Tracks untrusted input across files, from where it enters your code to where it could cause damage, and shows the path step by step.
 * Checks Salesforce metadata that controls access: permission sets, profiles, sharing, guest-user access, connected apps, and CSP and remote site settings.
 * Finds hardcoded secrets, vulnerable and malicious third-party packages, and misconfigured infrastructure.
-* Security findings reference CWE identifiers where they apply.&#x20;
+* Security findings reference CWE identifiers where they apply.
 
 #### Problems Caught Earlier
 

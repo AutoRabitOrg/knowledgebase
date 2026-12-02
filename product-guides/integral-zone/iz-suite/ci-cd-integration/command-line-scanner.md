@@ -80,13 +80,7 @@ Each technology is analyzed with the active quality profile of the organization.
 
 The scanner runs the scan engine that matches your IZ Suite version. The first time it scans against a version, it downloads that engine from `https://artifacts.integralzone.com/scan-engine/`, checks every file against its published checksum and caches it. Later scans reuse the cache, and a new IZ Suite release downloads only the files that changed. Your pipeline commands and options do not change.
 
-Allow the build machine to reach `https://artifacts.integralzone.com`, or point the scanner at a mirror. These optional environment variables (or Java system properties) change the defaults:
-
-| Variable                | Description                                                                                                                                                        |
-| ----------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| `IZSCAN_ENGINE_URL`     | Where to download engines from instead of `https://artifacts.integralzone.com/scan-engine/`, for example an internal mirror of that folder.                        |
-| `IZSCAN_ENGINE_VERSION` | The engine version to run instead of the one that matches your IZ Suite server, for example to keep a build reproducible.                                          |
-| `IZSCAN_HOME`           | The cache folder. Defaults to `.izscan` in the user's home folder. Keep it between builds, for example as a pipeline cache, so the engine is not downloaded again. |
+Allow the build machine to reach `https://artifacts.integralzone.com`, or point the scanner at a mirror.&#x20;
 
 {% hint style="info" %}
 With an IZ Suite server older than 26.4.3, the scanner runs engine 26.4.3 and logs a warning. Set `IZSCAN_ENGINE_VERSION` to choose another version.

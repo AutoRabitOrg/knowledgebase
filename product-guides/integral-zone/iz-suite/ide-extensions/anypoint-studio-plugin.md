@@ -83,14 +83,6 @@ Anypoint Studio lists every quality profile of the language.
 | **Enable Clean Code** | Applies only to IZ Analyzer connections. Leave it off for IZ Suite.                                                                                      |
 | **CLI Scanner Path**  | Applies only to IZ Analyzer connections. Leave it empty for IZ Suite.                                                                                    |
 
-### Token Usage
-
-| Field                          | Description                                                                                                                                                                                                               |
-| ------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Total Projects Allowed**     | The number of projects your IDE key can analyze.                                                                                                                                                                          |
-| **Total Projects Scanned**     | The projects analyzed with your key so far.                                                                                                                                                                               |
-| **View Scanned Projects List** | Saves the list of projects analyzed with your key to a file named `scanned_projects.json` (one project path per line) in the current project's folder (or your temporary folder when no project is open) and shows where. |
-
 To see the results the plugin published, open **Administration** → **My Account** → **IDE projects** in IZ Suite. See [IDE Projects](../administration/my-account/ide-projects.md).
 
 ## Next Steps

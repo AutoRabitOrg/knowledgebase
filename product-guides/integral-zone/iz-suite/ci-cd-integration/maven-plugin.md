@@ -10,8 +10,6 @@ The scanner is also published as a Maven plugin. Run its `scan` goal in a Maven 
 Requires the **Code Analysis** licence.
 {% endhint %}
 
-<figure><img src="../../../../.gitbook/assets/v2-cicd-maven.png" alt="Scan in your CI/CD pipeline drawer with the Maven command and the iz-settings.xml file"><figcaption></figcaption></figure>
-
 ## Requirements
 
 * Apache Maven and a JDK 11 or later on the build machine.
@@ -37,13 +35,22 @@ Maven must find the plugin in the IZ Suite repository. Either keep a small setti
 <settings>
   <profiles>
     <profile>
-      <id>iz</id>
+      <id>iz-repositories</id>
+      <activation>
+        <activeByDefault>true</activeByDefault>
+      </activation>
       <pluginRepositories>
         <pluginRepository>
-          <id>iz-public</id>
-          <url>https://iz-public-m2.s3.eu-west-2.amazonaws.com/releases</url>
-        </pluginRepository>
+            <id>iz-maven-plugin-repo</id>
+            <url>https://iz-public-m2.s3.eu-west-2.amazonaws.com/releases</url>
+        </pluginRepository> 
       </pluginRepositories>
+       <repository>
+          <id>iz-maven-repo</id>
+          <name>IZ Maven Repo</name>
+          <url>https://iz-public-m2.s3.eu-west-2.amazonaws.com/releases</url>
+        </repository>
+      </repositories>
     </profile>
   </profiles>
   <activeProfiles><activeProfile>iz</activeProfile></activeProfiles>
@@ -129,14 +136,6 @@ Otherwise the build continues, and the log shows `QUALITY GATE STATUS:: PASSED` 
 ## Scan Engine
 
 The plugin runs the scan engine that matches your IZ Suite version. The first time it scans against a version, it downloads that engine from `https://artifacts.integralzone.com/scan-engine/`, checks every file against its published checksum and caches it. Later builds reuse the cache, and a new IZ Suite release downloads only the files that changed. Your `pom.xml` and parameters do not change.
-
-These optional environment variables, or the same names as `-D` properties on the Maven command, change the defaults:
-
-| Variable                | Description                                                                                                                                                        |
-| ----------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| `IZSCAN_ENGINE_URL`     | Where to download engines from instead of `https://artifacts.integralzone.com/scan-engine/`, for example an internal mirror of that folder.                        |
-| `IZSCAN_ENGINE_VERSION` | The engine version to run instead of the one that matches your IZ Suite server, for example to keep a build reproducible.                                          |
-| `IZSCAN_HOME`           | The cache folder. Defaults to `.izscan` in the user's home folder. Keep it between builds, for example as a pipeline cache, so the engine is not downloaded again. |
 
 {% hint style="info" %}
 With an IZ Suite server older than 26.4.3, the plugin runs engine 26.4.3 and logs a warning. Set `IZSCAN_ENGINE_VERSION` to choose another version.

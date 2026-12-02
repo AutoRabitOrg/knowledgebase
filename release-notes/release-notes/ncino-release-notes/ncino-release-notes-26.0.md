@@ -18,6 +18,8 @@ Feature deployments no longer use the Salesforce `Name` field as the default loo
 
 Redeployments now use the newly selected External ID mappings instead of retaining mappings from the previous deployment. Feature Deployments and CI Jobs also support ID-to-ID mappings without encountering the related SOQL query error.
 
+***
+
 ## nCino Release - 26.4.8
 
 **Release date:** 22 November 2026

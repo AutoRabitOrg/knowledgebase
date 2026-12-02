@@ -157,6 +157,8 @@ ARM also identifies authentication failures that occur during deployment and dis
 
 This fix applies to Vlocity CI Jobs with or without Local Compilation enabled, helping customers quickly identify and resolve authentication issues without unnecessary DataPack troubleshooting.
 
+***
+
 ## ARM 26.4.8
 
 **Release date:** 22 November 2026
@@ -308,6 +310,8 @@ This update improves time-zone accuracy and consistency across ARM, helping cust
 #### Apache Tomcat 11.0.27 Platform Upgrade for ARM On-Premises <a href="#id-16.-apache-tomcat-11.0.27-platform-upgrade-for-arm-on-premises" id="id-16.-apache-tomcat-11.0.27-platform-upgrade-for-arm-on-premises"></a>
 
 Upgraded **Apache Tomcat to version 11.0.27** for supported ARM on-premises environments.
+
+***
 
 ## ARM 26.4.7
 

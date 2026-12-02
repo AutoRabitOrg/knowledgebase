@@ -44,6 +44,8 @@ When a user who signs in through SSO tries to sign in with a username and passwo
 
 
 
+***
+
 ## Guard 26.2.7
 
 **Release date:** 18 November 2026
@@ -60,7 +62,7 @@ To run all available checks, the integration user needs Metadata API access. Gua
 
 #### Create policies with Guard MCP
 
-Admins can describe the policy they need in plain language and use the Guard MCP to create Authorization, Change Monitoring or Drift policies. Guard checks the request, asks for missing information and links to the resulting policy, helping teams move from an idea to a configured policy more directly.
+Admins can describe the policy they need in plain language and use the Guard MCP to create Authorization, Change Monitoring, or Drift policies. Guard checks the request, asks for missing information, and links to the resulting policy, helping teams move from an idea to a configured policy more directly.
 
 If you have older Change Monitoring policies with multiple rules, review them before editing. Recreate them as separate policies if needed, since editing these older policies in the UI can remove their additional rules.
 
@@ -80,7 +82,7 @@ Admins can control access to features such as Automated Data Classification, Ask
 
 Permission Explorer now loads user lists and Object Access results more quickly, including in large orgs.
 
-Matching Users now shows counts for Explore User Permissions, Object Access and Agentforce, with counts reflecting the selected filters. For very large results, Guard may show an upper bound rather than an exact count. Results stay visible as more users load, and permission details are fetched when you select a user.
+Matching Users now shows counts for Explore User Permissions, Object Access, and Agentforce, with counts reflecting the selected filters. For very large results, Guard may show an upper bound rather than an exact count. Results remain visible as more users load, and permission details load when you select a user.
 
 Permission History and Support Login Access Login History also load results in pages, making large histories easier to browse. You can still sort and move between pages, though exact totals and a last-page button are no longer shown.
 
@@ -98,7 +100,7 @@ Large Permission Explorer exports are processed more efficiently and can recover
 
 Nightly User Activity Monitoring snapshots now process more efficiently.
 
-The Not frozen and Not password locked filters continue to include guest and system users that do not have a UserLogin record.
+The Not frozen and Not password locked filters continue to include guest and system users who do not have a UserLogin record.
 
 #### Identify the Guard build before signing in
 

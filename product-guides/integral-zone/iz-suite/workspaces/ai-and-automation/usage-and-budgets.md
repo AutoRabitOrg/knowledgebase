@@ -88,7 +88,21 @@ API keys are encrypted on the server and never shown again. When you edit a conn
 You need a role that can edit global settings to configure the provider and budget and to manage provider connections.
 {% endhint %}
 
+## AI Models by Task
+
+**AI models by task** lists each AI feature with the **Model in use**, its reasoning **Effort** and its **Daily cap** per person. A feature tagged **Workspace default** uses the model configured above.
+
+1. Click **Edit** on a task.
+2. In **Model for** the task, choose the model, and optionally a **Reasoning effort**. Leave the effort empty to use the built-in one.
+3. Click **Save**.
+
+{% hint style="info" %}
+The daily caps for policy import, compliance results views and rule drafting are set in Global Settings → [Settings](../../administration/global-settings/settings.md). Changing the model needs a role that can edit global settings.
+{% endhint %}
+
 ## Next Steps
+
+
 
 * [Activity & Audit](activity-and-audit.md): see what each review and action cost.
 * [AI Access](ai-access.md): decide which applications AI may see.

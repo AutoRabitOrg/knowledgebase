@@ -103,10 +103,10 @@ Filter: **DOMAIN**. Columns: **Template**, **Domain**, **Recommended** (for exam
 
 Human decisions recorded on gated changes. An override let a warned or blocked change proceed: compare overrides with incidents to decide which gates to tighten. **Overridden** filters to overrides.
 
-Columns: **Change**, **Decision**, **Justification**, **Gate reason**, **Reviewer**, **Recorded** and **Actions**. Release sign-offs stay in [Assure](assure.md) → **Release planning**.
+Columns: **Change**, **Decision**, **Justification**, **Gate reason**, **Reviewer**, **Recorded** and **Actions**. Release sign-offs stay in [Assure](assure/) → **Release planning**.
 
 ## Next Steps
 
 * [Policy](policy.md): tighten the gates and incident rules.
 * [Monitors](../service-health/monitors.md): the monitors behind Service Health incidents.
-* [Assure](assure.md): the decisions that let changes through.
+* [Assure](assure/): the decisions that let changes through.

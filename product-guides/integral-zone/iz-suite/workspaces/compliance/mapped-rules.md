@@ -35,6 +35,8 @@ Select a standard in **Choose a standard**. Its rules appear below. You can also
 
 **Export rules on this page** downloads the rules on the current page.
 
+Click a rule's name to open **How it was calculated**: the findings the rule has raised, with when each was first seen, last seen and fixed. It needs a Change Assurance organization selected.
+
 ## Add a Rule
 
 A rule can be added to a standard once.

@@ -4,6 +4,8 @@
 
 Open it from **Workspaces** → **Compliance** → **Standards & frameworks** in the sidebar.
 
+The screen has four tabs: **Standards & policies** (the standards library described below), **ISMS objectives**, **Supplier register** and **Asset register**. **Export / Import** moves your compliance configuration to or from another IZ Suite instance (see [Export and Import](../../administration/global-settings/export-import.md)).
+
 {% hint style="warning" %}
 You need a role that can view compliance standards. Creating, editing, enabling and disabling standards needs a role that can create or edit them.
 {% endhint %}
@@ -43,6 +45,41 @@ Card actions:
 ## Recalculate Scores
 
 **Recalculate scores** queues a score recalculation of every enabled standard. Otherwise scores refresh when new assessment results arrive, and on the 1st and 15th of each month.
+
+## ISMS Objectives
+
+The **ISMS objectives scorecard** tracks your information security objectives against their targets. The chips above the table count the objectives that **Misses target**, are **Near target**, **Meets target**, have **No data** or are **Measured live**; select a chip to list those objectives. The same scorecard appears on [Overview](overview.md).
+
+Click **Add** to add an objective:
+
+| Field                                           | Description                                                                                                                                                                                     |
+| ----------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Objective**                                   | **Required.** The objective's name.                                                                                                                                                             |
+| **Owner**                                       | **Required.** The person accountable for the objective.                                                                                                                                         |
+| **KPI name**                                    | **Required.** What is measured.                                                                                                                                                                 |
+| **KPI source**                                  | **Manual entry**, with a **Reported value** and **Unit**, or a KPI that IZ Suite measures live, such as **Mean vulnerability remediation time (days)** or **Evidence obligations on time (%)**. |
+| **Target**                                      | The value to reach.                                                                                                                                                                             |
+| **Target comparison**                           | **At least** or **At most** the target.                                                                                                                                                         |
+| **Near-target band (%)**                        | Missing the target by at most this percentage shows as near target instead of missed. Leave it empty to use the default from [Scoring Settings](scoring-settings.md).                           |
+| **Period start** and **Period end (exclusive)** | **Required.** The period the result covers.                                                                                                                                                     |
+
+The table shows each objective's **Owner**, **KPI / period**, **Target** and **Current result**. **How it is measured** explains the current result; **Edit** changes the objective.
+
+## Supplier Register
+
+The **Supplier register** lists the suppliers that handle your data. Click **Add** to add one with its **Supplier**, **Owner**, **Service**, **Data shared**, **Classification**, **Contract date**, **DPA date**, **Last assessment**, **Assessment interval (months)** (12 by default), **Risk summary** and **Linked organisational risk ID**.
+
+When a supplier's assessment is past its interval, Compliance raises a finding asking for a current supplier assessment. **Rule severity** sets how that finding counts: **Warn** (default), **Info**, **Block severity** or **Off**.
+
+## Asset Register
+
+The **Asset register** lists your Change Assurance assets with their **Owner**, **Classification**, **Criticality**, **Scope** and **Review** date. Select assets and click **Bulk edit** to set these fields together; only the fields you change are applied. An in-scope asset with no owner or classification raises a finding, with the same **Rule severity** choices.
+
+{% hint style="warning" %}
+Adding and editing register entries needs a role that can edit compliance standards. The **Asset register** tab also needs a role that can view Change Assurance assets, and editing it a role that can manage them.
+{% endhint %}
+
+**Attest** on an objective, supplier or asset records a review of it against a framework requirement (**Framework key**, **Requirement ID** and a **Review comment**), so the entry counts as evidence for that requirement.
 
 ## Create a Standard
 

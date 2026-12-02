@@ -33,14 +33,14 @@ Use **Search organizations** to filter the list, **Refresh** to reload it, **Col
 
 ### Row Actions
 
-| Action                     | Description                                                                               |
-| -------------------------- | ----------------------------------------------------------------------------------------- |
-| **Manage organization**    | Opens the organization drawer.                                                            |
-| **Manage environments**    | Opens the organization's environments. See **Environments** below.                        |
-| **Edit organization**      | Changes the name and description. See **Edit an Organization** below.                     |
-| **Subscribe to updates**   | Follow this organization by email, Slack or in-app notification.                          |
-| **Manage Subscriptions**   | Review everyone's subscriptions to this organization.                                     |
-| **Schedule platform scan** | AWS, Anypoint and Azure organizations: opens **Schedules** filtered to this organization. |
+| Action                     | Description                                                                                           |
+| -------------------------- | ----------------------------------------------------------------------------------------------------- |
+| **Manage organization**    | Opens the organization drawer.                                                                        |
+| **Manage environments**    | Opens the organization's environments. See **Environments** below.                                    |
+| **Edit organization**      | Changes the name and description. See **Edit an Organization** below.                                 |
+| **Subscribe to updates**   | Follow this organization by email, Slack or in-app notification.                                      |
+| **Manage Subscriptions**   | Review everyone's subscriptions to this organization.                                                 |
+| **Schedule platform scan** | AWS, Anypoint, Azure and Salesforce organizations: opens **Schedules** filtered to this organization. |
 
 Actions that do not fit the row are under **More actions** (**...**).
 
@@ -65,14 +65,15 @@ The drawer shows **Platform / source**, **External account ID**, **Organization 
 4. For an AWS organization, fill in the **AWS account connection** fields.
 5. Click **Save changes**.
 
-| Field                 | Description                                                                                                                  |
-| --------------------- | ---------------------------------------------------------------------------------------------------------------------------- |
-| **Organization name** | A recognizable name for the account or business unit. Required. Up to 100 characters.                                        |
-| **Source**            | **Other**, **Salesforce** or **AWS**. Required. The source cannot be changed later.                                          |
-| **AWS account ID**    | AWS only. The 12-digit AWS account ID. Required.                                                                             |
-| **Access key ID**     | AWS only. Access key of an IAM principal with read access to the services you govern. Required.                              |
-| **Secret access key** | AWS only. Required. Stored encrypted.                                                                                        |
-| **Regions**           | AWS only. Comma-separated regions, for example `eu-west-2,us-east-1`. Collection also includes region-independent resources. |
+| Field                       | Description                                                                                                                                                                                                                                                                                                     |
+| --------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Organization name**       | A recognizable name for the account or business unit. Required. Up to 100 characters.                                                                                                                                                                                                                           |
+| **Source**                  | **Other**, **Salesforce** or **AWS**. Required. The source cannot be changed later.                                                                                                                                                                                                                             |
+| **AWS account ID**          | AWS only. The 12-digit AWS account ID. Required.                                                                                                                                                                                                                                                                |
+| **Access key ID**           | AWS only. Access key of an IAM principal with read access to the services you govern. Required.                                                                                                                                                                                                                 |
+| **Secret access key**       | AWS only. Required. Stored encrypted.                                                                                                                                                                                                                                                                           |
+| **Regions**                 | AWS only. Comma-separated regions, for example `eu-west-2,us-east-1`. Collection also includes region-independent resources.                                                                                                                                                                                    |
+| **Collect account posture** | AWS only. Off by default. When on, IZ Suite also reads account-wide settings (IAM, password policy, network, backups, hosts) into an **AWS account posture** application per region, which counts toward your application licence. See [Amazon Web Services](../../supported-platforms/amazon-web-services.md). |
 
 For a Salesforce organization, configure authentication per environment after onboarding. Onboarding also creates the standard Code Analysis role assignments for the organization.
 
@@ -109,13 +110,13 @@ Identity edits keep the provider account, environments, credentials and assigned
 2. Fill in the fields below.
 3. Click **Save changes**.
 
-| Field                                                           | Description                                                                                                                                                                                                                         |
-| --------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Environment name**                                            | Required.                                                                                                                                                                                                                           |
-| **Description**                                                 | Optional.                                                                                                                                                                                                                           |
-| **Production environment**                                      | Switch on for production environments.                                                                                                                                                                                              |
-| **Provider environment ID** / **AWS region**                    | The provider's identifier. For AWS, the region identifier (required), or `global` for region-independent resources. For other sources it is optional; an identifier is created when you leave it empty. It cannot be changed later. |
-| **Instance URL**, **Client ID**, **User name**, **Private key** | Salesforce organizations only, under **Salesforce connection**. Saved credentials are kept unless you switch on **Replace private key**. The connection is verified when the collector runs.                                        |
+| Field                                                                | Description                                                                                                                                                                                                                                                                                                      |
+| -------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Environment name**                                                 | Required.                                                                                                                                                                                                                                                                                                        |
+| **Description**                                                      | Optional.                                                                                                                                                                                                                                                                                                        |
+| **Production environment**                                           | Switch on for production environments.                                                                                                                                                                                                                                                                           |
+| **Provider environment ID** / **AWS region** / **Salesforce org ID** | The provider's identifier. For AWS, the region identifier (required), or `global` for region-independent resources. For Salesforce, the optional 15- or 18-character org ID (starts with `00D`). For other sources it is optional; an identifier is created when you leave it empty. It cannot be changed later. |
+| **Instance URL**, **Client ID**, **User name**, **Private key**      | Salesforce organizations only, under **Salesforce connection**. Saved credentials are kept unless you switch on **Replace private key**. The connection is verified when the collector runs.                                                                                                                     |
 
 ## Next Steps
 

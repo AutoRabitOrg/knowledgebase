@@ -12,7 +12,7 @@ Requires the **Code Analysis** licence.
 You need a role that can view Code Analysis applications. The workspace shows only the organizations and sources your role covers.
 {% endhint %}
 
-<figure><img src="../../../../../.gitbook/assets/code-workspace-z18.png" alt="Code Analysis workspace with its six tabs"><figcaption><p>Code Analysis workspace</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/code-workspace-z18 (1).png" alt="Code Analysis workspace with its seven tabs"><figcaption><p>Code Analysis workspace</p></figcaption></figure>
 
 ## Tabs
 
@@ -23,6 +23,7 @@ You need a role that can view Code Analysis applications. The workspace shows on
 | [Pull Requests](pull-requests.md)                 | Review the gate and new findings of each pull request.                                     |
 | [Branch Dependencies](branch-dependencies.md)     | Explore the recorded dependencies between your applications.                               |
 | [Findings](findings.md)                           | Investigate open findings, estimate the time to fix them and review exceptions.            |
+| [SBOM](sbom.md)                                   | Generate, upload and compare SBOMs, and check their components for known vulnerabilities.  |
 | [Manage Scanning](manage-scanning.md)             | Choose which Bitbucket, GitHub and Design Center repositories and projects are scanned.    |
 
 ## Where the branches come from

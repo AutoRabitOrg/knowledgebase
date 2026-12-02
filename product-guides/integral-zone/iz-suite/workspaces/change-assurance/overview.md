@@ -25,8 +25,8 @@ Four cards, one per stage, for the selected **Period**. Select a card's link to 
 
 The top open decisions, overrides about to expire and release work.
 
-* **Open decision work** opens [Assure](assure.md) → **Decision work**. Each listed change has **Review**.
-* **Plan releases** opens [Assure](assure.md) → **Release planning** with the active releases (Draft, Planned and Built).
+* **Open decision work** opens [Assure](assure/) → **Decision work**. Each listed change has **Review**.
+* **Plan releases** opens [Assure](assure/) → **Release planning** with the active releases (Draft, Planned and Built).
 
 ## Changes Outside the Process
 
@@ -85,5 +85,5 @@ Overview reports what the records show. It does not infer a safety or compliance
 ## Next Steps
 
 * [Detect](detect.md): investigate the changes behind the gaps.
-* [Assure](assure.md): act on approvals waiting and plan releases.
+* [Assure](assure/): act on approvals waiting and plan releases.
 * [Change Assurance](./): how the stages fit together.

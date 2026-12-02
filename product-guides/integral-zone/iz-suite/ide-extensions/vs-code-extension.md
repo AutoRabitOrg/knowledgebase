@@ -11,7 +11,7 @@ The IZ extension for Visual Studio Code analyzes your projects while you code, w
 | **IZ Suite address**   | The address you use to sign in, for example `https://izsuite.example.com`.                                                                                                  |
 | **Security token**     | Generate one in **Administration** → **My Account** → **Security credentials**. See [Security Credentials](../administration/my-account/security-credentials.md).           |
 | **IDE key**            | Assigned to you by an administrator. Copy it from **Administration** → **My Account** → **IDE projects**. See [IDE Projects](../administration/my-account/ide-projects.md). |
-| **Network access**     | From your computer to your IZ Suite address and to the IZ key service, `https://license.integralzone.com`.                                                                  |
+| **Network access**     | From your computer to your IZ Suite address, the IZ key service `https://license.integralzone.com`, and `https://artifacts.integralzone.com` for scan engine downloads.     |
 
 <figure><img src="../../../../.gitbook/assets/v2-account-ide-projects.png" alt="Your IDE keys in My Account, where you copy the key for the extension"><figcaption></figcaption></figure>
 
@@ -115,6 +115,7 @@ The extension stores its configuration in your VS Code user settings. The connec
 | `falconscan.lambdaQualityProfile`      | The `key` of the active AWS Lambda quality profile.                                                                                                                                                             |
 | `falconscan.cfnQualityProfile`         | The `key` of the active AWS CloudFormation quality profile.                                                                                                                                                     |
 | `falconscan.ls.java.home`              | The Java home folder the extension uses when `java` on your `PATH` is missing or older than Java 11.                                                                                                            |
+| `falconscan.engine.version`            | The scan engine version to run instead of the one that matches your IZ Suite server, for example `26.4.3`. Leave it empty to follow the server. Takes effect after you restart VS Code.                         |
 
 For example, to point the extension at a specific Java installation:
 
@@ -126,7 +127,9 @@ For example, to point the extension at a specific Java installation:
 
 ## Language Server
 
-The analysis runs in a language server, a Java process that the extension starts when it activates (when you open its views or run one of its commands) and stops when VS Code closes. It reads your project files locally, so your code stays on your computer. It keeps the downloaded profiles and rules in a cache, which **Sync Rules from Server** refreshes. It publishes issues to VS Code's **Problems** panel and to the extension's results view.
+The analysis runs in a language server, a Java process that the extension starts when it activates (when you open its views or run one of its commands) and stops when VS Code closes. It reads your project files locally, so your code stays on your computer. It keeps the downloaded profiles and rules in a cache. **Sync Metadata from Server**, on the toolbar of the results view, checks your licence, then refreshes the scan engine, the IDE settings, and the rules and profiles. The same sync runs on its own every six hours; when your licence has expired, it removes the cached rules and scan engine. It publishes issues to VS Code's **Problems** panel and to the extension's results view.
+
+The language server runs the scan engine that matches your IZ Suite version. The first time it connects to a version, it downloads that engine from `https://artifacts.integralzone.com` and caches it in `.izscan` in your home folder; restarting VS Code only checks whether a newer engine is needed. New languages appear in the extension as soon as your workspace has them, without an extension update. The `IZSCAN_ENGINE_URL`, `IZSCAN_ENGINE_VERSION` and `IZSCAN_HOME` environment variables work as for the [Command-Line Scanner](../ci-cd-integration/command-line-scanner.md).
 
 The language server also talks to IZ Suite in the background: it publishes the summary of the projects you analyzed (see [IDE Extensions](./)) and checks your IDE key.
 

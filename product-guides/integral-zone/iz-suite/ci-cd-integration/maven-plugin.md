@@ -1,7 +1,7 @@
 # Maven Plugin
 
 1. Navigate to the main menu **`Administration`** -> **`Organizations`**
-2. In the displayed list of organizations, each one will have an associated **`Organization Id`**  as shown below.
+2. In the displayed list of organizations, each one will have an associated **`Organization Id`** as shown below.
 3. Use the Organization ID when performing the CICD scan with the **`-Dorganization`** parameter
 
 The scanner is also published as a Maven plugin. Run its `scan` goal in a Maven project to analyze the project and send the results to IZ Suite. It runs the same analysis as the [command-line scanner](command-line-scanner.md), and the Maven build fails by itself when the scan fails or, if you ask for it, when the quality gate fails.
@@ -14,12 +14,9 @@ Requires the **Code Analysis** licence.
 
 ## Requirements
 
-* Apache Maven and a JDK on the build machine.
-
-
-
+* Apache Maven and a JDK 11 or later on the build machine.
 * A `pom.xml` in the folder where you run the goal.
-* Network access to the IZ Suite plugin repository and to your IZ Suite address.
+* Network access to the IZ Suite plugin repository, your IZ Suite address and `https://artifacts.integralzone.com` (see [Scan Engine](maven-plugin.md#scan-engine)).
 
 ## Plugin Coordinates
 
@@ -128,6 +125,22 @@ The goal fails the build with `Scan failed` when:
 An invalid licence or an error during analysis does not fail the build unless `abortOnQualityGateFailure` is `true`.
 
 Otherwise the build continues, and the log shows `QUALITY GATE STATUS:: PASSED` or `FAILED`. See [Break the Build on a Quality Gate](break-the-build-on-a-quality-gate.md).
+
+## Scan Engine
+
+The plugin runs the scan engine that matches your IZ Suite version. The first time it scans against a version, it downloads that engine from `https://artifacts.integralzone.com/scan-engine/`, checks every file against its published checksum and caches it. Later builds reuse the cache, and a new IZ Suite release downloads only the files that changed. Your `pom.xml` and parameters do not change.
+
+These optional environment variables, or the same names as `-D` properties on the Maven command, change the defaults:
+
+| Variable                | Description                                                                                                                                                        |
+| ----------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `IZSCAN_ENGINE_URL`     | Where to download engines from instead of `https://artifacts.integralzone.com/scan-engine/`, for example an internal mirror of that folder.                        |
+| `IZSCAN_ENGINE_VERSION` | The engine version to run instead of the one that matches your IZ Suite server, for example to keep a build reproducible.                                          |
+| `IZSCAN_HOME`           | The cache folder. Defaults to `.izscan` in the user's home folder. Keep it between builds, for example as a pipeline cache, so the engine is not downloaded again. |
+
+{% hint style="info" %}
+With an IZ Suite server older than 26.4.3, the plugin runs engine 26.4.3 and logs a warning. Set `IZSCAN_ENGINE_VERSION` to choose another version.
+{% endhint %}
 
 ## Proxy
 

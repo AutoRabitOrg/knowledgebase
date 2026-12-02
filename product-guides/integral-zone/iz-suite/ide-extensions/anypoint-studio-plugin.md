@@ -4,13 +4,13 @@ The IZ plugin for Anypoint Studio analyzes your Mule, API and Kubernetes project
 
 ## Prerequisites
 
-| You need             | Details                                                                                                                                                                                                                |
-| -------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Anypoint Studio**  | Running on Java 11 or later.                                                                                                                                                                                           |
-| **IZ Suite address** | The address you use to sign in, for example `https://izsuite.example.com`.                                                                                                                                             |
-| **Security token**   | Generate one in **Administration** → **My Account** → **Security credentials**. See [Security Credentials](../administration/my-account/security-credentials.md).                                                      |
-| **IDE key**          | Assigned to you by an administrator. Copy it from **Administration** → **My Account** → **IDE projects**. See [IDE Projects](../administration/my-account/ide-projects.md).                                            |
-| **Network access**   | From your computer to the update site `https://plugins.integralzone.com/v5`, your IZ Suite address the IZ key service, `https://license.integralzone.com`, and `https://iz-releases.s3.amazonaws.com` (version check). |
+| You need             | Details                                                                                                                                                                                                                                                                              |
+| -------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| **Anypoint Studio**  | Running on Java 11 or later.                                                                                                                                                                                                                                                         |
+| **IZ Suite address** | The address you use to sign in, for example `https://izsuite.example.com`.                                                                                                                                                                                                           |
+| **Security token**   | Generate one in **Administration** → **My Account** → **Security credentials**. See [Security Credentials](../administration/my-account/security-credentials.md).                                                                                                                    |
+| **IDE key**          | Assigned to you by an administrator. Copy it from **Administration** → **My Account** → **IDE projects**. See [IDE Projects](../administration/my-account/ide-projects.md).                                                                                                          |
+| **Network access**   | From your computer to the update site `https://plugins.integralzone.com/v5`, your IZ Suite address, the IZ key service, `https://license.integralzone.com`, `https://iz-releases.s3.amazonaws.com` (version check) and `https://artifacts.integralzone.com` (scan engine downloads). |
 
 ## Install the Plugin
 
@@ -57,14 +57,14 @@ Open the plugin's preferences: **Window** → **Preferences** → **IZ Preferenc
     | **Security Token**  | Your security token. Click **View** to show what you typed, **Hide** to mask it again.                                          |
     | **Developer Token** | Your IDE key. **View** and **Hide** work the same way.                                                                          |
 2. Click **Test Connection**. The plugin checks that the address is reachable and the security token is valid, and says **Connection successful to** your address.
-3. Click **Sync Metadata**. The plugin checks your IDE key, downloads the IDE settings, the quality profiles of each language available to you, and their rules. When it finishes, it lists how many rules it downloaded per language.
+3. Click **Sync Metadata**. The plugin checks your IDE key, downloads the scan engine that matches your IZ Suite version (when it is not cached yet), the IDE settings, the quality profiles of each language available to you, and their rules. When it finishes, it lists how many rules it downloaded per language.
 4. Under **Quality Profiles**, choose the profile to use for each language (see below).
 5. Click **Apply and Close**.
 
 All four connection fields are required: **Test Connection** and **Sync Metadata** say **Fill in all the fields** when one is empty.
 
 {% hint style="warning" %}
-Sync metadata again whenever you change the connection or your quality profile choices, or when the plugin asks you to. The plugin also re-reads the IDE settings and rules from IZ Suite when you click **Sync Rules From Server** in **On The Fly Results**, and on its own every six hours.
+Sync metadata again whenever you change the connection or your quality profile choices, or when the plugin asks you to. The plugin also re-reads the IDE settings and rules from IZ Suite when you click **Sync Rules From Server** in **On The Fly Results**, and on its own every six hours, after checking your IDE key. When your licence has expired, the six-hourly sync removes the cached rules and scan engine. Restarting Anypoint Studio only checks whether a newer scan engine is needed.
 {% endhint %}
 
 ## Preferences Reference

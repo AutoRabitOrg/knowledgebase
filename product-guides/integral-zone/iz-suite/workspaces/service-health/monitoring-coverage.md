@@ -24,12 +24,12 @@ A red notice above the tiles tells you when checks have stopped running; see [Se
 
 ## Application Monitoring Coverage
 
-| Control                                                | Description                                                                  |
-| ------------------------------------------------------ | ---------------------------------------------------------------------------- |
-| **Platform** filter                                    | **All platforms**, **AWS**, **MuleSoft** or **Azure Integration Services**.  |
-| **Organization** filter                                | Shown when the platform is **AWS**: limits the list to one AWS organization. |
-| **All applications** / **Linked** / **Coverage gaps**  | Same choice as the tiles.                                                    |
-| Search, **Refresh**, **Columns**, **Export this page** | Search the list, reload it, choose columns and export the current page.      |
+| Control                                                | Description                                                                                 |
+| ------------------------------------------------------ | ------------------------------------------------------------------------------------------- |
+| **Platform** filter                                    | **All platforms**, **AWS**, **MuleSoft**, **Azure Integration Services** or **Salesforce**. |
+| **Organization** filter                                | Shown when the platform is **AWS**: limits the list to one AWS organization.                |
+| **All applications** / **Linked** / **Coverage gaps**  | Same choice as the tiles.                                                                   |
+| Search, **Refresh**, **Columns**, **Export this page** | Search the list, reload it, choose columns and export the current page.                     |
 
 | Column          | Description                                                                                                                                                                                                                              |
 | --------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -60,7 +60,7 @@ Resource monitors read provider state and metrics through the agent. They do not
 
 ## Monitoring Policies
 
-A monitoring policy keeps resource monitors collected on a schedule for one organization. Click **Monitoring policies** and choose **AWS monitoring policy**, **MuleSoft monitoring policy** or **AIS monitoring policy**, then pick the AWS account, Anypoint organization or Azure subscription.
+A monitoring policy keeps resource monitors collected on a schedule for one organization. Click **Monitoring policies** and choose **AWS monitoring policy**, **MuleSoft monitoring policy**, **AIS monitoring policy** or **Salesforce monitoring policy**, then pick the AWS account, Anypoint organization, Azure subscription or Salesforce organization.
 
 For AWS, the policy offers:
 
@@ -71,6 +71,13 @@ For AWS, the policy offers:
 | Schedule                                         | How often to collect, when the policy is not off.                                                                                                                                                                                                                       |
 
 Click **Save monitoring policy**. Status pages, categories and runbooks that a policy creates are tagged **Managed by AWS policy** (or the platform's name).
+
+For Salesforce, the policy covers every Salesforce org of the organization:
+
+| Field                                             | Description                                                                                                                                                                                                                                                                               |
+| ------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **What should happen to synced Salesforce orgs?** | **Off: review suggestions and collect manually**; **Collect existing monitors**, which collects every Salesforce org monitor that already exists; or **Collect and auto-create monitors**, which also creates a monitor, status page, category and runbook for each newly registered org. |
+| Schedule                                          | How often to collect, when the policy is not off. Defaults to every hour.                                                                                                                                                                                                                 |
 
 {% hint style="warning" %}
 Each monitor a policy creates counts against your Service Health licence. You need a role that can create or edit monitors to use bulk setup and monitoring policies.

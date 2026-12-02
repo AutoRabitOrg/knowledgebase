@@ -71,6 +71,21 @@ Select **Is Secure** for an entry that holds a password, token or other secret. 
 
 The form has the same fields as **Create setting**. For a system setting, **Key**, **Type** and **Filter Type** cannot be changed, and the entries of a key-value group cannot be removed. A single value that holds long text, such as a template, opens in a code editor.
 
+## Settings for AI Spending and Reviews
+
+These settings are supplied with IZ Suite. Search for them by name and change their value with Edit setting.
+
+| Setting                            | Description                                                                                                                                |
+| ---------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| aiRequirementImportDailyUsdPerUser | The most one person can spend on AI per day, in US dollars, when bringing in policies and mapping their requirements to checks. Default 1. |
+| aiComplianceViewDailyUsdPerUser    | The most one person can spend on AI per day, in US dollars, when drafting compliance results views. Default 1.                             |
+| aiPolicyDraftDailyUsdPerUser       | The most one person can spend on AI per day, in US dollars, when drafting Change Assurance rules. Default 1.                               |
+| Standing Review Interval (minutes) | How often Change Assurance re-checks its standing reviews, such as the Jira SLA policies. From 5 to 1440 minutes. Default 60.              |
+
+{% hint style="info" %}
+The daily AI limits count per person per day (UTC) and allow up to 1000. When a person reaches a limit, that AI feature pauses for them until the next day.
+{% endhint %}
+
 ## Next Steps
 
 * [Saved Sign-ins](saved-sign-ins.md): store credentials once instead of in each setting or monitor.

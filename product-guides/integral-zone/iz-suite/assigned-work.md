@@ -16,6 +16,8 @@ Change approvals, release sign-offs and remediation tasks appear when your works
 
 **New task** creates a remediation task; it opens on the **Remediation** tab. See [Remediation](/broken/pages/a705b51096a19b10646162411e6e7c68533e3756).
 
+A task created from a compliance requirement (**Create a remediation task** in [Compliance Results](workspaces/compliance/compliance-results.md)) has the requirement's ID and title filled in and links back to it.
+
 ## Summary cards
 
 Select a card to filter the list.
@@ -32,7 +34,7 @@ A card says when it leaves out a kind of work your role cannot read.
 
 ## Types of work
 
-The tabs below the cards show one type of work each, with its count: **All work**, **Change approvals**, **Release sign-offs**, **Remediation**, **Upgrades & maintenance** and **Reviews & acknowledgments**.
+The tabs below the cards show one type of work each, with its count: **All work**, **Change approvals**, **Release sign-offs**, **Remediation**, **Upgrades & maintenance** and **Reviews & acknowledgments**. The **Compliance** tab lists your compliance work.
 
 ### All work
 
@@ -86,6 +88,18 @@ Only the assignee or a lifecycle manager can update an item while its rule or wa
 ### Change approvals, Release sign-offs, Remediation
 
 **Change approvals** lists the approvals waiting on you or your teams; **Review approval** opens the approval. **Release sign-offs** lists the sign-offs that releases are waiting for; **Open release sign-off** opens the release. **Remediation** lists the remediation tasks routed to you, the same list as in [Remediation](/broken/pages/a705b51096a19b10646162411e6e7c68533e3756). Resolving a task records the decision; it does not change the source system.
+
+### Compliance
+
+The **Compliance** tab lists the compliance work assigned to you in the selected organization. **Workspaces** → [**Compliance**](workspaces/compliance/) → **My actions** opens it.
+
+| Section                  | Description                                                                                                |
+| ------------------------ | ---------------------------------------------------------------------------------------------------------- |
+| **Evidence due**         | Recurring evidence owned by you or your teams that is due.                                                 |
+| **Failing requirements** | Requirements you own that are not covered or only partially evidenced, from the latest compliance results. |
+| **Risk treatments**      | Risks you own in the risk register, with the date of their next treatment review.                          |
+
+Remediation tasks stay on the **Remediation** tab. Shared treatment plans record their owner as free text, so they are not matched to you here.
 
 ## Work item
 

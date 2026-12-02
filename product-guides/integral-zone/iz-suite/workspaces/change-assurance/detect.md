@@ -58,6 +58,19 @@ Filters: **OBSERVATION**, **RECORDED STATE**, **PLATFORM** and **RECORDED DATES 
 
 **Columns** shows more columns.
 
+### Suggest Tickets for Changes Without One
+
+Detect can propose a ticket for changes recorded without one. Click **Suggest tickets for changes without one** under **Needs investigation**, or **Suggest tickets** when the feed shows changes without a ticket.
+
+1. Choose the **Window** (**7 days**, **30 days** or **90 days**). The newest changes without a ticket in the window are checked.
+2. Filter by **Confidence** (**High** or **Low**) and **Matched by**: **Ticket key in the change text** or **Same person worked on the ticket**.
+3. Check the suggested ticket for each change. High-confidence matches are pre-selected; low-confidence matches are shown but never selected for you.
+4. Click **Link** _n_ **tickets**. The tickets are linked to their changes as accepted suggestions.
+
+{% hint style="warning" %}
+Linking tickets needs a role that can manage changes.
+{% endhint %}
+
 ### Change Dossier
 
 <figure><img src="../../../../../.gitbook/assets/v2-ca-change-dossier.png" alt="Change dossier overview with the change decision and its context"><figcaption></figcaption></figure>
@@ -120,7 +133,7 @@ Select a count to see its changes. A linked ticket's own status is not read, so 
 
 ## Freeze Windows
 
-Configured restriction periods and what each does to a production change's verdict. A freeze is a statement of intent; it does not by itself prove nothing changed. The list shows **Name**, **Window**, **Environments**, **Effect on a production change**, **State** and **Actions**. **Review release readiness against these windows** opens [Assure](assure.md).
+Configured restriction periods and what each does to a production change's verdict. A freeze is a statement of intent; it does not by itself prove nothing changed. The list shows **Name**, **Window**, **Environments**, **Effect on a production change**, **State** and **Actions**. **Review release readiness against these windows** opens [Assure](assure/).
 
 ### Declare a Freeze Window
 
@@ -186,6 +199,6 @@ Joins the names a change's author goes by on different platforms (Git authors, e
 
 ## Next Steps
 
-* [Assure](assure.md): decide on changes the gate held.
+* [Assure](assure/): decide on changes the gate held.
 * [Prove](prove.md): the signed evidence behind each change.
 * [Connections](connections.md): connect more sources.

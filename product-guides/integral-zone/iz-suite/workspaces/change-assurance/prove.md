@@ -94,5 +94,5 @@ Framework-centric packs (one framework's requirements and controls) are in Compl
 ## Next Steps
 
 * [Detect](detect.md): the changes behind the evidence.
-* [Assure](assure.md): the approvals and sign-offs an auditor sees.
+* [Assure](assure/): the approvals and sign-offs an auditor sees.
 * [Improve](improve.md): what changes did to production.

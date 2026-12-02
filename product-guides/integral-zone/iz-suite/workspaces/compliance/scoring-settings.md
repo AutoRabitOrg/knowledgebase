@@ -1,12 +1,26 @@
 # Scoring Settings
 
-**Scoring settings** shows how compliance risk is scored and described. These levels and vocabularies are supplied and shared by every standard. They cannot be changed; each one says what it is used for.
+**Scoring settings** tailors compliance to your organisation and shows how compliance risk is scored. Choose an industry profile, the frameworks in scope and your policy parameters here. The risk scoring levels and vocabularies further down are supplied and shared by every standard; they cannot be changed, and each one says what it is used for.
 
 Open it from **Workspaces** → **Compliance** → **Scoring settings** in the sidebar.
 
 {% hint style="warning" %}
-You need a role that can view compliance standards.
+You need a role that can view compliance standards. Choosing a profile and changing the frameworks in scope, parameters and the near-target band needs a role that can edit compliance standards.
 {% endhint %}
+
+## Tailor to Your Organisation
+
+**Choose profile** sets an industry starting point: **SaaS / technology**, **Financial services**, **Healthcare** or **Custom** (product defaults only). The profile suggests frameworks and parameter values; your own overrides stay in place, and the profile enables its recommended frameworks only where you left them at the product default.
+
+**Frameworks in scope** lists the supplied frameworks (for example SOC 2, ISO/IEC 27001:2022, SOX IT General Controls, PCI-DSS, DORA and HIPAA) with the **Product default**, what the **Profile sets** and **Your scope**. **Edit scope** turns **Include in compliance scope** on or off for a framework.
+
+**Parameters** are the values your policies set, each with its **Product default**, what the **Profile sets** and **Your value**: for example remediation days per severity, audit log and documentation retention, access review cadence, dormant account age, supplier assessment interval, key rotation age, production approvals, audit trail gap, certificate expiry warning and the classifications treated as sensitive. **Edit** sets your own value; **Inherit profile or product default** returns to the default. Application, business process and policy overrides still take precedence where they are supported.
+
+## ISMS Objectives Band
+
+**Near-target band** sets how far an ISMS objective may miss its target, as a percentage of the target, and still show as near target (amber) instead of missed (red). The default is 10%; each objective can override it.
+
+## Risk Scoring Levels and Vocabularies
 
 <figure><img src="../../../../../.gitbook/assets/v2-compliance-scoring.png" alt="Impact levels in scoring settings"><figcaption><p>Scoring settings</p></figcaption></figure>
 

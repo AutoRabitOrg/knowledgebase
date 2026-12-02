@@ -4,15 +4,37 @@ Policy holds the rules Change Assurance applies. **Gate policies** decide which 
 
 Open it from **Workspaces** → **Change Assurance** → **Policy** in the sidebar, or from the **Policies** menu at the top right of the Change Assurance stages. The menu groups the pages:
 
-* **Policies**: **Gate policies**, **Approval rules**, **Templates**.
+* **Policies**: **Gate policies**, **What needs approval**, **Templates**.
 * **Delivery**: **Linking rules**, **Lifecycle roles**, **Delivery path**.
 * **Detection**: **AI-assisted rules**, **Anomaly rules**, **Drift rules**, **Incident rules**.
 * **Remediation, stages & releases**: **Remediation settings**, **Stage configuration**, **Review stages & promotion links** and **Release sign-off templates**.
+* **Get started**: **Set up rules from your policy (AI)**.
 
 Each policy page has **Back to Assure** and a switcher that opens any of the other pages. **Write … with AI** (for example **Write gate policy with AI**) drafts a rule from a description, for you to review.
 
 {% hint style="info" %}
 Requires the **Change Assurance** licence. **Gate policies** and **Templates** need a role that can view policies; **Lifecycle roles** needs a role that can view connections; the other pages need a role that can view rules.
+{% endhint %}
+
+## Set Up Rules From Your Policy
+
+AI reads your change-management policy and drafts a rule for every obligation it can check on recorded changes, then shows what each draft would have done on your organization's recent changes. Open it with **Set up rules from your policy** on the **What needs approval** page, or from **Get started** in the menu.
+
+1. Click **Set up rules from your policy**. **Set up rules from your change policy** opens.
+2. Optionally choose your **Industry** and the standards you are **Audited against**.
+3. Paste the change-management sections of your policy into **Your change-management policy** (up to 20,000 characters), or describe how changes are meant to reach production.
+4. Click **Draft rules**.
+5. Review each draft: **From your policy** quotes the text it came from, and **On recent changes** shows what it would have matched. Use **Edit instruction** and **Retry with this instruction** to change a draft.
+6. Click **Save and turn on** to save a draft, or **Open in editor (new tab)** to finish it in its own editor.
+
+**Rules in place** lists the gate and approval rules already defined, with their state. Obligations that no rule type can check from recorded changes are listed under **Not drafted: no rule type can check these from recorded changes**.
+
+{% hint style="info" %}
+Drafts start paused. A saved gate rule warns only and is watch only, so it neither blocks a change nor opens an approval request until you change it. Drafting needs AI turned on for your workspace.
+{% endhint %}
+
+{% hint style="warning" %}
+You need a role that can manage policies to save gate rules, and a role that can manage rules to save approval rules.
 {% endhint %}
 
 ## Gate Policies
@@ -54,9 +76,13 @@ Deleting a policy cannot be undone.
 5. Under **2. Test your rule**, choose **All matching changes** or **One change**, pick **History to test** and click **Test matching changes**. Testing saves and enables nothing.
 6. Click **Save draft** to come back later, or **Save and enable** (**Save changes** when editing). **All gate policies** leaves without saving.
 
-## Approval Rules
+### Asset Check Evidence
 
-Once a change needs sign-off, who must give it and by when, on the **Who must approve a change?** page. Rules are evaluated top to bottom and the first match wins. A disabled rule is not loaded. While no rule is enabled, a notice says so.
+When you open an asset check's result on an asset, **Evidence behind this result** (or **Evidence behind this finding**) shows what was observed and expected. **Mapped compliance requirements** lists the requirements the assessment supplies evidence for, with **Framework**, **Requirement** and **Coverage** (**Full** or **Partial**). Other checks may be needed for each requirement.
+
+What Needs Approval
+
+Once a change needs sign-off, who must give it and by when, on the **What needs approval** page. Rules are evaluated top to bottom and the first match wins. A disabled rule is not loaded. While no rule is enabled, a notice says so.
 
 <figure><img src="../../../../../.gitbook/assets/v2-ca-policy-approval-rules.png" alt="Who must approve a change page with approval rule tiles and list"><figcaption></figcaption></figure>
 
@@ -65,7 +91,7 @@ Once a change needs sign-off, who must give it and by when, on the **Who must ap
 | **Rules that can fire**     | Enabled rules, out of those defined for the organization.                |
 | **Rules that auto-approve** | Rules that record an exception while keeping the original gate findings. |
 
-Columns: **Order**, **Rule**, **Applies when**, **Requires**, **Deadline**, **Defined by**, **State** and **Actions** (test, edit). Pending requests themselves are in [Assure](assure.md).
+Columns: **Order**, **Rule**, **Applies when**, **Requires**, **Deadline**, **Defined by**, **State** and **Actions** (test, edit). Pending requests themselves are in [Assure](assure/).
 
 {% hint style="info" %}
 When no approval rule is enabled, every request falls back to a built-in default: one approval, from anyone permitted to record a decision, with no deadline. Built-in rules are shared by every organization; enabling or editing one writes a copy for your organization only.
@@ -73,6 +99,24 @@ When no approval rule is enabled, every request falls back to a built-in default
 
 {% hint style="warning" %}
 A rule change applies to new requests and to requests still awaiting a decision. A request's deadline is fixed when the gate raises it.
+{% endhint %}
+
+### When a Change Waits for a Person
+
+**When a change waits for a person**, on the **What needs approval** page, sets which gated changes open an approval request. It applies to changes gated from now on.
+
+| Setting                                                           | Description                                                                                                                                                                       |
+| ----------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Open a request when the gate**                                  | **Warns**, **Blocks**, or both.                                                                                                                                                   |
+| **Never for these change kinds**                                  | Change kinds that never need approval. By default a scan sighting (a scan saw the asset, not that anyone changed it) never waits for a person; its gate result is still recorded. |
+| **Watch only: gate rules whose warnings never wait for a person** | Gate rules that only record their warnings.                                                                                                                                       |
+
+The table below the settings previews the requests waiting now, by **Change kind**, under the setting you are editing. Click **Save setting** (or **Discard changes**, **Restore default**).
+
+Requests already waiting stay until you apply the setting to them: **Apply to** _n_ **waiting requests** opens **Apply the setting to waiting requests**, and **Close** _n_ **requests** closes each one as approved by the setting, with its reason recorded. The changes keep their gate result.
+
+{% hint style="warning" %}
+Changing the setting needs a role that can manage rules. Applying it to waiting requests needs a role that can manage approvals.
 {% endhint %}
 
 ### Create an Approval Rule
@@ -100,6 +144,24 @@ A rule change applies to new requests and to requests still awaiting a decision.
 Built-in change gates to start from; **View gate policies** opens the ones you activated. Templates are grouped by domain: **Access**, **AI Provenance**, **API Posture**, **Audit**, **Change Management**, **Data Protection**, **Egress** and **Secrets**. Each domain shows how many of its templates are active.
 
 Each template shows its key, what it checks, its default mode (warn or block) and the framework controls it maps to (for example SOC 2, ISO 27001, NIST 800-53). **Activate** turns a template on for this organization; **View policy** opens an active one. **Activate all** and **Deactivate all** act on a whole domain; bulk activation starts in warn mode.
+
+Templates include:
+
+| Template                                                                      | Domain                | What it checks                                                                                                                                       |
+| ----------------------------------------------------------------------------- | --------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Jira incident response SLA**                                                | **Audit**             | Response timestamps or status transitions on Jira incident records.                                                                                  |
+| **Jira incident resolution SLA**                                              | **Audit**             | Recorded resolution timing on Jira incident records.                                                                                                 |
+| **Jira nonconformity and corrective-action SLA**                              | **Audit**             | Due date and recorded closure of nonconformities and corrective actions.                                                                             |
+| **Jira audit-action closure SLA**                                             | **Audit**             | Due date and recorded closure of audit actions tracked in Jira.                                                                                      |
+| **Jira support-ticket SLA**                                                   | **Audit**             | Time to recorded closure on Jira issues selected as support tickets.                                                                                 |
+| **Jira offboarding data-deletion SLA**                                        | **Data Protection**   | Recorded closure of a deletion issue linked to a termination or offboarding issue.                                                                   |
+| **Test and production configuration parity**                                  | **Change Management** | Selected metadata paths on a test asset and its linked production asset.                                                                             |
+| **Salesforce production component changed outside a deployment**              | **Change Management** | Apex or a Flow changed in a production org while no deployment was running.                                                                          |
+| **Salesforce production deployment without passing tests**                    | **Change Management** | A production deployment that ran fewer Apex tests than required, or had test failures.                                                               |
+| **Salesforce production integration configuration changed without a ticket**  | **Change Management** | A connected app, external client app, named or external credential, remote site or auth provider changed in production with no linked change ticket. |
+| **Salesforce production permission set with admin-grade permissions changed** | **Access**            | A permission set or profile holding Modify All Data, View All Data, Author Apex or Manage Users changed in production.                               |
+
+All of them start in warn mode.
 
 ## Linking Rules
 
@@ -189,7 +251,7 @@ To add one, click **New incident rule** (or **Write incident rule with AI**):
 
 ## Next Steps
 
-* [Assure](assure.md): where approval requests land.
+* [Assure](assure/): where approval requests land.
 * [Detect](detect.md): review what drift rules found under **Governance drift**.
 * [Improve](improve.md): incidents your incident rules match.
 * [Connections](connections.md): the sources the rules read.

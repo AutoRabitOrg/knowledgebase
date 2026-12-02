@@ -67,19 +67,20 @@ You need a role that can manage connections.
 4. **Collection settings**: choose what to collect and how often.
 5. **Review & create**: check the settings and create the connection.
 
-| Connector                      | Collects                                                                                                                                        |
-| ------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Amazon Web Services**        | AWS resources across selected regions, and CloudTrail write activity as attributable change evidence.                                           |
-| **AutoRABIT ARM**              | Salesforce release management: deployments, changed metadata, Apex test results and coverage, linked stories and commits, builds and rollbacks. |
-| **AutoRABIT Vault**            | Salesforce backup and recovery activity.                                                                                                        |
-| **Azure DevOps**               | Repository commits, completed pull requests and completed pipeline runs.                                                                        |
-| **Azure Integration Services** | API Management services and APIs, Logic Apps and Function Apps.                                                                                 |
-| **BitBucket**                  | Commits and merged pull requests across a workspace's repositories. Uses OAuth.                                                                 |
-| **CodeScan**                   | Static-analysis projects with their quality-gate verdict and issue counts.                                                                      |
-| **GitHub**                     | Commits and merged pull requests across an organization's repositories. Uses OAuth.                                                             |
-| **Jira**                       | Projects and issues, with each issue's key and title.                                                                                           |
-| **MuleSoft Anypoint Platform** | API management, specs and contracts, runtime deployments and access management.                                                                 |
-| **Salesforce**                 | Change, security configuration, integration surface and Agentforce metadata activity.                                                           |
+| Connector                      | Collects                                                                                                                                                                                                                     |
+| ------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Amazon Web Services**        | AWS resources across selected regions, and CloudTrail write activity as attributable change evidence.                                                                                                                        |
+| **Azure DevOps**               | Repository commits, completed pull requests and completed pipeline runs.                                                                                                                                                     |
+| **Azure Integration Services** | API Management services and APIs, Logic Apps and Function Apps.                                                                                                                                                              |
+| **BitBucket**                  | Commits and merged pull requests across a workspace's repositories. Uses OAuth.                                                                                                                                              |
+| **CodeScan**                   | Static-analysis projects with their quality-gate verdict and issue counts.                                                                                                                                                   |
+| **Confluence**                 | Document-control evidence: each page's owner, approval and review evidence, version history, restrictions and attachment metadata, for the spaces you list. Page bodies are never stored.                                    |
+| **Elastic**                    | Elasticsearch and Kibana security configuration (detection and alerting rules, lifecycle and snapshot policies, templates, pipelines, roles and API key metadata) with who changed it, plus log sources and security alerts. |
+| **GitHub**                     | Commits and merged pull requests across an organization's repositories. Uses OAuth.                                                                                                                                          |
+| **Jira**                       | Projects and issues, with each issue's key and title.                                                                                                                                                                        |
+| **Microsoft Sentinel**         | Analytics and automation rules, playbooks, watchlists, data connectors and workbooks, with who changed them, plus incidents and open incidents by severity.                                                                  |
+| **MuleSoft Anypoint Platform** | API management, specs and contracts, runtime deployments and access management.                                                                                                                                              |
+| **Salesforce**                 | Change, security configuration, integration surface and Agentforce metadata activity.                                                                                                                                        |
 
 ### Jira Release Timing
 
@@ -98,6 +99,75 @@ Never put the signing secret in the URL. Rotating the secret stops the existing 
 {% endhint %}
 
 Only deliveries received after setup are recorded; missed or earlier release actions stay unknown.
+
+### Confluence
+
+Use a read-only Atlassian API token for an account that can view the spaces to cover.
+
+| Field                                             | Description                                                                                      |
+| ------------------------------------------------- | ------------------------------------------------------------------------------------------------ |
+| **Confluence site URL**                           | Your Confluence Cloud site, for example `https://example.atlassian.net`.                         |
+| **Login email**                                   | The Atlassian account email that owns the API token.                                             |
+| **API token**                                     | The Atlassian API token. Stored encrypted and never shown again.                                 |
+| **Token type**                                    | `classic` for a standard API token, or `scoped` for a token created with scopes.                 |
+| **Spaces**                                        | Space keys to collect. Nothing is collected until you list at least one space.                   |
+| **Page tree root (page id)** / **Include labels** | Optional: collect only one page tree, or only pages with these labels.                           |
+| **Approval evidence sources**                     | Where approval is read from: page properties, labels, comments or status.                        |
+| **Documents from**                                | What is judged as a document: pages, attachments or both. Attachments are read as metadata only. |
+
+Approval, owner and review dates are read from page properties such as **Approved by**, **Approval date**, **Next review** and **Owner**; the property names are configurable.
+
+### Microsoft Sentinel
+
+Use a Microsoft Entra app registration with the read-only roles **Microsoft Sentinel Reader** and **Log Analytics Reader** on the workspace's resource group (and **Reader** on the playbooks' resource group to read playbooks).
+
+| Field                                                         | Description                                                |
+| ------------------------------------------------------------- | ---------------------------------------------------------- |
+| **Directory (tenant) id**                                     | The Entra tenant of the app registration.                  |
+| **Application (client) id**                                   | The app registration.                                      |
+| **Client secret**                                             | A client secret of the app registration. Stored encrypted. |
+| **Subscription id** / **Resource group** / **Workspace name** | The Log Analytics workspace Microsoft Sentinel runs on.    |
+
+Each item it collects has its own switch, all on by default: **Collect analytics rules**, **Collect automation rules**, **Collect playbooks**, **Collect watchlists**, **Collect data connectors**, **Collect workbooks**, **Collect incidents**, **Collect open incidents by severity**, **Collect configuration changes** and **Name the actor from the Activity Log**. Anything the app cannot read is reported as unavailable; the rest is still collected.
+
+### Elastic
+
+Use a dedicated read-only API key, or a read-only user.
+
+| Field                      | Description                                                                      |
+| -------------------------- | -------------------------------------------------------------------------------- |
+| **Elasticsearch endpoint** | For example `https://host:9200`, or the endpoint of an Elastic Cloud deployment. |
+| **Kibana URL**             | Needed for detection and alerting rules. Leave it blank to skip them.            |
+| **Kibana space**           | The space the rules are read from.                                               |
+| **CA certificate (PEM)**   | Only for a cluster whose certificate is signed by your own CA.                   |
+| **API key (encoded)**      | The encoded API key. Or use **Username** and **Password** instead.               |
+
+Each item it collects has its own switch, all on by default, from **Collect log sources** to **Collect open alerts by severity** and **Name the actor from the audit log**.
+
+### Amazon Web Services Options
+
+An Amazon Web Services connection also has these switches, on by default:
+
+| Option                                                   | Description                                                                                                                                   |
+| -------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Governance: Inspector vulnerability findings**         | Per region: Inspector scan status for EC2, ECR and Lambda, open findings by severity and the most severe open findings.                       |
+| **Governance: Macie sensitive-data discovery status**    | Per region: Macie and automated discovery status, classification jobs and sensitive-data findings by severity.                                |
+| **Governance: Organizations SCPs and account inventory** | Organization membership and SCP enablement; the account inventory and SCP list only from the management account or a delegated administrator. |
+
+Each needs its read permission on the connector identity; without it, that item is reported as unavailable.
+
+### Salesforce Sign-In
+
+A Salesforce connection signs in with the **Authentication type** you choose: `client_credentials` (**Consumer key** and **Consumer Secret (Connected App)**) or `jwt`, the JWT bearer flow Platform Analysis uses:
+
+| Field                       | Description                                                                    |
+| --------------------------- | ------------------------------------------------------------------------------ |
+| **Instance URL**            | The My Domain URL of the org, for example `https://example.my.salesforce.com`. |
+| **Consumer key**            | The consumer key of the connected app or external client app.                  |
+| **Sign-in user (JWT only)** | The read-only integration user the connector signs in as.                      |
+| **Private key (JWT only)**  | The private key whose certificate is uploaded to the app. Stored encrypted.    |
+
+When Platform Analysis already signs in to the org, connect it from **Administration** → **Setup** → **Connect change sources to Change Assurance**: under **Already set up in Platform Analysis?**, tick **Use the Salesforce details from Platform Analysis** (choose **Which one** when there are several). A later change in Platform Analysis is not copied again by itself. The same option is offered for Amazon Web Services, MuleSoft Anypoint Platform, Azure Integration Services and GitHub when Platform Analysis holds their details.
 
 ## Collection Coverage
 

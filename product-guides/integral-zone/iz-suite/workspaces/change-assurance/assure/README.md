@@ -14,18 +14,19 @@ The page opens with the most important actions across active releases, for examp
 
 ## Views
 
-| View                        | Use it to                                                                             |
-| --------------------------- | ------------------------------------------------------------------------------------- |
-| **Decision work**           | Decide on changes the gate held for a person.                                         |
-| **Release planning**        | Define releases, collect sign-offs and record the release decision. Opens by default. |
-| **Changed after release**   | Place changes made to a shipped release's assets.                                     |
-| **Remedial actions**        | Remediate failing configurations and policy checks.                                   |
-| **Environment progression** | Review promotion chains between environment stages.                                   |
-| **Gate skips**              | Review deployments that skipped a required stage.                                     |
+| View                        | Use it to                                                                                                                   |
+| --------------------------- | --------------------------------------------------------------------------------------------------------------------------- |
+| **Decision work**           | Decide on changes the gate held for a person.                                                                               |
+| **Release planning**        | Define releases, collect sign-offs and record the release decision. Opens by default.                                       |
+| **Changed after release**   | Place changes made to a shipped release's assets.                                                                           |
+| **Remedial actions**        | Remediate failing configurations and policy checks.                                                                         |
+| **Environment progression** | Review promotion chains between environment stages.                                                                         |
+| **Gate skips**              | Review deployments that skipped a required stage.                                                                           |
+| **Business processes**      | Model business processes, map their stages to assets and monitor what puts them at risk. Needs a role that can view assets. |
 
 ## Decision Work
 
-<figure><img src="../../../../../.gitbook/assets/v2-ca-assure-decisions.png" alt="Decision work with tiles and the approval decisions list"><figcaption></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/v2-ca-assure-decisions.png" alt="Decision work with tiles and the approval decisions list"><figcaption></figcaption></figure>
 
 | Tile                  | Description                                |
 | --------------------- | ------------------------------------------ |
@@ -53,7 +54,7 @@ The page opens with the most important actions across active releases, for examp
 You need a role that can manage approvals. A decision is real and audited: it is signed into the evidence, and the original gate verdict is kept.
 {% endhint %}
 
-<figure><img src="../../../../../.gitbook/assets/v2-ca-assure-review.png" alt="Review change approval drawer"><figcaption></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/v2-ca-assure-review.png" alt="Review change approval drawer"><figcaption></figcaption></figure>
 
 1. Click **Review approval** on the request. **Review change approval** shows **What you are approving**, why it is waiting, and each finding with what to do about it. **Open change dossier** opens the change.
 2. Optionally assign it under **Assign a reviewer or a team**: type 3 or more characters of a person's name or email, or pick a team (any member can then pick it up), and click **Save assignment**.
@@ -64,11 +65,27 @@ You need a role that can manage approvals. A decision is real and audited: it is
 4. Write the justification. It is required and kept with the signed evidence.
 5. Click **Record approval decision**.
 
+### Decide Repeated Approvals Together
+
+**Repeated pending approvals**, above **Approval decisions**, groups pending approvals by rule, resource and actor, so a change that keeps repeating is decided once. Columns: **Rule**, **Resource**, **Actor**, **Severity**, **Events**, **First seen** and **Last seen**. Expand a group to see each event.
+
+1. Select the groups or events to decide, and click **Decide** _n_ **selected**.
+2. Choose the **Decision**: **Approve**, **Accept risk** or **Mark expected**.
+3. Enter the **Reason**. It is required and recorded permanently with every decision.
+4. Optionally set **Expires (optional)**. Leave it empty for no expiry.
+5. Click **Review decision**, check the summary and click **Decide** _n_ **events**. Each event gets its own recorded decision, with your reason. Events that need another approval level, or that were skipped, are listed when it finishes.
+
+To stop deciding the same pattern by hand, click **Auto-accept this pattern** on a group. Optionally narrow it by **Actor** (exact, or ending with `*` to match a prefix) and **Required ticket (optional)** (for example `BG-*`), set **Expires**, enter a **Reason**, choose whether to **Enable now**, and click **Create rule**. The rule is an approval rule: future matching approvals are accepted as they arrive, as an accepted risk, until it expires. A rule created without **Enable now** stays off until you enable it in [Policy](../policy.md) → **What needs approval**.
+
+{% hint style="warning" %}
+Deciding needs a role that can manage approvals. **Auto-accept this pattern** creates a rule, so it needs a role that can manage rules.
+{% endhint %}
+
 ## Release Planning
 
 Define the cross-platform assets that ship together. Planning states are reported by people and do not assert that a release is ready to deploy.
 
-<figure><img src="../../../../../.gitbook/assets/v2-ca-assure-releases.png" alt="Release planning with tiles and the releases list"><figcaption></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/v2-ca-assure-releases.png" alt="Release planning with tiles and the releases list"><figcaption></figcaption></figure>
 
 | Button                    | Description                                                           |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -132,6 +149,10 @@ Saving a release records a new revision, and sign-offs are needed again for that
 Recording a release decision does not clear a blocked gate or replace its approval or override requirements.
 {% endhint %}
 
+## Business Processes
+
+Model a customer or business process as stages, map each stage to the assets behind it, and see which process a degraded service, failing check or vulnerable asset puts at risk. See [Business Processes](business-processes.md).
+
 ## Changed After Release
 
 Changes to the assets of a shipped release, recorded after it shipped and held by no release yet. Each is listed once, against the most recent release that holds its asset. Decide where it belongs: carry it into the next release that holds the asset, or record it on the shipped release as a hotfix. An unplanned or emergency change goes through its own approval and ticket.
@@ -145,12 +166,23 @@ Filters: **SHIPPED IN** and **SUGGESTED HOME**. Columns: **Change**, **Asset**, 
 Filters: **ISSUE**, **PLATFORM**, **CONFIGURATION** and **SEVERITY**. Columns: **Issue type**, **Platform**, **Configuration**, **Affected assets**, **Severity**, **Last assessed** and **Actions**.
 
 {% hint style="info" %}
-A recorded run does not establish that an issue is fixed: assess the asset again to verify the result. Drift investigations stay in [Detect](detect.md) → **Governance drift**.
+A recorded run does not establish that an issue is fixed: assess the asset again to verify the result. Drift investigations stay in [Detect](../detect.md) → **Governance drift**.
 {% endhint %}
 
 ## Environment Progression
 
 Each application from its earliest environment stage to its latest, with what every stage depends on. **Promotion chains** shows the chains as **Chains**, **Links**, **Graph** or **Table**; **Review proposals** lists proposed promotion links to confirm. Filters: **LINKS INCLUDED**, **PLATFORM** and **ASSET TYPE**. Choose a chain, then a copy, to explore it end to end. **Confirm all awaiting** confirms every proposed link in the shown chains.
+
+### Explore Impact
+
+**Explore impact** (from an asset's record) follows the recorded relationships of one asset, with the basis and confidence of each hop. Choose the presentation: **Focused explorer**, **End-to-end graph** or **Relationship table**, and set **Direction** and **Hops**.
+
+* **Confirmed only** is on by default: the graph shows confirmed relationships. Turn it off to include unconfirmed links (dashed lines).
+* Asset borders show what needs attention: red for a matched vulnerability advisory, purple for a deprecation or support risk, amber for service health, gate, policy or source evidence to review.
+* Select an asset for its details: **Service health** shows its linked Service Health monitors' observations, a degraded or failing state and scheduled maintenance windows; **Risk & lifecycle** shows its recorded vulnerability and lifecycle matches.
+* **Save as business process** turns the shown chain into a monitored business process.
+
+Health does not determine the quality gate. Missing evidence is not proof that there is no relationship.
 
 ## Gate Skips
 
@@ -160,6 +192,6 @@ Filters: **SOURCE OR POLICY** and **STATUS**. Columns: **Severity**, **Source / 
 
 ## Next Steps
 
-* [Detect](detect.md): find the changes behind a request.
-* [Prove](prove.md): export the evidence behind decisions.
-* [Policy](policy.md): set who must approve and by when.
+* [Detect](../detect.md): find the changes behind a request.
+* [Prove](../prove.md): export the evidence behind decisions.
+* [Policy](../policy.md): set who must approve and by when.

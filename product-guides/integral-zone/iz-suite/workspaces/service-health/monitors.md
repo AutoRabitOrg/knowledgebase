@@ -1,6 +1,6 @@
 # Monitors
 
-A monitor checks one service and records what it observed. An HTTP monitor calls an endpoint from your agent and compares the answer with what you expect. A resource monitor collects the state that AWS, MuleSoft or Azure reports for an asset. Each monitor can have several versions, each with its own URL, sign-in and results.
+A monitor checks one service and records what it observed. An HTTP monitor calls an endpoint from your agent and compares the answer with what you expect. A resource monitor collects the state that AWS, MuleSoft, Azure or Salesforce reports for an asset. Each monitor can have several versions, each with its own URL, sign-in and results.
 
 Open it from **Workspaces** → **Service Health** → **Monitors** in the sidebar.
 
@@ -33,7 +33,7 @@ These buttons open the same steps as [Setup](../../administration/setup.md).
 | Filter          | Options                                                                                                                   |
 | --------------- | ------------------------------------------------------------------------------------------------------------------------- |
 | **Status**      | **All monitors**, **No observations**, **Silent**, **Disabled**.                                                          |
-| **Type**        | **HTTP endpoints**, **AWS resources**, **MuleSoft runtimes**, **Azure resources**.                                        |
+| **Type**        | **HTTP endpoints**, **AWS resources**, **MuleSoft runtimes**, **Azure resources**, **Salesforce orgs**.                   |
 | **Last status** | One or more of **Operational**, **Degraded performance**, **Partial disruption**, **Down**, **Maintenance**, **Unknown**. |
 | **Visibility**  | **Public** or **Private**.                                                                                                |
 
@@ -100,10 +100,42 @@ The button to the left of **Create monitor** opens [Monitoring Coverage](monitor
    * **HTTP / API endpoint**: checks the response status, response time and any response assertions. Click **Configure HTTP monitor** and continue with [Create an HTTP monitor](monitors.md#create-an-http-monitor).
    * **AWS resources**: uses the AWS integration already configured for your organization. Choose assets from the suggestions, or enable a monitoring policy.
    * **MuleSoft runtime**: uses the Anypoint Sync connected app already configured. Monitors Runtime Manager applications (CloudHub 2.0, Runtime Fabric, CloudHub 1.0, hybrid) and API Manager instances.
+   * **Salesforce org**: uses the connected app of the Salesforce environment, the same sign-in the Salesforce assessments use. Choose a Salesforce org from the suggestions, or enable a monitoring policy. See [Salesforce Org Monitor](monitors.md#salesforce-org-monitor).
 
 <figure><img src="../../../../../.gitbook/assets/v2-sh-monitor-choose.png" alt="Choose what to monitor drawer"><figcaption><p>Choose what to monitor</p></figcaption></figure>
 
 The AWS and MuleSoft choices show the same suggestions as [Monitoring Coverage](monitoring-coverage.md).
+
+## Salesforce Org Monitor
+
+A **Salesforce org** monitor answers **Is this Salesforce org healthy for its integrations?** Your agent signs in with the connected app of the org's Salesforce environment and only reads; nothing in the org is changed.
+
+An org can be monitored once its **Salesforce Org Configuration Analysis** has run, which registers the org in Platform Analysis (see [Salesforce](../../supported-platforms/salesforce.md)). The integration user needs the API Enabled and View Setup and Configuration permissions.
+
+1. Click **Create monitor** and choose **Salesforce org**.
+2. Pick the org from the suggestions and click **Create Salesforce org monitor**.
+3. Click **Collect Salesforce org state now** to record its current state.
+
+### What It Reports
+
+| Signal                                                        | Description                                                                                                                                                                                                      |
+| ------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Daily API requests used**                                   | The share of the org's daily API request limit that is used. **Degraded performance** from 80 %, **Down** from 95 % or when Salesforce refuses API calls.                                                        |
+| **Daily API request limit**                                   | The org's daily limit.                                                                                                                                                                                           |
+| **API requests remaining today**                              | Requests left before the limit is reached.                                                                                                                                                                       |
+| **Salesforce instance**                                       | The instance the org runs on.                                                                                                                                                                                    |
+| **Instance status (Salesforce Trust)**                        | What Salesforce Trust reports for the instance: a minor incident is **Degraded performance**, a major incident **Down**, maintenance **Maintenance mode**. Unknown when the agent cannot reach Salesforce Trust. |
+| **Platform event subscribers checked**                        | How many platform event subscribers were read.                                                                                                                                                                   |
+| **Subscribers in error or suspended**                         | Subscribers that no longer process events. Any one makes the org **Degraded performance**.                                                                                                                       |
+| **First subscriber needing attention** and **Its last error** | The first such subscriber and its last error.                                                                                                                                                                    |
+
+A refused connected app sign-in, or an org whose sign-in address does not answer, is **Down**. A signal that cannot be read stays unknown and the others still decide. The monitor does not prove that pages load or that an integration's own calls succeed; add an HTTP monitor for those.
+
+Inspecting the monitor shows the latest observation, its signals, earlier observations and the collection attempts. **Collect Salesforce org state now** queues one extra collection; **Refresh results** reloads them.
+
+### Collect on a Schedule
+
+A monitor on its own collects only when you click **Collect Salesforce org state now**. To collect on a schedule, set the organization's **Salesforce monitoring policy** under **Monitoring policies** in [Monitoring Coverage](monitoring-coverage.md). Each collection uses a few of the org's API requests.
 
 ## Create an HTTP Monitor
 

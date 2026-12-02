@@ -79,6 +79,21 @@ Activate templates as organization policies in the gate policies of Change Assur
 
 Enabled controls also run when a change touches an asset in scope. You do not need a separate gate policy. Blocking fails the IZ Suite gate; stopping an external deployment needs an enforcement integration.
 
+## See Where a Control Passes and Fails
+
+**Where it passes and fails** on a control opens **How it was calculated**. It shows the control's method (what the control checks, when it is evaluated, and when it passes or fails), how many evaluations are recorded and the latest one, and the counts of failing assets, passing assets and change findings. **Underlying records** lists each record behind those numbers, 25 per page; use **Show** to choose which records to list.
+
+## Write a Control with AI
+
+1. Click **Write control with AI**.
+2. Under **What to write**, choose the kind of rule to write, or **Not sure — let AI choose the type**. AI then picks the type that fits and tells you which one and why.
+3. Describe what you want checked, for example "block a production change to Salesforce permission sets when nobody approved it".
+4. Click **Draft**. Review the draft and how it behaves on your data, then click **Open in editor** to finish and save it.
+
+{% hint style="info" %}
+The drawer says what is sent to AI; **Show exactly what is sent** lists it. No credentials, secrets or people's names are sent. Each draft counts against the workspace AI budget. You need a role that can manage controls.
+{% endhint %}
+
 ## Create a Custom Control
 
 **New Custom Control** creates a control from rule logic.

@@ -23,11 +23,11 @@ The scanner is a zip file per operating system. Each zip includes its own Java r
 Download it from `https://iz-releases.s3.amazonaws.com/iz-scan-cli/<version>/<file>`, for example:
 
 ```bash
-export IZ_CLI_VERSION=26.4.1
+export IZ_CLI_VERSION=26.4.3
 curl -fsSLo iz.zip "https://iz-releases.s3.amazonaws.com/iz-scan-cli/$IZ_CLI_VERSION/iz-scan-cli-$IZ_CLI_VERSION-linux.zip" && unzip -oq iz.zip
 ```
 
-The zip unpacks to `iz-scan-cli-<version>-<os>/`. The scanner is `bin/iz-scan-cli` (`bin\iz-scan-cli.bat` on Windows). The pipeline steps that Setup generates always use the current scanner version. 26.4.1 above is only an example: use the scanner version for your IZ Suite release, for example 26.4.1 or 26.4.2. See [Download the Command-Line Scanner](download-the-command-line-scanner.md).
+The zip unpacks to `iz-scan-cli-<version>-<os>/`. The scanner is `bin/iz-scan-cli` (`bin\iz-scan-cli.bat` on Windows). The pipeline steps that Setup generates always use the current scanner version. 26.4.3 above is only an example: use the scanner version for your IZ Suite release, for example 26.4.2 or 26.4.3. See [Download the Command-Line Scanner](download-the-command-line-scanner.md).
 
 ## Run a Scan
 
@@ -75,6 +75,22 @@ Before it analyzes anything, the scanner:
 4. Detects the technologies in the source folder. When it finds none, it logs an error and records nothing.
 
 Each technology is analyzed with the active quality profile of the organization. A technology with no active profile is skipped with a warning.
+
+## Scan Engine
+
+The scanner runs the scan engine that matches your IZ Suite version. The first time it scans against a version, it downloads that engine from `https://artifacts.integralzone.com/scan-engine/`, checks every file against its published checksum and caches it. Later scans reuse the cache, and a new IZ Suite release downloads only the files that changed. Your pipeline commands and options do not change.
+
+Allow the build machine to reach `https://artifacts.integralzone.com`, or point the scanner at a mirror. These optional environment variables (or Java system properties) change the defaults:
+
+| Variable                | Description                                                                                                                                                        |
+| ----------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `IZSCAN_ENGINE_URL`     | Where to download engines from instead of `https://artifacts.integralzone.com/scan-engine/`, for example an internal mirror of that folder.                        |
+| `IZSCAN_ENGINE_VERSION` | The engine version to run instead of the one that matches your IZ Suite server, for example to keep a build reproducible.                                          |
+| `IZSCAN_HOME`           | The cache folder. Defaults to `.izscan` in the user's home folder. Keep it between builds, for example as a pipeline cache, so the engine is not downloaded again. |
+
+{% hint style="info" %}
+With an IZ Suite server older than 26.4.3, the scanner runs engine 26.4.3 and logs a warning. Set `IZSCAN_ENGINE_VERSION` to choose another version.
+{% endhint %}
 
 ## Outputs
 

@@ -160,6 +160,30 @@ On each run, **AWS Sync** goes through every AWS organization:
 
 Regions you add later become new environments on the next run. See the environments under **Administration** → **Organizations** → **Manage environments**.
 
+## Collect Account Posture
+
+Besides each service's resources, IZ Suite can assess account-wide security settings. This is off by default.
+
+1. Open **Administration** → **Organizations**.
+2. Click **Edit organization** on the AWS organization (under **More actions**). For a new account, use **Onboard organization** with the source **AWS**.
+3. Switch on **Collect account posture**.
+4. Click **Save changes**.
+
+From then on, IZ Suite also reads the account's IAM, password policy, network, backup and host settings into an **AWS account posture** application for each region, and checks it against 25 account posture rules. Each posture application counts toward your application licence.
+
+| Area                  | What is checked                                                                                                                                                                                                |
+| --------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| IAM and root          | Console users without MFA, access keys past their rotation age, inactive users with enabled credentials, a root access key, root without MFA, a weak password policy.                                          |
+| Logging and detection | Incomplete CloudTrail trail protection, regions without CloudTrail coverage, AWS Config recorder or delivery channel missing or stopped, GuardDuty off, Security Hub CSPM off, short CloudWatch log retention. |
+| Data protection       | Incomplete S3 account public access block, S3 buckets without versioning or access logging, KMS keys without rotation, ACM certificates near expiry.                                                           |
+| Network               | Security groups open to the world, VPCs without flow logs, default security groups in use.                                                                                                                     |
+| Backups               | Short RDS backup retention, DynamoDB without point-in-time recovery, failed or expired AWS Backup jobs.                                                                                                        |
+| Hosts                 | Running EC2 instances missing from Systems Manager inventory, missing or failed patches, AMIs older than the baseline.                                                                                         |
+
+{% hint style="warning" %}
+The `IZSuiteReadOnly` policy above does not include these reads. To collect account posture, attach the AWS managed **ReadOnlyAccess** policy or add read access to IAM, CloudTrail, AWS Config, GuardDuty, Security Hub, S3, KMS, CloudWatch Logs, ACM, EC2, RDS, DynamoDB, AWS Backup and Systems Manager.
+{% endhint %}
+
 ## What Is Assessed
 
 Each AWS service has its own assessment type. A run discovers the service's resources in the scheduled regions and checks each one against the service's rules.

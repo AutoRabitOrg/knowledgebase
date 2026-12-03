@@ -26,7 +26,7 @@ Component details are listed in their corresponding sections within this documen
 
 **1. Analysis Failure in Azure DevOps Pipelines During JavaScript/Visualforce Scanning**
 
-Resolved an issue where CodeScan analysis failed during the JavaScript and Visualforce analysis phase in Azure DevOps pipelines. The bundled language-analysis engine encountered a runtime compatibility error, causing the scanner process to terminate unexpectedly.&#x20;
+Resolved an issue where CodeScan analysis failed during the JavaScript and Visualforce analysis phase in Azure DevOps pipelines. The bundled language-analysis engine encountered a runtime compatibility error, causing the scanner process to terminate unexpectedly.
 
 This fix ensures that the language-analysis engine initializes and executes correctly across supported Azure DevOps agent environments.
 
@@ -1525,6 +1525,8 @@ NOTE: This is a project-level rule.
 
 <img src="../../../../.gitbook/assets/unknown (149).png" alt="" height="346" width="624">
 
+&#x20;
+
 <img src="../../../../.gitbook/assets/unknown (150).png" alt="" height="344" width="624">
 
 * Rule severity correctly classified as Critical Vulnerability.
@@ -1619,7 +1621,11 @@ We analyzed the "Status Marked By” population logic and found that bulk status
 
 <img src="../../../../.gitbook/assets/unknown (158).png" alt="" height="69" width="624">
 
+&#x20;
+
 <img src="../../../../.gitbook/assets/unknown (159).png" alt="" height="52" width="624">
+
+&#x20;
 
 <img src="../../../../.gitbook/assets/unknown (160).png" alt="" height="72" width="624">
 
@@ -1631,7 +1637,11 @@ We analyzed the "Status Marked By” population logic and found that bulk status
 
 <img src="../../../../.gitbook/assets/unknown (158).png" alt="" height="69" width="624">
 
+&#x20;
+
 <img src="../../../../.gitbook/assets/unknown (159).png" alt="" height="52" width="624">
+
+&#x20;
 
 <img src="../../../../.gitbook/assets/unknown (160).png" alt="" height="72" width="624">
 

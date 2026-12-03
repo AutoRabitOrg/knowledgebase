@@ -52,6 +52,7 @@
   * [Update Commit Templates](fundamentals/whats-new/update-commit-templates.md)
   * [Enhanced Deployment Notes](fundamentals/whats-new/enhanced-deployment-notes.md)
   * [EZ-Merge PR Revalidation](fundamentals/whats-new/ez-merge-pr-revalidation.md)
+  * [Branches Kanban Board](fundamentals/whats-new/branches-kanban-board.md)
 
 ## Release Notes
 

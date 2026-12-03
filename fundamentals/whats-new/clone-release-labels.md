@@ -24,7 +24,7 @@ The cloned Release Label can be managed independently without affecting the orig
 5. Click **Clone**.
 6. Upon successful cloning, the newly created Release Label appears in the Release Labels list.
 
-<figure><img src="../../.gitbook/assets/image (672).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (671).png" alt=""><figcaption></figcaption></figure>
 
 ### **Configurations and Revisions**
 

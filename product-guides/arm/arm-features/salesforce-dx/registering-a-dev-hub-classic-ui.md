@@ -19,9 +19,9 @@ ARM allows users to register Dev Hubs and manage associated Scratch Orgs, user p
 4. Enable **Dev Hub**.
 5. Enable **Unlocked Packages and Second-Generation Managed Packages**, if required.
 
-<figure><img src="../../../../.gitbook/assets/image (742).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/image (717).png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/image (743).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/image (718).png" alt=""><figcaption></figcaption></figure>
 
 ### **Register a Dev Hub**
 

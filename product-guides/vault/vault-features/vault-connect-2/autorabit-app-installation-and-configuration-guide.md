@@ -12,23 +12,21 @@ SALESFORCE UI COMPATIBILITY NOTICE The Autorabit package is a Second-Generation 
 
 Process at a Glance
 
-<table data-header-hidden><thead><tr><th valign="top"></th><th valign="top"></th><th valign="top"></th><th valign="top"></th></tr></thead><tbody><tr><td valign="top">1  Install</td><td valign="top">2  Configure Salesforce</td><td valign="top">3  Authorize Connector</td><td valign="top">4  Register Org</td></tr><tr><td valign="top">AppExchange / AgentExchange</td><td valign="top">OAuth &#x26; External Client App</td><td valign="top">Inbound + outbound</td><td valign="top">Product visibility + permissions</td></tr></tbody></table>
-
-&#x20;
+<table data-header-hidden><thead><tr><th valign="top"></th><th valign="top"></th><th valign="top"></th><th valign="top"></th></tr></thead><tbody><tr><td valign="top">1 Install</td><td valign="top">2 Configure Salesforce</td><td valign="top">3 Authorize Connector</td><td valign="top">4 Register Org</td></tr><tr><td valign="top">AppExchange / AgentExchange</td><td valign="top">OAuth &#x26; External Client App</td><td valign="top">Inbound + outbound</td><td valign="top">Product visibility + permissions</td></tr></tbody></table>
 
 ## 1. Before You Begin
 
 Confirm the target Salesforce environment and the user accounts that will be used before starting the installation. This avoids installing into the wrong org or authorizing the connector with an unintended user.
 
-●      Choose the installation target: Production/Developer Org or Sandbox.
+● Choose the installation target: Production/Developer Org or Sandbox.
 
-●      Use a Salesforce account with sufficient access to install the package and update Setup settings.
+● Use a Salesforce account with sufficient access to install the package and update Setup settings.
 
-●      Identify the Salesforce user that will act as the AutoRABIT integration user.
+● Identify the Salesforce user that will act as the AutoRABIT integration user.
 
-●      Decide which authentication flow you will use for the inbound connection (Client Credentials, Authorization Code and Credentials, or JWT Bearer) — this determines whether the integration user needs the AutoRABIT Setup User permission set or just their existing Profile added to Selected Profiles.
+● Decide which authentication flow you will use for the inbound connection (Client Credentials, Authorization Code and Credentials, or JWT Bearer) — this determines whether the integration user needs the AutoRABIT Setup User permission set or just their existing Profile added to Selected Profiles.
 
-●      Confirm that the customer has a valid Vault license enabled.
+● Confirm that the customer has a valid Vault license enabled.
 
 ENVIRONMENT CHOICE The AppExchange flow is different for Production/Developer organizations and Sandboxes. Follow only the path that matches the org you are configuring.
 
@@ -156,7 +154,7 @@ Do not begin post-install configuration until Salesforce confirms the package ha
 
 <figure><img src="../../../../.gitbook/assets/image (195).png" alt=""><figcaption></figcaption></figure>
 
-<p align="center">              <em>Salesforce may send an email if the package installation takes longer than expected.</em></p>
+<p align="center"><em>Salesforce may send an email if the package installation takes longer than expected.</em></p>
 
 {% hint style="info" %}
 LONG-RUNNING INSTALLATION If Salesforce reports that the package is taking a long time to install, wait for either the completion screen or the Salesforce completion email before continuing.
@@ -178,9 +176,9 @@ In Salesforce Setup, search for and open “OAuth and OpenID Connect Settings”
 
 Verify that both of the following settings are enabled. If either is disabled, enable it:
 
-●      Allow Authorization Code and Credentials Flows
+● Allow Authorization Code and Credentials Flows
 
-●      Require Proof Key for Code Exchange (PKCE) Extension for Supported Authorization Flows
+● Require Proof Key for Code Exchange (PKCE) Extension for Supported Authorization Flows
 
 <figure><img src="../../../../.gitbook/assets/image (205).png" alt=""><figcaption></figcaption></figure>
 
@@ -198,9 +196,9 @@ When Salesforce displays a warning about changing the setting, review it and cli
 
 In Setup, search for and open “Session Settings”. Under “Session Settings”, make sure both of the following are disabled in the org:
 
-●      Lock sessions to the IP address from which they originated
+● Lock sessions to the IP address from which they originated
 
-●      Lock sessions to the domain in which they were first used
+● Lock sessions to the domain in which they were first used
 
 <figure><img src="../../../../.gitbook/assets/image (213).png" alt=""><figcaption></figcaption></figure>
 
@@ -220,7 +218,7 @@ From the AutoRABIT Connector home page, click the “Configuration” card, then
 
 <figure><img src="../../../../.gitbook/assets/image (233).png" alt=""><figcaption></figcaption></figure>
 
-<p align="center">         <em>System Connections with the Outbound Connection fields blank and the Inbound Connection section locked.</em></p>
+<p align="center"><em>System Connections with the Outbound Connection fields blank and the Inbound Connection section locked.</em></p>
 
 2\. Sign in to the AutoRABIT product
 
@@ -240,7 +238,7 @@ In Vault, go to Setup → Salesforce Orgs List, then click “+ Register New Org
 
 <figure><img src="../../../../.gitbook/assets/image (239).png" alt=""><figcaption></figcaption></figure>
 
-<p align="center">          <em>Add New Org dialog in AutoRABIT Vault, with “Authorize Org with AutoRABIT Connector” collapsed.</em></p>
+<p align="center"><em>Add New Org dialog in AutoRABIT Vault, with “Authorize Org with AutoRABIT Connector” collapsed.</em></p>
 
 2\. Select an already-authorized org, if available
 
@@ -252,7 +250,7 @@ Click “Authorize Org with AutoRABIT Connector” to expand it. This reveals th
 
 <figure><img src="../../../../.gitbook/assets/image (279).png" alt=""><figcaption></figcaption></figure>
 
-<p align="center">             <em>“Authorize Org with AutoRABIT Connector” panel showing the Subdomain, Client ID, and Client Secret to copy into Salesforce.</em></p>
+<p align="center"><em>“Authorize Org with AutoRABIT Connector” panel showing the Subdomain, Client ID, and Client Secret to copy into Salesforce.</em></p>
 
 4\. Enter those values in Salesforce and authorize
 
@@ -260,7 +258,7 @@ Switch to the Salesforce tab with AutoRABIT Connector open (Configuration → Sy
 
 <figure><img src="../../../../.gitbook/assets/image (280).png" alt=""><figcaption></figcaption></figure>
 
-<p align="center">    <em>Outbound Connection fields in Salesforce populated with the values copied from Vault.</em></p>
+<p align="center"><em>Outbound Connection fields in Salesforce populated with the values copied from Vault.</em></p>
 
 {% hint style="info" %}
 OUTBOUND CONNECTION COMPLETE With the Outbound Connection authorized, continue to Section 7 to select and authorize your inbound connection flow.
@@ -276,7 +274,7 @@ With the Outbound Connection authorized, open “System Connections” if it isn
 
 <figure><img src="../../../../.gitbook/assets/image (281).png" alt=""><figcaption></figcaption></figure>
 
-<p align="center">       <em>System Connections with the Outbound Connection authorized and no authentication flow selected yet.</em></p>
+<p align="center"><em>System Connections with the Outbound Connection authorized and no authentication flow selected yet.</em></p>
 
 {% hint style="info" %}
 CHOOSING A FLOW
@@ -294,9 +292,9 @@ From Setup, open “External Client App Manager”. The External Client App (ECA
 
 <figure><img src="../../../../.gitbook/assets/image (320).png" alt=""><figcaption></figcaption></figure>
 
-<p align="center"> <em>External Client App Manager in Salesforce Setup.</em></p>
+<p align="center"><em>External Client App Manager in Salesforce Setup.</em></p>
 
-7.1  Client Credentials Flow
+7.1 Client Credentials Flow
 
 Use this flow only when you specifically need a non-interactive, application-level connection. Read the security note below before enabling it.
 
@@ -310,7 +308,7 @@ In Setup, open External Client App Manager and select the standard “AutoRABIT 
 
 <figure><img src="../../../../.gitbook/assets/image (322).png" alt=""><figcaption></figcaption></figure>
 
-<p align="center">       <em>Select the standard “AutoRABIT Connector” entry. Do not use “AutoRABIT Connector (Dev)”.</em></p>
+<p align="center"><em>Select the standard “AutoRABIT Connector” entry. Do not use “AutoRABIT Connector (Dev)”.</em></p>
 
 2\. Open OAuth Policies and locate Client Credentials Flow
 
@@ -318,7 +316,7 @@ Open the Policies tab, click Edit, expand “OAuth Policies”, and scroll to �
 
 <figure><img src="../../../../.gitbook/assets/image (325).png" alt=""><figcaption></figcaption></figure>
 
-<p align="center"> <em>“OAuth Flows and External Client App Enhancements” before Client Credentials Flow is enabled.</em></p>
+<p align="center"><em>“OAuth Flows and External Client App Enhancements” before Client Credentials Flow is enabled.</em></p>
 
 3\. Check Enable Client Credentials Flow and set the Run As user
 
@@ -326,7 +324,7 @@ Check “Enable Client Credentials Flow”. A “Run As (Username)” field appe
 
 <figure><img src="../../../../.gitbook/assets/image (326).png" alt=""><figcaption></figcaption></figure>
 
-<p align="center">    <em>“Enable Client Credentials Flow” checked, with a Run As (Username) value entered.</em></p>
+<p align="center"><em>“Enable Client Credentials Flow” checked, with a Run As (Username) value entered.</em></p>
 
 {% hint style="info" %}
 SECURITY CONSIDERATION Client Credentials Flow uses application-level credentials with no interactive login or MFA challenge for each token request. Any access granted through this flow is tied entirely to the permissions of the Run As user, so choose that user carefully and confirm this trade-off is acceptable for your org before enabling it, especially in production.
@@ -338,7 +336,7 @@ Click “Save” and confirm the success message before moving on.
 
 <figure><img src="../../../../.gitbook/assets/image (327).png" alt=""><figcaption></figcaption></figure>
 
-<p align="center">            <em>External client app saved with Client Credentials Flow enabled and a Run As user configured.</em></p>
+<p align="center"><em>External client app saved with Client Credentials Flow enabled and a Run As user configured.</em></p>
 
 5\. Turn on the flow in System Connections
 
@@ -346,7 +344,7 @@ Return to the AutoRABIT Connector app, open Configuration → System Connections
 
 <figure><img src="../../../../.gitbook/assets/image (328).png" alt=""><figcaption></figcaption></figure>
 
-<p align="center"> <em>Client Credentials Flow selected in System Connections.</em></p>
+<p align="center"><em>Client Credentials Flow selected in System Connections.</em></p>
 
 6\. Accept and authorize
 
@@ -354,9 +352,9 @@ Check “I understand that Client Credentials uses application-level credentials
 
 <figure><img src="../../../../.gitbook/assets/image (331).png" alt=""><figcaption></figcaption></figure>
 
-&#x20;                                   _Inbound connection authorized under Client Credentials Flow._
+_Inbound connection authorized under Client Credentials Flow._
 
-7.2  Authorization Code and Credentials Flow
+7.2 Authorization Code and Credentials Flow
 
 This is the flow most orgs already use, and matches the default behavior of the AutoRABIT Connector. Before you can turn this flow on in System Connections, the AutoRABIT Connector External Client App (ECA) must have Guest User access enabled. Complete the ECA setup steps below first, then continue to the System Connections steps that follow.
 
@@ -368,9 +366,9 @@ WHERE DO THE CLIENT ID AND CLIENT SECRET COME FROM? These values are entered in 
 
 In Setup, open External Client App Manager, select the standard “AutoRABIT Connector” entry (not “AutoRABIT Connector (Dev)”), open the Policies tab, and click “Edit”.
 
-<figure><img src="../../../../.gitbook/assets/image (346).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/image (322).png" alt=""><figcaption></figcaption></figure>
 
-<p align="center">        <em>Select the standard “AutoRABIT Connector” entry. Do not use “AutoRABIT Connector (Dev)”.</em></p>
+<p align="center"><em>Select the standard “AutoRABIT Connector” entry. Do not use “AutoRABIT Connector (Dev)”.</em></p>
 
 2\. Enable Code and Credentials Flow for Guest Users
 
@@ -378,11 +376,11 @@ Expand “OAuth Policies” and scroll to “OAuth Flows and External Client App
 
 <figure><img src="../../../../.gitbook/assets/image (358).png" alt=""><figcaption></figcaption></figure>
 
-<p align="center"> <em>“Enable Code and Credentials Flow for Guest Users” unchecked, before it is enabled.</em></p>
+<p align="center"><em>“Enable Code and Credentials Flow for Guest Users” unchecked, before it is enabled.</em></p>
 
 <figure><img src="../../../../.gitbook/assets/image (362).png" alt=""><figcaption></figcaption></figure>
 
-<p align="center"> <em>“Enable Code and Credentials Flow for Guest Users” checked.</em></p>
+<p align="center"><em>“Enable Code and Credentials Flow for Guest Users” checked.</em></p>
 
 3\. Save
 
@@ -390,7 +388,7 @@ Click “Save” on the External Client App policies page and confirm the succes
 
 <figure><img src="../../../../.gitbook/assets/image (424).png" alt=""><figcaption></figcaption></figure>
 
-<p align="center"> <em>External client app saved with Code and Credentials Flow for Guest Users enabled.</em></p>
+<p align="center"><em>External client app saved with Code and Credentials Flow for Guest Users enabled.</em></p>
 
 4\. Select the flow
 
@@ -398,7 +396,7 @@ Return to the AutoRABIT Connector app and open Configuration → System Connecti
 
 <figure><img src="../../../../.gitbook/assets/image (428).png" alt=""><figcaption></figcaption></figure>
 
-<p align="center">         <em>Authorization Code and Credentials Flow selected, inbound connection not yet authorized.</em></p>
+<p align="center"><em>Authorization Code and Credentials Flow selected, inbound connection not yet authorized.</em></p>
 
 5\. Authorize and sign in
 
@@ -406,7 +404,7 @@ Click “Authorize”. Salesforce opens the familiar “Allow Access?” consent
 
 <figure><img src="../../../../.gitbook/assets/image (429).png" alt=""><figcaption></figcaption></figure>
 
-<p align="center"> <em>Salesforce “Allow Access?” authorization screen.</em></p>
+<p align="center"><em>Salesforce “Allow Access?” authorization screen.</em></p>
 
 {% hint style="info" %}
 <mark style="color:$warning;">**INTEGRATION USER REQUIREMENT**</mark> <mark style="color:$warning;background-color:orange;">If the currently signed-in Salesforce user is not the intended integration user, use the “Not you?” option on the authorization screen and sign in as the correct user. The user completing this authorization must have the “AutoRABIT Setup User” permission set.</mark>
@@ -418,9 +416,9 @@ After you click Allow, Salesforce returns you to System Connections and Inbound 
 
 <figure><img src="../../../../.gitbook/assets/image (439).png" alt=""><figcaption></figcaption></figure>
 
-<p align="center"> <em>Inbound connection authorized under Authorization Code and Credentials Flow.</em></p>
+<p align="center"><em>Inbound connection authorized under Authorization Code and Credentials Flow.</em></p>
 
-7.3  JWT Bearer Flow
+7.3 JWT Bearer Flow
 
 JWT Bearer Flow authorizes AutoRABIT to act as a specific Salesforce user without an interactive sign-in. Before you can turn this flow on in System Connections, the AutoRABIT Connector External Client App (ECA) itself must be configured to permit it. Complete the ECA setup steps below first, then continue to the System Connections steps that follow.
 
@@ -440,29 +438,29 @@ In Salesforce Setup, use the Quick Find box to search for “Remote Site Setting
 
 <figure><img src="../../../../.gitbook/assets/image (442).png" alt=""><figcaption></figcaption></figure>
 
-<p align="center"> <em>Quick Find box in Salesforce Setup showing “Remote Site Settings.”</em></p>
+<p align="center"><em>Quick Find box in Salesforce Setup showing “Remote Site Settings.”</em></p>
 
 <figure><img src="../../../../.gitbook/assets/image (446).png" alt=""><figcaption></figcaption></figure>
 
-<p align="center"> <em>Blank “New Remote Site” page.</em></p>
+<p align="center"><em>Blank “New Remote Site” page.</em></p>
 
 Enter a Remote Site Name of your choosing (for example, “AUTHUB”) and a Remote Site URL built from three parts: the prefix https://, the AutoRABIT product’s Subdomain, and the suffix .autorabit.com — for example, https://{subdomain}.autorabit.com.
 
 The Subdomain portion of that URL is the same Subdomain value shown on Vault’s “Add New Org” / “Register New Org” screen (see Section 6 above, where this same value was copied into the Outbound Connection fields).
 
-<figure><img src="../../../../.gitbook/assets/image (457).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/image (279).png" alt=""><figcaption></figcaption></figure>
 
-<p align="center">       <em>Vault’s Subdomain value, also used earlier to populate the Outbound Connection in Section 6.</em></p>
+<p align="center"><em>Vault’s Subdomain value, also used earlier to populate the Outbound Connection in Section 6.</em></p>
 
 <figure><img src="../../../../.gitbook/assets/image (477).png" alt=""><figcaption></figcaption></figure>
 
-<p align="center">   <em>Remote Site Name and Remote Site URL entered, ready to save.</em></p>
+<p align="center"><em>Remote Site Name and Remote Site URL entered, ready to save.</em></p>
 
 Click “Save”.
 
 <figure><img src="../../../../.gitbook/assets/image (503).png" alt=""><figcaption></figcaption></figure>
 
-<p align="center"> <em>Remote Site Setting saved.</em></p>
+<p align="center"><em>Remote Site Setting saved.</em></p>
 
 {% hint style="info" %}
 <mark style="color:blue;">REMOTE SITE SETTING COMPLETE</mark> With the Remote Site Setting saved, Salesforce will allow the outbound callout to the AutoRABIT product’s domain needed for JWT Bearer Flow. Continue with the External Client App configuration below.
@@ -472,9 +470,9 @@ Click “Save”.
 
 In Setup, open External Client App Manager, select the standard “AutoRABIT Connector” entry (not “AutoRABIT Connector (Dev)”), open the Policies tab, and click “Edit”.
 
-<figure><img src="../../../../.gitbook/assets/image (504).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/image (322).png" alt=""><figcaption></figcaption></figure>
 
-<p align="center">       <em>Select the standard “AutoRABIT Connector” entry. Do not use “AutoRABIT Connector (Dev)”.</em></p>
+<p align="center"><em>Select the standard “AutoRABIT Connector” entry. Do not use “AutoRABIT Connector (Dev)”.</em></p>
 
 3\. Review the current OAuth Policies state
 
@@ -482,7 +480,7 @@ Expand “OAuth Policies.” If you configured Client Credentials Flow earlier (
 
 <figure><img src="../../../../.gitbook/assets/image (505).png" alt=""><figcaption></figcaption></figure>
 
-<p align="center">         <em>Current OAuth Policies state before JWT Bearer Flow setup: Client Credentials Flow still enabled, Permitted Users dropdown open.</em></p>
+<p align="center"><em>Current OAuth Policies state before JWT Bearer Flow setup: Client Credentials Flow still enabled, Permitted Users dropdown open.</em></p>
 
 4\. Confirm Permitted Users under Plugin Policies
 
@@ -490,7 +488,7 @@ Under “Plugin Policies,” set “Permitted Users” to “Admin approved user
 
 <figure><img src="../../../../.gitbook/assets/image (506).png" alt=""><figcaption></figcaption></figure>
 
-<p align="center">      <em>Plugin Policies with Permitted Users set to “Admin approved users are pre-authorized,” shown here before the OAuth flow checkboxes below are disabled.</em></p>
+<p align="center"><em>Plugin Policies with Permitted Users set to “Admin approved users are pre-authorized,” shown here before the OAuth flow checkboxes below are disabled.</em></p>
 
 5\. Confirm the integration user's Profile
 
@@ -498,7 +496,7 @@ Before selecting anything on the External Client App's policies page, confirm wh
 
 <figure><img src="../../../../.gitbook/assets/image (507).png" alt=""><figcaption></figcaption></figure>
 
-<p align="center">     <em>Salesforce user detail page confirming the integration user's Profile — here, “TEST Team” has the “Standard User” profile.</em></p>
+<p align="center"><em>Salesforce user detail page confirming the integration user's Profile — here, “TEST Team” has the “Standard User” profile.</em></p>
 
 6\. Move that Profile into Selected Profiles
 
@@ -506,11 +504,11 @@ Under “App Policies,” find “Select Profiles.” In the Available Profiles 
 
 <figure><img src="../../../../.gitbook/assets/image (529).png" alt=""><figcaption></figcaption></figure>
 
-<p align="center">    <em>Select Profiles: the integration user's profile selected in Available Profiles, ready to move. Select Permission Sets is left empty.</em></p>
+<p align="center"><em>Select Profiles: the integration user's profile selected in Available Profiles, ready to move. Select Permission Sets is left empty.</em></p>
 
 <figure><img src="../../../../.gitbook/assets/image (532).png" alt=""><figcaption></figcaption></figure>
 
-<p align="center">  <em>The profile moved into Selected Profiles. Select Permission Sets remains empty.</em></p>
+<p align="center"><em>The profile moved into Selected Profiles. Select Permission Sets remains empty.</em></p>
 
 {% hint style="info" %}
 <mark style="color:blue;">**WHY PROFILES, NOT A PERMISSION SET JWT**</mark> Bearer Flow authenticates as a specific Salesforce user and relies on that user's own Profile and permissions. Adding the integration user's Profile to Selected Profiles is what authorizes the External Client App to act on behalf of that user; no separate permission set assignment is required on this page for this flow.
@@ -522,7 +520,7 @@ Still under “OAuth Policies,” scroll to “OAuth Flows and External Client A
 
 <figure><img src="../../../../.gitbook/assets/image (540).png" alt=""><figcaption></figcaption></figure>
 
-<p align="center">    <em>“Enable Client Credentials Flow” and “Enable Code and Credentials Flow for Guest Users” both unchecked. (Cropped to the OAuth Flows section; Select Profiles/Select Permission Sets are unchanged from the previous step.)</em></p>
+<p align="center"><em>“Enable Client Credentials Flow” and “Enable Code and Credentials Flow for Guest Users” both unchecked. (Cropped to the OAuth Flows section; Select Profiles/Select Permission Sets are unchanged from the previous step.)</em></p>
 
 {% hint style="info" %}
 WHY THIS MATTERS Leaving another flow enabled on the External Client App alongside JWT Bearer Flow widens how this app can be authorized beyond the single pre-authorized user you intend. Disabling the other flows keeps JWT Bearer Flow as the only way this app can be used for the inbound connection.
@@ -534,7 +532,7 @@ Click “Save” on the External Client App policies page and confirm the succes
 
 <figure><img src="../../../../.gitbook/assets/image (542).png" alt=""><figcaption></figcaption></figure>
 
-<p align="center">     <em>External Client App saved with Permitted Users and flow settings in place. (Cropped to the OAuth Flows section; Select Profiles is unchanged from the previous step.)</em></p>
+<p align="center"><em>External Client App saved with Permitted Users and flow settings in place. (Cropped to the OAuth Flows section; Select Profiles is unchanged from the previous step.)</em></p>
 
 9\. Select the flow in System Connections
 
@@ -546,7 +544,7 @@ In the Username field, search for and select the SAME Salesforce user whose Prof
 
 <figure><img src="../../../../.gitbook/assets/image (543).png" alt=""><figcaption></figcaption></figure>
 
-<p align="center">  <em>Searching for and selecting the integration user under JWT Bearer Flow — the same user (“TEST Team”) whose profile was added to Selected Profiles.</em></p>
+<p align="center"><em>Searching for and selecting the integration user under JWT Bearer Flow — the same user (“TEST Team”) whose profile was added to Selected Profiles.</em></p>
 
 {% hint style="info" %}
 <mark style="color:blue;">ABOUT THIS FLOW JWT</mark> Bearer Flow lets AutoRABIT authenticate as the selected Salesforce user without an interactive login, using a signed token in place of a username/password prompt or an OAuth consent screen. AutoRABIT Connector manages the certificate and key pair used to sign these tokens, so no separate certificate upload is required on this screen.
@@ -558,7 +556,7 @@ Click “Authorize”. The connection is established immediately, using the sele
 
 <figure><img src="../../../../.gitbook/assets/image (552).png" alt=""><figcaption></figcaption></figure>
 
-<p align="center"> <em>Inbound connection authorized under JWT Bearer Flow.</em></p>
+<p align="center"><em>Inbound connection authorized under JWT Bearer Flow.</em></p>
 
 {% hint style="info" %}
 <mark style="color:$warning;">NON-ADMINISTRATOR PROFILE REQUIREMENT</mark> If the Salesforce user connecting the org to the AutoRABIT product is not a System Administrator, their profile must also include the following permissions: API Enabled, Modify Metadata Through Metadata API Functions, and Customize Application. This applies regardless of which authentication flow above you used.
@@ -572,7 +570,7 @@ After system connection registration is complete, close Configuration and open t
 
 <figure><img src="../../../../.gitbook/assets/image (569).png" alt=""><figcaption></figcaption></figure>
 
-<p align="center"> <em>Products card in AutoRABIT Connector.</em></p>
+<p align="center"><em>Products card in AutoRABIT Connector.</em></p>
 
 2\. Review product availability and toggles
 
@@ -580,7 +578,7 @@ For products with valid licenses, the connector displays an enable/disable toggl
 
 <figure><img src="../../../../.gitbook/assets/image (571).png" alt=""><figcaption></figcaption></figure>
 
-<p align="center">     <em>Example of a licensed product enabled with its toggle (a different AutoRABIT product is shown here as the illustrative example from the source procedure; Vault's own toggle appears the same way when licensed).</em></p>
+<p align="center"><em>Example of a licensed product enabled with its toggle (a different AutoRABIT product is shown here as the illustrative example from the source procedure; Vault's own toggle appears the same way when licensed).</em></p>
 
 {% hint style="info" %}
 **DEFAULT BEHAVIOR** After the org is registered, available licensed products are enabled by default in the flow shown. Turn off a product only when the org should not be exposed to that application.
@@ -592,15 +590,15 @@ If there is no valid license for a product, the product page displays that no va
 
 <figure><img src="../../../../.gitbook/assets/image (599).png" alt=""><figcaption></figcaption></figure>
 
-<p align="center">      <em>Example of a product with no valid licenses available (shown for a different product in the source procedure; this guide assumes Vault itself is licensed).</em></p>
+<p align="center"><em>Example of a product with no valid licenses available (shown for a different product in the source procedure; this guide assumes Vault itself is licensed).</em></p>
 
 4\. Open Licensing & Permissions
 
 Return to the AutoRABIT Connector home page and click “Licensing & Permissions”.
 
-<figure><img src="../../../../.gitbook/assets/image (601).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/image (600).png" alt=""><figcaption></figcaption></figure>
 
-<p align="center"> <em>Licensing &#x26; Permissions card.</em></p>
+<p align="center"><em>Licensing &#x26; Permissions card.</em></p>
 
 5\. Deploy the product permission sets
 
@@ -608,13 +606,13 @@ Click “Permission Sets” under Licensing & Permissions. Only the base permiss
 
 <figure><img src="../../../../.gitbook/assets/image (602).png" alt=""><figcaption></figcaption></figure>
 
-<p align="center">        <em>Permission Sets tab under Licensing &#x26; Permissions, with “Deploy Permission Sets” highlighted. Only the base permission sets are listed before deployment.</em></p>
+<p align="center"><em>Permission Sets tab under Licensing &#x26; Permissions, with “Deploy Permission Sets” highlighted. Only the base permission sets are listed before deployment.</em></p>
 
 Salesforce confirms that the deployment has started. This deploys the permission sets for every licensed AutoRABIT product (ARM, CodeScan, Guard, and Vault) to this org — it can take a few minutes to complete.
 
 <figure><img src="../../../../.gitbook/assets/image (603).png" alt=""><figcaption></figcaption></figure>
 
-<p align="center">          <em>Confirmation that permission set deployment has started, after clicking “Deploy Permission Sets”.</em></p>
+<p align="center"><em>Confirmation that permission set deployment has started, after clicking “Deploy Permission Sets”.</em></p>
 
 {% hint style="info" %}
 WAIT FOR DEPLOYMENT TO FINISH Give the deployment a few minutes, then refresh the Permission Sets page before continuing. The permission set for your product isn’t available to assign until the deployment completes.
@@ -626,7 +624,7 @@ Review the listed AutoRABIT permission sets and assign the AutoRABIT Vault permi
 
 <figure><img src="../../../../.gitbook/assets/image (604).png" alt=""><figcaption></figcaption></figure>
 
-<p align="center"> <em>AutoRABIT permission sets available from Licensing &#x26; Permissions.</em></p>
+<p align="center"><em>AutoRABIT permission sets available from Licensing &#x26; Permissions.</em></p>
 
 8.1 AutoRABIT Vault Permission Set
 
@@ -638,7 +636,7 @@ In Salesforce, open the AutoRABIT Connector app and click Licensing & Permission
 
 <figure><img src="../../../../.gitbook/assets/image (611).png" alt=""><figcaption></figcaption></figure>
 
-<p align="center"> <em>AutoRABIT Connector home page, with Licensing &#x26; Permissions highlighted.</em></p>
+<p align="center"><em>AutoRABIT Connector home page, with Licensing &#x26; Permissions highlighted.</em></p>
 
 2\. Open Permission Sets
 
@@ -646,7 +644,7 @@ Click Permission Sets.
 
 <figure><img src="../../../../.gitbook/assets/image (612).png" alt=""><figcaption></figcaption></figure>
 
-<p align="center"> <em>Permission Sets option under Licensing &#x26; Permissions.</em></p>
+<p align="center"><em>Permission Sets option under Licensing &#x26; Permissions.</em></p>
 
 3\. Select the AutoRABIT Vault Permission Set
 
@@ -654,7 +652,7 @@ Click AutoRABIT Vault to open the permission set.
 
 <figure><img src="../../../../.gitbook/assets/image (613).png" alt=""><figcaption></figcaption></figure>
 
-<p align="center"> <em>AutoRABIT Vault permission set in the Permission Sets list.</em></p>
+<p align="center"><em>AutoRABIT Vault permission set in the Permission Sets list.</em></p>
 
 4\. Open System Permissions
 
@@ -662,7 +660,7 @@ Click System Permissions. This section controls permissions to perform actions t
 
 <figure><img src="../../../../.gitbook/assets/image (614).png" alt=""><figcaption></figcaption></figure>
 
-<p align="center"> <em>System Permissions option on the AutoRABIT Vault permission set.</em></p>
+<p align="center"><em>System Permissions option on the AutoRABIT Vault permission set.</em></p>
 
 5\. Enable editing
 
@@ -674,7 +672,7 @@ Search for Customize Application and select its checkbox if it is not already se
 
 <figure><img src="../../../../.gitbook/assets/image (616).png" alt=""><figcaption></figcaption></figure>
 
-<p align="center"> <em>Searching for and enabling Customize Application.</em></p>
+<p align="center"><em>Searching for and enabling Customize Application.</em></p>
 
 7\. Enable View All Data
 
@@ -682,7 +680,7 @@ Search for View All Data and select its checkbox if it is not already selected.
 
 <figure><img src="../../../../.gitbook/assets/image (617).png" alt=""><figcaption></figcaption></figure>
 
-<p align="center"> <em>Searching for and enabling View All Data.</em></p>
+<p align="center"><em>Searching for and enabling View All Data.</em></p>
 
 8\. Enable Modify All Data
 
@@ -690,7 +688,7 @@ Search for Modify All Data and select its checkbox if it is not already selected
 
 <figure><img src="../../../../.gitbook/assets/image (618).png" alt=""><figcaption></figcaption></figure>
 
-<p align="center"> <em>Searching for and enabling Modify All Data.</em></p>
+<p align="center"><em>Searching for and enabling Modify All Data.</em></p>
 
 9\. Save the permission set
 
@@ -702,7 +700,7 @@ In the Save Changes confirmation dialog box, click Save again to apply the chang
 
 <figure><img src="../../../../.gitbook/assets/image (619).png" alt=""><figcaption></figcaption></figure>
 
-<p align="center"> <em>Save Changes confirmation dialog covering View All Data, Modify All Data, and Customize Application, under System Permissions.</em></p>
+<p align="center"><em>Save Changes confirmation dialog covering View All Data, Modify All Data, and Customize Application, under System Permissions.</em></p>
 
 11\. Open App Permissions
 
@@ -710,7 +708,7 @@ Query All Files is listed on a separate page from the three permissions above. C
 
 <figure><img src="../../../../.gitbook/assets/image (620).png" alt=""><figcaption></figcaption></figure>
 
-<p align="center"> <em>Permission Set Overview dropdown, with App Permissions highlighted under Apps.</em></p>
+<p align="center"><em>Permission Set Overview dropdown, with App Permissions highlighted under Apps.</em></p>
 
 12\. Enable editing
 
@@ -722,7 +720,7 @@ Search for Query All Files and select its checkbox if it is not already selected
 
 <figure><img src="../../../../.gitbook/assets/image (626).png" alt=""><figcaption></figcaption></figure>
 
-<p align="center"> <em>Searching for and enabling Query All Files, under App Permissions.</em></p>
+<p align="center"><em>Searching for and enabling Query All Files, under App Permissions.</em></p>
 
 14\. Save the permission set
 
@@ -734,10 +732,10 @@ In the Save Changes confirmation dialog box, click Save again to apply the chang
 
 <figure><img src="../../../../.gitbook/assets/image (627).png" alt=""><figcaption></figcaption></figure>
 
-<p align="center">         <em>Save Changes confirmation dialog covering the Query All Files permission, under App Permissions.</em></p>
+<p align="center"><em>Save Changes confirmation dialog covering the Query All Files permission, under App Permissions.</em></p>
 
 {% hint style="info" %}
-<mark style="color:blue;">**ALTERNATIVE: OBJECT-BY-OBJECT PERMISSIONS**</mark> <mark style="color:blue;"></mark><mark style="color:blue;">If you do not want to grant all View All Data and Modify All Data permissions at once, you can go back to step 4 and, instead of System Permissions, open Object Settings. From there, grant the required permissions object by object, based on your specific needs.</mark>
+<mark style="color:blue;">**ALTERNATIVE: OBJECT-BY-OBJECT PERMISSIONS**</mark> <mark style="color:blue;">If you do not want to grant all View All Data and Modify All Data permissions at once, you can go back to step 4 and, instead of System Permissions, open Object Settings. From there, grant the required permissions object by object, based on your specific needs.</mark>
 
 <mark style="color:blue;">NOTE Unlike ARM and Guard, the AutoRABIT Vault permission set does not require the Manage Users permission. Vault's integration user instead requires an additional permission not needed by the other products: Query All Files, alongside View All Data, Modify All Data, and Customize Application. Query All Files is configured separately because Salesforce lists it under App Permissions rather than System Permissions.</mark>
 {% endhint %}
@@ -750,9 +748,9 @@ After the Salesforce-side registration and permissions are complete, return to t
 
 If the org isn’t already shown, click “Refresh” next to “Select Salesforce ORGs”. Confirm the “Salesforce Version” field, then choose the newly authorized org from the dropdown.
 
-<figure><img src="../../../../.gitbook/assets/image (643).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/image (630).png" alt=""><figcaption></figcaption></figure>
 
-<p align="center"> <em>“Select Salesforce ORGs” dropdown in Vault, showing Salesforce orgs available to select.</em></p>
+<p align="center"><em>“Select Salesforce ORGs” dropdown in Vault, showing Salesforce orgs available to select.</em></p>
 
 2\. Add the org
 
@@ -767,7 +765,7 @@ The newly registered org now appears in the Salesforce Orgs List.
 <p align="center"><em>Salesforce Orgs List in AutoRABIT Vault, showing the newly registered org.</em></p>
 
 {% hint style="info" %}
-<mark style="color:blue;">**CROSS-PRODUCT BEHAVIOR**</mark> <mark style="color:blue;"></mark><mark style="color:blue;">Once the Salesforce org has been configured for one AutoRABIT product, any other AutoRABIT application that has a valid license and is enabled for the org should display that org without repeating the connector configuration steps.</mark>
+<mark style="color:blue;">**CROSS-PRODUCT BEHAVIOR**</mark> <mark style="color:blue;">Once the Salesforce org has been configured for one AutoRABIT product, any other AutoRABIT application that has a valid license and is enabled for the org should display that org without repeating the connector configuration steps.</mark>
 {% endhint %}
 
 ## 10. Completion Checklist
@@ -797,5 +795,5 @@ Before handing the configuration over for use, verify each item below.
 ☐ The org was successfully added to the Vault product configuration.
 
 {% hint style="info" %}
-<mark style="color:yellow;">**IF SOMETHING DOES NOT APPEAR**</mark> <mark style="color:yellow;"></mark><mark style="color:yellow;">Recheck the package installation status, OAuth settings, connector authorization state, product license availability, the product enablement toggle, and the permission sets assigned to the integration user. The product-side org list may also need to be refreshed after Salesforce-side changes.</mark>
+<mark style="color:yellow;">**IF SOMETHING DOES NOT APPEAR**</mark> <mark style="color:yellow;">Recheck the package installation status, OAuth settings, connector authorization state, product license availability, the product enablement toggle, and the permission sets assigned to the integration user. The product-side org list may also need to be refreshed after Salesforce-side changes.</mark>
 {% endhint %}

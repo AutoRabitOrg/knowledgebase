@@ -4,6 +4,66 @@
 
 {% @mailchimp/mailchimpSubscribe cta="Sign up to receive updated release notes!" listId="a085e26e7e" %}
 
+## ARM 26.4.10
+
+**Release date:** 6 December 2026
+
+### Branches Kanban Board - New UI <a href="#branches-kanban-board-new-ui" id="branches-kanban-board-new-ui"></a>
+
+Introduced a new **Branches Kanban** tab on the Dashboard, providing a centralized visual representation of branches across five environment stages: Development, Integration, QA, UAT, and Production.
+
+The Kanban Board automatically updates branch stages based on successful deployments and rollbacks, allowing users to track branch progression and release readiness.
+
+Key capabilities include:
+
+* View branch activity, code coverage, test results, commit details, and deployment status.
+* Track ALM Work Items, Commit Labels, Release Labels, Pull Requests, and code analysis results.
+* Identify blocked branches, pending approvals, ongoing jobs, and rollbacks.
+* Filter branches by name, owner, repository, release label, and activity period.
+* Navigate directly to relevant ARM workflows from branch cards.
+
+Additionally, introduced a **Type** field in Repository Registration, Branch Creation, Branch Registration, and Scratch Org Creation, with **Development** selected by default.
+
+Existing branches without a configured Type must be updated manually to appear on the Kanban Board. This feature is available exclusively in the New UI.
+
+### SFDX Create Module – Required Field Validation (New UI) <a href="#sfdx-create-module-required-field-validation-new-ui" id="sfdx-create-module-required-field-validation-new-ui"></a>
+
+Enhanced required-field validation in the **SFDX Modularization → Create Module** workflow. Clicking **Next** or **Save module** now displays inline validation messages for missing required fields and automatically scrolls to the first invalid field.
+
+Validation messages disappear as users provide valid inputs, and tooltips explain why an action is disabled. Additionally, the underlying code has been refactored to improve maintainability without affecting existing functionality.
+
+### Scheduled Deployments – General Availability <a href="#scheduled-deployments-general-availability" id="scheduled-deployments-general-availability"></a>
+
+Scheduled Deployments are now available by default to all ARM customers without requiring feature flag activation.
+
+Users can schedule deployments for a future date, time, and time zone from the **Review & Deploy** screen and edit or cancel scheduled deployments from **Deployment History** before execution.
+
+Existing L1/L2 approval workflows, user permissions, and scheduled deployments remain unaffected. The **Deploy Now**functionality continues to work as before.
+
+### Static Code Analysis – Required Field Validation (New UI) <a href="#static-code-analysis-required-field-validation-new-ui" id="static-code-analysis-required-field-validation-new-ui"></a>
+
+Enhanced required-field validation in the **Reports → Static Code Analysis → New Static Code Analysis** workflow. Clicking **Create** now displays inline validation messages for all missing or invalid required fields and automatically scrolls to the first invalid field.
+
+Validation messages disappear as users provide valid inputs, and tooltips explain why the Create button is disabled. Additionally, the underlying code has been refactored to improve maintainability without affecting existing Static Code Analysis functionality.
+
+### Mail Extensions – Required Field Validation (New UI) <a href="#mail-extensions-required-field-validation-new-ui" id="mail-extensions-required-field-validation-new-ui"></a>
+
+Enhanced required-field validation in the **Global Settings → My Account → Mail Extensions** workflow. Clicking **Save**now displays inline validation messages for all missing or invalid extension names and automatically scrolls to the first invalid field.
+
+Validation messages disappear as users provide valid inputs, and tooltips explain why the **Add Extension** or **Save** button is disabled. Additionally, the underlying code has been refactored to improve maintainability without affecting existing Mail Extensions functionality.
+
+### Developer Productivity Dashboard – Date Range Fix <a href="#developer-productivity-dashboard-date-range-fix" id="developer-productivity-dashboard-date-range-fix"></a>
+
+Fixed an issue where the **Developer Productivity Dashboard** displayed dates outside the selected custom date range and omitted dates with no commits. The dashboard now displays all dates within the selected range, including the start and end dates, with zero commit counts for dates without activity.
+
+### CodeScan/SonarQube Configuration Validation Fix - New UI <a href="#codescan-sonarqube-configuration-validation-fix-new-ui" id="codescan-sonarqube-configuration-validation-fix-new-ui"></a>
+
+Fixed validation and Save button enablement issues in the **My Account → CodeScan/SonarQube Configuration**section.
+
+The **Baseline Branch** is now correctly validated as a mandatory field, and users can save the configuration by providing only the Scan Project and Baseline Branch. Salesforce Org and Repository remain optional and no longer prevent users from saving the configuration when left empty.
+
+These changes ensure consistent configuration behavior across the Classic and New UI.
+
 ## ARM 26.4.9
 
 **Release date:** 29 November 2026
@@ -259,7 +319,7 @@ This enhancement reduces manual effort, saves time, and ensures consistency when
 
 {% embed url="https://knowledgebase.autorabit.com/fundamentals/whats-new/clone-release-labels" %}
 
-#### API Support for Deploying Existing Release Labels  <a href="#id-10.-api-support-for-deploying-existing-release-labels-arm-1.0" id="id-10.-api-support-for-deploying-existing-release-labels-arm-1.0"></a>
+#### API Support for Deploying Existing Release Labels <a href="#id-10.-api-support-for-deploying-existing-release-labels-arm-1.0" id="id-10.-api-support-for-deploying-existing-release-labels-arm-1.0"></a>
 
 Introduced new **Deployment APIs** that allow users to initiate Salesforce deployments using existing ARM Release Labels and monitor deployment status through external tools and CI/CD pipelines.
 

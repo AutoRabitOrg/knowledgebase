@@ -26,11 +26,15 @@ Additionally, introduced a **Type** field in Repository Registration, Branch Cre
 
 Existing branches without a configured Type must be updated manually to appear on the Kanban Board. This feature is available exclusively in the New UI.
 
+{% embed url="https://knowledgebase.autorabit.com/fundamentals/whats-new/branches-kanban-board" %}
+
 ### SFDX Create Module – Required Field Validation (New UI) <a href="#sfdx-create-module-required-field-validation-new-ui" id="sfdx-create-module-required-field-validation-new-ui"></a>
 
 Enhanced required-field validation in the **SFDX Modularization → Create Module** workflow. Clicking **Next** or **Save module** now displays inline validation messages for missing required fields and automatically scrolls to the first invalid field.
 
 Validation messages disappear as users provide valid inputs, and tooltips explain why an action is disabled. Additionally, the underlying code has been refactored to improve maintainability without affecting existing functionality.
+
+{% embed url="https://knowledgebase.autorabit.com/fundamentals/whats-new/required-field-validation" %}
 
 ### Scheduled Deployments – General Availability <a href="#scheduled-deployments-general-availability" id="scheduled-deployments-general-availability"></a>
 
@@ -40,17 +44,23 @@ Users can schedule deployments for a future date, time, and time zone from the *
 
 Existing L1/L2 approval workflows, user permissions, and scheduled deployments remain unaffected. The **Deploy Now**functionality continues to work as before.
 
+{% embed url="https://knowledgebase.autorabit.com/product-guides/arm-1/arm-features/deployment/schedule-a-deployment" %}
+
 ### Static Code Analysis – Required Field Validation (New UI) <a href="#static-code-analysis-required-field-validation-new-ui" id="static-code-analysis-required-field-validation-new-ui"></a>
 
 Enhanced required-field validation in the **Reports → Static Code Analysis → New Static Code Analysis** workflow. Clicking **Create** now displays inline validation messages for all missing or invalid required fields and automatically scrolls to the first invalid field.
 
 Validation messages disappear as users provide valid inputs, and tooltips explain why the Create button is disabled. Additionally, the underlying code has been refactored to improve maintainability without affecting existing Static Code Analysis functionality.
 
+{% embed url="https://knowledgebase.autorabit.com/fundamentals/whats-new/required-field-validation" %}
+
 ### Mail Extensions – Required Field Validation (New UI) <a href="#mail-extensions-required-field-validation-new-ui" id="mail-extensions-required-field-validation-new-ui"></a>
 
 Enhanced required-field validation in the **Global Settings → My Account → Mail Extensions** workflow. Clicking **Save**now displays inline validation messages for all missing or invalid extension names and automatically scrolls to the first invalid field.
 
 Validation messages disappear as users provide valid inputs, and tooltips explain why the **Add Extension** or **Save** button is disabled. Additionally, the underlying code has been refactored to improve maintainability without affecting existing Mail Extensions functionality.
+
+{% embed url="https://knowledgebase.autorabit.com/fundamentals/whats-new/required-field-validation" %}
 
 ### Developer Productivity Dashboard – Date Range Fix <a href="#developer-productivity-dashboard-date-range-fix" id="developer-productivity-dashboard-date-range-fix"></a>
 

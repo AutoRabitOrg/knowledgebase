@@ -1668,11 +1668,11 @@ The API is expected to give a 200 response and return the details of the created
 
 * Reproduced the original 500 internal server error when calling the Create Rule API
 
-<figure><img src="../../../../.gitbook/assets/image (2).png" alt="" width="375"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/image (2) (1).png" alt="" width="375"><figcaption></figcaption></figure>
 
 * Post-fix, the API call executes successfully — able to create custom rules via the API without errors.
 
-<figure><img src="../../../../.gitbook/assets/image (1).png" alt="" width="375"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/image (1) (1).png" alt="" width="375"><figcaption></figcaption></figure>
 
 * Verified the created custom rule is functional — issues are triggered as expected when the custom rule is activated.
 

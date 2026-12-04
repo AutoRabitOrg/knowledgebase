@@ -4,6 +4,175 @@
 
 {% @mailchimp/mailchimpSubscribe cta="Sign up to receive CodeScan updates!" listId="a085e26e7e" %}
 
+## CodeScan Release Notes 26.0.26
+
+**Release Date:** 06 December 2026
+
+### Summary&#x20;
+
+CodeScan 26.0.26 is comprised of the following components:
+
+* **3** New Features
+* **2** Application Enhancements
+* **43** New Rules
+* **1** Rule Enhancement
+* **0** Rule Deprecations
+* 4 Fixes
+
+Component details are listed in their corresponding sections within this document.
+
+### New Features
+
+##### 1. Organization IP Allowlist
+
+Introduced an IP Allowlist capability that lets organization administrators restrict access to CodeScan to approved IP addresses only. When enabled, all connections from outside the allowed ranges are blocked — including web logins, Personal Access Tokens, analysis tokens, CI pipelines, scanners, IDE plugins, and MCP integrations.
+
+**Key Capabilities**
+
+* A new **IP Allowlist** page under Organization Administration allows admins to add, edit, and delete up to 10 IP ranges in CIDR notation.
+* An **Enable IP Allowlist** switch activates enforcement. The switch cannot be turned on while the list is empty.
+* An **Apply to organization administrators** checkbox optionally includes admins in the restriction. When enabled, a lockout warning is displayed. The admin's current IP address is shown with an "In the list" / "Not in the list" indicator.
+* Blocked web users see a clear "Access blocked by IP allowlist" page.
+* Git provider webhooks and OAuth callbacks (GitHub, Bitbucket, GitLab, Azure DevOps) are **not** blocked — pull request analysis continues to work.
+* Internal AutoRABIT ARM integration calls are automatically whitelisted and are unaffected by the allowlist.
+
+##### 2. Organization Personal Access Token Management
+
+Organization administrators can now view and revoke Personal Access Tokens (PATs) for all users in their organization from a new management screen in Organization Administration.
+
+**Key Capabilities**
+
+* Lists all tokens across the organization, including tokens created from the CodeScan UI and IDE plugins, and tokens with no expiration.
+* Each token displays the user, creation time, and expiration date (when set).
+* Admins can revoke any token in their organization, including tokens older than 30 days and tokens with no expiration.
+* An admin cannot see or revoke tokens belonging to another organization.
+* Non-admin users can still only view and revoke their own tokens.
+
+##### 3. Resolution Proliferation Across Branches
+
+Introduced automatic propagation of issue markings (Exception, Accepted, False Positive) across all branches within a project. When a user marks an issue on one branch, CodeScan automatically applies the same marking to matching issues on every other branch in the same project.
+
+**Behavior**
+
+* Controlled by a new project-level setting: **Proliferate Issue Markings Across Branches** (disabled by default).
+* Matching is based on **File, Line, Rule, and Message** — all four must match exactly.
+* The same status and timestamp are applied to matched issues. For Exception markings, the expiry date is also propagated.
+* Branches with no matching issue are unaffected.
+* When the setting is off, marking behavior remains scoped to the single branch only (existing behavior unchanged).
+* Proliferated markings are visible and auditable in each affected branch's issue history.
+
+### Application Enhancements
+
+##### 1. Resolution Transfer — Confirmation Alert for Main Branch Destination
+
+Added a confirmation alert when a user selects the **main or reference branch** as the destination in Resolution Transfer. The alert warns that the transfer will update resolutions of matching issues on the main branch and asks the user to confirm before proceeding.
+
+**Behavior**
+
+* Displayed whenever the main branch is selected as the destination, for both same-project and cross-project transfers.
+* **Proceed** retains the selection and continues configuration. **Cancel** clears the destination branch selection.
+* The alert does not appear when a non-main branch is selected.
+
+##### 2. Salesforce Analysis — Graceful Handling of Unsupported Metadata Types
+
+The analysis now gracefully skips unsupported metadata types with a warning and continues with the remaining types.
+
+Previously, the analysis reported the failure as a login error, which was misleading. Genuine login failures (expired token, revoked access) continue to be reported accurately.
+
+### New Rules
+
+##### 1. JavaScript Security Rules
+
+Added **43 new JavaScript security rules**, expanding CodeScan's JavaScript vulnerability detection.
+
+| Rule Name                                       | Rule Key                                |
+| ----------------------------------------------- | --------------------------------------- |
+| Indirectly Uncontrolled Command Line            | `cs-js:indirect-command-line-injection` |
+| Failure to Abandon Existing Session             | `cs-js:session-fixation`                |
+| System-Level Prompt Injection                   | `cs-js:system-prompt-injection`         |
+| Clear-Text Logging of Sensitive Information     | `cs-js:clear-text-logging`              |
+| Sensitive Information Stored in Build Artifacts | `cs-js:build-artifact-leak`             |
+
+| Rule Name                                          | Rule Key                                      |
+| -------------------------------------------------- | --------------------------------------------- |
+| CORS Misconfiguration Allowing Credential Transfer | `cs-js:cors-misconfiguration-for-credentials` |
+| Loop Boundary Injection                            | `cs-js:loop-bound-injection`                  |
+| Absence of Rate Limiting                           | `cs-js:missing-rate-limiting`                 |
+| Resource Exhaustion Vulnerability                  | `cs-js:resource-exhaustion`                   |
+| Polynomial Regular Expression on Uncontrolled Data | `cs-js:polynomial-redos`                      |
+
+| Rule Name                                           | Rule Key                                               |
+| --------------------------------------------------- | ------------------------------------------------------ |
+| Sensitive File Download over an Insecure Connection | `cs-js:insecure-download`                              |
+| Resources Exhaustion from Deep Object Traversal     | `cs-js:resource-exhaustion-from-deep-object-traversal` |
+| Server Crash                                        | `cs-js:server-crash`                                   |
+| Unvalidated Dynamic Method Call                     | `cs-js:unvalidated-dynamic-method-call`                |
+| XML Internal Entity Expansion                       | `cs-js:xml-bomb`                                       |
+| Use of Externally-Controlled Format String          | `cs-js:tainted-format-string`                          |
+| Sensitive Data Read from GET Request                | `cs-js:sensitive-get-query`                            |
+| Stored Cross-Site Scripting                         | `cs-js:stored-xss`                                     |
+| Shell Command Built from Environment Values         | `cs-js:shell-command-injection-from-environment`       |
+| Improper Code Sanitization                          | `cs-js:bad-code-sanitization`                          |
+| Client-Side URL Redirect                            | `cs-js:client-side-unvalidated-url-redirection`        |
+| Unsafe HTML Constructed from Library Input          | `cs-js:html-constructed-from-input`                    |
+| Incomplete HTML Attribute Sanitization              | `cs-js:incomplete-html-attribute-sanitization`         |
+| Prototype-Polluting Merge Call                      | `cs-js:prototype-pollution`                            |
+| Prototype-Polluting Function                        | `cs-js:prototype-pollution-utility`                    |
+| Unsafe Expansion of Self-Closing HTML Tag           | `cs-js:unsafe-html-expansion`                          |
+| Clear-Text Storage of Sensitive Information         | `cs-js:clear-text-storage-of-sensitive-data`           |
+
+| Rule Name                                             | Rule Key                                  |
+| ----------------------------------------------------- | ----------------------------------------- |
+| Unsafe jQuery Plugin                                  | `cs-js:unsafe-jquery-plugin`              |
+| Exception Text Reinterpreted as HTML                  | `cs-js:xss-through-exception`             |
+| Information Exposure Through a Stack Trace            | `cs-js:stack-trace-exposure`              |
+| Sensitive Server Cookie Exposed to the Client         | `cs-js:client-exposed-cookie`             |
+| User-Controlled Bypass of Security Check              | `cs-js:user-controlled-bypass`            |
+| Potential File System Race Condition                  | `cs-js:file-system-race`                  |
+| Remote Property Injection                             | `cs-js:remote-property-injection`         |
+| File Data in Outbound Network Request                 | `cs-js:file-access-to-http`               |
+| Network Data Written to File                          | `cs-js:http-to-file-access`               |
+| Log Injection                                         | `cs-js:log-injection`                     |
+| Unsafe Code Constructed from Library Input            | `cs-js:unsafe-code-construction`          |
+| Client-Side Request Forgery                           | `cs-js:client-side-request-forgery`       |
+| Sensitive Cookie Without SameSite Restrictions        | `cs-js:samesite-none-cookie`              |
+| Comparison of User-Controlled Data of Different Kinds | `cs-js:different-kinds-comparison-bypass` |
+| Untrusted Data Passed to External API                 | `cs-js:untrusted-data-to-external-api`    |
+| User Prompt Injection                                 | `cs-js:user-prompt-injection`             |
+
+**Outcome**
+
+* Provides comprehensive JavaScript security analysis covering injection, XSS, SSRF, session management, prototype pollution, sensitive data exposure, resource exhaustion, and other OWASP categories.
+* All 43 rules include CVSS scoring for consistent vulnerability prioritization.
+
+### Rule Enhancements
+
+##### 1. `sfmeta:FlowNullHandler` — Accept "Is Empty" and "Is Blank" as Valid Null Checks
+
+Enhanced the Flow Null Handler rule to recognize **Is Empty** and **Is Blank** operators — in addition to **Is Null** — as valid null-check conditions for Get Records results in Salesforce Flows.
+
+Previously, the rule only accepted `Is Null` in a Decision element as a valid null check. If a Flow used `Is Empty` or `Is Blank` (which Salesforce now recommends), the rule incorrectly reported a false violation.
+
+### Fixes
+
+##### 1. SAML Authentication — Token Signature Validation Hardening
+
+Strengthened the SAML authentication flow to fully validate identity tokens before granting access. The OAuth callback now verifies the token's cryptographic signature, issuer, audience, and expiration before accepting it. Unsigned or tampered tokens are rejected.
+
+##### 2. AI Code Assistant — API Endpoint Authentication Hardening
+
+Hardened authentication on internal AI CodeFix service callback endpoints. The authentication filter now operates within the Spring Security chain and matches on decoded URL paths, closing a path-encoding bypass. Endpoints are additionally restricted by role, and the fixed file URL is validated against the configured S3 bucket.
+
+##### 3. `sfmeta:FlowNullHandler` — False Positive with Manually Assigned Output Variables
+
+Fixed a false positive where the rule reported a violation even when the output of a Get Records element was stored in a manually assigned variable (via `outputReference`) and that variable was properly null-checked before use. The rule now recognizes the relationship between a Get Records element and its manually assigned output variable.
+
+##### 4. Users API — Missing `sonarQubeLastConnectionDate` for Non-Current Users
+
+Fixed an issue where the `GET /api/v2/users-management/users` endpoint returned the `sonarQubeLastConnectionDate` and `sonarLintLastConnectionDate` fields only for the currently logged-in user, even when the caller had Administer System permission. These fields are now returned for all users as documented.
+
+***
+
 ## CodeScan Release Notes 26.0.25
 
 **Release Date:** 22 November 2026

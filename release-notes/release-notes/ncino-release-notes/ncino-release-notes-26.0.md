@@ -2,6 +2,22 @@
 
 {% @mailchimp/mailchimpSubscribe cta="Sign up to receive nCino release updates!" listId="a085e26e7e" %}
 
+## nCino Release - 26.4.10
+
+**Release date:** 06 December 2026
+
+### Download Available Record Details for Staging Iterations <a href="#download-available-record-details-for-staging-iterations" id="download-available-record-details-for-staging-iterations"></a>
+
+The **Available Count** download option in staging iteration **Feature Details** now downloads the selected object’s record details successfully. This resolves the **File not found** error encountered in both the existing and new nCino interfaces.
+
+### Preserve Object Selections When Showing All Objects <a href="#preserve-object-selections-when-showing-all-objects" id="preserve-object-selections-when-showing-all-objects"></a>
+
+In the existing **Feature Management** interface, selecting **Show All Objects** during template creation no longer clears previously selected objects. The option now displays all available objects while preserving the selections in the right pane.
+
+### Reliable Selective Redeployment After Approval <a href="#reliable-selective-redeployment-after-approval" id="reliable-selective-redeployment-after-approval"></a>
+
+Selective deployment iterations can now be redeployed successfully after completing the configured approval process. The deployment retrieves the selected records from the correct location after approval, preventing failures caused by missing iteration data.
+
 ## nCino Release - 26.4.9
 
 **Release date:** 29 November 2026

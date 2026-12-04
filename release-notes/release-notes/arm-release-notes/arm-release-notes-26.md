@@ -74,6 +74,18 @@ The **Baseline Branch** is now correctly validated as a mandatory field, and use
 
 These changes ensure consistent configuration behavior across the Classic and New UI.
 
+***
+
+## DataLoader and DataLoader Pro 26.4.10
+
+**Release Date:** 6 December 2026
+
+### Load Saved Details When Editing Data Loader Basic Jobs <a href="#load-saved-details-when-editing-data-loader-basic-jobs" id="load-saved-details-when-editing-data-loader-basic-jobs"></a>
+
+Editing an existing Data Loader Basic extract job now loads its saved Salesforce environment, login details, and selected objects. The **Edit extract process** wizard displays the existing configuration, allowing it to be reviewed and modified.
+
+***
+
 ## ARM 26.4.9
 
 **Release date:** 29 November 2026

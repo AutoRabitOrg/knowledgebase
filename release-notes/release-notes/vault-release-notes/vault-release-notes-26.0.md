@@ -4,6 +4,58 @@
 
 {% @mailchimp/mailchimpSubscribe cta="Sign up to receive AutoRABIT Vault updates!" listId="a085e26e7e" %}
 
+## AutoRABIT Vault 26.2.11
+
+**Release date:** 9 December 2026
+
+#### Improved Administrative Access Controls
+
+Strengthened access controls for administrative information and user-management actions. Vault checks the assigned permissions before allowing access to protected functionality. Accounts without the required permissions are prevented from performing restricted administrative actions. This improves consistent enforcement of access boundaries across the affected workflows. The applicable permission-enforcement setting must be enabled for all associated controls to take effect.
+
+#### Salesforce Winter ’27 Compatibility Review
+
+Added metadata backup support for Salesforce Winter ’27. Vault recognizes additional metadata types introduced with Salesforce API 68.0. Supported components can be included in metadata backups alongside existing types. This expands backup coverage for organizations adopting the latest Salesforce capabilities. Retrieval of individual components remains subject to their availability and Salesforce support.
+
+#### Improved Session Inactivity Handling
+
+Improved session inactivity handling through application activity tracking. Previously, sessions could remain active during extended periods without interaction. Vault uses application activity to support the applicable session timeout behavior. This helps reduce exposure from unattended application sessions. Session expiration follows the timeout policy configured for the environment.
+
+#### Session Lifecycle Audit Logging
+
+Added audit logging for session expiration, disconnection, and total session duration. Log entries distinguish expired sessions from disconnections caused by actions such as account deactivation or password reset. Each applicable entry includes the termination reason, start and end times, duration, and a Session Ref. Authorized administrators can correlate login and termination events through Activity Log and CEF exports. This improves session investigations and provides clearer evidence of session lifecycle activity.
+
+#### Vault Connect Compatibility with Encrypted Amazon S3 Storage
+
+Resolved an issue affecting Vault Connect writes to storage configured with SSE-S3 encryption. Affected bucket policies could reject ingestion even when Verify Access succeeded. Vault Connect now includes the applicable encryption information when writing to customer storage. This allows supported ingestion and job-log operations to work with those encryption requirements. Existing SSE-KMS behavior continues to use the configured encryption key.
+
+#### Switch Salesforce Org Authentication Methods
+
+Added authentication switching for existing Salesforce org registrations. Administrators can select an alternative among AuthHUB, Web Server Flow, and Client Credentials Flow. The switching workflow validates the connection against the registered Salesforce Org ID. The existing authentication remains active until the replacement connection is validated and confirmed. Configurations, schedule definitions, and historical data are preserved with the existing registration.
+
+#### Complete ContentDocumentLink Backup Retrieval
+
+Resolved an issue that omitted complete batches of ContentDocumentLink records from backups. Previously, only the final partial batch could be retrieved, producing incomplete counts. Vault now processes document batches correctly and records ContentDocumentLink activity in UI logs. This improves backup completeness and alignment with eligible Salesforce records. **Action required:** Run a full backup with ContentDocument and ContentDocumentLink selected, no ContentDocument filter, and Salesforce View All Data and Query All Files permissions.
+
+#### Clear Handling of Empty Hierarchical Archives
+
+Resolved an error affecting hierarchical archives when an object contains no records. Previously, empty objects could cause processing exceptions without a useful failure reason. Vault now handles empty objects without attempting unavailable child processing. Jobs containing other eligible records can continue processing those records. When all selected objects return no records, the job remains Failed and displays a clear explanation.
+
+#### Reliable Cleanup of Expired File Downloads
+
+Resolved an issue that prevented scheduled cleanup of expired file-download jobs. Previously, a processing error left expired download jobs and their associated files uncleared. Vault now identifies and removes eligible expired download resources successfully. This supports consistent cleanup of files prepared for download. Recent and in-progress download jobs remain available according to their applicable lifecycle.
+
+#### Person Account Custom Field Replication
+
+Corrected replication of supported Contact-derived custom fields exposed on Person Accounts as `__pc` fields. Previously, these columns were removed from the load data, leaving destination values blank. Vault now retains eligible Person Account custom fields during replication. Non-createable fields remain excluded, and existing Business Account handling is preserved. This improves transfer of Person Account information between compatible Salesforce orgs.
+
+#### Interface, Download, and Activity Log Improvements
+
+Improved scheduling controls, table presentation, backup downloads, and activity-log exports. Scheduling Options now provides smoother scrolling and filters the applicable configurations. Table information icons and Search & Compare filter controls display with corrected visibility and alignment. Backup downloads handle search-cache content correctly, and emailed links preserve the required module permissions. Selected-user CEF exports provide the corresponding user’s event logs with applicable access checks.
+
+#### Azure Retention Cleanup with Hierarchical Namespace
+
+Corrected retention deletion order for Azure storage with Hierarchical Namespace enabled. Previously, Vault attempted to remove directories before their contents, causing non-empty-directory errors. Retention processing now deletes child contents before removing their parent directories. This allows eligible backup content to be cleaned up in the required sequence. The change applies to the affected Azure retention workflow.
+
 ## AutoRABIT Vault 26.2.10
 
 **Release date:** 25 November 2026

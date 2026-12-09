@@ -42,7 +42,7 @@ The `TriggerBuildOnCommit` option is available for the following deployment type
 
 If your deployment uses _Revision Range_, `TriggerBuildOnCommit` will not apply. If triggering builds on commits is required for your workflow, consider using one of the supported deployment types listed above.
 
-### Manually Committing Templates <a href="#manually-creating-records" id="manually-creating-records"></a>
+### **External** Committing Templates <a href="#manually-creating-records" id="manually-creating-records"></a>
 
 To manually commit the template data into your version control system (outside of AutoRABIT), follow the steps below:
 

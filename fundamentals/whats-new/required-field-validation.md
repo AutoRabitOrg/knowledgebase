@@ -72,6 +72,58 @@ Tooltips explain why the **Add Extension** or **Save** button is unavailable.
 
 <figure><img src="../../.gitbook/assets/image (872).png" alt=""><figcaption></figcaption></figure>
 
+You can add this enhancement as **Section 7 – Plugin Configuration** under the **Supported Workflows** section of the existing **Required Field Validation** KB.
+
+The overview, common validation behavior, benefits, and availability sections can remain unchanged.
+
+#### **7. Plugin Configuration**
+
+Enhanced required field validation in the **Global Settings → My Account → Plugins → Configure Plugin** workflow.
+
+When users click **Save**, **Upload and Save**, or **Test Connection** without completing the required information, ARM highlights all missing or invalid fields and displays inline validation messages based on the selected plugin's configuration requirements.
+
+Tooltips explain why an action is unavailable during processing, helping users understand and resolve configuration errors before saving or testing the plugin connection.
+
+<figure><img src="../../.gitbook/assets/Screenshot 2026-12-09 at 14.42.42.png" alt="" width="188"><figcaption></figcaption></figure>
+
+#### **8. SCA Validation Criteria**
+
+Enhanced required field validation in the **Global Settings → My Account → Validation Criteria → Static Code Analysis** workflow.
+
+When users click **Save** without completing the required validation criteria, ARM highlights all missing or invalid rule fields, including **Priority, Operator, and Value**, where applicable to the selected SCA tool, and displays inline validation messages.
+
+Tooltips explain why the **Save** button is unavailable during processing.
+
+<figure><img src="../../.gitbook/assets/Screenshot 2026-12-09 at 14.47.02.png" alt=""><figcaption></figcaption></figure>
+
+#### **9. Approval Settings**
+
+Enhanced required field validation in the **Global Settings → My Account** section across the following approval settings:
+
+* **Deployment – Approval Settings:** Validates Salesforce Org, Level 1 approver, and Level 2 approver.
+* **Data Deployment – Approval Settings:** Validates Salesforce Org, Level 1 approver, and Level 2 approver.
+* **Feature Commit – Approval Settings:** Validates Repository, Branches, Level 1 approver, and Level 2 approver.
+
+When users click **Save** without completing the required information, ARM highlights all missing or invalid fields across the configured approval rows and displays inline validation messages.
+
+Tooltips explain why the **Save** button is unavailable during processing.
+
+<figure><img src="../../.gitbook/assets/Screenshot 2026-12-09 at 14.48.35.png" alt=""><figcaption></figcaption></figure>
+
+<figure><img src="../../.gitbook/assets/Screenshot 2026-12-09 at 14.48.54.png" alt=""><figcaption></figcaption></figure>
+
+<figure><img src="../../.gitbook/assets/Screenshot 2026-12-09 at 14.49.15.png" alt=""><figcaption></figcaption></figure>
+
+#### **10. ALM Settings**
+
+Enhanced required field validation in the **Global Settings → My Account → ALM Settings** workflow.
+
+When users attempt to validate or save their Jira OAuth configuration without completing the required information, ARM highlights missing or invalid **Client ID** and **Client Secret** fields and displays inline validation messages.
+
+A tooltip explains why the **Save** button remains unavailable until the Jira settings are successfully validated.
+
+<figure><img src="../../.gitbook/assets/Screenshot 2026-12-09 at 14.50.57.png" alt=""><figcaption></figcaption></figure>
+
 ### **Benefits**
 
 * Consistent validation experience across ARM workflows.

@@ -248,6 +248,7 @@
     * [Deployment](product-guides/arm/arm-features/deployment/README.md)
       * [Monitor Deployments](product-guides/arm/arm-features/deployment/monitor-deployments.md)
       * [Apex Unit Tests](product-guides/arm/arm-features/deployment/apex-unit-tests.md)
+      * [Apex Test Execution](product-guides/arm/arm-features/deployment/apex-test-execution.md)
       * [Connecting and Syncing Salesforce Orgs](product-guides/arm/arm-features/deployment/connecting-and-syncing-salesforce-orgs.md)
       * [Creating and Deploying Changes](product-guides/arm/arm-features/deployment/create-and-deploy-changes-in-autorabit.md)
       * [Profile Compare](product-guides/arm/arm-features/deployment/deploying-the-profile-and-permissionsets.md)

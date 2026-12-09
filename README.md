@@ -4,10 +4,6 @@ description: Your Source of Truth for All Things AutoRABIT
 
 # Welcome to the Knowledge Base
 
-{% hint style="info" icon="lightbulb-exclamation-on" %}
-[**Salesforce SOAP API Login Retirement: What AutoRABIT Customers Need to Know**](https://knowledgebase.autorabit.com/fundamentals/announcements/salesforce-soap-api-login-retirement)
-{% endhint %}
-
 The **Knowledge Base** is your centralized, always-evolving source for technical documentation across the entire AutoRABIT ecosystem.
 
 Get AI-powered search support, visit our release notes, check out our FAQs, and view AutoRABIT product guides using the links below.

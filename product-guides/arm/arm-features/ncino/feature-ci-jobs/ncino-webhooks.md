@@ -74,6 +74,12 @@ Note:
 * For any version control types other than GitHub and GitLab, the CI Jobs will trigger for every commit regardless of data changes.
 {% endhint %}
 
+{% hint style="info" %}
+## **Update the Modified Date Before Committing Data Changes**
+
+**Note:** If any changes are made directly on VC , ensure that the corresponding `<versionName>.json` file is also updated with the latest modified date. This is necessary to ensure that all changes are properly identified and included during AutoRABIT deployments.
+{% endhint %}
+
 ## Understand the Folder Structure:
 
 Follow the defined folder structure when creating new branches in Git to maintain consistency and standardization across repositories. The following is the standard folder structure.
@@ -81,12 +87,6 @@ Follow the defined folder structure when creating new branches in Git to maintai
 <figure><img src="../../../../../.gitbook/assets/Screenshot 2025-08-18 at 5.36.26 PM.png" alt=""><figcaption></figcaption></figure>
 
 Refer to the attached ZIP file for the above recommended folder structure.
-
-{% hint style="info" %}
-## **Update the Modified Date Before Committing Data Changes**
-
-When you change any data, update the modified date in `version.JS` before committing. This ensures the commit includes the latest data.
-{% endhint %}
 
 {% file src="../../../../../.gitbook/assets/CommitStructure.zip" %}
 

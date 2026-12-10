@@ -85,6 +85,10 @@ Fixed an issue where SCM authentication failures during Git fetch or pull operat
 
 ARM now stops further processing when an SCM authentication failure occurs and displays the appropriate authentication error, allowing users to identify and address the actual cause of the failure.
 
+### **Full Deployment Navigation Fix (New UI)**
+
+Fixed an issue in the New UI where the **Next** button became unresponsive during the Full Deployment workflow due to a navigation error. The navigation flow has been corrected to allow users to proceed to the next step without interruptions.
+
 ## ARM 26.4.10
 
 **Release date:** 6 December 2026

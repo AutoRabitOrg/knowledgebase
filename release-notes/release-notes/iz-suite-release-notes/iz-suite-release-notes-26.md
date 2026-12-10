@@ -2,7 +2,7 @@
 
 <figure><img src="../../../.gitbook/assets/image.avif" alt=""><figcaption></figcaption></figure>
 
-## IZ Suite 26.4.3&#x20;
+## IZ Suite 26.4.3
 
 **Release date:** 02 December 2026
 
@@ -88,8 +88,6 @@
 * The risk register adds organisational risks, with CSV import.
 * **Export / Import** moves your compliance configuration to another IZ Suite instance.
 
-
-
 ### Change Assurance
 
 * **Business processes** (Assure → Business processes): start from the process library or a custom design, map each stage to assets, and monitor the process. The end-to-end graph, subprocesses, version history and governance overlays help you keep models up to date.
@@ -127,7 +125,7 @@
 ### Upgrade Notes
 
 * Update the scanner, Maven plugin, VS Code extension, Anypoint Studio plugin and agent to 26.4.3 together with the server. The 26.4.3 Mule rules need a 26.4.3 engine.
-* The scanner, Maven plugin and IDE extensions need Java 11 or later, and access to `https://artifacts.integralzone.com`&#x20;
+* The scanner, Maven plugin and IDE extensions need Java 11 or later, and access to `https://artifacts.integralzone.com`
 * Rewritten Mule rules can report findings the old ones missed, so a Mule application's quality gate can differ from its last 26.4.2 scan.
 * Add the new Mule rules to your quality profiles under Quality Control to start using them.
 * Scanners older than 26.4.3 skip the new languages.
@@ -145,8 +143,6 @@
 | IZ Scan CLI and Maven plugin | 26.4.3  | Downloads the scan engine matching the server                                                                                             |
 | IDE Plugins                  | 26.4.3  | published to respective update sites                                                                                                      |
 | IZ Suite seeding             | 26.4.3  | Mule (343), Salesforce Org (54), Salesforce Metadata (41), JavaScript (118), PHP (64), Dockerfile (60) and AWS account posture (25) rules |
-
-
 
 ## IZ Suite 26.4.2
 
@@ -234,55 +230,55 @@ A finding can be marked a false positive or an accepted risk, approved by someon
 #### AI Reviews
 
 * **Provider connections:** Amazon Bedrock with the server's own AWS identity (**Auto Discover AWS Bedrock**), Amazon Bedrock with an API key, OpenAI and Anthropic. An OpenAI or Anthropic connection can use a custom endpoint, for example a company AI gateway in front of the provider; the endpoint must be a public HTTPS address. **Check access** explains provider errors and finds the regions that work.
-* **One AI setting:** dashboards, reporting, product pages, the assistant and reviews all use the same provider settings, with a workspace switch and one per schedule, off by default.
-* **AI access:** a workspace default decides whether applications may use AI, and exceptions per organization, environment or application change it: full access, or AI with findings only and no source. The most specific exception decides. When source is not allowed, no source file or code excerpt reaches the AI provider.
-* **Budgets and alerts:** monthly budgets with a usage ledger, and notifications at 80% and 95% of a budget and when a request is refused.
-* **Review profiles:** one global profile plus profiles per platform (AWS, Azure, Anypoint Platform) and per asset type, managed under Quality Control. A review combines the matching profiles, the most specific guidance winning.
-* **Automatic reviews:** when AI is on, a budget is available and a profile matches, platform scans are reviewed in the same job right after the scan, and code scans from the scanner or CI start an AI evidence investigation. Review summaries open with the assessment's recorded totals.
-* **Long model calls:** reviews no longer fail when the AI provider takes longer than a minute to answer. A model call that does not finish within 10 minutes marks the review as failed with a message; the scan itself is not failed.
-* **Source storage:** off, excerpts or complete source, stored encrypted in IZ Suite, in Amazon S3 or in Google Cloud Storage, with credentials from the workload identity or a saved sign-in.
+* **One AI setting:** Dashboards, reporting, product pages, the assistant and reviews all use the same provider settings, with a workspace switch and one per schedule, off by default.
+* **AI access:** A workspace default decides whether applications may use AI, and exceptions per organization, environment or application change it: full access, or AI with findings only and no source. The most specific exception decides. When source is not allowed, no source file or code excerpt reaches the AI provider.
+* **Budgets and alerts:** Monthly budgets with a usage ledger, and notifications at 80% and 95% of a budget and when a request is refused.
+* **Review profiles:** One global profile plus profiles per platform (AWS, Azure, Anypoint Platform) and per asset type, managed under Quality Control. A review combines the matching profiles, with the most specific guidance winning.
+* **Automatic reviews:** When AI is on, a budget is available and a profile matches, platform scans are reviewed in the same job right after the scan, and code scans from the scanner or CI start an AI evidence investigation. Review summaries open with the assessment's recorded totals.
+* **Long model calls:** Reviews no longer fail when the AI provider takes longer than a minute to answer. A model call that does not finish within 10 minutes marks the review as failed with a message; the scan itself is not failed.
+* **Source storage:** Off, excerpts or complete source, stored encrypted in IZ Suite, in Amazon S3 or in Google Cloud Storage, with credentials from the workload identity or a saved sign-in.
 
 #### Service Health
 
-* **Resource monitoring:** monitors for AWS resources and MuleSoft runtimes, with discovery, bulk setup and policy-managed status pages. A setup guide on the **Monitors** tab walks through agent, first monitor, schedule and first check.
-* **Monitor sign-in:** HTTP monitors support no sign-in, Basic, client secret, OAuth 2.0 client credentials, mutual TLS, bearer token and API key.
-* **Saved sign-ins:** credentials are saved once per workspace and picked by name in monitors and storage settings. Secrets are encrypted and never shown again after saving. Saved sign-ins can also hold AWS access keys and Google service accounts for source storage.
-* **Service objectives:** objectives with a free rolling window (days, months or years), monitors attached from the **Monitors** tab, and overview charts in plain status language: meeting target, below target, no data yet.
-* **Coverage:** one list of monitoring suggestions, filtered by **All**, **Linked** and **Gaps**.
-* **Status page subscriptions:** visitors can subscribe by email with double opt-in. Administrators see and remove subscribers, and subscribers are notified of status changes and maintenance. Maintenance windows are now checked every minute instead of every hour.
+* **Resource monitoring:** Monitors for AWS resources and MuleSoft runtimes, with discovery, bulk setup, and policy-managed status pages. A setup guide on the **Monitors** tab walks through agent, first monitor, schedule, and first check.
+* **Monitor sign-in:** HTTP monitors support no sign-in, Basic, client secret, OAuth 2.0 client credentials, mutual TLS, bearer token, and API key.
+* **Saved sign-ins:** Credentials are saved once per workspace and picked by name in monitors and storage settings. Secrets are encrypted and never shown again after saving. Saved sign-ins can also hold AWS access keys and Google service accounts for source storage.
+* **Service objectives:** Objectives with a free rolling window (days, months or years), monitors attached from the **Monitors** tab, and overview charts in plain status language: meeting target, below target, no data yet.
+* **Coverage:** One list of monitoring suggestions, filtered by **All**, **Linked,** and **Gaps**.
+* **Status page subscriptions:** Visitors can subscribe by email with double opt-in. Administrators see and remove subscribers, and subscribers are notified of status changes and maintenance. Maintenance windows are now checked every minute instead of every hour.
 
 #### Operations, Notifications and Dashboards
 
-* **Schedules:** a redesigned **Schedules** screen with **Active** and **Disabled** tabs, one shared frequency picker, one-time platform scans, and internal system jobs hidden. One schedule can cover a whole connected AWS, Anypoint or Azure organization. Execution history uses the same layout.
-* **Notifications:** the bell marks notifications read when opened, **Mark all read**, a delivery log with resend, and Change Assurance email.
-* **Workspace email:** a workspace either sends through the platform's email settings or, when its email is managed by the workspace, through its own, including a test email from Setup.
+* **Schedules:** A redesigned **Schedules** screen with **Active** and **Disabled** tabs, one shared frequency picker, one-time platform scans, and internal system jobs hidden. One schedule can cover a whole connected AWS, Anypoint, or Azure organization. Execution history uses the same layout.
+* **Notifications:** The bell marks notifications read when opened, **Mark all read**, a delivery log with resend, and Change Assurance email.
+* **Workspace email:** A workspace either sends through the platform's email settings or, when its email is managed by the workspace, through its own, including a test email from Setup.
 * **Dashboards:** AI-assisted dashboards and scheduled reports with PDF generation. Sixteen starter dashboards cover operations, leadership, engineering, Mule runtime and capacity, Change Assurance, compliance and service status, plus one per role: customer trust (sales and account executives), account health, product quality story (marketing), team weekly review (team leads), developer feedback loop, developer productivity, security posture, service reliability and compliance readiness. Starter dashboards are delivered as content updates, so new ones arrive without an upgrade.
-* **New dashboard data:** widgets and queries can use security standard findings, scan progression (new and fixed issues per assessment), service incidents, service objectives, IDE developer scans and IDE licences. Dashboard filters can also use the attributes recorded on applications.
-* **Export and import dashboards:** a dashboard's configuration (name, description, widgets and report) can be exported to a file and imported in another workspace with **New dashboard** › **An exported dashboard file**. Filters are not exported; the importing workspace applies its own.
-* **Dashboards count the default version:** the built-in application, organization, environment and IZ Suite dashboards count each application's default version unless **Show all applications** is chosen.
+* **New dashboard data:** Widgets and queries can use security standard findings, scan progression (new and fixed issues per assessment), service incidents, service objectives, IDE developer scans and IDE licences. Dashboard filters can also use the attributes recorded on applications.
+* **Export and import dashboards:** A dashboard's configuration (name, description, widgets and report) can be exported to a file and imported in another workspace with **New dashboard** › **An exported dashboard file**. Filters are not exported; the importing workspace applies its own.
+* **Dashboards count the default version:** The built-in application, organization, environment and IZ Suite dashboards count each application's default version unless **Show all applications** is chosen.
 * **Report storage:** Google Cloud Storage is available alongside the existing providers.
 
 #### Change Assurance and Compliance
 
-* **IZ Suite as a source:** Change Assurance reads this IZ Suite in place, with one asset identity, posture-aware gating and targeted rescans.
-* **Release readiness and ticket lineage:** release readiness opens with a drillable summary, and ticket lineage has a story view.
-* **Risk matrix:** rank what to fix first by likelihood and impact from real evidence, switch between inherent and residual risk, and assign tracked work from it.
-* **Treatment plans:** a treatment plan decides every risk it covers at once; the risk register shows which plan decided each risk.
+* **IZ Suite as a source:** Change Assurance reads this IZ Suite in place, with one asset identity, posture-aware gating, and targeted rescans.
+* **Release readiness and ticket lineage:** Release readiness opens with a drillable summary, and ticket lineage has a story view.
+* **Risk matrix:** Rank what to fix first by likelihood and impact from real evidence, switch between inherent and residual risk, and assign tracked work from it.
+* **Treatment plans:** A treatment plan decides every risk it covers at once; the risk register shows which plan decided each risk.
 * **Compliance standards:** 13 supplied standards with their control mappings, kept up to date by IZ Suite; a workspace can switch mappings off or add its own. Control rule counts follow the active mappings.
-* **Asset journey and remediation actions:** a plain-language view of related assets on each asset, and actions on findings from the assurance pages.
-* **Connections:** per-connection dashboards, consistent reconciliation across connectors, a first sync right after a connection is created, environment promotion chains, and a live frameworks measurement view.
-* **Lifecycle rules:** custom lifecycle rules in Dependency Insights can be deleted; AWS deprecation is driven through Dependency Insights.
+* **Asset journey and remediation actions:** A plain-language view of related assets on each asset, and actions on findings from the assurance pages.
+* **Connections:** Per-connection dashboards, consistent reconciliation across connectors, a first sync right after a connection is created, environment promotion chains, and a live frameworks measurement view.
+* **Lifecycle rules:** Custom lifecycle rules in Dependency Insights can be deleted; AWS deprecation is driven through Dependency Insights.
 * **Dependency Insights layout:** **Actions** (upgrade waves and risk review notes) is now a tab of **Updates & maintenance**, and applications without relationship evidence are found with the **Missing relationship evidence** filter of **Asset exposure**.
-* **Scale:** the governance pipeline, reachability, evidence ledger and page loads are bounded for large estates.
+* **Scale:** The governance pipeline, reachability, evidence ledger and page loads are bounded for large estates.
 
-#### Agent, Scanner and Integrations
+#### Agent, Scanner, and Integrations
 
-* The agent loads every job type it is assigned, and job types added by a licence or a new asset type reach agents that are already running.
+* The agent loads every job type it is assigned, and job types added by a license or a new asset type reach agents that are already running.
 * The agent runs AI reviews and uploads source files after a scan, and skips operations an older server does not support.
 * The agent and the scanner give up on an unreachable server after 10 seconds and retry the connection twice, instead of hanging for over a minute per call.
 * Apex parsing moves to ANTLR 4.13.2 and apex-parser 5.2.0, with the affected Apex rules rewritten.
-* **MCP server:** the HTTP headers are now `x-iz-service-url` and `x-iz-access-token`; the previous header names are still accepted. The generated configuration names the server `iz-suite-mcp-server`.
-* **VS Code extension:** the Java **Install** button downloads a Java runtime for the machine's operating system and processor and reports download errors.
+* **MCP server:** The HTTP headers are now `x-iz-service-url` and `x-iz-access-token`; the previous header names are still accepted. The generated configuration names the server `iz-suite-mcp-server`.
+* **VS Code extension:** The Java **Install** button downloads a Java runtime for the machine's operating system and processor and reports download errors.
 
 #### Fixes
 
@@ -293,7 +289,7 @@ A finding can be marked a false positive or an accepted risk, approved by someon
 * The issues report loads faster on large estates.
 * Service Health, AI review and dependency labels use the workspace's product names.
 * A component removed from an application's code no longer stays in its recorded dependencies, and a component upgraded to a safe version no longer stays listed as vulnerable.
-* On a new workspace, content that needs a licence (deprecations and vulnerabilities) waits for the licence and is added on the next content update, instead of being reported as an error.
+* On a new workspace, content that needs a license (deprecations and vulnerabilities) waits for the license and is added on the next content update, instead of being reported as an error.
 
 #### Component Versions in This Release
 
@@ -303,3 +299,4 @@ A finding can be marked a false positive or an accepted risk, approved by someon
 | Agent and job executors                    | 26.4.2  | Change Assurance, AI reviews and job fixes          |
 | Command-line scanner and Maven plugin      | 26.4.2  | Adds `pullRequestTargetBranch`;                     |
 | IZ Suite Seed (rules, standards, starters) | 26.4.2  | Adds compliance standards and 16 starter dashboards |
+

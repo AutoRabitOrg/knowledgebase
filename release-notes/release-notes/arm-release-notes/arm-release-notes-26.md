@@ -67,12 +67,6 @@ Additionally, an informative tooltip explains why the **Save** button remains di
 
 {% embed url="https://knowledgebase.autorabit.com/fundamentals/whats-new/required-field-validation" %}
 
-#### **EZ-Merge Conflict Resolution Performance Improvement (Classic UI)**
-
-Improved the performance of the **Resolve Conflict / Review Artifacts** screen in EZ-Merge by eliminating redundant API requests.
-
-This optimization improves page responsiveness and reduces server load, particularly when resolving merge conflicts involving a large number of files.
-
 #### **CI Job Standard Authentication Fix**
 
 Fixed an issue where CI Job deployments failed with an **HTTP 400 Bad Request** authentication error when using Salesforce orgs configured with Standard authentication without a security token.

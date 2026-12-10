@@ -4,6 +4,93 @@
 
 {% @mailchimp/mailchimpSubscribe cta="Sign up to receive updated release notes!" listId="a085e26e7e" %}
 
+## ARM 26.4.11
+
+**Release date:** 13 December 2026
+
+#### **Configurable Picklist Value Cleanup**
+
+Introduced a new setting, **Automatically Clean Up Deactivated Picklist Values**, under **Admin → My Account → Salesforce Settings**.
+
+This setting allows administrators to control whether ARM automatically removes deactivated picklist value references from affected Record Types.
+
+* **Enabled (Default):** ARM automatically removes deactivated picklist value references from affected Record Types, preserving the existing behavior.
+* **Disabled:** ARM processes only the selected metadata without automatically modifying or including additional Record Types for cleanup.
+
+This enhancement provides administrators with greater flexibility and control over metadata processing without affecting previously committed metadata.
+
+{% embed url="https://knowledgebase.autorabit.com/fundamentals/faq/automatic-cleanup-of-deactivated-picklist-values" %}
+
+{% embed url="https://knowledgebase.autorabit.com/fundamentals/whats-new/automatic-picklist-value-cleanup" %}
+
+#### **Plugin Configuration – Required Field Validation (New UI)**
+
+Enhanced required-field validation in the **My Account → Plugins → Configure Plugin** workflow.
+
+When users click **Save**, **Upload and Save**, or **Test Connection**, ARM displays inline validation messages for missing or invalid required fields and automatically scrolls to the first invalid field.
+
+Validation messages are cleared as users provide valid inputs, and informative tooltips explain why an action is disabled, where applicable.
+
+{% embed url="https://knowledgebase.autorabit.com/fundamentals/whats-new/required-field-validation" %}
+
+#### **SCA Validation Criteria – Required Field Validation (New UI)**
+
+Enhanced required-field validation in the **My Account → Validation Criteria → Static Code Analysis** workflow.
+
+Clicking **Save** now displays inline validation messages for incomplete rule fields, including **Key, Operator, and Value**, and automatically scrolls to the first invalid field.
+
+Validation messages are cleared as users provide valid inputs, making it easier to identify and correct incomplete configurations.
+
+{% embed url="https://knowledgebase.autorabit.com/fundamentals/whats-new/required-field-validation" %}
+
+#### **Approval Settings – Required Field Validation (New UI)**
+
+Enhanced required-field validation in the **My Account** section across the following workflows:
+
+* Deployment – Approval Settings
+* Data Deployment – Approval Settings
+* Feature Commit – Approval Settings
+
+Clicking **Save** now displays inline validation messages for missing or invalid required fields and automatically scrolls to the first invalid field.
+
+Validation messages are cleared as users provide valid inputs, and informative tooltips explain why the Save button is disabled, where applicable.
+
+{% embed url="https://knowledgebase.autorabit.com/fundamentals/whats-new/required-field-validation" %}
+
+#### **ALM Settings – Required Field Validation (New UI)**
+
+Enhanced required-field validation in the **My Account → ALM Settings** workflow.
+
+ARM now displays inline validation messages for missing or invalid **Client ID** and **Client Secret** values and automatically scrolls to the first invalid field.
+
+Additionally, an informative tooltip explains why the **Save** button remains disabled until the Jira settings are successfully validated.
+
+{% embed url="https://knowledgebase.autorabit.com/fundamentals/whats-new/required-field-validation" %}
+
+#### **EZ-Merge Conflict Resolution Performance Improvement (Classic UI)**
+
+Improved the performance of the **Resolve Conflict / Review Artifacts** screen in EZ-Merge by eliminating redundant API requests.
+
+This optimization improves page responsiveness and reduces server load, particularly when resolving merge conflicts involving a large number of files.
+
+#### **CI Job Standard Authentication Fix**
+
+Fixed an issue where CI Job deployments failed with an **HTTP 400 Bad Request** authentication error when using Salesforce orgs configured with Standard authentication without a security token.
+
+ARM now correctly handles authentication for existing Standard-authenticated Salesforce orgs where a security token is not required, allowing CI Job deployments to proceed.
+
+#### **Vlocity Merge Conflict Resolution Fix**
+
+Fixed an issue in EZ-Merge where resolving conflicts for certain Vlocity components, including OmniScripts, incorrectly prompted users to re-authenticate and redirected them to the ARM login page.
+
+Users can now complete the conflict resolution process without unexpected login interruptions.
+
+#### **CI Job SCM Authentication Handling Fix**
+
+Fixed an issue where SCM authentication failures during Git fetch or pull operations resulted in misleading revision validation errors during CI Job execution.
+
+ARM now stops further processing when an SCM authentication failure occurs and displays the appropriate authentication error, allowing users to identify and address the actual cause of the failure.
+
 ## ARM 26.4.10
 
 **Release date:** 6 December 2026

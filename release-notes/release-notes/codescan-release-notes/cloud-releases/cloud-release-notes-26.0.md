@@ -17,7 +17,7 @@ CodeScan 26.0.26 is comprised of the following components:
 * **43** New Rules
 * **1** Rule Enhancement
 * **0** Rule Deprecations
-* 4 Fixes
+* **4** Fixes
 
 Component details are listed in their corresponding sections within this document.
 

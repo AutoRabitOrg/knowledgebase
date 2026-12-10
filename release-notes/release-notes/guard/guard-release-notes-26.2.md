@@ -6,9 +6,9 @@
 
 ### Guard 26.2.8
 
-Release date: 2 December 2026
+**Release date**: 2 December 2026
 
-#### Enhancements
+### Enhancements
 
 ##### Review user access faster in large orgs
 
@@ -28,7 +28,7 @@ Rows in the User Overview export are now ordered by Salesforce user ID instead o
 
 The Users dropdown in User Security Overview loads more quickly when you scroll or search, and shows a loading indicator while more users load. The Allowed Users picker in Authorization Policies is faster too. When you start a new Digital Experience Assessment scan, the site list shows that it is loading instead of appearing empty.
 
-#### Bug Fixes
+### Bug Fixes
 
 ##### Revert permission set assignments reliably
 
@@ -41,8 +41,6 @@ The login location map in User Security Overview displays correctly again.
 ##### Clearer sign-in for SSO users
 
 When a user who signs in through SSO tries to sign in with a username and password, Guard now shows the standard invalid-credentials message instead of an unexpected error. For security, the message doesn't indicate that the account uses SSO.
-
-
 
 ***
 

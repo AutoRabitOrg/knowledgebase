@@ -18,6 +18,8 @@ In the existing **Feature Management** interface, selecting **Show All Objects**
 
 Selective deployment iterations can now be redeployed successfully after completing the configured approval process. The deployment retrieves the selected records from the correct location after approval, preventing failures caused by missing iteration data.
 
+***
+
 ## nCino Release - 26.4.9
 
 **Release date:** 29 November 2026

@@ -46,7 +46,7 @@ Resolved an issue that prevented scheduled cleanup of expired file-download jobs
 
 #### Person Account Custom Field Replication
 
-Corrected replication of supported Contact-derived custom fields exposed on Person Accounts as `__pc` fields. Previously, these columns were removed from the load data, leaving destination values blank. Vault now retains eligible Person Account custom fields during replication. Non-createable fields remain excluded, and existing Business Account handling is preserved. This improves transfer of Person Account information between compatible Salesforce orgs.
+Corrected replication of supported Contact-derived custom fields exposed on Person Accounts as `__pc` fields. Previously, these columns were removed from the load data, leaving destination values blank. Vault now retains eligible Person Account custom fields during replication. Non-creatable fields remain excluded, and existing Business Account handling is preserved. This improves transfer of Person Account information between compatible Salesforce orgs.
 
 #### Interface, Download, and Activity Log Improvements
 
@@ -55,6 +55,8 @@ Improved scheduling controls, table presentation, backup downloads, and activity
 #### Azure Retention Cleanup with Hierarchical Namespace
 
 Corrected retention deletion order for Azure storage with Hierarchical Namespace enabled. Previously, Vault attempted to remove directories before their contents, causing non-empty-directory errors. Retention processing now deletes child contents before removing their parent directories. This allows eligible backup content to be cleaned up in the required sequence. The change applies to the affected Azure retention workflow.
+
+***
 
 ## AutoRABIT Vault 26.2.10
 

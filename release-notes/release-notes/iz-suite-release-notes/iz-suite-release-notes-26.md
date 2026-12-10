@@ -8,14 +8,14 @@
 
 ### Overview
 
-* **Salesforce across IZ Suite**: assess Salesforce org configuration and metadata, monitor Salesforce orgs in Service Health, and govern Salesforce production changes in Change Assurance.
-* **MuleSoft scanning rebuilt**: a DataWeave 1.0 and 2.x parser and a Mule project model, and 343 Mule rules (181 rewritten, 162 new).
-* **SBOMs in Code Analysis**: generate, upload, compare and download CycloneDX and SPDX SBOMs, and check their components for known vulnerabilities.
-* **Policies into compliance requirements**: bring in your own policies and procedures, review the requirements and mappings that AI proposes, and track evidence per requirement.
-* **SIEM export**: stream sign-in, administration, Change Assurance, findings and compliance events to Splunk, Microsoft Sentinel, Elastic, Datadog, a signed webhook or Syslog over TLS.
-* **Business processes**: model the business processes your integrations serve, map them to assets, and monitor them.
+* **Salesforce across IZ Suite**: Assess Salesforce org configuration and metadata, monitor Salesforce orgs in Service Health, and govern Salesforce production changes in Change Assurance.
+* **MuleSoft scanning rebuilt**: A DataWeave 1.0 and 2.x parser and a Mule project model, and 343 Mule rules (181 rewritten, 162 new).
+* **SBOMs in Code Analysis**: Generate, upload, compare and download CycloneDX and SPDX SBOMs, and check their components for known vulnerabilities.
+* **Policies into compliance requirements**: Bring in your own policies and procedures, review the requirements and mappings that AI proposes, and track evidence per requirement.
+* **SIEM export**: Stream sign-in, administration, Change Assurance, findings and compliance events to Splunk, Microsoft Sentinel, Elastic, Datadog, a signed webhook or Syslog over TLS.
+* **Business processes**: Model the business processes your integrations serve, map them to assets, and monitor them.
 * **New languages**: JavaScript (including Lightning Web Components and Aura), PHP, Dockerfile and Salesforce Metadata.
-* **Scan engine matched to the server**: the CLI, Maven plugin, VS Code extension and Anypoint Studio plugin run the scan engine of your IZ Suite version, so server rules and scanners no longer drift apart.
+* **Scan engine matched to the server**: the CLI, Maven plugin, VS Code extension, and Anypoint Studio plugin run the scan engine of your IZ Suite version, so server rules and scanners no longer drift apart.
 
 ### Salesforce
 
@@ -24,7 +24,7 @@
 * **Salesforce Metadata rules**: 41 rules for Visualforce pages and components, Aura, Lightning Web Components markup, Flows and Agentforce, scanned from source in Code Analysis and from the org in Platform Analysis.
 * **Apex** now appears under a **Salesforce** group in menus.
 * **Setup** walks you through creating the Salesforce connected app first, then connecting it to IZ Suite.
-* **Service Health**: a new **Salesforce org** monitor reports daily API usage and remaining requests, the org's instance and its status, and platform event subscribers in error or suspended. Monitoring policies can collect existing monitors or create them for every Salesforce environment.
+* **Service Health**: A new **Salesforce org** monitor reports daily API usage and remaining requests, the org's instance and its status, and platform event subscribers in error or suspended. Monitoring policies can collect existing monitors or create them for every Salesforce environment.
 * **Change Assurance**:
   * The Salesforce connection can sign in with the same JWT bearer connected app as Platform Analysis. Choose **Use the Salesforce details from Platform Analysis** to reuse them.
   * The org's configuration and metadata appear as Salesforce assets, including a new integration configuration inventory: connected apps, external client apps, named and external credentials, remote sites, auth providers and certificates.
@@ -33,12 +33,12 @@
 ### IZ Scan for MuleSoft
 
 * **Mule project model**: Mule scanning now builds a model of the whole project (configuration, properties, DataWeave scripts and expressions) before the rules run.
-* **DataWeave parser**: inline `#[ ]` expressions, Transform Message scripts and `.dwl` files are parsed with a full DataWeave 1.0 and 2.x grammar, so findings in DataWeave are more precise and fewer are missed.
-* **Existing rules rewritten**: the 181 existing Mule rules keep their ids, names, severities and categories, and now read the project model. You may see additional findings where the old text matching missed a case.
+* **DataWeave parser**: Inline `#[ ]` expressions, Transform Message scripts and `.dwl` files are parsed with a full DataWeave 1.0 and 2.x grammar, so findings in DataWeave are more precise and fewer are missed.
+* **Existing rules rewritten**: The 181 existing Mule rules keep their ids, names, severities and categories, and now read the project model. You may see additional findings where the old text matching missed a case.
 * **162 new rules** for injection (SQL, SOQL, OS command, LDAP, XPath and code injection), secrets and secure properties, TLS and HTTP security, authorisation, error handling, DataWeave correctness, Anypoint MQ, database and Salesforce connectors, and Mule 3 projects. Each has compliant and non-compliant examples.
-* **New rules are opt-in**: they are not added to any quality profile, so existing scans and quality gates do not change until a profile owner adds them under Quality Control.
+* **New rules are opt-in**: They are not added to any quality profile, so existing scans and quality gates do not change until a profile owner adds them under Quality Control.
 * **Security references and fixes**: 114 Mule rules carry CWE and OWASP API Security Top 10 (2023) references, and 146 can be fixed automatically. M00189 (SQL built from concatenated input) now rewrites the query into named parameters for Mule 4 and a parameterised query for Mule 3.
-* **Scan status**: a Mule scan fails with a clear message when the project model cannot be built; a single file that cannot be parsed marks the model as partial and the other files are still scanned.
+* **Scan status**: A Mule scan fails with a clear message when the project model cannot be built; a single file that cannot be parsed marks the model as partial and the other files are still scanned.
 
 ### Code Analysis
 
@@ -51,12 +51,12 @@
   * **Where deployed** shows the AWS Lambda functions and ECS services that run an uploaded SBOM's artifact, matched by digest.
   * **OSV vulnerability matching** checks components against the public OSV.dev advisory database. It is off by default: an administrator turns it on in the SBOM tab's **Settings**. Only package names and versions are sent.
 * **New languages**: JavaScript and TypeScript (118 rules, 36 of them for Lightning Web Components and Aura), PHP (64 rules, including Composer dependencies), Dockerfile (60 rules) and Salesforce Metadata (41 rules).
-* **Updated rule packs** for Mule, Apex, Python, Java and the AWS services.
+* **Updated rule packs** for Mule, Apex, Python, Java, and the AWS services.
 * Java projects now feed their Maven and Gradle dependencies to Dependency Insights.
 
 ### Command-Line Scanner, Maven Plugin and IDE Extensions
 
-* **Scan engine matched to the server**: the scanner, Maven plugin, VS Code extension and Anypoint Studio plugin no longer bundle the parsers and rule engine. They download the scan engine that matches your IZ Suite version the first time they scan against it. Each engine is verified, cached locally and reused; a later release downloads only what changed. Your pipeline commands and parameters do not change.
+* **Scan engine matched to the server**: The scanner, Maven plugin, VS Code extension, and Anypoint Studio plugin no longer bundle the parsers and rule engine. They download the scan engine that matches your IZ Suite version the first time they scan against it. Each engine is verified, cached locally, and reused; a later release downloads only what changed. Your pipeline commands and parameters do not change.
 * Against a server older than 26.4.3, scanners use the 26.4.3 engine and log a warning.
 * When an IDE cannot load the engine, its results view shows an **ENGINE UNAVAILABLE** row and one error message, instead of an empty result that looks clean.
 * The results link printed at the end of a scan opens the application's findings in Code Analysis.
@@ -72,28 +72,28 @@
 
 ### Dependency Insights
 
-* Vulnerability sources now name the advisory publisher (for example GitHub Advisory Database) and its licence, and EPSS scores credit FIRST.
-* Common licence names and URLs are recognised as their SPDX identifiers instead of showing as unknown.
+* Vulnerability sources now name the advisory publisher (for example, GitHub Advisory Database) and its license, and EPSS scores credit FIRST.
+* Common license names and URLs are recognised as their SPDX identifiers instead of showing as unknown.
 
 ### Compliance
 
-* **Overview** is the new landing page: an audit-readiness card per framework, failing and overdue evidence, change over the last month, and ISMS objectives.
+* **Overview** is the new landing page: An audit-readiness card per framework, failing and overdue evidence, change over the last month, and ISMS objectives.
 * **Compliance results** shows every requirement by evidence tier (Evidenced, Partially evidenced, Attested, Accepted gap, No passing evidence, Not covered, Manual process). Drill down by policy or by the framework's own structure, save and share views, and open **How it was calculated** for any number. Download an auditor pack (ZIP) or the results as CSV.
-* **Bring in a policy**: import your policies and procedures (PDF, DOCX, XLSX, Markdown, text, a ZIP or a whole folder, pasted text, or Confluence). AI extracts the requirements and proposes the checks that evidence them. You review, merge and approve before anything is set up, and you can undo an import.
+* **Bring in a policy**: Import your policies and procedures (PDF, DOCX, XLSX, Markdown, text, a ZIP or a whole folder, pasted text, or Confluence). AI extracts the requirements and proposes the checks that evidence them. You review, merge, and approve before anything is set up, and you can undo an import.
 * **Policies & procedures** lists your documents with their owners and review dates. Set a review cycle per document, record reviews, link documents, and review AI-proposed mappings.
 * **Standards & frameworks** adds ISMS objectives with a scorecard, a supplier register and an asset register.
-* **Scoring settings** adds industry profiles (SaaS / technology, Financial services, Healthcare, Custom).
-* **Recurring evidence**: set monthly, quarterly, annual or custom attestations on a requirement, with an optional second approver.
+* **Scoring settings** adds industry profiles (SaaS / Technology, Financial services, Healthcare, Custom).
+* **Recurring evidence**: Set monthly, quarterly, annual or custom attestations on a requirement, with an optional second approver.
 * **Change controls** shows where each control passes and fails, and **Write control with AI** drafts a control from collected configuration.
-* The risk register adds organisational risks, with CSV import.
+* The risk register adds organizational risks, with CSV import.
 * **Export / Import** moves your compliance configuration to another IZ Suite instance.
 
 ### Change Assurance
 
 * **Business processes** (Assure → Business processes): start from the process library or a custom design, map each stage to assets, and monitor the process. The end-to-end graph, subprocesses, version history and governance overlays help you keep models up to date.
 * **Impact** shows confirmed relationships by default, and adds vulnerabilities, lifecycle risk and linked Service Health degradation or maintenance.
-* **Set up rules from your policy (AI)**: paste your change-management policy and AI drafts the matching rules. Every draft starts paused; gate rules start as watch only. Each draft shows what it would have done on recent changes.
-* **When a change waits for a person**: choose which gate results and change kinds open an approval request, and mark gate rules as watch only.
+* **Set up rules from your policy (AI)**: Paste your change-management policy and AI drafts the matching rules. Every draft starts paused; gate rules start as watch only. Each draft shows what it would have done on recent changes.
+* **When a change waits for a person**: Choose which gate results and change kinds open an approval request, and mark gate rules as "watch only."
 * **Suggest tickets** proposes a ticket for changes recorded without one.
 * **Repeated pending approvals** are grouped so you can decide them together, or create an auto-accept rule for a repeated pattern.
 * New gate policy templates for Jira SLAs (incident response and resolution, corrective actions, audit actions, support tickets, offboarding data deletion) and test and production configuration parity.
@@ -117,7 +117,7 @@
 
 ### Fixes
 
-* Mule properties rules (for example M00151, M00216, M00265) no longer fail on a property that refers to itself, such as `db.query=${db.query}`.
+* Mule properties rules (for example, M00151, M00216, M00265) no longer fail on a property that refers to itself, such as `db.query=${db.query}`.
 * Automatic fixes on Mule XML keep the `<?xml?>` declaration and comments placed before the root element, so line numbers no longer shift after the first fix.
 * Anypoint Studio: **Sync Metadata** no longer fails with "languages is null" after Studio has been open for a while. The same issue is fixed in the VS Code extension.
 * SARIF reports give absolute paths for files reported by name only.
@@ -132,7 +132,7 @@
 
 ### Known Issues
 
-* An IZ Scan CLI, IDE plugin or agent older than 26.4.3 connected to a 26.4.3 server reports no Mule findings, and the quality gate can pass. Update scanners together with the server.
+* An IZ Scan CLI, IDE plugin, or agent older than 26.4.3 connected to a 26.4.3 server reports no Mule findings, and the quality gate can pass. Update scanners together with the server.
 
 ### Component Versions in This Release
 
@@ -144,6 +144,8 @@
 | IDE Plugins                  | 26.4.3  | published to respective update sites                                                                                                      |
 | IZ Suite seeding             | 26.4.3  | Mule (343), Salesforce Org (54), Salesforce Metadata (41), JavaScript (118), PHP (64), Dockerfile (60) and AWS account posture (25) rules |
 
+***
+
 ## IZ Suite 26.4.2
 
 **Release date:** 12 November 2026
@@ -154,8 +156,8 @@ IZ Suite 26.4.2 moves IZ Suite onto its new modern experience, makes Code Analys
 
 This release includes:
 
-* The modern IZ Suite experience: new theme and app frame, Home, Explore, a guided Setup checklist and a sign-in landing page
-* Consolidated Platform Analysis and Code Analysis workspaces with shared filters, saved filters, remediation effort and one default version per application
+* The modern IZ Suite experience: new theme and app frame, Home, Explore, a guided Setup checklist, and a sign-in landing page
+* Consolidated Platform Analysis and Code Analysis workspaces with shared filters, saved filters, remediation effort, and one default version per application
 * A cross-product **Findings** workspace and a shared **Assigned work** page
 * Code Analysis issue lifecycle and pull requests: new, existing, reopened and fixed findings, webhook-triggered pull request scans and a new-code gate
 * Governed false-positive and accepted-risk exceptions, and one quality gate decided by IZ Suite for every scanner, which can now also fail on vulnerable dependencies and deprecated assets
@@ -175,7 +177,7 @@ IZ Suite opens in a new modern experience with one navigation across Platform An
 * **Explore:** product value by persona, use cases with live screens on sample data or the workspace's own data, and quick navigation.
 * **Setup checklist:** a licence-driven checklist that walks an administrator through organizations, repositories, platforms, schedules, email, report storage, AI and Service Health, using the same configuration drawers wherever setup is opened from.
 * **Consistent tables:** every table has search, a result count, **Refresh**, **Columns** and **Export** in one row, sortable columns, page sizes from 10 to 200, and icon buttons with tooltips for row actions.
-* **Assigned work:** one page, next to **Findings** in the navigation, for the upgrade, maintenance, review and acknowledgment work assigned to people, with a **Remediation** tab for Change Assurance remediation tasks. **My open work** on the home page opens it on the user's own open items.
+* **Assigned work:** one page, next to **Findings** in the navigation, for the upgrade, maintenance, review, and acknowledgment work assigned to people, with a **Remediation** tab for Change Assurance remediation tasks. **My open work** on the home page opens it on the user's own open items.
 
 #### Platform Analysis and Code Analysis Workspaces
 
@@ -187,7 +189,7 @@ IZ Suite opens in a new modern experience with one navigation across Platform An
 * **Remediation effort:** the **Findings** tab estimates the effort to fix the open findings of the latest assessment from each rule's remediation cost, by severity, rule and application, and shows how much can be fixed automatically. Findings under an approved exception are left out.
 * **Current version and lifecycle stages:** an application's current version can be marked by hand or detected from production, and one application can be followed across its lifecycle stages.
 * **Grouped lists:** lists can show one row per application or every branch and version. Pull requests are labelled with their source and target branch.
-* **One default version per application:** each application has exactly one default branch or version. It is the row the grouped lists show and the version reports and dashboards count.
+* **One default version per application:** each application has exactly one default branch or version. It is the row the grouped lists show, and the version reports and dashboards count.
   * Bitbucket, GitHub and Design Center applications follow the repository's default branch.
   * Applications scanned from a pipeline or workstation keep the first branch scanned.
   * Other platforms make a newly discovered version the default.
@@ -197,7 +199,7 @@ IZ Suite opens in a new modern experience with one navigation across Platform An
 
 Code Analysis now follows each finding from one scan to the next and understands pull requests.
 
-* **Issue lifecycle:** every finding gets a stable fingerprint, so each scan reports what is new, still open, reopened and fixed on that branch.
+* **Issue lifecycle:** every finding gets a stable fingerprint, so each scan reports what is new, still open, reopened, and fixed on that branch.
 * **Pull request discovery:** Bitbucket pull requests are discovered with their source and target branches, and each scan records the commit it analysed.
 * **Webhook-triggered scans:** a new Bitbucket pull request is scanned as soon as the webhook reports it. Merged and declined pull requests are kept for 30 days.
 * **Target branch first:** a pull request is compared with its target branch's latest scan. When the target branch has never been scanned, it is scanned first and the pull request follows as soon as that scan completes, even when **Scan all branches** is off.

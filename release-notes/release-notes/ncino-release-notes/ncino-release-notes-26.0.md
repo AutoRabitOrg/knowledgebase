@@ -2,6 +2,42 @@
 
 {% @mailchimp/mailchimpSubscribe cta="Sign up to receive nCino release updates!" listId="a085e26e7e" %}
 
+## nCino Release - 26.4.11
+
+**Release date:** 13 December 2026
+
+### Reliable CI Jobs Triggered by Commits
+
+nCino CI Jobs configured with **Trigger build on commit** now complete their Build, Deploy, and Commit stages successfully when triggered by an upstream commit. Build data access was corrected to prevent empty files, commit errors, and jobs becoming stuck in the Commit state.
+
+### Correct Loading Behavior on the Compare Screen
+
+The nCino Compare screen now displays the appropriate content when switching between objects before initiating the comparison. This removes the continuous skeleton-loading behavior from selective deployment and selective comparison workflows.
+
+### Enhanced nCino Compare Workflow
+
+The nCino Compare workflow now provides searchable **Destination Org**, **Repository**, and **Branch** selections while retaining values when switching between Salesforce and Version Control destinations. Staging iterations also display confirmation messages for destination changes, and **Select All** correctly selects records across pages.
+
+### Object Summary Available in the Existing Interface
+
+Object summary details now load correctly when an object is selected from an nCino Feature Deployment iteration in the existing interface. This resolves the **Object summary is not available** error and allows the object details to be reviewed.
+
+### External ID Support for Custom Objects During Compare
+
+The nCino Compare operation now recognizes custom External ID fields for objects without a default External ID or Lookup Key, including objects with an auto-number **Name** field. The available custom External ID can be selected as the **Unique ID** without encountering an HTTP 400 error.
+
+### Clone Feature Templates with 32-Character Names
+
+Feature templates with names containing up to 32 characters can now be cloned or used to create a version without an incorrect validation message. The correction applies to Community and Standard Templates in the existing and new interfaces.
+
+### Recognize ID Columns in UTF-8 CSV Files
+
+Data Loader now recognizes the `Id` column in CSV files saved as UTF-8 with a Byte Order Mark. These files can be used successfully with Single Data Loader Insert, Update, Upsert, and Delete operations, while CSV files without a Byte Order Mark continue to work as before.
+
+### Feature Template Creation with Pricebook Objects
+
+nCino Feature Templates containing **PricebookEntry** and **Pricebook2** records can now be created successfully. The generated Pricebook2 query no longer includes the **IsStandard** field twice, preventing the related `INVALID_FIELD` error during data retrieval.
+
 ## nCino Release - 26.4.10
 
 **Release date:** 06 December 2026

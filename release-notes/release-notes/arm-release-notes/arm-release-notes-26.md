@@ -89,6 +89,18 @@ ARM now stops further processing when an SCM authentication failure occurs and d
 
 Fixed an issue in the New UI where the **Next** button became unresponsive during the Full Deployment workflow due to a navigation error. The navigation flow has been corrected to allow users to proceed to the next step without interruptions.
 
+
+
+***
+
+## DataLoader and DataLoader Pro 26.4.11
+
+**Release Date:** 13 December 2026
+
+### Improved Performance for Large CSV Uploads
+
+Data Loader now processes and validates large CSV files more efficiently. Uploading files around 80 MB no longer causes the browser to become unresponsive or crash in the existing and new interfaces.
+
 ***
 
 ## ARM 26.4.10

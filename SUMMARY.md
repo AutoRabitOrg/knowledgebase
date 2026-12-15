@@ -55,6 +55,7 @@
   * [EZ-Merge PR Revalidation](fundamentals/whats-new/ez-merge-pr-revalidation.md)
   * [Branches Kanban Board](fundamentals/whats-new/branches-kanban-board.md)
   * [Automatic Picklist Value Cleanup](fundamentals/whats-new/automatic-picklist-value-cleanup.md)
+  * [Account Lockout Security](fundamentals/whats-new/account-lockout-security.md)
 
 ## Release Notes
 

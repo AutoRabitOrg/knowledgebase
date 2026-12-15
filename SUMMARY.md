@@ -56,6 +56,9 @@
   * [Branches Kanban Board](fundamentals/whats-new/branches-kanban-board.md)
   * [Automatic Picklist Value Cleanup](fundamentals/whats-new/automatic-picklist-value-cleanup.md)
   * [Account Lockout Security](fundamentals/whats-new/account-lockout-security.md)
+  * [CI Job Clone API](fundamentals/whats-new/ci-job-clone-api.md)
+  * [CI Job Lifecycle APIs](fundamentals/whats-new/ci-job-lifecycle-apis.md)
+  * [Bulk CI Job Update API](fundamentals/whats-new/bulk-ci-job-update-api.md)
 
 ## Release Notes
 

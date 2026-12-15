@@ -54,7 +54,7 @@ Users can also schedule deployments after successful validation, modify existing
 4. Review the scheduling details.
 5. Confirm the schedule.
 
-<p align="center"><img src="../../../../.gitbook/assets/image (1).png" alt=""></p>
+<div align="center"><img src="../../../../.gitbook/assets/image (1).png" alt=""></div>
 
 <figure><img src="../../../../.gitbook/assets/image (2).png" alt="" width="367"><figcaption></figcaption></figure>
 
@@ -93,7 +93,7 @@ ARM supports scheduling actual deployments after successful validation. This all
 
 ARM schedules the actual deployment for the configured execution time, subject to any applicable approval requirements.
 
-<figure><img src="../../../../.gitbook/assets/image (884).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/image (883).png" alt=""><figcaption></figcaption></figure>
 
 #### **Deployment Scheduling Behavior**
 

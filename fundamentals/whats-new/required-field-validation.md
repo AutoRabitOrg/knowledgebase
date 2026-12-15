@@ -124,6 +124,64 @@ A tooltip explains why the **Save** button remains unavailable until the Jira se
 
 <figure><img src="../../.gitbook/assets/Screenshot 2026-12-09 at 14.50.57.png" alt=""><figcaption></figcaption></figure>
 
+#### **11. User Management**
+
+Enhanced required field validation in the **Settings → Manage User** section across the **Create User, Edit User, and Reset Password** workflows.
+
+When users submit these forms without completing the required information, ARM highlights all missing or invalid fields and displays inline validation messages.
+
+Additionally, the Reset Password workflow provides clear feedback on password policy requirements and password mismatches. Tooltips explain why an action is unavailable, where applicable.
+
+<figure><img src="../../.gitbook/assets/image (817).png" alt="" width="375"><figcaption></figcaption></figure>
+
+<figure><img src="../../.gitbook/assets/image (884).png" alt="" width="375"><figcaption></figcaption></figure>
+
+<figure><img src="../../.gitbook/assets/image (892).png" alt="" width="375"><figcaption></figcaption></figure>
+
+#### **12. Role Management**
+
+Enhanced required field validation in the **Settings → Roles → Create/Edit Role** workflow.
+
+When users click **Save** without providing a valid role name or selecting the required permissions, ARM highlights the affected fields or sections and displays inline validation messages.
+
+Tooltips explain why the **Save** button is unavailable, where applicable.
+
+<figure><img src="../../.gitbook/assets/image (893).png" alt="" width="375"><figcaption></figcaption></figure>
+
+<figure><img src="../../.gitbook/assets/image (896).png" alt="" width="375"><figcaption></figcaption></figure>
+
+#### **13. Repository Registration**
+
+Enhanced required field validation in the **Settings → Repository Manager → Register Repository** workflow.
+
+When users click **Save** without completing the required information, ARM highlights all missing or invalid fields and displays inline validation messages based on the selected SCM provider and authentication type.
+
+Tooltips explain why an action is unavailable, helping users resolve configuration errors before registering a repository.
+
+<figure><img src="../../.gitbook/assets/image (902).png" alt="" width="375"><figcaption></figcaption></figure>
+
+#### **14. Repository Tags**
+
+Enhanced required field validation in the **Settings → Repository Manager → Tags** section across the **Create Tag** and **Register Tag** workflows.
+
+When users click **Create** or **Register** without completing the required information, ARM highlights missing or invalid fields, including branch name, tag name, tag selection, and metadata folder path, where applicable.
+
+Tooltips explain why an action is unavailable, helping users resolve validation errors before creating or registering tags.
+
+<figure><img src="../../.gitbook/assets/image (918).png" alt="" width="375"><figcaption></figcaption></figure>
+
+<figure><img src="../../.gitbook/assets/image (919).png" alt="" width="375"><figcaption></figcaption></figure>
+
+#### **15. ALM Registration**
+
+Enhanced required field validation in the **Settings → ALM → Register ALM** workflow.
+
+When users click **Save** or **Validate and Save** without completing the required information, ARM highlights all missing or invalid fields and displays inline validation messages based on the selected ALM type.
+
+Tooltips explain why an action is unavailable, helping users resolve configuration errors before registering an ALM connection.
+
+<figure><img src="../../.gitbook/assets/image (923).png" alt="" width="375"><figcaption></figcaption></figure>
+
 ### **Benefits**
 
 * Consistent validation experience across ARM workflows.

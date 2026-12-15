@@ -101,7 +101,7 @@ Users can also update the Type of an existing Salesforce Org.
 4. Select the appropriate value from the **Type** dropdown.
 5. Click **Save**.
 
-<figure><img src="../../.gitbook/assets/image (817).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (803).png" alt=""><figcaption></figcaption></figure>
 
 #### **3.6 Scratch Org Creation**
 

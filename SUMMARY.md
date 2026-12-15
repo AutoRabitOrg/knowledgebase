@@ -1180,6 +1180,7 @@
     * [Exporting Issues using CodeScan-Export Tool](product-guides/codescan/issues/exporting-issues-using-codescan-export-tool.md)
     * [Filtering Issues in CodeScan](product-guides/codescan/issues/filtering-issues-in-codescan.md)
     * [Security Hotspots](product-guides/codescan/issues/security-hotspots.md)
+    * [Resolution Transfer](product-guides/codescan/issues/resolution-transfer.md)
   * [Reports and Analysis](product-guides/codescan/report-and-analysis/README.md)
     * [Analysis Scope on CodeScan Cloud](product-guides/codescan/report-and-analysis/analysis-scope-on-codescan-cloud.md)
     * [Generating Decorated SARIF Reports](product-guides/codescan/report-and-analysis/generating-decorated-sarif-reports.md)

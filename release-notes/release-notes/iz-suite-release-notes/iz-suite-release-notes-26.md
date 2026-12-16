@@ -15,7 +15,7 @@
 * **SIEM export**: Stream sign-in, administration, Change Assurance, findings and compliance events to Splunk, Microsoft Sentinel, Elastic, Datadog, a signed webhook or Syslog over TLS.
 * **Business processes**: Model the business processes your integrations serve, map them to assets, and monitor them.
 * **New languages**: JavaScript (including Lightning Web Components and Aura), PHP, Dockerfile and Salesforce Metadata.
-* **Scan engine matched to the server**: the CLI, Maven plugin, VS Code extension, and Anypoint Studio plugin run the scan engine of your IZ Suite version, so server rules and scanners no longer drift apart.
+* **Scan engine matched to the server**: The CLI, Maven plugin, VS Code extension, and Anypoint Studio plugin run the scan engine of your IZ Suite version, so server rules and scanners no longer drift apart.
 
 ### Salesforce
 
@@ -34,7 +34,7 @@
 
 * **Mule project model**: Mule scanning now builds a model of the whole project (configuration, properties, DataWeave scripts and expressions) before the rules run.
 * **DataWeave parser**: Inline `#[ ]` expressions, Transform Message scripts and `.dwl` files are parsed with a full DataWeave 1.0 and 2.x grammar, so findings in DataWeave are more precise and fewer are missed.
-* **Existing rules rewritten**: The 181 existing Mule rules keep their ids, names, severities and categories, and now read the project model. You may see additional findings where the old text matching missed a case.
+* **Existing rules rewritten**: The 181 existing Mule rules keep their IDs, names, severities and categories, and now read the project model. You may see additional findings where the old text matching missed a case.
 * **162 new rules** for injection (SQL, SOQL, OS command, LDAP, XPath and code injection), secrets and secure properties, TLS and HTTP security, authorisation, error handling, DataWeave correctness, Anypoint MQ, database and Salesforce connectors, and Mule 3 projects. Each has compliant and non-compliant examples.
 * **New rules are opt-in**: They are not added to any quality profile, so existing scans and quality gates do not change until a profile owner adds them under Quality Control.
 * **Security references and fixes**: 114 Mule rules carry CWE and OWASP API Security Top 10 (2023) references, and 146 can be fixed automatically. M00189 (SQL built from concatenated input) now rewrites the query into named parameters for Mule 4 and a parameterised query for Mule 3.
@@ -46,11 +46,11 @@
   * SBOMs are generated from each scan that records dependencies (`package-lock.json`, `npm-shrinkwrap.json`, `composer.lock`, or CycloneDX/SPDX files such as `target/bom.json`).
   * **Upload SBOM** accepts CycloneDX 1.4–1.6 and SPDX 2.2–2.3 JSON files up to 8 MB.
   * Download any SBOM as CycloneDX 1.5 or SPDX 2.3, or download an assessment's SBOM from the Assessments table.
-  * Each SBOM lists its components with ecosystem, licence and vulnerabilities, and flags disallowed and unknown licences.
-  * **Compare SBOMs** shows the components added, removed, upgraded, downgraded or changed between two releases.
+  * Each SBOM lists its components with ecosystem, license and vulnerabilities, and flags disallowed and unknown licenses.
+  * **Compare SBOMs** shows the components added, removed, upgraded, downgraded, or changed between two releases.
   * **Where deployed** shows the AWS Lambda functions and ECS services that run an uploaded SBOM's artifact, matched by digest.
   * **OSV vulnerability matching** checks components against the public OSV.dev advisory database. It is off by default: an administrator turns it on in the SBOM tab's **Settings**. Only package names and versions are sent.
-* **New languages**: JavaScript and TypeScript (118 rules, 36 of them for Lightning Web Components and Aura), PHP (64 rules, including Composer dependencies), Dockerfile (60 rules) and Salesforce Metadata (41 rules).
+* **New languages**: JavaScript and TypeScript (118 rules, 36 of them for Lightning Web Components and Aura), PHP (64 rules, including Composer dependencies), Dockerfile (60 rules), and Salesforce Metadata (41 rules).
 * **Updated rule packs** for Mule, Apex, Python, Java, and the AWS services.
 * Java projects now feed their Maven and Gradle dependencies to Dependency Insights.
 
@@ -61,7 +61,7 @@
 * When an IDE cannot load the engine, its results view shows an **ENGINE UNAVAILABLE** row and one error message, instead of an empty result that looks clean.
 * The results link printed at the end of a scan opens the application's findings in Code Analysis.
 * **VS Code**:
-  * The new **Sync Metadata from Server** command checks your licence, then syncs the scan engine, settings, rules and profiles. The same sync runs every six hours. New languages appear in the extension as soon as your workspace has them, with no extension update.
+  * The new **Sync Metadata from Server** command checks your license, then syncs the scan engine, settings, rules and profiles. The same sync runs every six hours. New languages appear in the extension as soon as your workspace has them, with no extension update.
   * Faster editing: scans run in the background, rescans wait for you to stop typing, and the results view is sorted by severity (Critical first), showing the first 500 findings with the total.
   * Problems for files that no longer have findings are cleared after a rescan.
   * The custom rule editor shows up to 500 issues with a fix preview.
@@ -77,24 +77,24 @@
 
 ### Compliance
 
-* **Overview** is the new landing page: An audit-readiness card per framework, failing and overdue evidence, change over the last month, and ISMS objectives.
-* **Compliance results** shows every requirement by evidence tier (Evidenced, Partially evidenced, Attested, Accepted gap, No passing evidence, Not covered, Manual process). Drill down by policy or by the framework's own structure, save and share views, and open **How it was calculated** for any number. Download an auditor pack (ZIP) or the results as CSV.
+* **Overview** is the new landing page: An audit-readiness card per framework, failing and overdue evidence, changes over the last month, and ISMS objectives.
+* **Compliance results** show every requirement by evidence tier (Evidenced, Partially evidenced, Attested, Accepted gap, No passing evidence, Not covered, Manual process). Drill down by policy or by the framework's own structure, save and share views, and open **How it was calculated** for any number. Download an auditor pack (ZIP) or the results as CSV.
 * **Bring in a policy**: Import your policies and procedures (PDF, DOCX, XLSX, Markdown, text, a ZIP or a whole folder, pasted text, or Confluence). AI extracts the requirements and proposes the checks that evidence them. You review, merge, and approve before anything is set up, and you can undo an import.
 * **Policies & procedures** lists your documents with their owners and review dates. Set a review cycle per document, record reviews, link documents, and review AI-proposed mappings.
 * **Standards & frameworks** adds ISMS objectives with a scorecard, a supplier register and an asset register.
-* **Scoring settings** adds industry profiles (SaaS / Technology, Financial services, Healthcare, Custom).
+* **Scoring settings** add industry profiles (SaaS / Technology, Financial services, Healthcare, Custom).
 * **Recurring evidence**: Set monthly, quarterly, annual or custom attestations on a requirement, with an optional second approver.
 * **Change controls** shows where each control passes and fails, and **Write control with AI** drafts a control from collected configuration.
-* The risk register adds organizational risks, with CSV import.
+* The risk register adds organizational risks with CSV import.
 * **Export / Import** moves your compliance configuration to another IZ Suite instance.
 
 ### Change Assurance
 
-* **Business processes** (Assure → Business processes): start from the process library or a custom design, map each stage to assets, and monitor the process. The end-to-end graph, subprocesses, version history and governance overlays help you keep models up to date.
-* **Impact** shows confirmed relationships by default, and adds vulnerabilities, lifecycle risk and linked Service Health degradation or maintenance.
-* **Set up rules from your policy (AI)**: Paste your change-management policy and AI drafts the matching rules. Every draft starts paused; gate rules start as watch only. Each draft shows what it would have done on recent changes.
+* **Business processes** (Assure → Business processes): start from the process library or a custom design, map each stage to assets, and monitor the process. The end-to-end graph, subprocesses, version history, and governance overlays help you keep models up to date.
+* **Impact** shows confirmed relationships by default, and adds vulnerabilities, lifecycle risk, and linked Service Health degradation or maintenance.
+* **Set up rules from your policy (AI)**: Paste your change-management policy, and AI drafts the matching rules. Every draft starts paused; gate rules start as watch only. Each draft shows what it would have done on recent changes.
 * **When a change waits for a person**: Choose which gate results and change kinds open an approval request, and mark gate rules as "watch only."
-* **Suggest tickets** proposes a ticket for changes recorded without one.
+* **Suggest tickets** propose a ticket for changes recorded without one.
 * **Repeated pending approvals** are grouped so you can decide them together, or create an auto-accept rule for a repeated pattern.
 * New gate policy templates for Jira SLAs (incident response and resolution, corrective actions, audit actions, support tickets, offboarding data deletion) and test and production configuration parity.
 * Asset control evidence lists the compliance requirements it supports.
@@ -172,10 +172,10 @@ This release includes:
 IZ Suite opens in a new modern experience with one navigation across Platform Analysis, Code Analysis, Dependency Insights, Service Health, Change Assurance, Compliance, Quality Control and administration.
 
 * **New theme and app frame:** a refreshed visual theme, one shell with product navigation, and consistent forms, drawers and tables on every screen. A drawer opened from another drawer replaces it instead of stacking, and **Esc** closes the topmost drawer.
-* **Sign-in landing page:** the sign-in page explains what IZ Suite does before a user signs in, names the workspace it signs in to, and explains how to apply a licence when the workspace has none.
+* **Sign-in landing page:** the sign-in page explains what IZ Suite does before a user signs in, names the workspace it signs in to, and explains how to apply a license when the workspace has none.
 * **Home and My preferences:** a personal home page with the user's preferences, including saved filters that can be reopened or shared as a link.
 * **Explore:** product value by persona, use cases with live screens on sample data or the workspace's own data, and quick navigation.
-* **Setup checklist:** a licence-driven checklist that walks an administrator through organizations, repositories, platforms, schedules, email, report storage, AI and Service Health, using the same configuration drawers wherever setup is opened from.
+* **Setup checklist:** a license-driven checklist that walks an administrator through organizations, repositories, platforms, schedules, email, report storage, AI and Service Health, using the same configuration drawers wherever setup is opened from.
 * **Consistent tables:** every table has search, a result count, **Refresh**, **Columns** and **Export** in one row, sortable columns, page sizes from 10 to 200, and icon buttons with tooltips for row actions.
 * **Assigned work:** one page, next to **Findings** in the navigation, for the upgrade, maintenance, review, and acknowledgment work assigned to people, with a **Remediation** tab for Change Assurance remediation tasks. **My open work** on the home page opens it on the user's own open items.
 
@@ -255,7 +255,7 @@ A finding can be marked a false positive or an accepted risk, approved by someon
 * **Notifications:** The bell marks notifications read when opened, **Mark all read**, a delivery log with resend, and Change Assurance email.
 * **Workspace email:** A workspace either sends through the platform's email settings or, when its email is managed by the workspace, through its own, including a test email from Setup.
 * **Dashboards:** AI-assisted dashboards and scheduled reports with PDF generation. Sixteen starter dashboards cover operations, leadership, engineering, Mule runtime and capacity, Change Assurance, compliance and service status, plus one per role: customer trust (sales and account executives), account health, product quality story (marketing), team weekly review (team leads), developer feedback loop, developer productivity, security posture, service reliability and compliance readiness. Starter dashboards are delivered as content updates, so new ones arrive without an upgrade.
-* **New dashboard data:** Widgets and queries can use security standard findings, scan progression (new and fixed issues per assessment), service incidents, service objectives, IDE developer scans and IDE licences. Dashboard filters can also use the attributes recorded on applications.
+* **New dashboard data:** Widgets and queries can use security standard findings, scan progression (new and fixed issues per assessment), service incidents, service objectives, IDE developer scans and IDE licenses. Dashboard filters can also use the attributes recorded on applications.
 * **Export and import dashboards:** A dashboard's configuration (name, description, widgets and report) can be exported to a file and imported in another workspace with **New dashboard** › **An exported dashboard file**. Filters are not exported; the importing workspace applies its own.
 * **Dashboards count the default version:** The built-in application, organization, environment and IZ Suite dashboards count each application's default version unless **Show all applications** is chosen.
 * **Report storage:** Google Cloud Storage is available alongside the existing providers.
@@ -301,4 +301,3 @@ A finding can be marked a false positive or an accepted risk, approved by someon
 | Agent and job executors                    | 26.4.2  | Change Assurance, AI reviews and job fixes          |
 | Command-line scanner and Maven plugin      | 26.4.2  | Adds `pullRequestTargetBranch`;                     |
 | IZ Suite Seed (rules, standards, starters) | 26.4.2  | Adds compliance standards and 16 starter dashboards |
-

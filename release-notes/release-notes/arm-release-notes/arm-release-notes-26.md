@@ -108,6 +108,8 @@ Additionally, a recovery mechanism has been introduced to restore missing histor
 
 Validation-only deployments remain excluded from the audit report by design.
 
+***
+
 ## ARM 26.4.11
 
 **Release date:** 13 December 2026

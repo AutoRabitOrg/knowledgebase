@@ -1443,6 +1443,7 @@
       * [Sign In](product-guides/integral-zone/iz-suite/getting-started/sign-in.md)
       * [Navigating IZ Suite](product-guides/integral-zone/iz-suite/getting-started/navigating-iz-suite.md)
       * [Moving to the New Instance](product-guides/integral-zone/iz-suite/getting-started/moving-to-the-new-instance.md)
+      * [First-Time Setup](product-guides/integral-zone/iz-suite/getting-started/first-time-setup.md)
     * [Installation](product-guides/integral-zone/iz-suite/installation/README.md)
       * [Requirements & Sizing](product-guides/integral-zone/iz-suite/installation/requirements-and-sizing.md)
       * [Proof of Concept Installation](product-guides/integral-zone/iz-suite/installation/proof-of-concept-installation.md)

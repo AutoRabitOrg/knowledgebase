@@ -191,8 +191,6 @@ ARM validates the following before creating a CI Job:
 * Unknown or incorrectly spelled request parameters are rejected.
 * Invalid configuration values are reported together in a single validation response.
 
-_Screenshot: Create CI Job API request and response in Postman._
-
 ### **2.2 Activate a CI Job**
 
 The Activate API allows users to activate an existing inactive CI Job.
@@ -262,8 +260,6 @@ _Illustrative JSON structure:_
 * Configured commit-based and scheduled triggers become applicable.
 * Activating an already active CI Job returns HTTP `200`.
 * The activation operation is recorded in the audit log.
-
-_Screenshot: Activate CI Job API request and response._
 
 ### **2.3 Deactivate a CI Job**
 
@@ -337,8 +333,6 @@ _Illustrative JSON structure:_
 * Any currently running build is allowed to continue.
 * Deactivating an already inactive CI Job returns HTTP `200`.
 
-_Screenshot: Deactivate CI Job API request and response._
-
 ### **2.4 Delete a CI Job**
 
 The Delete API allows users to permanently remove an existing CI Job and its associated build history.
@@ -397,8 +391,6 @@ _Illustrative JSON structure:_
 * The deletion is recorded in the audit log.
 
 **Important:** Deleting a CI Job also deletes its associated build history. Review the job and its historical information before performing this operation.
-
-_Screenshot: Delete CI Job API request and response._
 
 ### **Audit Logging**
 

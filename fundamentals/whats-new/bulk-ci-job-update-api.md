@@ -157,8 +157,6 @@ Only the configuration values provided in the `changes` object are updated. All 
 | `status`    | String    | Initial batch status, `IN_PROGRESS`.                         |
 | `total`     | Integer   | Total number of CI Jobs included in the batch.               |
 
-_Screenshot: Bulk CI Job Update API request and response displaying the Request ID._
-
 #### **Sample Error Response – Maximum Batch Size Exceeded**
 
 **HTTP Status:** `400 Bad Request`
@@ -326,8 +324,6 @@ Users should verify the configuration of the affected CI Jobs before resubmittin
 }
 ```
 
-_Screenshot: GET API response displaying batch update results._
-
 ### **Response Parameters**
 
 | Parameter   | Data Type | Description                                           |
@@ -381,8 +377,6 @@ Each successfully changed configuration setting is recorded individually in the 
 The audit entry includes the CI Job name, configuration setting, previous value, updated value, and the user who performed the update.
 
 Requests that do not change any configuration values do not generate audit entries.
-
-_Screenshot: Audit log displaying bulk CI Job configuration changes._
 
 ### **Common Error Codes**
 

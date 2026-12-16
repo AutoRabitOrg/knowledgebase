@@ -4,6 +4,110 @@
 
 {% @mailchimp/mailchimpSubscribe cta="Sign up to receive updated release notes!" listId="a085e26e7e" %}
 
+## ARM 26.4.12
+
+**Release date:** 20 December 2026
+
+#### User Management – Required Field Validation (New UI) <a href="#user-management-required-field-validation-new-ui" id="user-management-required-field-validation-new-ui"></a>
+
+Enhanced required-field validation in the **Settings → Manage User → Create User, Edit User, and Reset Password** workflows. Submitting these forms now displays inline validation messages for all missing or invalid required fields and automatically scrolls to the first invalid field.
+
+The **Reset Password** workflow also provides clear feedback on password policy requirements and password mismatches. Validation messages disappear as users provide valid inputs, and tooltips explain why an action is disabled when applicable.
+
+Additionally, the underlying code has been refactored to improve maintainability without affecting existing User Management functionality.
+
+{% embed url="https://knowledgebase.autorabit.com/fundamentals/whats-new/required-field-validation" %}
+
+#### Role Management – Required Field Validation (New UI) <a href="#role-management-required-field-validation-new-ui" id="role-management-required-field-validation-new-ui"></a>
+
+Enhanced required-field validation in the **Settings → Roles → Create/Edit Role** workflow. Clicking **Save** now displays inline validation messages for missing or invalid role names and missing permission selections, automatically scrolling to the first invalid field or section.
+
+Validation messages disappear as users provide valid inputs, and tooltips explain why the Save button is disabled when applicable. Additionally, the underlying code has been refactored to improve maintainability without affecting existing Role Management functionality.
+
+{% embed url="https://knowledgebase.autorabit.com/fundamentals/whats-new/required-field-validation" %}
+
+#### Repository Registration – Required Field Validation (New UI) <a href="#repository-registration-required-field-validation-new-ui" id="repository-registration-required-field-validation-new-ui"></a>
+
+Enhanced required-field validation in the **Settings → Repository Manager → Register Repository** workflow. Clicking **Save** now displays inline validation messages for all missing or invalid required fields based on the selected SCM provider and authentication type, automatically scrolling to the first invalid field.
+
+Validation messages disappear as users provide valid inputs, and tooltips explain why an action is disabled when applicable. Additionally, the underlying code has been refactored to improve maintainability without affecting existing repository registration and authentication workflows.
+
+{% embed url="https://knowledgebase.autorabit.com/fundamentals/whats-new/required-field-validation" %}
+
+#### Repository Tags – Required Field Validation (New UI) <a href="#repository-tags-required-field-validation-new-ui" id="repository-tags-required-field-validation-new-ui"></a>
+
+Enhanced required-field validation in the **Settings → Repository Manager → Tags** workflow for both **Create Tag** and **Register Tag** operations. Clicking **Create** or **Register** now displays inline validation messages for missing or invalid required fields, including branch name, tag name, tag selection, and metadata folder path, where applicable.
+
+Validation messages disappear as users provide valid inputs, and tooltips explain why an action is disabled when applicable. Additionally, the underlying code has been refactored to improve maintainability without affecting existing tag creation, registration, and unregistration functionality.
+
+{% embed url="https://knowledgebase.autorabit.com/fundamentals/whats-new/required-field-validation" %}
+
+#### ALM Registration – Required Field Validation (New UI) <a href="#alm-registration-required-field-validation-new-ui" id="alm-registration-required-field-validation-new-ui"></a>
+
+Enhanced required-field validation in the **Settings → ALM → Register ALM** workflow. Clicking **Save** or **Validate and Save** now displays inline validation messages for all missing or invalid required fields based on the selected ALM type and automatically scrolls to the first invalid field.
+
+Validation messages disappear as users provide valid inputs, and tooltips explain why an action is disabled when applicable. Additionally, the underlying code has been refactored to improve maintainability without affecting existing ALM registration and authentication workflows.
+
+{% embed url="https://knowledgebase.autorabit.com/fundamentals/whats-new/required-field-validation" %}
+
+#### CI Job Clone API Enhancement <a href="#ci-job-clone-api-enhancement" id="ci-job-clone-api-enhancement"></a>
+
+Enhanced the existing **CI Job Clone API** to allow users to specify the following optional parameters when cloning a CI Job using an ARM API token:
+
+* Branch
+* Destination Salesforce Org
+* Active Status
+
+These optional parameters enable users to customize cloned CI Jobs in a single API call without requiring manual configuration through the ARM UI. The API validates the provided values and returns the cloned job's configuration details.
+
+This enhancement simplifies automated CI Job provisioning, reduces manual effort, and helps prevent unintended job executions.
+
+{% embed url="https://knowledgebase.autorabit.com/fundamentals/whats-new/ci-job-clone-api" %}
+
+#### CI Job Lifecycle Management APIs <a href="#ci-job-lifecycle-management-apis" id="ci-job-lifecycle-management-apis"></a>
+
+Introduced new APIs to **create, activate, deactivate, and delete CI Jobs** using an ARM API token, enabling users to automate CI Job lifecycle management without relying on the ARM UI.
+
+New CI Jobs are created as inactive by default unless explicitly configured as active. Deactivated jobs are not triggered by commits or schedules, and running jobs cannot be deleted. All operations follow existing permission controls and are recorded in audit logs.
+
+This enhancement simplifies automated CI/CD provisioning, reduces manual configuration effort, and improves operational efficiency.
+
+{% embed url="https://knowledgebase.autorabit.com/fundamentals/whats-new/ci-job-lifecycle-apis" %}
+
+#### Bulk CI Job Update API <a href="#bulk-ci-job-update-api" id="bulk-ci-job-update-api"></a>
+
+Introduced a new API that enables users to update multiple CI Jobs in a single request using an ARM API token. Users can apply a common set of configuration changes across selected CI Jobs without modifying each job individually.
+
+Each CI Job is processed independently, ensuring that a failure in one job does not affect the others. Large batch requests are processed asynchronously, with a request ID provided to track individual update results. All changes are recorded in the audit log.
+
+This enhancement simplifies bulk CI Job management, reduces manual configuration effort, and improves release provisioning efficiency.
+
+{% embed url="https://knowledgebase.autorabit.com/fundamentals/whats-new/bulk-ci-job-update-api" %}
+
+#### Account Lockout Security Enhancement <a href="#account-lockout-security-enhancement" id="account-lockout-security-enhancement"></a>
+
+Enhanced ARM's account lockout mechanism to strengthen protection against unauthorized access. Locked accounts now remain locked across browser sessions, page refreshes, and navigation between authentication pages.
+
+Users must successfully complete security code verification or reset their password to unlock their accounts. This enhancement strengthens protection against brute-force attacks while preserving existing authentication and password recovery workflows.
+
+{% embed url="https://knowledgebase.autorabit.com/fundamentals/whats-new/account-lockout-security" %}
+
+#### Duplicate CI Job Trigger Fix <a href="#duplicate-ci-job-trigger-fix" id="duplicate-ci-job-trigger-fix"></a>
+
+Fixed an issue where CI Jobs configured with **Trigger Build on Commit** were triggered twice for a single commit despite having only one webhook configured. This fix prevents duplicate build executions and unnecessary resource consumption.
+
+#### Deployment Audit Report Fix <a href="#deployment-audit-report-fix" id="deployment-audit-report-fix"></a>
+
+Fixed an issue where downloaded CSV reports for manual Org-to-Org deployments did not capture all successful deployment iterations. The reporting functionality has been improved to include successful deployment iterations across different Salesforce orgs, ensuring accurate audit reporting and improved governance visibility.
+
+#### Deployment Component Audit Report Fix <a href="#deployment-component-audit-report-fix" id="deployment-component-audit-report-fix"></a>
+
+Fixed an issue where certain successful manual deployments were missing from the **Deployment Component Audit** report and CSV exports. The audit reporting process has been improved to correctly capture deployed components, including deployments whose results were not immediately available.
+
+Additionally, a recovery mechanism has been introduced to restore missing historical audit records where deployment results are accessible, without modifying existing records or introducing duplicates.
+
+Validation-only deployments remain excluded from the audit report by design.
+
 ## ARM 26.4.11
 
 **Release date:** 13 December 2026

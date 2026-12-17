@@ -2,39 +2,59 @@
 
 {% @mailchimp/mailchimpSubscribe cta="Sign up to receive nCino release updates!" listId="a085e26e7e" %}
 
+## nCino Release - 26.4.12
+
+**Release date:** 20 December 2026
+
+#### Multiple-Template Deployment from a Single Revision
+
+nCino deployments and CI Jobs using a Version Control revision containing multiple templates now load the template configuration and External ID details correctly. This prevents null External ID errors and allows all templates in the selected revision to be deployed successfully.
+
+#### Deployment Initialization Logs for Multiple Features
+
+The **Deployment Initialization** logs are now available when an nCino Feature Deployment contains multiple features. The log viewer no longer displays the **Log does not exist** message for this deployment step.
+
+#### Correct Rollback Validation Message
+
+When a rollback is blocked because another deployment to the destination org is awaiting approval, the application now displays a rollback-specific message. The notification no longer incorrectly refers to the attempted operation as a redeployment.
+
+#### Version-Based Data Selection for Entire-Branch CI Jobs
+
+nCino CI Jobs using the **Entire Branch** fetch type now retrieve template data from the latest commit where the corresponding `version.json` file was updated. Data-only changes committed after that point are not included until the template version file is updated, keeping the deployment aligned with the selected template version.
+
 ## nCino Release - 26.4.11
 
 **Release date:** 13 December 2026
 
-### Reliable CI Jobs Triggered by Commits
+#### Reliable CI Jobs Triggered by Commits
 
 nCino CI Jobs configured with **Trigger build on commit** now complete their Build, Deploy, and Commit stages successfully when triggered by an upstream commit. Build data access was corrected to prevent empty files, commit errors, and jobs becoming stuck in the Commit state.
 
-### Correct Loading Behavior on the Compare Screen
+#### Correct Loading Behavior on the Compare Screen
 
 The nCino Compare screen now displays the appropriate content when switching between objects before initiating the comparison. This removes the continuous skeleton-loading behavior from selective deployment and selective comparison workflows.
 
-### Enhanced nCino Compare Workflow
+#### Enhanced nCino Compare Workflow
 
 The nCino Compare workflow now provides searchable **Destination Org**, **Repository**, and **Branch** selections while retaining values when switching between Salesforce and Version Control destinations. Staging iterations also display confirmation messages for destination changes, and **Select All** correctly selects records across pages.
 
-### Object Summary Available in the Existing Interface
+#### Object Summary Available in the Existing Interface
 
 Object summary details now load correctly when an object is selected from an nCino Feature Deployment iteration in the existing interface. This resolves the **Object summary is not available** error and allows the object details to be reviewed.
 
-### External ID Support for Custom Objects During Compare
+#### External ID Support for Custom Objects During Compare
 
 The nCino Compare operation now recognizes custom External ID fields for objects without a default External ID or Lookup Key, including objects with an auto-number **Name** field. The available custom External ID can be selected as the **Unique ID** without encountering an HTTP 400 error.
 
-### Clone Feature Templates with 32-Character Names
+#### Clone Feature Templates with 32-Character Names
 
 Feature templates with names containing up to 32 characters can now be cloned or used to create a version without an incorrect validation message. The correction applies to Community and Standard Templates in the existing and new interfaces.
 
-### Recognize ID Columns in UTF-8 CSV Files
+#### Recognize ID Columns in UTF-8 CSV Files
 
 Data Loader now recognizes the `Id` column in CSV files saved as UTF-8 with a Byte Order Mark. These files can be used successfully with Single Data Loader Insert, Update, Upsert, and Delete operations, while CSV files without a Byte Order Mark continue to work as before.
 
-### Feature Template Creation with Pricebook Objects
+#### Feature Template Creation with Pricebook Objects
 
 nCino Feature Templates containing **PricebookEntry** and **Pricebook2** records can now be created successfully. The generated Pricebook2 query no longer includes the **IsStandard** field twice, preventing the related `INVALID_FIELD` error during data retrieval.
 
@@ -42,15 +62,15 @@ nCino Feature Templates containing **PricebookEntry** and **Pricebook2** records
 
 **Release date:** 06 December 2026
 
-### Download Available Record Details for Staging Iterations <a href="#download-available-record-details-for-staging-iterations" id="download-available-record-details-for-staging-iterations"></a>
+#### Download Available Record Details for Staging Iterations <a href="#download-available-record-details-for-staging-iterations" id="download-available-record-details-for-staging-iterations"></a>
 
 The **Available Count** download option in staging iteration **Feature Details** now downloads the selected object’s record details successfully. This resolves the **File not found** error encountered in both the existing and new nCino interfaces.
 
-### Preserve Object Selections When Showing All Objects <a href="#preserve-object-selections-when-showing-all-objects" id="preserve-object-selections-when-showing-all-objects"></a>
+#### Preserve Object Selections When Showing All Objects <a href="#preserve-object-selections-when-showing-all-objects" id="preserve-object-selections-when-showing-all-objects"></a>
 
 In the existing **Feature Management** interface, selecting **Show All Objects** during template creation no longer clears previously selected objects. The option now displays all available objects while preserving the selections in the right pane.
 
-### Reliable Selective Redeployment After Approval <a href="#reliable-selective-redeployment-after-approval" id="reliable-selective-redeployment-after-approval"></a>
+#### Reliable Selective Redeployment After Approval <a href="#reliable-selective-redeployment-after-approval" id="reliable-selective-redeployment-after-approval"></a>
 
 Selective deployment iterations can now be redeployed successfully after completing the configured approval process. The deployment retrieves the selected records from the correct location after approval, preventing failures caused by missing iteration data.
 

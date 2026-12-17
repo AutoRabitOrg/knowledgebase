@@ -110,6 +110,16 @@ Validation-only deployments remain excluded from the audit report by design.
 
 ***
 
+## DataLoader and DataLoader Pro 26.4.12
+
+**Release Date:** 20 December 2026
+
+#### Aggregate Query Results in Data Loader Exports
+
+Data Loader Extract jobs now correctly process aggregate queries containing column aliases, including `COUNT`, `WHERE`, and `GROUP BY` queries. The aggregate results are displayed in the interface and included in the downloaded CSV instead of producing an empty file.
+
+***
+
 ## ARM 26.4.11
 
 **Release date:** 13 December 2026

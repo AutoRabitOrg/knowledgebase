@@ -114,9 +114,9 @@ Validation-only deployments remain excluded from the audit report by design.
 
 **Release Date:** 20 December 2026
 
-#### Aggregate Query Results in Data Loader Exports
+#### Aggregate Query Results in DataLoader Exports
 
-Data Loader Extract jobs now correctly process aggregate queries containing column aliases, including `COUNT`, `WHERE`, and `GROUP BY` queries. The aggregate results are displayed in the interface and included in the downloaded CSV instead of producing an empty file.
+DataLoader Extract jobs now correctly process aggregate queries containing column aliases, including `COUNT`, `WHERE`, and `GROUP BY` queries. The aggregate results are displayed in the interface and included in the downloaded CSV instead of producing an empty file.
 
 ***
 

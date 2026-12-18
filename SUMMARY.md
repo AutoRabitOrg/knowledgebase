@@ -1245,6 +1245,7 @@
     * [Audit Logs API](product-guides/codescan/codescan-api-documentation/audit-logs-api.md)
   * [AI Interfaces](product-guides/codescan/ai-interfaces/README.md)
     * [CodeScan MCP: User Guide](product-guides/codescan/ai-interfaces/codescan-mcp-user-guide.md)
+    * [Slack Integration: User Guide](product-guides/codescan/ai-interfaces/slack-integration-user-guide.md)
   * [CodeScan-FAQs](product-guides/codescan/codescan-faqs/README.md)
     * [Common Issues and Solutions](product-guides/codescan/codescan-faqs/common-issues-and-solutions.md)
     * [General](product-guides/codescan/codescan-faqs/general/README.md)

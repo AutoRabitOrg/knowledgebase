@@ -4,6 +4,96 @@
 
 {% @mailchimp/mailchimpSubscribe cta="Sign up to receive CodeScan updates!" listId="a085e26e7e" %}
 
+## CodeScan Release Notes 26.0.27
+
+**Release Date:** 20 December 2026
+
+#### Summary
+
+CodeScan 26.0.27 is comprised of the following components:
+
+* **3** New Features
+* **2** Application Enhancements
+* **0** New Rules
+* **0** Rule Enhancements
+* **0** Rule Deprecations
+* **1** Fix
+
+Component details are listed in their corresponding sections within this document.
+
+### New Features
+
+##### 1. Slack Integration for Analysis Failures and Quality Gate Results
+
+Organization administrators can connect a Slack workspace and route CodeScan analysis notifications to Slack channels, so teams can monitor results without signing in to CodeScan.
+
+**Behavior**
+
+* A new **Slack Integration** page is available under Organization Administration.
+* Administrators connect the AutoRABIT Slack App, see the workspace connection status, and can reconnect or disconnect as needed.
+* Channels can be added with a project scope of **All Projects** or one specific project. Multiple channels can be configured in the same organization.
+* Notifications are sent for **analysis failures** and **quality gate results** (Passed or Failed), for both branch and pull request analyses. Both notification types are always on.
+* Each message includes the project name, branch or pull request, analysis or quality gate status, analysis time, and a link to the results in CodeScan.
+* CodeScan joins a selected public channel automatically when the configuration is saved. Private channels must have the app invited first.
+* Existing email notifications and ALM status checks are unchanged.
+
+For more details, please refer to [Slack Integration: User Guide](https://knowledgebase.autorabit.com/product-guides/codescan/ai-interfaces/slack-integration-user-guide).
+
+##### 2. CodeScan Starter Set Quality Profiles
+
+New built-in **CodeScan Starter Set** quality profiles are available for supported languages. They are designed for high security coverage with low noise, so new teams can start with immediately actionable findings and expand rule coverage later.
+
+**Profiles**
+
+* **CodeScan Starter Set:** Apex, Visualforce, Salesforce Metadata, JavaScript, TypeScript, CSS, and Web/HTML
+* **CodeScan nCino Starter Set:** Apex and Salesforce Metadata
+
+**Behavior**
+
+* The profiles are additive. Existing built-in profiles are not modified, replaced, or removed.
+* Assigned project profiles are unchanged by this release.
+* Each Starter Set profile can be selected for a project, or copied into a custom derived profile.
+
+##### 3. Retain Fixed Issues for Historical Reporting
+
+Organizations can retain **Fixed** issues beyond the standard 30-day period, including issues from deleted branches and pull requests, and export that history for reporting.
+
+**Organization Setting**
+
+* A new **Retain Fixed Issues** toggle is available under Administration → Organization Settings. It is **off by default**.
+* When enabled, Fixed issues are kept with no expiry until the associated project is deleted. History is captured from both manual status changes and background tasks.
+* When disabled, newly Fixed issues follow the standard 30-day retention. Records already retained stay available in the UI and CSV export until the project is deleted.
+* Deleting a project permanently removes its retained historical issue records.
+
+**CSV Issues Export**
+
+* **More → CSV Issues Export** now includes an **Issue Data** selector:
+  * **Existing Issues:** current issue records (default; existing export flow unchanged)
+  * **Deleted Fixed on PR/Branch:** current Fixed issues plus retained Fixed records after branch or pull request deletion, or after the standard retention period
+* For historical Fixed exports, users choose a target branch and an export scope: selected branch only, selected branch plus related branches and PRs, custom selection, or the entire project.
+* The export includes a Branch column. Duplicate records are not produced when live and retained data are combined.
+* Large whole-project exports download as **one CSV per branch**, with a message before the download starts. Duplicate branch names are numbered (`release_1.csv`, `release_2.csv`). Smaller exports still download as a single file.
+
+### Application Enhancements
+
+##### 1. Quality Profile Detail Page Lists Associated Projects
+
+The Quality Profile detail page now lists the projects that use the profile, including both explicitly assigned projects and those using it as the default. Previously, default profiles showed only a static message and no project list.
+
+##### 2. IP Allowlist Warning for External Integrations
+
+The IP Allowlist page now warns that CI pipelines, release tools such as Copado, and IDE plugins are blocked unless their public IP addresses are on the list. The wording changes depending on whether the allowlist is currently off or on.
+
+Internal AutoRABIT ARM calls remain allowed when the allowlist is enabled.
+
+### Fixes
+
+##### 1. Password Manager Support on the Login Page
+
+Fixed an issue where password managers, including JumpCloud Password Manager, did not appear on the login page. Credentials can now be filled as expected.
+
+***
+
 ## CodeScan Release Notes 26.0.26
 
 **Release Date:** 06 December 2026

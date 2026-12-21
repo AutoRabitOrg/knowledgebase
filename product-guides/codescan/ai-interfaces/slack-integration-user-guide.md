@@ -101,7 +101,7 @@ This half is self-service. An administrator does not connect on anyone’s behal
 1.  In Slack, open **Apps** in the sidebar and open the **CodeScan** app.<br>
 
     <figure><img src="../../../.gitbook/assets/Screenshot 2026-12-21 at 1.25.15 PM.png" alt=""><figcaption></figcaption></figure>
-2.  Select the MCP connector for the CodeScan instance you have access to, then click **Connect to CodeScan**. CodeScan opens in the browser.<br>
+2.  Select the MCP connector for the CodeScan instance (codescan\_us, codescan\_eu, codescan\_aus) you have access to, then click **Connect to CodeScan**. CodeScan opens in the browser.<br>
 
     <figure><img src="../../../.gitbook/assets/Screenshot 2026-12-21 at 1.02.56 PM (1).png" alt=""><figcaption></figcaption></figure>
 3. Sign in as normal, then review the consent screen. It names the CodeScan instance being connected.

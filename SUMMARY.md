@@ -1122,6 +1122,7 @@
         * [Vlocity](product-guides/arm-1/troubleshoot/known-issues-limitations/arm-known-limitations/vlocity.md)
       * [Salesforce Issues](product-guides/arm-1/troubleshoot/known-issues-limitations/salesforce-known-limitations/README.md)
         * [SFDX Limitations](product-guides/arm-1/troubleshoot/known-issues-limitations/salesforce-known-limitations/sfdx-limitations.md)
+  * [ARM 2.0 Early Access Program: Getting Started](product-guides/arm-1/arm-2.0-early-access-program-getting-started.md)
 * [ARM-X](product-guides/arm-x.md)
 * [CodeScan](product-guides/codescan/README.md)
   * [CodeScan AI Features](product-guides/codescan/codescan-ai-features/README.md)

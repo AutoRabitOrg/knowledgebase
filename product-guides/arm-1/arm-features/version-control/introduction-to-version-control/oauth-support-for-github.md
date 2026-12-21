@@ -92,8 +92,8 @@ GitHub → Settings → Developer Settings → GitHub Apps → New GitHub App
 ### Step 1 — Open Repository Registration
 
 1. Log in to **ARM**.
-2. Navigate to **Repository Registration**.
-3. Click **Add Repository**.
+2. Navigate to **Settings > Repositories**.
+3. Click **Register repository**.
 
 ***
 
@@ -104,7 +104,7 @@ In the repository configuration form:
 Select:
 
 ```
-Git Type → GitHub
+Git provider → GitHub
 ```
 
 ARM displays the available connection options.
@@ -116,7 +116,7 @@ ARM displays the available connection options.
 Choose:
 
 ```
-Connection Type → OAuth
+Access type → OAuth
 ```
 
 The **OAuth configuration section** appears.
@@ -131,9 +131,9 @@ Provide the following details:
 | ------------- | ------------------------------------ |
 | Client ID     | GitHub application client identifier |
 | Client Secret | GitHub application client secret     |
-| OAuth URL     | Auto-generated authorization URL     |
+| Callback URL  | Auto-generated authorization URL     |
 
-The **OAuth URL** is generated automatically and cannot be edited.
+The **Callback URL** is generated automatically and cannot be edited.
 
 ***
 

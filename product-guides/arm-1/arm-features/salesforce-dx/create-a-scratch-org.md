@@ -14,7 +14,7 @@ Developers use scratch orgs to validate proofs of concept, build and test unlock
 ### Creating a New Scratch Org <a href="#creating-a-new-scratch-org" id="creating-a-new-scratch-org"></a>
 
 1.  **Open Scratch Org Management**\
-    Hover over the **Salesforce DX** module and choose **Scratch Org Management**.
+    Hover over the **Settings** menu, choose Salesforce Org, select the Dev Hub org under Org Settings, and open the **Scratch orgs tab**.
 
     <figure><img src="../../../../.gitbook/assets/image (3430).png" alt="Salesforce DX → Scratch Org Management tile" width="203"><figcaption></figcaption></figure>
 2.  **Start the wizard**\

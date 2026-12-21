@@ -18,7 +18,7 @@ AutoRABIT ARM has enhanced the **Commit Label Creation** process in the New UI w
 4. Correct the highlighted fields based on the validation messages.
 5. Once all required information is provided, proceed with Commit Label creation.
 
-<figure><img src="../../../../../../.gitbook/assets/E509C38F-2E18-4B9A-BC67-33B77ED6A7FA.png" alt="" width="375"><figcaption></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/labels-14-commit-label-required-fields.png" alt=""><figcaption></figcaption></figure>
 
 ### Benefits
 

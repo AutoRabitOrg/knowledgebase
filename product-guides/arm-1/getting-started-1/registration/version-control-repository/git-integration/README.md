@@ -56,15 +56,15 @@ To set up a Git repository, follow the steps below:
 1. Log in to your ARM account.
 2.  Hover your mouse over the **`Settings`** module and click on **`Repositories`**.<br>
 
-    <figure><img src="../../../../../../.gitbook/assets/image (2006).png" alt="" width="232"><figcaption></figcaption></figure>
+    <figure><img src="../../../../../../.gitbook/assets/vcrepo-01-settings-repositories-menu.png" alt=""><figcaption></figcaption></figure>
 3.  Click on **`Register Repository`**.\
     <br>
 
-    <figure><img src="../../../../../../.gitbook/assets/Screenshot 2025-08-16 at 8.27.44 PM.png" alt="" width="375"><figcaption></figcaption></figure>
-4.  Select the **`Version Control System`** as **`Git`** on the **`Register Repository`** page.\
+    <figure><img src="../../../../../../.gitbook/assets/vcrepo-02-repositories-page.png" alt=""><figcaption></figcaption></figure>
+4.  Select the **`Git provider`** as **`your Git host`** on the **`Register Repository`** page.\
     <br>
 
-    <figure><img src="../../../../../../.gitbook/assets/image (2007).png" alt="" width="375"><figcaption></figcaption></figure>
+    <figure><img src="../../../../../../.gitbook/assets/vcrepo-03-register-repository.png" alt=""><figcaption></figcaption></figure>
 5. Enter the name of the repository to display it locally.
 6. Paste the **`Repository URL`** from your Git host.
 7. Choose the correct user's **`Credentials`** from the list. To create new credentials, click on the \*\*`+`\*\*icon.
@@ -76,16 +76,16 @@ To set up a Git repository, follow the steps below:
 9. The **`Default Branch`** selection will be in disabled mode by default. Click the icon to fetch and list all the available branches on your remote repository.
 10. Select one of the default branches from the list. Note:Ensure the default branch is available in your remote repository with some files committed to it. If no file is available, create a README.txt file and add it to the repository.
 11. Once the registration is done, you can find the newly added repository on **`Repositories`** home page.
-12. The Sync Branches radio button allows you to view branches that are no longer available in your version control repositories but are still visible in the ARM application, and you can delete them from the ARM application as well.\
+12. The Sync button on the Branches tab allows you to view branches that are no longer available in your version control repositories but are still visible in the ARM application, and you can delete them from the ARM application as well.\
     <br>
 
-    <figure><img src="../../../../../../.gitbook/assets/Screenshot 2025-08-16 at 8.31.34 PM.png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../../../../../../.gitbook/assets/vcrepo-05-branches-tab.png" alt=""><figcaption></figcaption></figure>
 
 {% hint style="info" %}
 **Points to Remember:**
 
-1. Select the **`Enable SFDX`** checkbox to register your Git repository in the SFDX structure.
-2. Select the **`Enable nCino`** checkbox to register the Git repository with nCino objects included. To quickly identify nCino registered Version Control Repositories among all other repositories, nCino logos are marked in front of the Repository Label.
+1. Select the **`Is this a DX Repo?`** toggle to register your Git repository in the SFDX structure.
+2. Select the **`Is this an nCino Repo?`** toggle to register the Git repository with nCino objects included. To quickly identify nCino registered Version Control Repositories among all other repositories, nCino logos are marked in front of the Repository Label.
 3. The user can enable their Version Control Repository with **SFDX** or **nCino** enabled. Both cannot be enabled at the same time.
 {% endhint %}
 

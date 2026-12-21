@@ -11,13 +11,13 @@ Use ARM CI intelligence to extract a package from a [Version Control](https://ww
 ## Procedure <a href="#procedure" id="procedure"></a>
 
 1. Log in to your ARM account.
-2. From the top navigation pane, navigate to **Create New > New CI Job**.
+2. From the left navigation, navigate to **Create new > CI job**.
 
-<figure><img src="../../../../../.gitbook/assets/image (4448).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/ci-01-create-new-ci-job-menu (5).png" alt=""><figcaption></figcaption></figure>
 
-1. Choose the tile: **Deploy SFDX source from** [**Version Control**](https://www.autorabit.com/blog/8-benefits-of-version-control-in-salesforce-development/)**.**
+1. Choose the tile: **Deploy SFDX source from** version contro&#x6C;**.**
 
-<figure><img src="../../../../../.gitbook/assets/image (4437).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/ci-02-ci-job-types (5).png" alt=""><figcaption></figcaption></figure>
 
 1. On the next screen, give the job a descriptive name in the **Job Name** field.
 2. Add a brief **description** of the current CI job.

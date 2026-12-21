@@ -11,17 +11,17 @@ To configure the default **Apex Test Class** for your Salesforce org, follow the
 1. Log in to your ARM account.
 2. Hover your mouse over the Settings tab and click on the option: **`Salesforce Org`**.
 
-<figure><img src="../../../../../../.gitbook/assets/image (4789).png" alt="" width="267"><figcaption></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/sforg-01-settings-menu (1).png" alt=""><figcaption></figcaption></figure>
 
-3. Select your **`Salesforce Org`** from the list and go to the **`Salesforce Org - Configure Default Apex Test Class`** section. While deploying through ARM, this works in sync with the **Run Test** based on the **Changes Test** level option. If ARM cannot find dependent test classes, these default classes will run as Specified Tests.
-
-<figure><img src="../../../../../../.gitbook/assets/image (4790).png" alt=""><figcaption></figcaption></figure>
-
-**`a. Fetch Current Set:`** This option fetches Apex and Test classes dependency. From the list fetched, select the required Apex Test Class that you would like to configure and run into the Destination Org
+3. Select your **`Salesforce Org`** from the list and go to the Configure default Apex test classes section. While deploying through ARM, this works in sync with the **Run Test** based on the **Changes Test** level option. If ARM cannot find dependent test classes, these default classes will run as Specified Tests.
 
 <figure><img src="../../../../../../.gitbook/assets/image (4790).png" alt=""><figcaption></figcaption></figure>
 
-**`b. Auto-populate:`** This option will run all local tests and get the complete dependency map
+**`a. Fetch current set:`** This option fetches Apex and Test classes dependency. From the list fetched, select the required Apex Test Class that you would like to configure and run into the Destination Org
+
+<figure><img src="../../../../../../.gitbook/assets/image (4790).png" alt=""><figcaption></figcaption></figure>
+
+**`b. Auto populate:`** This option will run all local tests and get the complete dependency map
 
 <figure><img src="../../../../../../.gitbook/assets/image (4792).png" alt=""><figcaption></figcaption></figure>
 
@@ -48,13 +48,13 @@ To configure the default **Apex Test Class** for your Salesforce org, follow the
 6. Click **OK**, and return to ARM.
 {% endhint %}
 
-**`c. Add Manually:`**&#x4D;anually configure your default Apex Test class.
+**`c. Add manually:`**&#x4D;anually configure your default Apex Test class.
 
 4. On the next auto-populated screen, enter the **`Apex Test Class`** name and **`Apex Class/Trigger`** name in the respective fields. Mark the Apex class as default, and select the **`Default`** checkbox for such a test class.
 5.  Click the **`Add`** button at the top right corner to add another Apex Class name, or click the **`Clone`** icon to copy the details of the previous Apex Class.<br>
 
     ![Click Add or Clone](<../../../../../../.gitbook/assets/unknown (28).webp>)
-6. Click **`OK`**. You can find the manually added Apex class on the previous screen, i.e., the [**`Salesforce Org Management`**](../) page.
+6. Click **`OK`**. You can find the manually added Apex class on the previous screen, i.e., the Salesforce org page.
 
 ### Manage Apex Class <a href="#manage-apex-class" id="manage-apex-class"></a>
 
@@ -81,8 +81,8 @@ ARM now supports bulk management of Apex Test Class mappings in the **New UI** u
 
 ### A. Download Current Test Mappings (CSV)
 
-1. **Open ARM (New UI)** and go to **Test Mapping**.
-2. Click **Download Test Cases**.
+1. **Open ARM (New UI)** and go to **Configure default Apex test classes**.
+2. Click **Export**.
 3. Save the downloaded CSV file to your machine.
 
 **What happens next**
@@ -117,7 +117,7 @@ ARM now supports bulk management of Apex Test Class mappings in the **New UI** u
 
 ### C. Upload Updated Test Mappings (Replace Existing Set)
 
-1. In **Test Mapping** (New UI), click **Upload Test Cases**.
+1. In **Configure default Apex test classes** (New UI), click **Import**.
 2. Select your edited **CSV** file.
 3. ARM validates the file:
    * Checks CSV format
@@ -160,8 +160,8 @@ ARM automatically keeps **one backup** of the previous file.
 
 ### F. Download Backup (If Needed)
 
-1. Go to **Test Mapping** (New UI).
-2. If a backup exists, click **Download Backup**.
+1. Go to **Configure default Apex test classes** (New UI).
+2. If a backup exists, click **Backup**.
 3. Save the backup CSV locally.
 
 ***

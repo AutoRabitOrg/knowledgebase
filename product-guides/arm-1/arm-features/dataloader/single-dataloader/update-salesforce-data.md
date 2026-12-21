@@ -14,9 +14,9 @@ This option is useful in the following scenarios:
 
 **Step-By-Step Guide:**
 
-1.  On logging into the nCino application, navigate to the DataLoader to initiate the creation of the "Update" job.
+1.  On logging into the ARM application, navigate to Dataloader > Dataloader Basic to initiate the creation of the "Update" job.
 
-    <figure><img src="../../../../../.gitbook/assets/Update - 1.png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../../../../../.gitbook/assets/dataloader-02-basic-create-new-job-menu (5).png" alt=""><figcaption></figcaption></figure>
 2.  On the "Login and select object" section of the flow, login to the Orgs and select the required objects.
 
     <figure><img src="../../../../../.gitbook/assets/Update - 2.png" alt=""><figcaption></figcaption></figure>

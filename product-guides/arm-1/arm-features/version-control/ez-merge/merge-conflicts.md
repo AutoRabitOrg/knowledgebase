@@ -19,7 +19,7 @@ ARM has given a provision to the user to download the conflicted files in their 
 
 To do so,
 
-1. Go to the **Commits** screen.
+1. Go to the **Version Control > Commit History** screen.
 2. Search for your merge label that has a conflict. Click on the **Resolve Conflict** button.
 
 <figure><img src="../../../../../.gitbook/assets/Screenshot 2025-12-02 at 17.28.02.png" alt=""><figcaption></figcaption></figure>
@@ -66,7 +66,7 @@ The Merge inline editor helps users to resolve more complex merging conflicts di
 **Important Note:** Files over **10 MB** may not be resolved using the Merge Inline Editor; therefore, in such a scenario, download the conflicted files to your local machine, resolve them, and upload them again.
 {% endhint %}
 
-1. Go to the **Commits** screen and search for your merge label that has a conflict. Click on the **Resolve Conflict** icon.
+1. Go to the **Version Control > Commit History** screen and search for your merge label that has a conflict. Click on the **Resolve Conflict** icon.
 2. The list of conflicted files or merged files will display on the next screen.
 3. There is an easier method to resolve the conflicted files in one go. Select all the files and click on the 3 dots as shown in the image below, and choose either of the criteria to resolve the files.
    * **Use Source:** This option retains the revisions located in the source branch

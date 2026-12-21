@@ -11,11 +11,11 @@ Whenever you change the package’s [metadata](https://www.autorabit.com/blog/th
 Follow these steps to create a module in AutoRABIT:
 
 1.  **Open Modularization**\
-    Hover over the [**SFDX**](../../../arm/arm-features/salesforce-dx/salesforce-dx-metadata-format.md) tile and click **Modularization**.
+    Hover over the [**SFDX**](../../../arm/arm-features/salesforce-dx/salesforce-dx-metadata-format.md) menu in the left navigation and click **Modularization**.
 
     <figure><img src="../../../../.gitbook/assets/image (2976).png" alt="SFDX → Modularization" width="209"><figcaption></figcaption></figure>
 2.  **Start a new module**\
-    Click **Create Module**.
+    Click **Create module**.
 
     <figure><img src="../../../../.gitbook/assets/image (2977).png" alt="Create Module button"><figcaption></figcaption></figure>
 3.  **Name and source**

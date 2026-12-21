@@ -19,10 +19,10 @@ To run a static code tool on your Salesforce Org or Version Control Branch, foll
 1.  Hover your mouse over the **Reports** module and choose the option: [**Static Code Analysis**](https://www.autorabit.com/products/codescan/)**.**<br>
 
     <figure><img src="../../../../.gitbook/assets/image (2822).png" alt=""><figcaption></figcaption></figure>
-2.  Click on the **New Static Code Analysis** button at the top right corner of the screen.<br>
+2.  Click on the **New static code analysis** button at the top right corner of the screen.<br>
 
     <figure><img src="../../../../.gitbook/assets/image (2823).png" alt="" width="206"><figcaption></figcaption></figure>
-3. On the next screen, enter a **Label Name**.
+3. On the next screen, enter a **Label name**.
 4. Choose **Source** as **Salesforce Org** or **Version Control**.
    *   For **Salesforce Org** selection, choose the Salesforce Org for which the SCA will be performed.<br>
 
@@ -45,25 +45,25 @@ To run a static code tool on your Salesforce Org or Version Control Branch, foll
     <figure><img src="../../../../.gitbook/assets/image (2827).png" alt=""><figcaption></figcaption></figure>
 
 {% hint style="info" %}
-**Note:** Before running the **Static Code Analysis** tool, you must enable them under the **My Account > Plugins** section.
+**Note:** Before running the **Static Code Analysis** tool, you must enable them under the **Settings > Admin settings > Plugins** section.
 {% endhint %}
 
 6. The list of respective **Metadata Types** is displayed for the selected SCA tool. By default, all are selected. You can unselect certain metadata types as per your requirements.\
    Supported Metadata Types:
    * For **ApexPMD, Checkmarx, SonarQube**: _Apex Classes, Apex Triggers, Apex Pages, AuraDefinitionBundle, LightningComponentBundle._
    * For **CodeScan, Salesforce Scanner**: _ApexClasses, ApexPages, ApexTriggers, AuraDefinitionBundle, CustomObjects, Flow, LightningComponentBundle, PermissionSets, Profiles, Settings, SharingRules, Workflows, StaticResource._
-7. For **CodeScan** or **SonarQube**, choose the **Baseline Branch** if you want to run comparisons between reports.<br>
+7. For **CodeScan** or **SonarQube**, choose the **Baseline branch** if you want to run comparisons between reports.<br>
 
 <figure><img src="../../../../.gitbook/assets/image (1040).png" alt="" width="432"><figcaption></figcaption></figure>
 
-8. Select the recipients for the alert under the **Notifications** field. Multiple recipients can be added here
+8. Select the recipients for the alert under the **Email Notifications** field. Multiple recipients can be added here
 9.  Next, choose the frequency for the SCA to run, e.g., daily, weekly, or at any specific interval. For example, if you want the SCA tool to run daily at **10 a.m.**, select the **Daily** option and set the fixed time to 10.<br>
 
     <figure><img src="../../../../.gitbook/assets/image (2828).png" alt=""><figcaption></figcaption></figure>
-10. Click on **Save**.
+10. Click on **Create**.
 11. Upon confirmation, you'll be redirected to the home page, where you can find your recently configured SCA.<br>
 
-    <figure><img src="../../../../.gitbook/assets/image (2829).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../../../../.gitbook/assets/deploy-28-sca-page.png" alt=""><figcaption></figcaption></figure>
 
 {% hint style="info" %}
 **Important Note:** When the analysis is run on a zip file, the content is not visible in the UI. But Salesforce Scanner can scan the zipped file and provide the vulnerabilities. However, the file contents for **Static Resource** metadata type are empty.
@@ -87,18 +87,14 @@ To run a static code tool on your Salesforce Org or Version Control Branch, foll
 
     <figure><img src="../../../../.gitbook/assets/image (2833).png" alt=""><figcaption></figcaption></figure>
 
-
-
 <figure><img src="../../../../.gitbook/assets/image (2834).png" alt=""><figcaption></figcaption></figure>
-
-
 
 1.  **SCA Result**: ARM generates a detailed SCA report whenever you run static code analysis. This report will have info about the reviewed files and the related violations. Click on each file to view its related violations at the bottom right side of the page. If you click on any violation, it will take you to the respective line (in the black screen on the right side) where the violation occurred.<br>
 
     <figure><img src="../../../../.gitbook/assets/image (2835).png" alt=""><figcaption></figcaption></figure>
 2. **Download SCA Report**: Click on the **Download** (![](<../../../../.gitbook/assets/image (1060).png>)) icon to download the report in CSV format on your local device.
 3. **Delete SCA process**: Click on the **Delete (**![](<../../../../.gitbook/assets/image (1061).png>)**)** icon to delete the SCA process configured for your org/ancestor. This cannot be undone.
-4.  **View the SCA run details**: To view the list of SCA runs to date along with individual SCA results, click on the **Label Name**. The main screen shows the last details of the SCA run.\
+4.  **View the SCA run details**: To view the list of SCA runs to date along with individual SCA results, click on the **Label name**. The main screen shows the last details of the SCA run.\
     <br>
 
     <figure><img src="../../../../.gitbook/assets/image (2836).png" alt=""><figcaption></figcaption></figure>
@@ -116,7 +112,7 @@ Scans run only on the **source**, whether the source is **VC Repo** or **SF Org*
 {% hint style="info" %}
 **Important Note:**
 
-If there is no **master analysis** available, you will get the following message on the screen:&#x20;
+If there is no **master analysis** available, you will get the following message on the screen:
 
 _You do not have a Master analysis. We recommend you run the Master (baseline) analysis from the Static Code Analysis (hyperlink) section in the Reports module before you proceed. If you do not run the Master analysis, the analysis from this job will become your Master (baseline) analysis._
 

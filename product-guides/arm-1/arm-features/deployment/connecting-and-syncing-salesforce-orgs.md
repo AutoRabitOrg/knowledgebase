@@ -24,22 +24,22 @@ To perform org synchronization, follow these steps:
 
 1. Log in to your ARM account.
 2. Click on the **`Deployment`** tile on the left side of the screen.
-3. Go to the **`Org Synchronization History`** tab.
-4.  Click on the **`Get Org Differences`** call-to-action button.<br>
+3. Go to the **`Org Sync History`** tab.
+4.  Click on the **`Get org differences`** call-to-action button.<br>
 
-    <figure><img src="../../../../.gitbook/assets/image (2663).png" alt=""><figcaption></figcaption></figure>
-5.  In the **`Org Differences`** dialog box, you will need to:
+    <figure><img src="../../../../.gitbook/assets/deploy-18-org-sync-history.png" alt=""><figcaption></figcaption></figure>
+5.  In the **`Org differences`** dialog box, you will need to:
 
     * Give the process a **`Name`**.
-    * Select your **`Source Org`** and **`Destination Org`**.
+    * Select your **`Source org`** and **`Destination org`**.
     * Select the **`Exclude Baseline Managed Package Changes`** checkbox if you do not wish to include baseline Managed Package changes during org sync.
-    * Select the **`Generate Member Differences`** checkbox to view the metadata member's differences between two Salesforce orgs based on file/data-level comparison.
-    * Specify the **`Batch size for Profile Components`** and the **`Batch size for other Components`** to retrieve records. So, the default size for the profile is **500**, and for other components is **2,000**. You can modify it as per your requirement. The bulk retrieve option helps run large jobs that exceed normal processing limits – you can deploy up to **10,000 files** at once or a maximum size of **14MB**. Using batch size, you can process records in batches to stay within platform limits. If you have a lot of records, processing records through batches is the best option.
+    * Select the **`Generate member differences`** checkbox to view the metadata member's differences between two Salesforce orgs based on file/data-level comparison.
+    * Specify the **`Batch size for profile components`** and the **`Batch size for other components`** to retrieve records. So, the default size for the profile is **500**, and for other components is **2,000**. You can modify it as per your requirement. The bulk retrieve option helps run large jobs that exceed normal processing limits – you can deploy up to **10,000 files** at once or a maximum size of **14MB**. Using batch size, you can process records in batches to stay within platform limits. If you have a lot of records, processing records through batches is the best option.
 
-    To go to the next screen, click the **`Get Differences`** button. The next screen may take some time, depending on the number of components in your org.\
+    To go to the next screen, click the **`Get differences`** button. The next screen may take some time, depending on the number of components in your org.\
     <br>
 
-    <figure><img src="../../../../.gitbook/assets/image (2664).png" alt="" width="563"><figcaption></figcaption></figure>
+    <figure><img src="../../../../.gitbook/assets/deploy-19-org-differences.png" alt=""><figcaption></figcaption></figure>
 6. On the next screen, you can:
    * View the metadata list included in both source and target orgs.
    * Add or delete metadata components to/from the target org.
@@ -60,9 +60,9 @@ To perform org synchronization, follow these steps:
 
 ### More information on the Org Synchronization Summary page <a href="#more-information-on-the-org-synchronization-summary-page" id="more-information-on-the-org-synchronization-summary-page"></a>
 
-Synchronization summary information, such as label name, source org, destination org, etc., can be seen on the **`Org Synchronization History`** page. Additional options are available, such as View Info, Schedule, Delete, Download PDF Report, and Download CSV Report, by clicking the three dot (...) menu corresponding to a particular job on the Org Synchronization Summary Page.<br>
+Synchronization summary information, such as label name, source org, destination org, etc., can be seen on the **`Org Sync History`** page. Additional options are available, such as View Info, Schedule, Delete, Download PDF Report, and Download CSV Report, by clicking the three dot (...) menu corresponding to a particular job on the Org Synchronization Summary Page.<br>
 
-<figure><img src="../../../../.gitbook/assets/image (2665).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/deploy-20-org-sync-actions.png" alt=""><figcaption></figcaption></figure>
 
 1.  **`Info:`** Click the ![](<../../../../.gitbook/assets/image (1223).png>) icon to view the detailed synchronization report.\
     <br>

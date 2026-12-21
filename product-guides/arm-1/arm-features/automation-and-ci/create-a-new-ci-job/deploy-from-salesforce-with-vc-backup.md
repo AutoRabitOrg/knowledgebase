@@ -11,13 +11,13 @@ Backup your Salesforce metadata to version control and trigger a deployment to a
 ### Procedure <a href="#procedure" id="procedure"></a>
 
 1. Log in to your ARM account.
-2. From the top navigation pane, navigate to **Create New > New CI Job**.
+2. From the left navigation, navigate to **Create new > CI job**.
 
-<figure><img src="../../../../../.gitbook/assets/image (2631).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/ci-01-create-new-ci-job-menu (4).png" alt=""><figcaption></figcaption></figure>
 
-1. Choose the tile: **Deploy from Salesforce with a Version Control backup.**
+1. Choose the tile: **Deploy from Salesforce org with a version control backup.**
 
-<figure><img src="../../../../../.gitbook/assets/image (2632).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/ci-02-ci-job-types (4).png" alt=""><figcaption></figcaption></figure>
 
 1. On the next screen, give the job a descriptive name in the **Job Name** field.
 2. Add a brief **description** of the current CI job.

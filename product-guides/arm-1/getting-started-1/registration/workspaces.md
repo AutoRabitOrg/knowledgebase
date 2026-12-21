@@ -32,11 +32,11 @@ Only **Org Administrators** can view, reset, or delete workspaces.
 1. Log in to ARM.
 2.  Go to **Settings › Workspaces**.<br>
 
-    <figure><img src="../../../../.gitbook/assets/image (2482).png" alt="" width="234"><figcaption></figcaption></figure>
+    <figure><img src="../../../../.gitbook/assets/admin-34-settings-menu-workspaces.png" alt=""><figcaption></figcaption></figure>
 3.  The list shows every workspace ever created:\
     <br>
 
-    <figure><img src="../../../../.gitbook/assets/image (2484).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../../../../.gitbook/assets/admin-32-workspaces-list.png" alt=""><figcaption></figcaption></figure>
 
 | Field                | Description                                           |
 | -------------------- | ----------------------------------------------------- |
@@ -58,7 +58,7 @@ Reset wipes the folder contents but keeps the workspace record.
 2.  Confirm to restore default state.\
     <br>
 
-    <figure><img src="../../../../.gitbook/assets/Screenshot 2025-08-16 at 9.40.11 PM.png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../../../../.gitbook/assets/admin-33-workspace-actions.png" alt=""><figcaption></figcaption></figure>
 
 ***
 

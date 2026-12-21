@@ -18,7 +18,7 @@
 
 ### Registering an existing SVN branch <a href="#registration-of-an-existing-svn-branch" id="registration-of-an-existing-svn-branch"></a>
 
-1.  On the **`VC Repo's`** page, select one SVN repository from the **`Repository List`**.<br>
+1.  On the **`Repositories`** page, select one SVN repository from the **`Repository List`**.<br>
 
     <figure><img src="../../../../../../.gitbook/assets/image (2022).png" alt=""><figcaption></figcaption></figure>
 2. Click **`Register`**.

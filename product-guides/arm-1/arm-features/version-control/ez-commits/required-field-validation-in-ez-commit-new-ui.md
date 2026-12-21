@@ -22,7 +22,7 @@ With this enhancement, the **Next** and **Submit** buttons remain enabled, and A
 
 #### 2. Validation Across EZ-Commit Steps
 
-<figure><img src="../../../../../.gitbook/assets/image (98).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/ezcommit-15-required-field-validation.png" alt=""><figcaption></figcaption></figure>
 
 **Step 1 – New Commit**
 
@@ -47,7 +47,7 @@ When users attempt to access a step that is unavailable because required informa
 
 ### How It Works
 
-1. Navigate to **Version Control > EZ-Commit** in the New UI.
+1. Navigate to **Create new > EZ-Commit** in the New UI.
 2. Start a new EZ-Commit operation.
 3. Click **Next** to proceed.
 4. If required information is missing, ARM highlights the fields and displays inline error messages.

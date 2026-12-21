@@ -17,9 +17,9 @@ This option is useful in the following scenarios:
 ### Step-By-Step Guide
 
 1. **Create New Configuration**
-   *   From the **DataLoader Configuration** page, click **New Configuration** to initiate a new setup.
+   *   From the **Dataloader > Configuration** page, click **New configuration** to initiate a new setup.
 
-       <figure><img src="../../../../.gitbook/assets/1 - Configuring Dataloader.png" alt=""><figcaption></figcaption></figure>
+       <figure><img src="../../../../.gitbook/assets/dataloader-07-configuration-list.png" alt=""><figcaption></figcaption></figure>
    * This action opens the **New Configuration** page, where Salesforce Org details must be defined.
    * Configuration creation allows establishing connections between source and destination orgs for data migration.
 2. **Enter Salesforce Org Details**

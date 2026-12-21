@@ -21,7 +21,7 @@ Users can also schedule deployments after successful validation, modify existing
 * **Post-Validation Scheduling:** Schedule actual deployments after successful deployment validation.
 * **Edit Scheduled Deployments:** Modify the scheduled execution date and time before deployment begins.
 * **Cancel Scheduled Deployments:** Cancel pending deployment schedules without deploying changes to the destination Salesforce org.
-* **Deploy Now:** Execute a scheduled deployment immediately, superseding the existing schedule, subject to applicable approval requirements.
+* **Deploy now:** Execute a scheduled deployment immediately, superseding the existing schedule, subject to applicable approval requirements.
 * **Centralized Management:** View and manage scheduled deployments directly from Deployment History.
 
 ### **How to Schedule a Deployment**
@@ -29,7 +29,7 @@ Users can also schedule deployments after successful validation, modify existing
 #### **1. Configure the Deployment**
 
 1. Log in to AutoRABIT ARM.
-2. Navigate to **Deployment → Create Deployment**.
+2. Navigate to **Create new → Deployment**.
 3. Select the deployment source and destination Salesforce org.
 4. Select the metadata components to be deployed.
 5. Configure the required deployment options in the **Deployment Settings** step.
@@ -74,7 +74,7 @@ ARM supports scheduling actual deployments after successful validation. This all
 
 #### **Step 1: Perform Deployment Validation**
 
-1. Navigate to **Deployment → Create Deployment**.
+1. Navigate to **Create new → Deployment**.
 2. Configure the deployment source, destination Salesforce org, and metadata components.
 3. Navigate to **Deployment Settings**.
 4. Enable the **Validate Only** option.
@@ -143,9 +143,9 @@ ARM provides the following actions for managing scheduled deployments:
 
 | Action          | Description                                                                                         |
 | --------------- | --------------------------------------------------------------------------------------------------- |
-| Edit Schedule   | Modify the existing deployment schedule.                                                            |
-| Cancel Schedule | Cancel the scheduled execution without deploying changes.                                           |
-| Deploy Now      | Supersede the existing schedule and initiate immediate deployment, subject to applicable approvals. |
+| Edit schedule   | Modify the existing deployment schedule.                                                            |
+| Cancel schedule | Cancel the scheduled execution without deploying changes.                                           |
+| Deploy now      | Supersede the existing schedule and initiate immediate deployment, subject to applicable approvals. |
 
 #### **Edit a Scheduled Deployment**
 
@@ -153,10 +153,10 @@ Users can modify an existing deployment schedule if there is a change in the pla
 
 1. Navigate to **Deployment → History**.
 2. Locate and select the deployment with the **Scheduled** status.
-3. Click **Edit Schedule**.
+3. Click **Edit schedule**.
 4. Review the existing scheduling details.
 5. Update the required date and time.
-6. Click **Save Schedule**.
+6. Click **Save schedule**.
 
 Once saved, ARM updates the deployment schedule with the new execution time.
 
@@ -166,7 +166,7 @@ Users can cancel a scheduled deployment if the deployment is no longer required 
 
 1. Navigate to **Deployment → History**.
 2. Locate and select the scheduled deployment.
-3. Click **Cancel Schedule**.
+3. Click **Cancel schedule**.
 4. Confirm the cancellation.
 
 The scheduled execution is cancelled, and the deployment remains available as a draft. No changes are deployed to the destination Salesforce org.
@@ -179,12 +179,12 @@ Users can initiate a scheduled deployment immediately instead of waiting for the
 
 1. Navigate to **Deployment → History**.
 2. Locate and select the scheduled deployment.
-3. Click **Deploy Now**.
+3. Click **Deploy now**.
 4. Proceed with the deployment.
 
 This action supersedes the existing deployment schedule and initiates the deployment immediately, subject to any applicable approval requirements.
 
-**Note:** The **Deploy Now** action does not bypass the configured deployment approval workflow.
+**Note:** The **Deploy now** action does not bypass the configured deployment approval workflow.
 
 ### **Example Use Cases**
 
@@ -206,7 +206,7 @@ The release manager can schedule the deployment in advance, allowing approvers t
 
 #### **Changes to a Planned Release Window**
 
-If a planned maintenance window changes, the release manager can use the **Edit Schedule** option to update the execution time without recreating the deployment.
+If a planned maintenance window changes, the release manager can use the **Edit schedule** option to update the execution time without recreating the deployment.
 
 ### **Important Considerations**
 
@@ -216,7 +216,7 @@ If a planned maintenance window changes, the release manager can use the **Edit 
 * All required approvals must be completed before the scheduled execution time.
 * Deployments with pending approvals will not execute automatically at the scheduled time.
 * Cancelling a deployment schedule does not deploy changes to the destination Salesforce org.
-* The **Deploy Now** action supersedes the existing schedule but does not bypass approval requirements.
+* The **Deploy now** action supersedes the existing schedule but does not bypass approval requirements.
 * Users should verify the selected date, time, and time zone before confirming a deployment schedule.
 
 ### **Benefits**

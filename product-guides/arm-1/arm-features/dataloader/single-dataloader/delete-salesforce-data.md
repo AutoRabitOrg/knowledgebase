@@ -5,16 +5,16 @@ The following articles provide guidance on using **Single DataLoader** to delete
 Step-By-Step Guide
 
 1. **Delete Job – Login and Select Object**
-   *   From the **Basic** tab in DataLoader, select **Create new job** and choose **Delete**.
+   *   From the **Dataloader Basic** page in Dataloader, select **Create new job** and choose **Delete**.
 
-       <figure><img src="../../../../../.gitbook/assets/1 - Delete.png" alt=""><figcaption></figcaption></figure>
+       <figure><img src="../../../../../.gitbook/assets/dataloader-02-basic-create-new-job-menu.png" alt=""><figcaption></figcaption></figure>
    *   The **Create delete process** window opens, prompting users to log in and select the Salesforce Org.
 
-       <figure><img src="../../../../../.gitbook/assets/2 - Delete.png" alt=""><figcaption></figcaption></figure>
+       <figure><img src="../../../../../.gitbook/assets/dataloader-15-delete-create-process.png" alt=""><figcaption></figcaption></figure>
 2. **Delete Job – Provide Salesforce Org Details**
    *   Enter the **Salesforce Org** details to establish the connection.
 
-       <figure><img src="../../../../../.gitbook/assets/3 - Delete.png" alt=""><figcaption></figcaption></figure>
+       <figure><img src="../../../../../.gitbook/assets/dataloader-16-delete-org-details.png" alt=""><figcaption></figcaption></figure>
    * Provide the following fields:
      * **Salesforce Org**: Select from the available dropdown.
      * **Environment**: Specify the Salesforce environment (e.g., ProdDev, Sandbox).
@@ -24,7 +24,7 @@ Step-By-Step Guide
 3. **Delete Job – Select Object**
    *   Once logged in successfully, the system fetches Salesforce objects for deletion.
 
-       <figure><img src="../../../../../.gitbook/assets/4 - Delete.png" alt=""><figcaption></figcaption></figure>
+       <figure><img src="../../../../../.gitbook/assets/dataloader-17-delete-objects-fetched.png" alt=""><figcaption></figcaption></figure>
    * Use the **Search bar** or scroll through the list to locate the required object.
    * Select the target object (e.g., **Contact**) for the delete operation.
    * Click **Next** to proceed with field mapping.
@@ -91,29 +91,29 @@ Step-By-Step Guide
     * Once all details are confirmed, select **Save** to finalize the delete process configuration.
 12. Clicking on "Save" will redirect the flow to the "DL Job List" page.
 
-    <figure><img src="../../../../../.gitbook/assets/14 - Delete.png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../../../../../.gitbook/assets/dataloader-01-basic-list.png" alt=""><figcaption></figcaption></figure>
 13. The job list can be refined by applying the available filter options, allowing quick access to specific jobs based on defined criteria.
 14. Job Management
-    * From the **Dataloader – Basic** page, locate the list of available jobs.
+    * From the **Dataloader Basic** page, locate the list of available jobs.
     *   Use the **Job name** search field to quickly filter and locate a specific job.
 
-        <figure><img src="../../../../../.gitbook/assets/14.1 - Delete.png" alt=""><figcaption></figcaption></figure>
+        <figure><img src="../../../../../.gitbook/assets/dataloader-01-basic-list (1).png" alt=""><figcaption></figcaption></figure>
     * Enter the job name or partial keywords to narrow down the list of displayed results.
 15. Job Management
-    * From the **Dataloader – Basic** page, filter jobs by selecting a **Job type**.
+    * From the **Dataloader Basic** page, filter jobs by selecting a **Job type**.
     *   Available job types include **Extract, Insert, Update, Upsert, and Delete**.
 
-        <figure><img src="../../../../../.gitbook/assets/14.2 - Delete.png" alt=""><figcaption></figcaption></figure>
+        <figure><img src="../../../../../.gitbook/assets/dataloader-18-basic-job-type-filter.png" alt=""><figcaption></figcaption></figure>
     * Choosing a job type narrows the displayed list to only jobs of the selected category.
 16. #### Job Management
     *   Use the **Status** filter to view jobs by their execution state.
 
-        <figure><img src="../../../../../.gitbook/assets/14.3 - Delete.png" alt=""><figcaption></figcaption></figure>
+        <figure><img src="../../../../../.gitbook/assets/dataloader-19-basic-status-filter.png" alt=""><figcaption></figcaption></figure>
     * This filter helps track job progress and identify jobs requiring further attention.
 17. #### Job Managemen
     *   Select the **Filters** option to apply advanced job filtering.
 
-        <figure><img src="../../../../../.gitbook/assets/14.4 - Delete.png" alt=""><figcaption></figcaption></figure>
+        <figure><img src="../../../../../.gitbook/assets/dataloader-20-basic-filters.png" alt=""><figcaption></figcaption></figure>
     * Filters can be applied by:
       * **Category**
       * **Salesforce Org**
@@ -124,12 +124,12 @@ Step-By-Step Guide
 18. #### Job Management
     *   Use the **Columns** option to customize the fields displayed in the job list screen.
 
-        <figure><img src="../../../../../.gitbook/assets/14.5 - Delete.png" alt=""><figcaption></figcaption></figure>
+        <figure><img src="../../../../../.gitbook/assets/dataloader-21-basic-columns.png" alt=""><figcaption></figcaption></figure>
     * Select or deselect checkboxes to adjust the visible columns as per requirements.
 19. Run Delete Job
-    *   From the **Dataloader – Basic** page, select **Run** under the Actions column for the required job.
+    *   From the **Dataloader Basic** page, select **Run** under the Actions column for the required job.
 
-        <figure><img src="../../../../../.gitbook/assets/15 - Delete.png" alt=""><figcaption></figcaption></figure>
+        <figure><img src="../../../../../.gitbook/assets/dataloader-01-basic-list (2).png" alt=""><figcaption></figcaption></figure>
 20. #### Run Configuration
     *   In the configuration panel, review job settings before execution.
 
@@ -143,9 +143,9 @@ Step-By-Step Guide
         <figure><img src="../../../../../.gitbook/assets/19 - Delete.png" alt=""><figcaption></figcaption></figure>
     * Monitor progress from the job list until execution completes.
 22. **Edit Delete Job**
-    *   From the **Dataloader – Basic** page, select the ellipsis (**⋮**) for a job.
+    *   From the **Dataloader Basic** page, select the ellipsis (**⋮**) for a job.
 
-        <figure><img src="../../../../../.gitbook/assets/21 - Delete.png" alt=""><figcaption></figcaption></figure>
+        <figure><img src="../../../../../.gitbook/assets/dataloader-22-basic-job-actions-menu.png" alt=""><figcaption></figcaption></figure>
     * Choose **Edit** to modify the job configuration.
 23. #### Edit Delete Process
     *   In the **Edit delete process** window, log in to the required Salesforce Org.
@@ -154,9 +154,9 @@ Step-By-Step Guide
     * Select the object to update the job configuration.
     * Click **Next** to continue editing field mappings, schedule, or process details.
 24. **Schedule Job**
-    *   From the **Dataloader – Basic** page, select the ellipsis (**⋮**) for a job.
+    *   From the **Dataloader Basic** page, select the ellipsis (**⋮**) for a job.
 
-        <figure><img src="../../../../../.gitbook/assets/23 - Delete.png" alt=""><figcaption></figcaption></figure>
+        <figure><img src="../../../../../.gitbook/assets/dataloader-22-basic-job-actions-menu (1).png" alt=""><figcaption></figcaption></figure>
     * Choose **Schedule** to configure or modify the job schedule.
 25. #### Schedule Configuration
     *   In the **Schedule** panel, select the scheduling type (**No Schedule, Daily, Weekly**).
@@ -164,9 +164,9 @@ Step-By-Step Guide
         <figure><img src="../../../../../.gitbook/assets/24 - Delete.png" alt=""><figcaption></figcaption></figure>
     * Confirm and click **Schedule** to apply the configuration.
 26. **Delete Job**
-    *   From the **Dataloader – Basic** page, select the ellipsis (**⋮**) for a job.
+    *   From the **Dataloader Basic** page, select the ellipsis (**⋮**) for a job.
 
-        <figure><img src="../../../../../.gitbook/assets/25 - Delete.png" alt=""><figcaption></figcaption></figure>
+        <figure><img src="../../../../../.gitbook/assets/dataloader-22-basic-job-actions-menu (2).png" alt=""><figcaption></figcaption></figure>
     * Choose **Delete** to remove the selected job.
 27. #### Delete Confirmation
     *   A confirmation prompt appears asking to confirm deletion.
@@ -174,9 +174,9 @@ Step-By-Step Guide
         <figure><img src="../../../../../.gitbook/assets/26 - Delete.png" alt=""><figcaption></figcaption></figure>
     * Click **Delete** to permanently remove the job or **Cancel** to stop.
 28. #### Clone Job
-    *   From the **Dataloader – Basic** page, select the ellipsis (**⋮**) for a job.
+    *   From the **Dataloader Basic** page, select the ellipsis (**⋮**) for a job.
 
-        <figure><img src="../../../../../.gitbook/assets/27 - Delete.png" alt=""><figcaption></figcaption></figure>
+        <figure><img src="../../../../../.gitbook/assets/dataloader-22-basic-job-actions-menu (3).png" alt=""><figcaption></figcaption></figure>
     * Choose **Clone** to create a duplicate job configuration.
 29. #### Clone Configuration
     *   The **Clone Job** panel displays the job details.
@@ -184,9 +184,9 @@ Step-By-Step Guide
         <figure><img src="../../../../../.gitbook/assets/28 - Delete.png" alt=""><figcaption></figcaption></figure>
     * Review or update configuration and click **Clone** to duplicate the job.
 30. #### View Job Log
-    *   From the **Dataloader – Basic** page, select the ellipsis (**⋮**) for a job.
+    *   From the **Dataloader Basic** page, select the ellipsis (**⋮**) for a job.
 
-        <figure><img src="../../../../../.gitbook/assets/29 - Delete.png" alt=""><figcaption></figcaption></figure>
+        <figure><img src="../../../../../.gitbook/assets/dataloader-22-basic-job-actions-menu (4).png" alt=""><figcaption></figcaption></figure>
     * Choose **Log** to view job execution details.
 31. #### Job Log Details
     *   The **Log Details** panel displays execution logs for the selected job.

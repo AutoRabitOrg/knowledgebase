@@ -6,11 +6,11 @@ The **Deployment History** screen is best viewed when the zoom setting is set to
 
 ### Overview <a href="#overview" id="overview"></a>
 
-You can monitor deployments in progress, check which deployments are validated successfully/failed, check which deployments are in a queue, and view the results of completed deployments on the **`Deployment History`** screen.
+You can monitor deployments in progress, check which deployments are validated successfully/failed, check which deployments are in a queue, and view the results of completed deployments on the **`Deployment > History`** screen.
 
 This page lists all deployments that you have triggered in ARM. Use the **Filter** option to pare down the list of deployments based on the deployment label name, date range, or deployment status.
 
-When running a deployment, the **`Deployment History`** page shows you the real-time progress of your current deployment. This page contains charts that visually represent the overall deployment progress. If the current deployment has errors, you can view these errors before the deployment finishes by clicking on the **Deployment Log** button.
+When running a deployment, the **`Deployment History`** page shows you the real-time progress of your current deployment. This page contains charts that visually represent the overall deployment progress. If the current deployment has errors, you can view these errors before the deployment finishes by clicking on the **Log** button.
 
 #### Prerequisites <a href="#prerequisites" id="prerequisites"></a>
 
@@ -18,17 +18,17 @@ You’ll need the **`Deployment History`** access permission.
 
 ### List of fields available on the Deployment History screen <a href="#list-of-fields-available-on-the-deployment-history-screen" id="list-of-fields-available-on-the-deployment-history-screen"></a>
 
-<figure><img src="../../../../.gitbook/assets/image (3682).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/deploy-14-history.png" alt=""><figcaption></figcaption></figure>
 
 1. **`Deployment Label:`** Deployment label along with the name of the user performing the deployment, the date and time when the deployment started, and the deployment status.
 2. **`Destination Sandbox:`** Filter the deployments based on the destination sandbox chosen.
 3.  **`Last Created Date Range:`** By using this filter, you may narrow down the jobs based on when they were created. By default, the last 7 days' jobs are displayed. The jobs created within the previous 14 days, 30 days, or 24 hours can be filtered. Use the custom range filter to specify more criteria. Then, choose the date and time range for when you want to view the jobs.<br>
 
-    <figure><img src="../../../../.gitbook/assets/image (3683).png" alt="" width="563"><figcaption></figcaption></figure>
+    <figure><img src="../../../../.gitbook/assets/deploy-15-date-range.png" alt=""><figcaption></figcaption></figure>
 4.  **`Last Iteration Status:`** Filter the jobs based on the status of the most recent deployment.\
     <br>
 
-    <figure><img src="../../../../.gitbook/assets/image (3685).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../../../../.gitbook/assets/deploy-16-iteration-status.png" alt=""><figcaption></figcaption></figure>
 5. **`Deployment Iterations:`**&#x45;ach new deployment updates the revision of the Deployment. Such revision details can be seen here (revision number, date, and time of the deployment). Also, view the deployment log for each iteration, which gives you information about the entire deployment process run for the selected deployment label.
 
 {% hint style="info" %}
@@ -103,7 +103,7 @@ You’ll need the **`Deployment History`** access permission.
    * **`Redeploy/Promote:`** This option allows you to redeploy the components into the same destination environment with the changes made or promote the same label into a different destination environment. This feature enables users to either redeploy the components to the same destination environment with the applied changes or promote the same label to a different destination environment. Notably, users now have visibility into all previously selected checkboxes and dropdowns from the previous iteration. This enhancement aims to streamline the process by eliminating the need for users to reselect options, enabling them to directly click on the redeploy option. Additionally, users have the flexibility to edit the checkboxes as needed.
    * **`Rollback:`** Rollbacks revert a deployment to a previous revision.
    * **`Abort:`** Cancels a running or stuck deployment process.
-   * **`View Graph:`** View Graph gives the graphical representation of the metadata members included in the deployment package.
+   * **`Graph:`** Graph gives the graphical representation of the metadata members included in the deployment package.
    * **`SCA Report:`**&#x53;tatic Code Analysis is usually performed as part of a Code Review and is carried out at the Implementation phase of a Security Development Lifecycle (SDL). Static Analysis tools such as PMD and Checkmarx continuously detect and report on dataflow problems, software defects, language implementation errors, inconsistencies, dangerous usage, coding standard violations, and security vulnerabilities.
    * **`Test Results:`** View the Apex test result that you have configured during the deployment.
    * **`Deployed Issues:`** Any issues found during deployment can be seen here.
@@ -128,7 +128,7 @@ You’ll need the **`Deployment History`** access permission.
 
 #### Audit Log <a href="#audit-log" id="audit-log"></a>
 
-A new section called the **`Audit Log`** has been added under the **`Deployment Information`** tab.
+A new section called the **`Audit Log`** has been added under the **`Audit log`** tab.
 
 The audit log lists the user's changes made during the deployment timestamp (based on the start time and end time of deployment).
 

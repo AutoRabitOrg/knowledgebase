@@ -6,7 +6,7 @@ The ARM test environment enables efficient data transfer from CSV files into des
 
 ### Step-By-Step Guide: <a href="#test-environment-setup-overview" id="test-environment-setup-overview"></a>
 
-1.  Navigate to the "DataLoader - Test Environment" by logging into ARM application.
+1.  Navigate to the "Dataloader > Test Environment" by logging into ARM application.
 
     <figure><img src="../../../../.gitbook/assets/6 - Test Environment Setup.png" alt=""><figcaption></figcaption></figure>
 2.  Click on the "Create new job" button to initiate the job creation.

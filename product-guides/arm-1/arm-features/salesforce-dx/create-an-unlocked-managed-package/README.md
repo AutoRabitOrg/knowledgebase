@@ -18,8 +18,8 @@ Creating a package involves two steps:
 
 #### Step 1: Create a Package <a href="#step-1-creating-a-package" id="step-1-creating-a-package"></a>
 
-1. Hover over **Salesforce DX** and select **Packages**.
-2. Click **Create Package**.
+1. Hover over **SFDX** and select **Packages**.
+2. Click **Create package**.
 3. Enter a **Package Name** and **Package Description**.
 4. Choose **Package Type:** _Unlocked_ or _Managed_.
 5. Select the **Dev Hub** that owns the package.

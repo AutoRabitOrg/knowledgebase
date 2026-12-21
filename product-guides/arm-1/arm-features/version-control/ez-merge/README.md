@@ -20,19 +20,19 @@ The merge process is generally performed when a feature is ready for user testin
 
 <mark style="color:blue;">**Important Note**</mark>**:** The merge process in ARM remains valid for **seven days**. Make sure you resolve the merge conflicts (if any) for your merge label and commit the changes to another branch within **seven days** or the merge expires. All merge-related reports such as Static Code Analysis reports, Deployment Validation reports, or Difference reports generated also expire after **seven days**.
 
-1. Click **Create** in the top-right corner and select **EZ-Merge**.
+1. Click **Create** new in the left navigation and select **EZ-Merge**.
 
-<figure><img src="../../../../../.gitbook/assets/image (1966).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/ezmerge-01-create-new-menu.png" alt=""><figcaption></figcaption></figure>
 
 * The **`EZ-Merge`** screen is best viewed when the zoom setting is set to 80% on your Chrome/Firefox browser.
 
-<figure><img src="../../../../../.gitbook/assets/image (1544).png" alt="" width="502"><figcaption><p>EZ-Merge</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/ezmerge-01b-create-new-ezmerge.png" alt=""><figcaption><p>EZ-Merge</p></figcaption></figure>
 
-2. You can also reach the **`New Merge`** screen directly by selecting **`Create New > EZ-Merge`** from the top navigation bar.
+2. You can also reach the **`Create EZ-Merge`** screen directly by selecting **`Create new > EZ-Merge`** from the left navigation.
 3. In the **`EZ-Merge`** screen, select the **`version control repository`** from where the metadata components will be fetched.
 4. Select your **`source (base) branch`** and the **`target (destination) branch`**.
 
-<figure><img src="../../../../../.gitbook/assets/image (1946).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/ezmerge-02-repo-branches.png" alt=""><figcaption></figcaption></figure>
 
 5. Select the **`Merge Type`** from the dropdown:
 
@@ -42,7 +42,7 @@ The merge process is generally performed when a feature is ready for user testin
 * `Release Label`
 * `ALM Label`
 
-<figure><img src="../../../../../.gitbook/assets/image (1947).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/ezmerge-03-merge-type.png" alt=""><figcaption></figcaption></figure>
 
 ### Merge Type <a href="#merge-type" id="merge-type"></a>
 
@@ -54,7 +54,7 @@ This option will merge the entire change from one branch to another branch.
 
 * **`Delete Source Branch:`** Once you have successfully merged the changes from the source branch to another, you can permanently delete the source branch. Select the **`Delete Source Branch`** checkbox to delete the source branch, which auto-populates whenever 'Entire Branch' as a merge type is selected.
 
-<figure><img src="../../../../../.gitbook/assets/image (5119).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/ezmerge-04-entire-branch.png" alt=""><figcaption></figcaption></figure>
 
 #### **B. Single Revision**
 
@@ -62,7 +62,7 @@ Merge a Single Revision from the Commits that you have performed. You can either
 
 <figure><img src="../../../../../.gitbook/assets/image (5120).png" alt=""><figcaption></figcaption></figure>
 
-![](<../../../../../.gitbook/assets/image (1950).png>)
+![](../../../../../.gitbook/assets/ezmerge-06-latest-head.png)
 
 **`Get Latest HEAD`** points out the last commit in the current checkout branch.
 
@@ -70,7 +70,7 @@ There could be a situation where you have entered an incorrect revision number a
 
 You can also use the **`'Get All Revisions'`** button to get all the revisions and check for your revision from the list.
 
-<figure><img src="../../../../../.gitbook/assets/image (1943).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/ezmerge-05-select-revision.png" alt=""><figcaption></figcaption></figure>
 
 #### **C. Commit Label**
 
@@ -78,13 +78,13 @@ Select the commit labels created while committing to the Version Control System.
 
 For example, **DXTES-19\_EZ-Commit:** here, **DXTES-19** indicates the _commit label_ _name_, and **EZ-Commit** denotes the label created during the **EZ-Commit** process.
 
-<figure><img src="../../../../../.gitbook/assets/image (5121).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/ezmerge-07-commit-label-list.png" alt=""><figcaption></figcaption></figure>
 
-Click on the **`View Revisions`** link for the list of revisions associated with the commit label. A new dialog box appears with the revisions, date/time stamp, comments, and author details. There is a provision to search for specific revisions using the **`Revision Search`** filter in the top-right corner of the dialog box.
+Click on the **`View Revisions`** link for the list of revisions associated with the commit label. A new dialog box appears with the revisions, date/time stamp, comments, and author details. There is a provision to search for specific revisions using the **`Search`** filter in the top-right corner of the dialog box.
 
-<figure><img src="../../../../../.gitbook/assets/image (1945).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/ezmerge-08-commit-label-view-revisions.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../../../../.gitbook/assets/image (2852).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/ezmerge-09-commit-label-revisions.png" alt=""><figcaption></figcaption></figure>
 
 #### **D. Release Label**
 
@@ -92,11 +92,11 @@ You can select the release labels created using the committed revisions and the 
 
 1. Select the **`Merge Type`** as **`Release Label`**.
 
-<figure><img src="../../../../../.gitbook/assets/image (5122).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/ezmerge-10-release-label.png" alt=""><figcaption></figcaption></figure>
 
 1. The **`Release Labels`** field populates with all the available release labels in that repository/branch. If no release label is created for the above repository/ branch, an error notification states, **`"No Release Labels found."`**
 2. Select your **Release Label.**
-3. Click on the **`View Revisions`** link to view the list of revisions for the release label. A new dialog box appears with the revisions, date/time stamp, comments, and author details. There is a provision to search for specific revisions using the **`Revision Search`** filter in the top-right corner of the dialog box.
+3. Click on the **`View Revisions`** link to view the list of revisions for the release label. A new dialog box appears with the revisions, date/time stamp, comments, and author details. There is a provision to search for specific revisions using the **`Search`** filter in the top-right corner of the dialog box.
 
 <figure><img src="../../../../../.gitbook/assets/image (2854).png" alt=""><figcaption></figcaption></figure>
 
@@ -109,7 +109,7 @@ This allows you to choose and promote the ALM user stories to a higher or lower 
 1. Select the **`Merge Type`** as **`ALM Label`**.
 2. The Work Item will gather all of the user stories for which the ALM commits happened in the Source Branch of the chosen Version Control Repository. Click on the **`Search`** (![](<../../../../../.gitbook/assets/image (1559).png>)) icon to find the list of user stories or work items fetched.
 
-<figure><img src="../../../../../.gitbook/assets/image (5123).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/ezmerge-11a-alm-label-field.png" alt=""><figcaption></figcaption></figure>
 
 {% hint style="info" %}
 **Note**: You will not have the option to enter the work item details manually; you need to select the work item from the list fetched.
@@ -182,7 +182,7 @@ This allows you to choose and promote the ALM user stories to a higher or lower 
 3. Enter the **Email ID(s)** to send an email notification of the merge reports.
 4. **Create Commit Label:** To create a commit label for the merge operation, select this checkbox. Choose the **Salesforce** or **Vlocity** commit label type from the drop-down menu.
 
-<figure><img src="../../../../../.gitbook/assets/image (2857).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/ezmerge-12b-commit-label-board-type.png" alt=""><figcaption></figcaption></figure>
 
 1. **Create a GIT Tag:** GIT tags are a simple and effective way to ensure you can keep track of the different versions of your code and the critical quality of Git's version control. GIT Tag operation allows meaningful names to a specific version in the repository.
 2. **Skip Layout/Profile/Perm. Set Access-Setting Duplicity Check:** If you do not want ARM to list all duplicate entries for your layout/profile/permission sets, please select this checkbox. ([Learn More](../../../../arm/arm-features/version-control/ez-merge/merge-conflicts.md))
@@ -190,11 +190,11 @@ This allows you to choose and promote the ALM user stories to a higher or lower 
 
 ## Skip Pre-validation Criteria for Back-Merge Branches
 
-1. **Select the Skip Pre-Validation for Back-Merge Checkbox**:
-   * Navigate to **Merge Settings** under the **Admin** section.
-   * Select the **Skip Pre-Validation for Back-Merge** checkbox.
+1. **Select the Skip Prevalidation for Back Merges Toggle**:
+   * Navigate to **Merge Settings** under the **Settings > Admin settings** section.
+   * Select the **Skip Prevalidation for Back Merges** checkbox.
 
-<figure><img src="../../../../../.gitbook/assets/image (2859).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/admin-settings-12-merge-settings.png" alt=""><figcaption></figcaption></figure>
 
 1. **Perform an EZ-Merge**:
    * Execute a new EZ-Merge from a higher to a lower branch (e.g., INT to DEV).
@@ -226,15 +226,15 @@ Use these options to customize and control your pre-validation merge operations,
 4. **Skip Members Option**:
    * The skip members option will only be visible if it has been configured. Ensure that this configuration is in place if you intend to use this feature.
 
-<figure><img src="../../../../../.gitbook/assets/image (2343).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/ezmerge-15-validate-deployment.png" alt=""><figcaption></figcaption></figure>
 
 **Different Prevalidate Merge Criteria:**
 
 1. **Generate Diff Report:** Select this option to auto-generate a code difference report on completion of the commit.
-2. **Run Static code Analysis:** Select this option if you want to run a [static code analysis tool](https://www.autorabit.com/products/codescan/) to identify potential software quality issues before the code moves to production. Similar to "**Generate Diff Report,"** this option will also be auto-selected by default if the criteria are set globally (under the **My Account > Commit Validation - Approval Settings** section).
+2. **Run Static code Analysis:** Select this option if you want to run a [static code analysis tool](https://www.autorabit.com/products/codescan/) to identify potential software quality issues before the code moves to production. Similar to "**Generate Diff Report,"** this option will also be auto-selected by default if the criteria are set globally (under the **Settings > Admin settings > Commit Validation - Approval Settings** section).
    * For _ApexPMD, Checkmarx, CodeScan,_ and _SonarQube_: ARM allows you to set the criteria for running the SCA tool, whether to run on all supported metadata types from the full source or to run on the newly added components.
 
-<figure><img src="../../../../../.gitbook/assets/image (3676).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/ezmerge-16-sca.png" alt=""><figcaption></figcaption></figure>
 
 {% hint style="info" %}
 **Important Note**: Whenever a code analysis is triggered, ARM will wait up to **5** hours for a response. If the code analysis is not completed within 5 hours, ARM will throw a timeout exception error. This applies to all SCA tools.
@@ -257,7 +257,7 @@ Use these options to customize and control your pre-validation merge operations,
 * **Ignore installed components:** When selected, ARM will scan for the components that are deployed, and if there are any managed package components located in the destination branch, these components will be excluded from the metadata.zip files while the remaining components are deployed.
 * **Apex Test Level:** Choose your [Apex Test Level](https://knowledgebase.autorabit.com/product-guides/arm/arm-features/deployment/apex-unit-tests) to validate your merge.
 
-<figure><img src="../../../../../.gitbook/assets/image (3677).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/ezmerge-15-validate-deployment (1).png" alt=""><figcaption></figcaption></figure>
 
 * **Apex Test Class selection:**
 
@@ -275,8 +275,8 @@ Select Org 2 by clicking on the drop-down of destination:
 
 **Points to Remember**:
 
-1. **Prevalidate Merge** section will only be visible if the Admin has enabled the **'Merge Setting'** checkbox under the **My Account** section.
-2. Users with the **'Merge Review Overridable'** role have special permission to check or uncheck the pre-validate option. However, each time they try to commit to the branch, a notification alert mail gets triggered to the email ID as specified in **My Account > Merge Settings**.
+1. **Prevalidate Merge** section will only be visible if the Admin has enabled the **'Merge Setting'** checkbox under the **Settings > Admin settingsSettings > Admin settings** section.
+2. Users with the **'Merge Review Overridable'** role have special permission to check or uncheck the pre-validate option. However, each time they try to commit to the branch, a notification alert mail gets triggered to the email ID as specified in **Settings > Admin settings > Merge Settings**.
 3. **Prevalidate Merge** section will not be displayed for Version control repositories registered in the **'SFDX'** structure.
 4. Suppose the meta-XML file does not exist in the Destination Branch and is available in the Source Branch. The meta-XML file is copied from the source to the destination branch before committing to the remote repository. The newly added meta-XML file will be added to the files list, committed to the remote repository, and added to the **Validate Deployment** package.
 5. Based on the permission assigned by your Admin, you will see the options in the active state. Suppose your Admin has assigned you permission to run a static code analysis tool only to review your code before merging them. In that case, the **Run Static Code Analysis** option will remain inactive, while other options will remain disabled or won't be seen.
@@ -289,15 +289,15 @@ You can update the status of the ALM work item through the **ALM Integration** s
 1. Select the **ALM label**.
 2. Select the **Project** and the **sprint** for which the commit is planned.
 3. Select the **Work Item,** and the **Current Status** for the work item gets auto-populated. This allows you to update the ALM for the Merge operation with or without changing the current work item status. Click on the **+** icon to add another work item and update its status.
-4. Click on either **Dry Run** or **Validate & Merge**.
+4. Click on either **Dryrun** or **Validate and merge**.
 
-<figure><img src="../../../../../.gitbook/assets/image (3680).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/ezmerge-17-alm-integration.png" alt=""><figcaption></figcaption></figure>
 
 | Dry Run                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    | Validate & Merge                                                                                                                                                                                                                                                                                                                                                                                                            |
 | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | <ul><li>The dry run option will show the user how the merge will execute without making any changes.</li><li>Don’t merge anything; show what would be done.</li><li>Lists what will be pushed to the Integration branch from the Dev branch.</li><li>The status shows as <strong>"MERGE NOT COMMITTED."</strong></li><li>View the conflicts if there are any during the dry run merge. Later, it will ask to initiate a merge in the <strong>View Conflict</strong> screen, which gets converted to a standard validation merge.</li></ul> | <ul><li>Changes are validated and later merged from the Dev branch to the Integration branch without committing to the remote repository.</li><li>The difference report and the static code analysis report are published based on the delta and shared with the user.</li><li>The admin/reviewer can approve or reject the changes.</li><li>The user can merge the changes to the remote repository if approved.</li></ul> |
 
-<figure><img src="../../../../../.gitbook/assets/image (3681).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/ezmerge-14-dryrun-validate-merge.png" alt=""><figcaption></figcaption></figure>
 
 5. A notification appears that the merge request has been submitted for Entire Branch and Single Revision merge types. Click **OK**, and you will be auto-redirected to the **Commits** screen, where you can find the status of the initiated merge.
 
@@ -333,18 +333,18 @@ For merge labels that are either in progress or have some conflicts, in such a s
 Below are the reasons why ARM rejects your merge request:
 
 * It will be auto-rejected if the proper **merge criteria** are not enabled. The merge criteria must be enabled before you perform the jobs.
-  * Navigate to **Admin > My Account > Merge Settings** to select the proper merge criteria. Click [Here](https://knowledgebase.autorabit.com/product-guides/arm/arm-administration/user-management/manage-users-account-settings#id-9-merge-settings) for a more detailed explanation.
+  * Navigate to **Settings > Admin settings > Merge Settings** to select the proper merge criteria. Click [Here](https://knowledgebase.autorabit.com/product-guides/arm/arm-administration/user-management/manage-users-account-settings#id-9-merge-settings) for a more detailed explanation.
 * **Workspaces** is wrongly configured:
   * Search for the workspace id which has the name of the source & target branch and reset that workspace. Once the workspace reset is complete, trigger a new merge.
 * Failed to meet the actual code coverage criteria
-  * Please update the merge criteria as needed by disabling code coverage under **Admin > My Account > Merge Settings**.
+  * Please update the merge criteria as needed by disabling code coverage under **Settings > Admin settings > Merge Settings**.
 
 ### Is it possible with ARM to limit merge approval to only one specific branch and not to others? <a href="#is-it-possible-with-arm-tool-to-have-merge-approval-only-for-one-specific-branch-and-not-for-others" id="is-it-possible-with-arm-tool-to-have-merge-approval-only-for-one-specific-branch-and-not-for-others"></a>
 
 We don't have a feature to limit approvals to specific branches right now. However, there are a few options that can assist you in obtaining merge approval for a specific branch:
 
-* When performing a merge, make sure none of the options under **New EZ Merge > Prevalidation Merge** are selected; this allows you to merge without approval.
-* Under **Admin > MyAccount > Merge Settings**, make sure the '**disable merge self-approval'** checkbox is not selected.
+* When performing a merge, make sure none of the options under **Create EZ-Merge > Merge review settings** are selected; this allows you to merge without approval.
+* Under **Settings > Admin settings > Merge Settings**, make sure the '**disable merge self-approval'** checkbox is not selected.
 
 ### How can I get rid of a malformed duplicate file in the merge? <a href="#how-can-i-get-rid-of-a-malformed-duplicate-file-in-the-merge" id="how-can-i-get-rid-of-a-malformed-duplicate-file-in-the-merge"></a>
 

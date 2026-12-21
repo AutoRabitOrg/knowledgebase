@@ -18,12 +18,12 @@ With this enhancement, the **Next** and **Save Template** buttons support click-
 * Clicking **Next** or **Save Template** validates the required information.
 * Missing or invalid fields are highlighted with inline error messages displayed directly below them.
 
-<figure><img src="../../../../../.gitbook/assets/image (145).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/labels-06-commit-template-required-fields.png" alt=""><figcaption></figcaption></figure>
 
 * ARM automatically scrolls to and focuses on the first missing required field.
 * Validation messages disappear as users provide valid information.
 
-<figure><img src="../../../../../.gitbook/assets/image (153).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/labels-07-commit-template-select-metadata-message.png" alt=""><figcaption></figcaption></figure>
 
 #### 2. Validation Across Commit Template Steps
 

@@ -16,7 +16,7 @@ Before registering AzureDevOps Repository with ARM, you must check off some of t
 ### #2 Store your Azure credential in ARM
 
 1. Log in to your ARM account.
-2.  Hover your mouse over the Admin module and click on the Credentials tab.<br>
+2.  Hover your mouse over the Settings module and click on the Credentials tab.<br>
 
     ![](<../../../../../.gitbook/assets/unknown (1).webp>)
 3. Next, click on Create Credential from the right navigation bar.
@@ -30,15 +30,15 @@ Before registering AzureDevOps Repository with ARM, you must check off some of t
 ### #3 Registering a GIT repository in ARM
 
 1. Log in to your ARM account.
-2.  Hover your mouse over the Admin module and click on VC Repo's.<br>
+2.  Hover your mouse over the Settings module and click on Repositories.<br>
 
-    ![Click on VC Repo's](<../../../../../.gitbook/assets/unknown (12).webp>)
+    ![Click on Repositories](../../../../../.gitbook/assets/vcrepo-12-settings-menu-full.png)
 3.  Click on Register Repository.<br>
 
-    ![Click on Register Repository](<../../../../../.gitbook/assets/unknown (13).webp>)
-4.  Select the Version Control System as GIT on the Register Repository page.<br>
+    ![Click on Register Repository](../../../../../.gitbook/assets/vcrepo-13-register-drawer-full.png)
+4.  Select the Git provider as Azure DevOps on the Register Repository page.<br>
 
-    ![Select the VCS as GIT](<../../../../../.gitbook/assets/unknown (14).webp>)
+    ![Select the Git provider](../../../../../.gitbook/assets/vcrepo-14-git-provider-full.png)
 5. Enter the name of the repository to display it locally.
 6. Paste the Repository URL that Azure provides you.
 7. Choose the correct user's Credentials from the list. To create new credentials, click on the “+”.
@@ -49,12 +49,12 @@ Note: Click Test Connection to check if the connection has been authenticated or
 
 8. The Default Branch selection will be in disabled mode by default. Click the icon to fetch and list all the available branches on your remote repository.
 9. Select one of the default branches from the list.
-10. Once the registration is done, you can find the newly added repository on VC Repo's home page.
+10. Once the registration is done, you can find the newly added repository on Repositories home page.
 
 #### Points to Remember:
 
-1. Select the Enable SFDX checkbox to register your Azure repository in the SFDX structure.
-2. Select the Enable nCino checkbox if you want to register the Azure repository with nCino objects included. To quickly identify nCino-registered Version Control Repositories among all other repositories, nCino logos are marked in front of the Repository Label.
+1. Select the Is this a DX Repo? toggle to register your Azure repository in the SFDX structure.
+2. Select the Is this an nCino Repo? toggle if you want to register the Azure repository with nCino objects included. To quickly identify nCino-registered Version Control Repositories among all other repositories, nCino logos are marked in front of the Repository Label.
 3. The user can enable their Version Control Repository with SFDX or nCino enabled. Both cannot be enabled at the same time.
 
 ### Creating a Personal Access Token
@@ -68,7 +68,7 @@ This section guides you through creating your personal access token directly on 
 
     <figure><img src="../../../../../.gitbook/assets/image (3394).png" alt=""><figcaption></figcaption></figure>
 
-    &#x20;\
+    \
     Click on New token.
 3. Give your token a descriptive name.
 4. Select the scopes or permissions you want to grant this token. Select repo to use your token to access repositories from the command line.
@@ -80,5 +80,3 @@ This section guides you through creating your personal access token directly on 
 {% hint style="info" %}
 Important Note: Treat your tokens like passwords and keep them secret. When working with the API, use tokens as environment variables instead of hardcoding them into your programs.
 {% endhint %}
-
-&#x20;

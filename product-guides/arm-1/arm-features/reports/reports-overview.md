@@ -36,7 +36,7 @@ Also, users have the option to produce reports either weekly, monthly, yearly, o
 
 ### Downloading Reports <a href="#downloading-reports" id="downloading-reports"></a>
 
-Select the required date range to download under the Analytics screen, Click on **Fetch Latest reports**.\
+Select the required date range to download under the Analytics screen, Click on **Fetch Latest Reports**.\
 \
 Click on **Download** you can export the report to a Zip format.\
 <br>

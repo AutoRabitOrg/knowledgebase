@@ -8,7 +8,7 @@
 
 AutoRABIT ARM has enhanced the **EZ-Merge workflow** with automatic field population and improved required-field validation to simplify merge operations and reduce repetitive manual entry.
 
-With this enhancement, ARM automatically populates known values based on the selected source branch and the organization's Merge Review Settings. Additionally, the **Dry Run** and **Merge** buttons remain enabled, allowing users to identify and correct missing required information through inline validation messages.
+With this enhancement, ARM automatically populates known values based on the selected source branch and the organization's Merge Review Settings. Additionally, the **Dryrun** and **Merge** buttons remain enabled, allowing users to identify and correct missing required information through inline validation messages.
 
 ### What's New?
 
@@ -29,7 +29,7 @@ All automatically populated values remain editable, allowing users to review and
 
 The EZ-Merge workflow now provides clearer validation when required information is missing.
 
-* The **Dry Run** and **Merge** buttons remain enabled even when required fields are incomplete.
+* The **Dryrun** and **Merge** buttons remain enabled even when required fields are incomplete.
 * Clicking either button validates the required fields.
 * Missing required fields are highlighted with a **red border** and an inline error message below the field.
 * Users remain on the current screen until all required information is completed.
@@ -37,12 +37,12 @@ The EZ-Merge workflow now provides clearer validation when required information 
 
 ### How It Works
 
-1. Navigate to **Version Control > EZ-Merge** in the New UI.
+1. Navigate to **Create new > EZ-Merge** in the New UI.
 2. Select the required repository and source branch.
 3. ARM automatically populates the **Target Branch** based on the selected source branch's parent.
 4. Review the automatically populated **Reviewer Emails, Deployment Validation, and Static Code Analysis** settings.
 5. Modify any values if required.
-6. Click **Dry Run** or **Merge** to proceed.
+6. Click **Dryrun** or **Merge** to proceed.
 7. If required information is missing, ARM highlights the corresponding fields and displays inline validation messages.
 8. Complete the missing information and continue with the operation.
 

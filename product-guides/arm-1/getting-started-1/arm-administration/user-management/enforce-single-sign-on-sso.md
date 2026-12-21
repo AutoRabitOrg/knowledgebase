@@ -6,8 +6,8 @@ Enforcing **Single Sign-On (SSO)** guarantees that every team member authenticat
 
 ## Enforce SSO for All Users
 
-1. Open **My Account**.
-2. In **SSO Configuration**, tick **Disable login with AutoRABIT credentials**.
+1. Open **Settings › Admin settings**.
+2. In **SSO Configuration**, tick **Disable login with ARM credentials**.
 3. Click **Save**.
 
 From now on, all users must log in via SSO. Org Administrators can still sign in with either SSO **or** their AutoRABIT username/password—useful for IdP outages.
@@ -18,7 +18,7 @@ From now on, all users must log in via SSO. Org Administrators can still sign in
 
 An Org Admin can exempt individuals (e.g., contractors) from SSO without disabling it globally.
 
-1. Go to **Admin › Users**.
+1. Go to **Settings › Users**.
 2. Select the user(s) you want to exempt.
 3. Untick the **Enforce SSO** checkbox next to their names.
 4. Click **Save**.
@@ -26,7 +26,7 @@ An Org Admin can exempt individuals (e.g., contractors) from SSO without disabli
 <figure><img src="../../../../../.gitbook/assets/image.gif" alt="Unchecking Enforce SSO for selected users"><figcaption></figcaption></figure>
 
 {% hint style="info" %}
-* Enabling **Disable login with AutoRABIT credentials** auto-checks **Enforce SSO** for every user.
+* Enabling **Disable login with ARM credentials** auto-checks **Enforce SSO** for every user.
 * You can override on a per-user basis at any time.
 {% endhint %}
 

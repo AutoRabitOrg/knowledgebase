@@ -28,7 +28,7 @@ Before you begin, ensure that:
 
 The OAuth configuration fields are displayed.
 
-<figure><img src="../../../../../.gitbook/assets/A3C87E72-FF16-4A25-9828-009FABF1E5A6.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/ezcommit-20-register-repo-gitlab-oauth.png" alt=""><figcaption></figcaption></figure>
 
 #### Step 2: Copy the Callback URL
 

@@ -13,7 +13,7 @@ AutoRABIT ARM has enhanced the **Merge Request** creation process in the New UI 
 
 ### How It Works
 
-1. Navigate to **Version Control → Merge Request** in the New UI.
+1. Navigate to **Create new → Merge request** in the New UI.
 2. Select the repository and Source Branch. The Target Branch is automatically populated based on the configured default.
 3. Enter the required Merge Request details.
 4. Click **Create Merge Request**. If mandatory fields are missing, ARM highlights them and displays inline validation messages.

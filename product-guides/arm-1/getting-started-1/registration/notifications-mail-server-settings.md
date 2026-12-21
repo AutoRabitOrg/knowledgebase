@@ -11,7 +11,7 @@ You can use the mail server settings in this article to manually set up your ema
 Begin the process by hovering your mouse over the **Settings** module and selecting the option: **Notifications**.\
 <br>
 
-<figure><img src="../../../../.gitbook/assets/image (4745).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/admin-27-settings-menu-notifications.png" alt=""><figcaption></figcaption></figure>
 
 You’ll then be presented with a screen divided into **Mail Settings,** **Send a Test Mail,** and **Teams/Slack Settings** sections.
 
@@ -43,9 +43,9 @@ You won't be able to switch back to the default AutoRABIT mail preferences once 
 
 #### Send a Test Mail <a href="#send-a-test-mail" id="send-a-test-mail"></a>
 
-Before using your customized email style, be sure to preview it once to be sure everything is displaying correctly. Simply enter your email address in the **Recipient** field and click on the **Test** button to receive a test mail notification. Sample email notification attached.
+Before using your customized email style, be sure to preview it once to be sure everything is displaying correctly. Simply enter your email address in the **Send a test email** field and click on the **Send** button to receive a test mail notification. Sample email notification attached.
 
-<figure><img src="../../../../.gitbook/assets/image (1766).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/admin-28-send-test-email.png" alt=""><figcaption></figcaption></figure>
 
 #### Teams/Slack Settings <a href="#teamsslack-settings" id="teamsslack-settings"></a>
 

@@ -29,7 +29,7 @@ ARM supports the following SCA tools:
 Add an SCA tool to any build or continuous integration (CI) job:
 
 1. Log in to ARM.
-2. Navigate to **`Admin > Plugins`**.
+2. Navigate to **`Settings > Admin settings > Integration Settings`**.
 3. In **`Static Code Analysis`**, select the tool you want to enable for builds or CI jobs.
 
 #### 3.1 Integrate Apex PMD <a href="#id-31-integrate-apex-pmd" id="id-31-integrate-apex-pmd"></a>
@@ -50,7 +50,7 @@ Apex PMD ships with a comprehensive default rule set, but you can supply your ow
    * **`Select Credential`** – choose or create credentials (see _Create User’s Credentials_).
 3. Click **Test Connection**.
 4. Click **Save**.
-5. Click **Save** again on **My Account**.
+5. Click **Save** again on **Admin settings**.
 
 #### 3.3 Integrate CodeScan <a href="#id-33-integrate-codescan" id="id-33-integrate-codescan"></a>
 
@@ -73,7 +73,7 @@ Apex PMD ships with a comprehensive default rule set, but you can supply your ow
 
 **Excluding a file in ARM + CodeScan**
 
-1. Go to **`Admin > My Account > Plugins > Static Code Analysis`**.
+1. Go to **`Settings > Admin settings > Integration Settings > Static Code Analysis`**.
 2.  Click **Edit** for CodeScan.<br>
 
     ![Edit](<../../../../.gitbook/assets/unknown (30).webp>)
@@ -125,7 +125,7 @@ Create files with the exact names:
    * Click **Edit**.
    * Use **`Choose File`** to upload any of the config files above.
    * Click **Save**.
-3. Click **Save** again on **My Account**.
+3. Click **Save** again on **Admin settings**.
 
 #### 3.5 Integrate SonarQube <a href="#id-35-integrate-sonarqube" id="id-35-integrate-sonarqube"></a>
 
@@ -141,7 +141,7 @@ Create files with the exact names:
 3. Choose **host type** (cloud or on-premises). If cloud, enter the **Organization key**.
 4. Select or create **credentials** (use the token in the **Password** field).
 5. Click **Test Connection**, then **Save**.
-6. Click **Save** again on **My Account**.
+6. Click **Save** again on **Admin settings**.
 
 {% hint style="info" %}
 **Note:**\
@@ -152,8 +152,8 @@ If no Master (baseline) analysis exists, ARM shows a prompt recommending you run
 
 You can enforce pass/fail thresholds for SCA across CI jobs, deployments, and gated commits.
 
-1. Go to **`Admin > My Account > Validation Criteria – Static Code Analysis`**.
-2. Select **`Enable Validation Criteria – SCA`**.
+1. Go to **`Settings > Admin settings > Validation Criteria – Static Code Analysis`**.
+2. Select **`Enable validation criteria - SCA`**.
 3.  For each tool, define priority/severity thresholds (e.g., Apex PMD priorities 1–5). Use **`+`** to add multiple thresholds.<br>
 
     ![Setting Global Criteria for SCA](<../../../../.gitbook/assets/unknown (33).webp>)
@@ -200,13 +200,13 @@ ARM also enforces SCA during EZ-Commits.<br>
 
 ![Commit Validation - Approval Settings](<../../../../.gitbook/assets/unknown (34).webp>)
 
-1. Go to **`Admin > My Account > Commit Validation – Approval Settings`**.
-2. Select **`Enable criteria-based review process`**.
-3. Check **`Should pass validation criteria for Static Code Analysis`** and choose one or more tools.
+1. Go to **`Settings > Admin settings > Commit Validation – Approval Settings`**.
+2. Select **`Use Criteria-Based Review`**.
+3. Check **`Validation Criteria (For SCA Tools Below)`** and choose one or more tools.
 4. Optional:
    * **Auto-reject commit process if the criteria are not met** – reject automatically.
-   * **Auto-approve on commit validation** – approve when thresholds pass.
-   * **Auto-commit on approval** – commit immediately after approval.
+   * **Auto-approve Validated Commits** – approve when thresholds pass.
+   * **Auto Commit on Approval** – commit immediately after approval.
 
 ### 7. Running an SCA during deployment <a href="#id-7-running-an-sca-during-deployment" id="id-7-running-an-sca-during-deployment"></a>
 

@@ -27,10 +27,10 @@ That means fewer manual edits, fewer post-deployment fixes, and more predictable
 1. Log in to ARM.
 2.  Go to **Settings › Search and Substitute**.<br>
 
-    <figure><img src="../../../../.gitbook/assets/image (2488).png" alt="" width="231"><figcaption></figcaption></figure>
-3.  Click **Create Rule**.<br>
+    <figure><img src="../../../../.gitbook/assets/admin-31-settings-menu-search-substitute.png" alt=""><figcaption></figcaption></figure>
+3.  Click **Create rule**.<br>
 
-    <figure><img src="../../../../.gitbook/assets/image (2489).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../../../../.gitbook/assets/admin-29-search-and-substitute.png" alt=""><figcaption></figcaption></figure>
 
 Each rule has a **label** plus one or more **parameters**.
 
@@ -38,7 +38,7 @@ Each rule has a **label** plus one or more **parameters**.
 
 ### Rule Parameters Explained <a href="#rule-parameters" id="rule-parameters"></a>
 
-<figure><img src="../../../../.gitbook/assets/image (2490).png" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/admin-30-create-rule.png" alt=""><figcaption></figcaption></figure>
 
 | #     | Field             | Purpose                                                                                  |
 | ----- | ----------------- | ---------------------------------------------------------------------------------------- |

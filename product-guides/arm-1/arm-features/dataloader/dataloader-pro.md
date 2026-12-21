@@ -11,16 +11,16 @@ DataLoader Pro plays a crucial role in migrating data from a source sandbox to a
 #### Step-By-Step Guide:
 
 1. Log in to ARM application
-2. Click on the PRO option in the left side navigation
-3.  Open **DataLoader ▸ Pro** and click **Create new job**.
+2. Click on Dataloader > Dataloader Pro in the left side navigation
+3.  Open **Dataloader ▸ Dataloader Pro** and click **Dataloader pro job**.
 
-    <figure><img src="../../../../.gitbook/assets/1 - DL PRO.png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../../../../.gitbook/assets/dataloader-06-pro-list.png" alt=""><figcaption></figcaption></figure>
 4.  In **Create DataLoader Job – Login and select object**, choose the **Source Org** and **Destination Org** from the dropdowns.<br>
 
-    <figure><img src="../../../../.gitbook/assets/2 - DL PRO.png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../../../../.gitbook/assets/dataloader-08-pro-create-orgs.png" alt=""><figcaption></figcaption></figure>
 5.  Click **Login and fetch objects** to authenticate and load available objects from the source org
 
-    <figure><img src="../../../../.gitbook/assets/3 - DL PRO.png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../../../../.gitbook/assets/dataloader-09-pro-objects-fetched.png" alt=""><figcaption></figcaption></figure>
 6.  ### Select the source object
 
     The Create Dataloader Job flow starts in the Login and select object step. The source org and destination org are selected, and Login and fetch objects retrieves the available objects from the selected source org.

@@ -14,13 +14,13 @@ A Salesforce administrator makes configuration changes directly in a sandbox or 
 ### Procedure <a href="#procedure" id="procedure"></a>
 
 1. Log in to ARM.
-2. From the top navigation bar, select **`Create New > New CI Job`**.
+2. From the left navigation, select **`Create new > CI job`**.
 
-<figure><img src="../../../../../.gitbook/assets/image (2780).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/ci-01-create-new-ci-job-menu.png" alt=""><figcaption></figcaption></figure>
 
-1.  Click the **Backup to Version Control** tile.
+1.  Click the **Backup to version control** tile.
 
-    <figure><img src="../../../../../.gitbook/assets/image (3733).png" alt="Backup to Version Control job tile"><figcaption><p>Backup to Version Control</p></figcaption></figure>
+    <figure><img src="../../../../../.gitbook/assets/ci-02-ci-job-types.png" alt="Backup to Version Control job tile"><figcaption><p>Backup to version control</p></figcaption></figure>
 2. Enter a descriptive **Job name**.
 3. Add a short **Description**.
 4. (Optional) Assign the job to a **Group** for easier filtering, or click **`+`** to create a new group.

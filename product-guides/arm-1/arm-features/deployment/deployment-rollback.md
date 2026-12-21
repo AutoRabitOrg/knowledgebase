@@ -30,7 +30,7 @@ With this enhancement, users can selectively roll back metadata from the complet
 To initiate a rollback:
 
 1. Log in to AutoRABIT ARM.
-2. Navigate to **Deployment > Deployment History**.
+2. Navigate to **Deployment > History**.
 3. Locate the deployment execution you want to roll back.
 4. Click the **Rollback** option associated with the deployment.
 5. The Rollback screen opens, displaying the available metadata selection options.
@@ -131,7 +131,7 @@ Once all eligible metadata has been successfully rolled back, the Rollback optio
 
 #### Steps to Perform an Additional Rollback
 
-1. Navigate to **Deployment > Deployment History**.
+1. Navigate to **Deployment > History**.
 2. Locate the original deployment execution.
 3. Click **Rollback**.
 4. Select either **All Metadata** or **Revision Based Changes**.
@@ -219,4 +219,3 @@ This provides traceability for the rollback operations performed against a parti
 * Existing Salesforce deployment validations and dependency handling continue to apply.
 * Revision-based rollback does not automatically resolve Salesforce metadata dependencies.
 * Salesforce data rollback is not supported by this enhancement.
-

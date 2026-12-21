@@ -16,18 +16,18 @@ Components are retrieved and committed from a Salesforce org to a version contro
 1. Log in to your ARM account.
 2.  Hover your mouse over the **`Settings`** module and click on **`Branching Baseline`**.<br>
 
-    <figure><img src="../../../../../.gitbook/assets/image (1999).png" alt="" width="233"><figcaption></figcaption></figure>
-3.  From the Branching Baseline screen, click on New Branching Baseline.\
+    <figure><img src="../../../../../.gitbook/assets/sforg-18-settings-branching-baseline.png" alt=""><figcaption></figcaption></figure>
+3.  From the Branching Baseline screen, click New branching baseline.\
     <br>
 
-    <figure><img src="../../../../../.gitbook/assets/image (2000).png" alt=""><figcaption></figcaption></figure>
-4. The Branching Baseline screen appears where you need to fill in the details listed below:
-   1. Enter a Label Name.
+    <figure><img src="../../../../../.gitbook/assets/sforg-15b-branching-baseline-new.png" alt=""><figcaption></figcaption></figure>
+4. The New branching baseline screen appears where you need to fill in the details listed below:
+   1. Enter a Label name.
    2. Select your Salesforce Org as the source of the commit.
    3.  Select your Repository and Branch to which you would like to commit code.\
        <br>
 
-       <figure><img src="../../../../../.gitbook/assets/image (2001).png" alt="" width="563"><figcaption></figcaption></figure>
+       <figure><img src="../../../../../.gitbook/assets/sforg-17-branching-baseline-options.png" alt=""><figcaption></figcaption></figure>
 
 {% hint style="info" %}
 **Important Note:** For Version Control registered in the SFDX structure, specify the Source Folder from where the metadata will get fetched. If you cannot view the source folder in the drop-down, the source folder is not listed in the Package Directory under the sfdx-project.json file in your local directory. For a detailed procedure of adding the source folder in the Package Directory, do refer to the article: [Salesforce DX metadata format](https://knowledgebase.autorabit.com/product-guides/arm/arm-features/salesforce-dx/salesforce-dx-metadata-format).
@@ -40,11 +40,11 @@ Components are retrieved and committed from a Salesforce org to a version contro
 {% endhint %}
 
 6. Delete existing metadata and commit new changes: This option will delete all existing metadata and commit all the metadata members from the Salesforce org to the Version Control repository, thereby deleting the existing contents of a branch before the Baseline operation. In short, if you want zero components in your repository, then this option will allow you to delete all the existing metadata and commit all the metadata members from the salesforce org to the version control repository.
-7. Use Bulk Retrieve: This option retrieves the components in batches. The users need to specify the batch size for Profile components and other components in which they will get retrieved.
+7. Use bulk retrieve: This option retrieves the components in batches. The users need to specify the batch size for Profile components and other components in which they will get retrieved.
 8. Specify the batch size for both profile and remaining components to retrieve records: You need to specify for profile components and other components in which ARM will retrieve. So, the default size for the profile is 500, and for other components is 2,000. You can modify it as per your requirement. Bulk retrieval helps run large jobs that would exceed normal processing limits—you can deploy up to 10,000 files at once or a maximum size of 14MB. Using Batch Size, you can process records in batches to stay within platform limits. If you have a lot of records, processing records through batches is the best option.
-9. When the user selects Salesforce as the retrieval type in the Branching Baseline screen, the system automatically fetches the Automatically Exclude Salesforce Option along with the metadata list based on the global configuration set by the Admin. The user can review these settings and, if necessary, modify the metadata exclusions by adjusting the list according to their specific requirements.
-10. Click OK. A notification pops up displaying that the branching baseline operation is initiated.
-11. You will be redirected to the Branching Baseline summary page, where you can find the status of your branching baseline operation recently created. The status column will indicate whether your baseline operation was completed or failed.
+9. When the user selects Salesforce as the retrieval type in the New branching baseline screen, the system automatically fetches the Exclude Salesforce Metadata option along with the metadata list based on the global configuration set by the Admin. The user can review these settings and, if necessary, modify the metadata exclusions by adjusting the list according to their specific requirements.
+10. Click Create. A notification pops up displaying that the branching baseline operation is initiated.
+11. You will be redirected to the Branching baseline page, where you can find the status of your branching baseline operation recently created. The status column will indicate whether your baseline operation was completed or failed.
 
 {% hint style="info" %}
 **Point to Note:** Branching baseline commits for the SVN repository may take 10 minutes to complete.
@@ -52,7 +52,7 @@ Components are retrieved and committed from a Salesforce org to a version contro
 
 **More Options**
 
-<figure><img src="../../../../../.gitbook/assets/image (2002).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/sforg-19-branching-baseline-row.png" alt=""><figcaption></figcaption></figure>
 
 1. Info: This will give information about the Salesforce Org and the Version Control Repository/ Branch selected for the Branching Baseline operation.
 2. Revision #: View the revision generated at the Version Control along with the filename status. You can even download the report if required.

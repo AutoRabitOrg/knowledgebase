@@ -163,7 +163,7 @@ Also, the internal direction is to be clear that **one ECA per customer org** ca
 
 After the configuration in Salesforce is complete, and you have obtained the ClientID and Client Secret, we can go to ARM to create the connection
 
-In the menu, click Salesforce org and click Register Salesforce org.
+In the menu, go to Settings > Salesforce Org and click Register Salesforce org.
 
 <figure><img src="../../../../../.gitbook/assets/45539562-22e5-43c8-a071-1c4c8c29187c.png" alt=""><figcaption></figcaption></figure>
 

@@ -37,15 +37,15 @@ The **Salesforce Org User** field under **My Profile > Org Registration** is aut
 
 ### How It Works
 
-1. Navigate to **Version Control > EZ-Commit** in the New UI.
+1. Navigate to **Create new > EZ-Commit** in the New UI.
 2. Start a new EZ-Commit operation and select the required Salesforce org.
 
-<figure><img src="../../../../../.gitbook/assets/image (70).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/ezcommit-13-new-commit-form (1).png" alt=""><figcaption></figcaption></figure>
 
 3. Review the automatically populated author information and other available values.
 4. When creating a new branch, review the default Parent Branch, Credentials, and suggested Branch Display Name.
 
-<figure><img src="../../../../../.gitbook/assets/image (76).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/ezcommit-16-create-branch.png" alt=""><figcaption></figcaption></figure>
 
 5. Review the suggested Commit Label, Commit Comment, and Reviewer Email.
 

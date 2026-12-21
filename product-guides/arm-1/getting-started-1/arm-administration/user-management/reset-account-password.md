@@ -33,12 +33,12 @@ Alternatively, users with administrator permissions can reset passwords for sub-
 To reset a user's password:
 
 1. Log in to your ARM account.
-2. Hover your mouse over the **`Settings`** tab and click on **`Manage Users`**.
+2. Hover your mouse over the **`Settings`** tab and click on **`Users`**.
 3. Locate the user whose password you want to reset.
-4.  Click on **Actions** and then Click on **`Reset`**.\
+4.  Click on **Actions** and then Click on **`Send reset password email`**.\
     <br>
 
-    <figure><img src="../../../../../.gitbook/assets/Screenshot 2025-08-16 at 7.26.30 PM.png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../../../../../.gitbook/assets/users-04-actions-menu (2).png" alt=""><figcaption></figcaption></figure>
 5. On the next screen, there are two options to choose from:
    * **`Auto-generate password:`** This option automatically generates a new password and is emailed to the user account. Once the password is received, users must log in and change it to something they can easily remember.
    *   **`Let me create the password:`** This option allows users with the 'Admin' role or 'Manage Users' role permissions to create a password on behalf of users.\
@@ -57,7 +57,7 @@ New passwords must meet the following criteria:
 
 ### Troubleshooting <a href="#troubleshooting" id="troubleshooting"></a>
 
-No email received? If you don't see the email in your inbox:&#x20;
+No email received? If you don't see the email in your inbox:
 
 * Check your **spam/junk** folder
 * Try to **reset your password** again
@@ -65,19 +65,19 @@ No email received? If you don't see the email in your inbox:&#x20;
 
 ### Change Your Password <a href="#change-your-password" id="change-your-password"></a>
 
-Use the following steps to change your current password:&#x20;
+Use the following steps to change your current password:
 
 1. Log in to your ARM account.
-2.  Click on your name in the top right corner and click on **`Change Password`**.<br>
+2.  Click on the user icon in the top right corner and click on **`Change password`**.<br>
 
-    <figure><img src="../../../../../.gitbook/assets/image (2530).png" alt="" width="241"><figcaption></figcaption></figure>
-3.  Enter your **`Old Password`** and **`New Password,`** then re-enter your **`New Password`** to confirm.\
+    <figure><img src="../../../../../.gitbook/assets/users-16-user-menu-change-password.png" alt=""><figcaption></figcaption></figure>
+3.  Enter your **`Current Password`** and **`New Password,`** then re-enter your **`New Password`** to confirm.\
     <br>
 
-    <figure><img src="../../../../../.gitbook/assets/image (2531).png" alt="" width="375"><figcaption></figcaption></figure>
+    <figure><img src="../../../../../.gitbook/assets/users-17-change-password.png" alt=""><figcaption></figcaption></figure>
 4. Your new password takes effect immediately.
 
-FAQ:&#x20;
+FAQ:
 
 ### How many times can I attempt to log in before being locked out of my account?
 

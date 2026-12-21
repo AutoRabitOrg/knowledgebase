@@ -2,22 +2,22 @@
 
 The code coverage report provides information about the Apex tests that are run, the covered classes, the assertions that have failed, and the percentage of the code covered by the test execution for an org.
 
-* To view the code coverage report, it needs to generate first.&#x20;
+* To view the code coverage report, it needs to generate first.
 * Also, it's a good idea to delete the existing Apex class data from your Salesforce org before performing the code coverage.
 
 ### Generating the code coverage report <a href="#generating-the-code-coverage-report" id="generating-the-code-coverage-report"></a>
 
-1. Hover your mouse over the **Admin** module and select the option: **SF Org Mgmt.**
+1. Hover your mouse over the **Reports** module and select the option: **Code Coverage.**
 
 <figure><img src="../../../../.gitbook/assets/image (1024).png" alt="" width="237"><figcaption></figcaption></figure>
 
-2. Select the **Salesforce Org** and click on **Generate Code Coverage Report.**&#x20;
+2. Select the **Salesforce Org** and click on **Generate code coverage report.**
 
-<figure><img src="../../../../.gitbook/assets/image (1025).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/deploy-24-code-coverage-reports.png" alt=""><figcaption></figcaption></figure>
 
-3. Next, fill in the details to run the Apex test class for the selected Salesforce Org. Click **Update & Run**.
+3. Next, fill in the details to run the Apex test class for the selected Salesforce Org. Click **Run**.
 
-<figure><img src="../../../../.gitbook/assets/image (1026).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/deploy-25-run-apex-test-classes.png" alt=""><figcaption></figcaption></figure>
 
 {% hint style="info" %}
 **NOTE**: If the test level is a **run-specific test**, ARM will check only **newly added code** against the specified test.
@@ -26,14 +26,14 @@ The code coverage report provides information about the Apex tests that are run,
 ### Viewing the code coverage report <a href="#viewing-the-code-coverage-report" id="viewing-the-code-coverage-report"></a>
 
 1. Go to the **Reports** module from the ARM home page.
-2. Click on the **Code Coverage Reports** tab.&#x20;
+2. Click on the **Code Coverage** tab.
 3. Choose your **Salesforce Org** from the dropdown to view the detailed code coverage report.
 
-<figure><img src="../../../../.gitbook/assets/image (1027).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/deploy-26-code-coverage-list.png" alt=""><figcaption></figcaption></figure>
 
 Each code coverage report generated reflects the details listed below:
 
-<table><thead><tr><th width="250">Title</th><th>Description</th></tr></thead><tbody><tr><td>Iteration</td><td>The revision number of the Salesforce Org for which the code coverage report is generated</td></tr><tr><td>Last Triggered By</td><td>Details for the author who triggered the most recent code coverage report</td></tr><tr><td>Run Type</td><td>Whether the report is generated, scheduled, or forced (on demand)</td></tr><tr><td>Test Level</td><td>Apex test levels, i.e., specific test or running Apex class on all tests in an org</td></tr><tr><td>Status</td><td>Status of code coverage (failure or success)</td></tr><tr><td>Overall Code Coverage In Org</td><td>Percentage of code coverage in total</td></tr><tr><td>Methods Executed</td><td>The total number of methods executed</td></tr><tr><td>Total Failures</td><td>The total number of failures that occurred when executing the code coverage.</td></tr><tr><td>Total Execution Time (hh:mm:ss)</td><td>The overall amount of time (in hours, minutes, and seconds) it took to generate a code coverage report for your Salesforce Org </td></tr></tbody></table>
+<table><thead><tr><th width="250">Title</th><th>Description</th></tr></thead><tbody><tr><td>Iteration</td><td>The revision number of the Salesforce Org for which the code coverage report is generated</td></tr><tr><td>Last Triggered By</td><td>Details for the author who triggered the most recent code coverage report</td></tr><tr><td>Run Type</td><td>Whether the report is generated, scheduled, or forced (on demand)</td></tr><tr><td>Test Level</td><td>Apex test levels, i.e., specific test or running Apex class on all tests in an org</td></tr><tr><td>Status</td><td>Status of code coverage (failure or success)</td></tr><tr><td>Overall Code Coverage In Org</td><td>Percentage of code coverage in total</td></tr><tr><td>Methods Executed</td><td>The total number of methods executed</td></tr><tr><td>Total Failures</td><td>The total number of failures that occurred when executing the code coverage.</td></tr><tr><td>Total Execution Time (hh:mm:ss)</td><td>The overall amount of time (in hours, minutes, and seconds) it took to generate a code coverage report for your Salesforce Org</td></tr></tbody></table>
 
 #### Log Details <a href="#log-details" id="log-details"></a>
 

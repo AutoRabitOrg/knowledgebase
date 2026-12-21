@@ -13,11 +13,11 @@ Suspension preserves the account record so you can reactivate it later; deletion
 2. Navigate to **Settings › Users**.
 3.  Locate the user you want to modify.<br>
 
-    <figure><img src="../../../../../.gitbook/assets/Screenshot 2025-08-16 at 3.31.55 PM.png" alt=""><figcaption></figcaption></figure>
-4. **Delete User** – Select the User and click on **Delete Selected** and Confirm the pop up icon to erase the account permanently.
-5.  **Suspend / Activate** – click **Activate/De-activate** to toggle the account’s status.<br>
+    <figure><img src="../../../../../.gitbook/assets/users-01-manage-users (1).png" alt=""><figcaption></figcaption></figure>
+4. **Delete User** – Select the User and click on **Delete selected** and Confirm the pop up icon to erase the account permanently.
+5.  **Suspend / Activate** – click **Active** to toggle the account’s status.<br>
 
-    <figure><img src="../../../../../.gitbook/assets/image (2504).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../../../../../.gitbook/assets/users-12-active-toggle.png" alt=""><figcaption></figcaption></figure>
 6. Confirm the action by clicking **OK** in the dialog.
 
 ***

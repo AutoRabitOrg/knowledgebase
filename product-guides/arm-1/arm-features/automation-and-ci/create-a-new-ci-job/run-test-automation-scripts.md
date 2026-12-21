@@ -1,4 +1,4 @@
-# Run Test Automation Scripts
+# Running Test Automation Scripts
 
 {% hint style="info" %}
 **Important Note**: The **CI Jobs** screen is best viewed when the zoom setting is set to **80%** on your Chrome/Firefox browser.
@@ -11,8 +11,8 @@ Run your automated test cases independently of the build or deployment outcome, 
 ## Procedure <a href="#procedure" id="procedure"></a>
 
 1. Log in to your AutoRABIT account.
-2. From the top navigation, go to **Create New > New CI Job**.
-3. Select the tile: **Run Test Automation Scripts**.
+2. From the left navigation, go to **Create new > CI job**.
+3. Select the tile: **Run test automation scripts**.
 4. Provide a descriptive name in the **Job Name** field.
 5. Add a brief **description** for the CI job.
 6. Select or create a **Group** to help organize your CI jobs.

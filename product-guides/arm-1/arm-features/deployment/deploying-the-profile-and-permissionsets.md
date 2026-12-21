@@ -11,63 +11,61 @@ Example: If a new field is added in a Sandbox and access is granted to specific 
 This option is useful in the following scenarios:
 
 * Profile permissions differ between environments.
-*  You want to selectively deploy permission changes instead of full profile metadata.
+* You want to selectively deploy permission changes instead of full profile metadata.
 * A new feature requires controlled access updates in Production.
 * You want to avoid overwriting existing permissions unintentionally.
 * Security and access changes need validation before deployment.
 
-
-
 1. Log in to your ARM account.
-2. From the top navigation pane, navigate to **`Create > Profile Compare`**.
+2. From the left navigation pane, navigate to **`Create new > Profile Compare`**.
 3. Click on the **`Profile Compare`** button.\
    \
    ![](<../../../../.gitbook/assets/image (4751).png>)<br>
-4. In the **`Profile/PermissionSet Manager`** screen, select the **`Salesforce orgs`** that need to be compared (max 3 Orgs).
-5. Click on either the **`Get Profiles`** or the **`Get PermissionSets`**&#x62;utton.
-   * **`Get Profiles`** will fetch all the profiles available in selected Salesforce Orgs.
-   *   **`Get PermissionSets`** will list all available permission sets in Salesforce Orgs.\
+4. In the **`Profile/PermissionSet manager`** screen, select the **`Salesforce orgs`** that need to be compared (max 3 Orgs).
+5. Click on either the **`Get profiles`** or the **`Get permissions`**&#x62;utton.
+   * **`Get profiles`** will fetch all the profiles available in selected Salesforce Orgs.
+   *   **`Get permissions`** will list all available permission sets in Salesforce Orgs.\
        <br>
 
-       <figure><img src="../../../../.gitbook/assets/image (4752).png" alt=""><figcaption></figcaption></figure>
-6. Select the **`Profile/PermissionSets`** type based on the above selection.
+       <figure><img src="../../../../.gitbook/assets/deploy-22-profile-compare-orgs.png" alt=""><figcaption></figcaption></figure>
+6. Select the **`Profile or Permissions`** type based on the above selection.
 7. Select the metadata components (including its metadata members) for which you want to view the selected profile/permissionset comparison report. A minimum of one metadata component selection is required to proceed further.
 
-<figure><img src="../../../../.gitbook/assets/image (1258).png" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/deploy-23-profile-compare-metadata.png" alt=""><figcaption></figcaption></figure>
 
 8. About Object Permissions in Profiles, editing standard objects on standard profiles is not supported by Salesforce. Hence, these changes won't show up in your destination environment.
 
 <figure><img src="../../../../.gitbook/assets/image (1259).png" alt=""><figcaption></figcaption></figure>
 
 9. Select the **`'Hide components with no differences'`** checkbox to hide the components with no differences.
-10. Give the process a **`Label Name`**. Click **`Compare`**.
+10. Give the process a **`Label name`**. Click **`Compare`**.
 
 <figure><img src="../../../../.gitbook/assets/image (1260).png" alt="" width="563"><figcaption></figcaption></figure>
 
 {% hint style="info" %}
 **Important Notes:**
 
-1. Based on the size of your Profiles, the time taken for comparison can vary. You can navigate to a different screen and return to the **`Profile Manager`** page once the results are ready and available.
+1. Based on the size of your Profiles, the time taken for comparison can vary. You can navigate to a different screen and return to the **`Profile Compare History`** page once the results are ready and available.
 2. To optimize browser performance, it is recommended to compare one access setting at a time (in case of large profiles).
 {% endhint %}
 
 11. On the next page, you can see a list of permissions available for each metadata component. Here, you can update the permissions for each component for all the orgs at once.
     * Permissions/Components that are not available will be denoted by **`X`** in the org.
     * For the fields that are left blank. For example, in **`Apps`** and **`Datasources`**, no related record type is assigned; hence, nothing shows up or will display '**`No Data Found.`**'<br>
-12. You can also download the report on your local machine using the **`Download Report`** icon at the bottom of this page.\
+12. You can also download the report on your local machine using the **`Download report`** icon at the bottom of this page.\
     <br>
 
     <figure><img src="../../../../.gitbook/assets/Screenshot 2026-02-04 at 10.30.59 AM.png" alt=""><figcaption></figcaption></figure>
 13. Select the permissions/components that you want to update.
 14. Next, select one of the actions listed below:
-    * **`Update Change:`** The changes to the metadata components get updated in the same Org.
+    * **`Update Changes:`** The changes to the metadata components get updated in the same Org.
     * **`Update & Deploy:`** The changes will be updated in the selected source Org and deployed to the Destination Org(s).
-    *   **`Ok/Deploy:`** The changes get deployed only in the selected Destination Org(s). No changes occur in the Source Org.<br>
+    *   **`Deploy:`** The changes get deployed only in the selected Destination Org(s). No changes occur in the Source Org.<br>
 
         <figure><img src="../../../../.gitbook/assets/image (4753).png" alt=""><figcaption></figcaption></figure>
 15. Click **`OK`**.
-16. You will be redirected to the **`Deployment History`** screen, where you can find the deployment process.
+16. You will be redirected to the **`Deployment > History`** screen, where you can find the deployment process.
 
 {% hint style="info" %}
-**Important Note:** You can list the previous profile manager labels from the [**`Profile Manager`**](../../../arm/arm-features/deployment/deploying-the-profile-and-permissionsets.md) screen.
+**Important Note:** You can list the previous profile manager labels from the Profile Compare History screen.
 {% endhint %}

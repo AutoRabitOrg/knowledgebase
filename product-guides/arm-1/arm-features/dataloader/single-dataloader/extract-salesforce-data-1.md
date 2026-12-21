@@ -11,10 +11,10 @@ Basic DataLoader offers a convenient feature to extract data from Salesforce by 
 **Step-By-Step Guide:**
 
 1. Open the Basic application by logging in to the application.
-2. Expand the "Dataloader" option to click on the "Basic" option.
+2. Expand the "Dataloader" option to click on the "Dataloader Basic" option.
 3.  This will open the basic dataloader application.
 
-    <figure><img src="../../../../../.gitbook/assets/1 - Extract.png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../../../../../.gitbook/assets/dataloader-02-basic-create-new-job-menu (2).png" alt=""><figcaption></figcaption></figure>
 4. Click on the "Create new job" button to initiate the creation of an "Extract" job.
 5. On clicking on the "Extract" job, the flow will navigate to the "Login and select object" step.
 6.  Select an object from the available list of objects.

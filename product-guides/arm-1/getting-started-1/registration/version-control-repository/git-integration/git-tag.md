@@ -9,20 +9,20 @@ GIT tags are a simple and effective way to keep track of your code's different v
 #### A. Create GIT Tag in your Version Control Branch <a href="#a-create-git-tag-in-your-version-control-branch" id="a-create-git-tag-in-your-version-control-branch"></a>
 
 1. Log in to your AutoRABIT account.
-2. From the AutoRABIT home page, click ![](<../../../../../../.gitbook/assets/image (3188).png>) and go to the **VC Repo's** tab.
+2. From the AutoRABIT home page, click ![](<../../../../../../.gitbook/assets/image (3188).png>) and go to the **Repositories** tab.
 3.  Select your [Version Control ](https://www.autorabit.com/blog/8-benefits-of-version-control-in-salesforce-development/)Repository under **Repository List.**\
     <br>
 
-    <figure><img src="../../../../../../.gitbook/assets/image (2009).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../../../../../../.gitbook/assets/vcrepo-02-repositories-page (1).png" alt=""><figcaption></figcaption></figure>
 4.  Go to the **Tags** tab and click on the **Create** button.\
     <br>
 
-    <figure><img src="../../../../../../.gitbook/assets/image (2010).png" alt=""><figcaption></figcaption></figure>
-5. In the **Create Tag** screen, select the **VC branch** from the drop-down. The branch that was registered with AutoRABIT for your Version Control repository will be populated here.
+    <figure><img src="../../../../../../.gitbook/assets/vcrepo-09-tags-tab.png" alt=""><figcaption></figcaption></figure>
+5. In the **Create Tag** screen, select the **Branch** from the drop-down. The branch that was registered with AutoRABIT for your Version Control repository will be populated here.
 6.  Use the **Search** (![](<../../../../../../.gitbook/assets/image (1549).png>)) button next to the Revision field to pull a list of revisions from which you can choose which revision to use in the deployment.\
     <br>
 
-    <figure><img src="../../../../../../.gitbook/assets/image (2011).png" alt="" width="375"><figcaption></figcaption></figure>
+    <figure><img src="../../../../../../.gitbook/assets/vcrepo-10-create-tag.png" alt=""><figcaption></figcaption></figure>
 
 \
 **Get Latest HEAD** points out the last commit in the current checkout branch.\

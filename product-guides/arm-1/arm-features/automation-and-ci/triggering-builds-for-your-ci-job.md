@@ -10,17 +10,17 @@ The following articles describe how to trigger a new build for your CI Job creat
 
 ### Prerequisites <a href="#prerequisites" id="prerequisites"></a>
 
-* Users must have permission to access the **CI Job Results** page.
+* Users must have permission to access the **CI Job History** page.
 * The account owner or admin can assign this permission under **Admin > Roles** by enabling the required permission in the role configuration.
 
 ***
 
 ### Trigger a new Build <a href="#trigger-a-new-build" id="trigger-a-new-build"></a>
 
-1. Navigate to the **CI Job Results** screen.
+1. Navigate to the **CI Job History** screen.
 2. This screen lists all CI Jobs for which builds have been triggered.
 
-<figure><img src="../../../../.gitbook/assets/image (2626).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/ci-14-ci-job-history.png" alt=""><figcaption></figcaption></figure>
 
 1. Jobs with deployments display the icon: ![](<../../../../.gitbook/assets/image (3082).png>), while validated-only jobs show: ![](<../../../../.gitbook/assets/image (3083).png>)
 2. Use the **Select Job** dropdown to choose your CI job.
@@ -29,11 +29,11 @@ The following articles describe how to trigger a new build for your CI Job creat
 
 1. If no builds exist yet, you'll see:\
    **"No builds found for this job. Please trigger a new build for results."**\
-   Click **Build Now**.
+   Click **Build**.
 
 <figure><img src="../../../../.gitbook/assets/image (2628).png" alt=""><figcaption></figcaption></figure>
 
-1. If previous builds exist, click **Build Now** to trigger a new build.
+1. If previous builds exist, click **Build** to trigger a new build.
 
 <figure><img src="../../../../.gitbook/assets/image (2629).png" alt=""><figcaption></figcaption></figure>
 
@@ -95,7 +95,7 @@ CI Jobs without ALM integration show the following build input screen:
 * Avoid editing CI Jobs while a build is in progress to prevent job failure. Abort the build if edits are necessary.
 {% endhint %}
 
-8. Upon triggering, you will be redirected to the [CI Job Results](../../../arm/arm-features/automation-and-ci/ci-job-history.md) page, where build reports are available.
+8. Upon triggering, you will be redirected to the CI Job History[CI Job Results](../../../arm/arm-features/automation-and-ci/ci-job-history.md) page, where build reports are available.
 
 ***
 
@@ -114,11 +114,9 @@ CI Jobs without ALM integration show the following build input screen:
 
 <figure><img src="../../../../.gitbook/assets/image (3092).png" alt="Webhook settings for GitHub repository integration"><figcaption></figcaption></figure>
 
-
-
 ## FAQs
 
-### Is there a way to prepare/validate a deployment ahead of time and schedule ARM to execute it later?&#x20;
+### Is there a way to prepare/validate a deployment ahead of time and schedule ARM to execute it later?
 
 #### Option 1: Scheduled CI job
 

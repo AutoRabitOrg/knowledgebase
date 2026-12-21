@@ -16,16 +16,16 @@ As a Salesforce developer, you can collaborate on proposed changes to source cod
 
 ## How to create a merge request <a href="#how-to-create-a-merge-request" id="how-to-create-a-merge-request"></a>
 
-To initiate a new merge request, click the Create button in the top-right corner and select **Merge Request** from the available options.
+To initiate a new merge request, click Create new in the left navigation and select **Merge Request** from the available options.
 
 The **Merge Request History** screen is best viewed when the zoom setting is set to **80%** on your Chrome/Firefox browser.
 
-<figure><img src="../../../../../../.gitbook/assets/image (1599).png" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/ezmerge-18-merge-request-history.png" alt=""><figcaption></figcaption></figure>
 
-1. On the **New Merge Request** page, choose the **source repository** and **branch** that contain your changes, and the **target branch** where you want to merge the changes.
+1. On the **Create merge request** page, choose the **source repository** and **branch** that contain your changes, and the **target branch** where you want to merge the changes.
 2. Click on **Compare Branches and Continue**.
 
-<figure><img src="../../../../../../.gitbook/assets/image (1600).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/ezmerge-19-create-merge-request.png" alt=""><figcaption></figcaption></figure>
 
 3. On the next screen, give the merge request a **name** and a short **description** (if required).
 4. Enter the **assignee** username. You can assign the merge request to yourself by clicking on the _assign to yourself_ link. The assignee will be notified by email about the created merge request.
@@ -140,7 +140,7 @@ After you create a merge request, you can ask a specific person to review your p
 
 ### Why is ARM rejecting my merge request at the final step? <a href="#why-is-arm-rejecting-my-merge-request-at-the-final-step" id="why-is-arm-rejecting-my-merge-request-at-the-final-step"></a>
 
-This occurs when merge criteria do not match the ARM settings. Before submitting the merge request, configure it in ARM to match your needs. Make the appropriate modifications under **Admin > Merge Settings**.
+This occurs when merge criteria do not match the ARM settings. Before submitting the merge request, configure it in ARM to match your needs. Make the appropriate modifications under **Settings > Admin settings > Merge Settings**.
 
 ### Why is my Merge Request not updating with recent Commits?
 

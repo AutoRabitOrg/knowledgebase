@@ -8,19 +8,19 @@ The **CI Jobs** screen is best viewed at **80%** zoom in Chrome or Firefox.
 
 Create a package from a Salesforce org by collecting metadata changes made after a specified start date and deploy or validate that package in another Salesforce org. This feature is useful when teams need to migrate recently developed changes without manually selecting individual components. The job can also be configured to execute functional test cases stored in version control as part of the deployment process.
 
-Example:\
+Example:\
 A development team completes a set of enhancements in a sandbox over a two-week period. By specifying a start date, ARM automatically identifies the metadata changes made during that timeframe, builds a deployment package, and deploys or validates it in a QA environment. This helps streamline releases, reduce manual effort, and ensure that only the intended changes are promoted.
 
 ### Procedure <a href="#procedure" id="procedure"></a>
 
 1. Log in to ARM.
-2. From the top navigation bar, select **`Create New > New CI Job`**.
+2. From the left navigation, select **`Create new > CI job`**.
 
-<figure><img src="../../../../../.gitbook/assets/image (2780).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/ci-01-create-new-ci-job-menu (1).png" alt=""><figcaption></figcaption></figure>
 
 1. Click the **Package from Salesforce** tile.
 
-<figure><img src="../../../../../.gitbook/assets/image (2781).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/ci-02-ci-job-types (1).png" alt=""><figcaption></figcaption></figure>
 
 1. Enter a descriptive **Job name**.
 2. Add a brief **Description**.

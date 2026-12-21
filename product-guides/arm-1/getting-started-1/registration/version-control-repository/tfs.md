@@ -9,9 +9,9 @@ The steps below show an Org Admin how to register a TFS repo so ARM can authenti
 ## Registering TFS Repository in ARM <a href="#registering-tfs-repository-in-arm" id="registering-tfs-repository-in-arm"></a>
 
 1. Log in to **ARM**.
-2.  Hover over **`Admin`** and choose **`VC Repos`**.<br>
+2.  Hover over **`Settings`** and choose **`Repositories`**.<br>
 
-    <figure><img src="../../../../../.gitbook/assets/Screenshot 2025-08-16 at 8.27.09 PM.png" alt="" width="232"><figcaption></figcaption></figure>
+    <figure><img src="../../../../../.gitbook/assets/vcrepo-01-settings-repositories-menu (2).png" alt=""><figcaption></figcaption></figure>
 3. Click **Register Repository**.
 4. On the **Register Repository** page, select **TFS** as the **Version Control System**.
 5. **Repository Label** – enter a friendly name that will appear in ARM.
@@ -20,7 +20,7 @@ The steps below show an Org Admin how to register a TFS repo so ARM can authenti
 8.  Click **Test Connection**. A success message confirms ARM can authenticate.<br>
 
     <figure><img src="../../../../../.gitbook/assets/image (2021).png" alt="" width="375"><figcaption></figcaption></figure>
-9. Click **Save** to finish. The repository now appears in the VC Repos list.
+9. Click **Save** to finish. The repository now appears in the Repositories list.
 
 {% hint style="info" %}
 **nCino projects**\

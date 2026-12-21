@@ -12,23 +12,23 @@ There is also a provision to approve the pull request within the AutoRABIT appli
 
 1.  **Enable Pull Request** support for users in AutoRABIT.
 
-    * The account owner or admin can assign the required permission to the users by visiting the **Admin > Roles** tab and selecting the **'External Pull Requests'** checkbox under the [**Version Control**](https://www.autorabit.com/blog/do-i-really-need-salesforce-version-control/) section
+    * The account owner or admin can assign the required permission to the users by visiting the **Settings > Users > Roles** tab and selecting the **'External Pull Requests'** checkbox under the [**Version Control**](https://www.autorabit.com/blog/do-i-really-need-salesforce-version-control/) section
 
     <figure><img src="../../../../../.gitbook/assets/image (1504).png" alt="" width="563"><figcaption></figcaption></figure>
 2.  Pull Request support is enabled for the **Azure Cloud plugin**.
 
-    * Make sure the [**Azure Cloud**](../../../../arm/arm-features/version-control/external-pull-request/azure-cloud-authentication.md) checkbox is selected under the **My Account** > **Plugins** > **Pull Request Support** section.
+    * Make sure the [**Azure Cloud**](../../../../arm/arm-features/version-control/external-pull-request/azure-cloud-authentication.md) checkbox is selected under the **Settings > Admin settings** > **Integration Settings** > **Pull Request Support** section.
 
     <figure><img src="../../../../../.gitbook/assets/image (1521).png" alt=""><figcaption></figcaption></figure>
 3. Users have appropriate **roles** or **permissions** to integrate their repository for pull requests.
-   * Such privileges are granted by their account owner or admin. They can assign the required permission to the employees by visiting the **Admin > Roles** tab and selecting the **'Create Pull Request'** checkbox under the **'Special Permissions In Version Control'** section.
+   * Such privileges are granted by their account owner or admin. They can assign the required permission to the employees by visiting the **Settings > Users > Roles** tab and selecting the **'Create Pull Request'** checkbox under the **'Special Permissions In Version Control'** section.
 4. The Approver should have the **Pull Request Approver** permission.
 
 <figure><img src="../../../../../.gitbook/assets/image (1503).png" alt="" width="563"><figcaption></figcaption></figure>
 
 5.  Your **version control repo** should be eligible for the Azure cloud pull requests.
 
-    * Go to **VC Repo's** section and look for your repository.
+    * Go to **Settings > Repositories** section and look for your repository.
     * Select the checkbox: **Enable Pull Request Support**
     * Select **Azure Cloud** as a pull request plugin.
 
@@ -51,7 +51,7 @@ From the AutoRABIT tool, you can create a new PR from:
 The **External Pull Request** screen is best viewed when the zoom setting is set to 80% on your chrome/firefox browser.
 
 1. Go to **Version Control** > **External Pull Requests**.
-2. Click on the **Create Pull Request** button on the right side of the page.
+2. Click on the **Create pull request** button on the right side of the page.
 
 <figure><img src="../../../../../.gitbook/assets/image (1524).png" alt=""><figcaption></figcaption></figure>
 
@@ -63,16 +63,16 @@ The **External Pull Request** screen is best viewed when the zoom setting is set
     * Add reviewers' details that will accept your pull request. As you enter a name or email address, a list of matching users appears. Select the names to add as **Required reviewer** or **Optional reviewer**.
     * Additional checkbox to **delete the source branch once the pull request has been approved**.
 
-    <figure><img src="../../../../../.gitbook/assets/image (1525).png" alt="" width="428"><figcaption></figcaption></figure>
-4. Click **OK**. The newly created pull request will get displayed on top of the list on the **External Pull Request Summary** page.
+    <figure><img src="../../../../../.gitbook/assets/ezmerge-21-create-pull-request.png" alt=""><figcaption></figcaption></figure>
+4. Click **Create pull request**. The newly created pull request will get displayed on top of the list on the **External Pull Request Summary** page.
 
 <figure><img src="../../../../../.gitbook/assets/image (1526).png" alt=""><figcaption></figcaption></figure>
 
 #### Creating a Pull Request during EZ-Commit <a href="#id-2-creating-a-pull-request-during-ezcommit" id="id-2-creating-a-pull-request-during-ezcommit"></a>
 
-The **New EZ-Commit** screen is best viewed when the zoom setting is set to 80% on your chrome/firefox browser.
+The **EZ-Commit** screen is best viewed when the zoom setting is set to 80% on your chrome/firefox browser.
 
-1. From the top navigation pane, go to **Create New** > **New EZ-Commit**.
+1. From the left navigation, go to **Create new** > **EZ-Commit**.
 
 <figure><img src="../../../../../.gitbook/assets/image (1508).png" alt="" width="563"><figcaption></figcaption></figure>
 
@@ -103,6 +103,6 @@ The **New EZ-Commit** screen is best viewed when the zoom setting is set to 80% 
 <figure><img src="../../../../../.gitbook/assets/image (1512).png" alt=""><figcaption></figcaption></figure>
 
 13. Once all the fields are filled in, click on **Finish**. This concludes the creation of a pull request and is ready for review. After you create a pull request, you can ask a specific person to review your proposed changes.
-14. Once the commit process is initiated, you will be redirected to the **Commits** screen where you can view the progress of your commit operation initiated.
+14. Once the commit process is initiated, you will be redirected to the **Commit History** screen where you can view the progress of your commit operation initiated.
 
 <figure><img src="../../../../../.gitbook/assets/image (1513).png" alt=""><figcaption></figcaption></figure>

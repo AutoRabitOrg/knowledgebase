@@ -46,7 +46,7 @@ To authenticate Bitbucket, you’ll have to use **API Tokens** instead of the re
 4. Navigate to **`API Tokens`**.
 5. Select the link on the left labeled **`Create API Token with Scopes`**. It is under the **`Access Management`** heading.
 6. Click on **`Create API Tokens`** button.
-7. Enter a **`label name`** and check all the necessary permissions that you’d want to provide.&#x20;
+7. Enter a **`label name`** and check all the necessary permissions that you’d want to provide.
    1. Select the following required scopes:
       * admin:project:bitbucket
       * admin:repository:bitbucket
@@ -71,7 +71,7 @@ Tokens created without the required scopes may fail authentication or repository
 **Store your Bitbucket credential in ARM**
 
 1. Log in to your ARM account.
-2. Hover your mouse over the **`Admin`** module and click on the **`Credentials`** tab.
+2. Hover your mouse over the **`Settings`** module and click on the **`Credentials`** tab.
 3. Next, click **`Create Credential`**.
 4. On the next pop-up screen, give a **`credential name`**.
 5.  Choose the **`Credential Type`** as **`Username with Password`**.<br>
@@ -87,9 +87,9 @@ The credential is now available for use when registering Bitbucket repositories 
 If you wish to set up a Bitbucket repository, ensure that you have an account created and configured at Bitbucket. Next, follow these steps:
 
 1. Log in to your ARM account.
-2. Hover your mouse over the **`Admin`** module and click on **`VC Repos`**.
+2. Hover your mouse over the **`Settings`** module and click on **`Repositories`**.
 3. Click on the **`Register Repository`** available on the right corner of the screen.
-4. On the **`Register Repository`** page, select the **`Version Control System`** as **`GIT`**.
+4. On the **`Register Repository`** page, select the **`Git provider`** as **`Bitbucket`**.
 5. Enter the **`name`** of the repository to display it locally.
 6. Paste the **`Clone URL`** that Bitbucket provides you.
 
@@ -102,9 +102,7 @@ If you wish to set up a Bitbucket repository, ensure that you have an account cr
 7. Choose the correct user's **`Credentials`** from the list that you saved earlier.
 8. The **`Default Branch`** selection will be in disabled mode by default. Click on the **`refresh`** button to fetch and list down all the available branches on your remote repository.
 9. Select one of the default branches from the list.
-10. Once the registration is successfully done, you can find the newly added repository on **`VC Repo's`** home page.
-
-
+10. Once the registration is successfully done, you can find the newly added repository on **`Repositories`** home page.
 
 ### Troubleshooting
 

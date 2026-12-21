@@ -33,7 +33,7 @@ A notification is displayed directing users to Salesforce Org Manager to registe
 
 #### **Registration through Salesforce Org Manager**
 
-1. Navigate to **Salesforce Org Manager**.
+1. Navigate to **Settings > Salesforce Org**.
 2. Click the Salesforce Org registration option.
 3. In the **Register Salesforce Org** screen, provide the following details:
 
@@ -50,7 +50,7 @@ A notification is displayed directing users to Salesforce Org Manager to registe
 4. Select the **Register as Dev Hub** checkbox.
 5. Click **Validate & Save**.
 6. Complete Salesforce authentication and authorize ARM to access the Salesforce Org.
-7. Upon successful registration, navigate to **SFDX → Hub Management** to access the registered Dev Hub.
+7. Upon successful registration, navigate to **Settings → Salesforce Org** to access the registered Dev Hub.
 
 <figure><img src="../../../../.gitbook/assets/image (736).png" alt=""><figcaption></figcaption></figure>
 
@@ -60,7 +60,7 @@ A notification is displayed directing users to Salesforce Org Manager to registe
 
 ### **Manage Registered Dev Hubs**
 
-Navigate to **SFDX → Hub Management** and select the registered Dev Hub from the list.
+Navigate to **Settings → Salesforce Org** and select the registered Dev Hub from the list.
 
 The following tabs are available:
 
@@ -76,7 +76,7 @@ The following tabs are available:
 
 ### **Re-Authenticate a Dev Hub**
 
-1. Navigate to **SFDX → Hub Management**.
+1. Navigate to **Settings → Salesforce Org**.
 2. Select the required Dev Hub.
 3. Navigate to the **Details** tab.
 4. Click **Re-Authenticate**.
@@ -114,11 +114,11 @@ The following tabs are available:
 
 ### **Important Considerations**
 
-* New Dev Hubs must be registered through Salesforce Org Manager.
+* New Dev Hubs must be registered through Settings > Salesforce Org.
 * Direct Dev Hub registration from Hub Management is no longer supported.
 * Only **OAuth** authentication supports new Dev Hub registration.
 * The **Register as Dev Hub** checkbox is not available with OAuth via ECA.
-* Registered Dev Hubs can continue to be managed through **SFDX → Hub Management**.
+* Registered Dev Hubs can continue to be managed through **Settings → Salesforce Org**.
 
 ### **What's Next?**
 

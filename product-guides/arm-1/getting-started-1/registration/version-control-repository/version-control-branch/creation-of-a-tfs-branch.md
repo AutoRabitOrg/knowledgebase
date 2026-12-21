@@ -24,7 +24,7 @@
 
 ### Registering an existing TFS branch <a href="#registration-of-an-existing-tfs-branch" id="registration-of-an-existing-tfs-branch"></a>
 
-1. On the **`VC Repo's`** page, select a TFS repository from the **`Repository List`**.
+1. On the **`Repositories`** page, select a TFS repository from the **`Repository List`**.
 2.  Click on **`Register`**.<br>
 
     <figure><img src="../../../../../../.gitbook/assets/Screenshot 2025-08-16 at 9.00.25 PM.png" alt="" width="563"><figcaption></figcaption></figure>

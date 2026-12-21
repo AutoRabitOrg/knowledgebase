@@ -6,21 +6,21 @@ When working with a [version control](https://www.autorabit.com/blog/do-i-really
 
 ### What special permissions are required to revert a commit in AutoRABIT? <a href="#what-special-permissions-are-required-to-revert-a-commit-in-autorabit" id="what-special-permissions-are-required-to-revert-a-commit-in-autorabit"></a>
 
-The following users will have the privilege to revert commits in AutoRABIT:&#x20;
+The following users will have the privilege to revert commits in AutoRABIT:
 
-1. **Commit Author:** User who has created the commit&#x20;
-2. **Org Administrator** and&#x20;
+1. **Commit Author:** User who has created the commit
+2. **Org Administrator** and
 3. Users with **Revert Commits** permission
 
 ### How to Revert a Commit in AutoRABIT? <a href="#how-to-revert-a-commit-in-autorabit" id="how-to-revert-a-commit-in-autorabit"></a>
 
-To revert a commit, simply click on three dots at the end of any commit from the **Commits** page and select **Revert Commit** from the drop-down. After that, you'll be asked to confirm that you want to reverse the commit and if you say yes, the commits will be reversed.
+To revert a commit, simply click on three dots at the end of any commit from the **Commit History** page and select **Revert commit** from the drop-down. After that, you'll be asked to confirm that you want to reverse the commit and if you say yes, the commits will be reversed.
 
 The **New EZ-Commit** screen is best viewed when the zoom setting is set to **75%** on your chrome/firefox browser.
 
-<figure><img src="../../../../.gitbook/assets/image (1390).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/ezcommit-02-commit-actions-menu (1).png" alt=""><figcaption></figcaption></figure>
 
-A revert introduces a new commit to the commit history whose sole purpose is to undo the changes of a targeted commit. Importantly, this means that the existing commit history prior to the newly added "undo" commit, including the original error commit, is preserved. A revert will create a new commit with a new revision number to track the changes. The reverted commits will have the identification initials as **RC** with a different label name starting with **Revert commit - {label name used earlier}**. You can view the list of committed files for the reverted commit in the **Detailed View** under the **Committed Files** tab.
+A revert introduces a new commit to the commit history whose sole purpose is to undo the changes of a targeted commit. Importantly, this means that the existing commit history prior to the newly added "undo" commit, including the original error commit, is preserved. A revert will create a new commit with a new revision number to track the changes. The reverted commits will have the identification initials as **RC** with a different label name starting with **Revert commit - {label name used earlier}**. You can view the list of committed files for the reverted commit in the **View details** under the **Files changed** tab.
 
 <figure><img src="../../../../.gitbook/assets/image (1391).png" alt=""><figcaption></figcaption></figure>
 

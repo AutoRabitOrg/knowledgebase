@@ -18,13 +18,13 @@ A development team completes a set of enhancements in a sandbox environment over
 ### Procedure <a href="#procedure" id="procedure"></a>
 
 1. Log in to your ARM account.
-2. From the top navigation pane, navigate to **Create New > New CI Job**.
+2. From the left navigation, navigate to **Create new > CI job**.
 
-<figure><img src="../../../../../.gitbook/assets/image (2795).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/ci-01-create-new-ci-job-menu (3).png" alt=""><figcaption></figcaption></figure>
 
-1. Choose the tile: **Deploy From Salesforce Org**
+1. Choose the tile: **Deploy from Salesforce org**
 
-<figure><img src="../../../../../.gitbook/assets/image (2796).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/ci-02-ci-job-types (3).png" alt=""><figcaption></figcaption></figure>
 
 1. Enter a descriptive **Job Name**.
 2. Add a brief **Description**.

@@ -21,27 +21,25 @@ This option is useful in the following scenarios:
 #### Types of Destructive Changes <a href="#types-of-destructive-changes" id="types-of-destructive-changes"></a>
 
 1. **Post-Destructive Changes**: Deletes unwanted metadata components from the destination org after a successful deployment.
-2.  **Pre-Destructive Changes**: Deletes unwanted metadata components from the destination org before the deployment begins.
+2. **Pre-Destructive Changes**: Deletes unwanted metadata components from the destination org before the deployment begins.
 
-
-
-Example:\
-If an old custom field needs to be removed and a new field is being deployed as a replacement, you may use **Pre-Destructive Changes** to remove the old field before deploying the new metadata.\
+Example:\
+If an old custom field needs to be removed and a new field is being deployed as a replacement, you may use **Pre-Destructive Changes** to remove the old field before deploying the new metadata.\
 If certain components should only be removed after ensuring the new deployment is successful, you can use **Post-Destructive Changes**, so the deletion occurs only after successful completion of the deployment.
 
 ### Deploying Destructive Changes <a href="#deploying-destructive-changes" id="deploying-destructive-changes"></a>
 
 After selecting the list of components to be deployed to the target Salesforce org, go to the **`Destructive Members`** tab.
 
-<figure><img src="../../../../.gitbook/assets/1 (16).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/deploy-07-destructive-members-tab.png" alt=""><figcaption></figcaption></figure>
 
 You’ll see the list of metadata components in your target org but not in your source under the **`Post-Destructive Changes`** tab. Select the checkbox next to a component you want to delete, and that component will be deleted when you deploy.
 
 You can also delete some undesired components from your target org by going to **`Modify`** and selecting the components and their destructive natures.
 
-<figure><img src="../../../../.gitbook/assets/image2.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/deploy-06-destructive-members (1).png" alt=""><figcaption></figcaption></figure>
 
-Use the **`Clear All`** button to clear all the components you've opted for destructive changes (pre- and post-destructive). The **`Reset`** button resets the entire components selection except for the auto-populated components.&#x20;
+Use the **`Clear all`** button to clear all the components you've opted for destructive changes (pre- and post-destructive). The **`Reset`** button resets the entire components selection except for the auto-populated components.
 
 Similar to standard deployments, test level and validation behaviors are also applied to destructive deployments.
 

@@ -15,14 +15,14 @@ This enhancement provides greater flexibility for managing Profile IP Ranges whi
 
 Navigate to:
 
-**ADMIN → Salesforce Settings**
+**Settings → Salesforce Org → Global Settings**
 
-Select one of the following options for **Profile IP Range Handling**:
+Select one of the following options for **Profile IP Ranges**:
 
 * **Append** (Default)
 * **Replace**
 
-<figure><img src="../../../../../.gitbook/assets/image (4905).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/users-19-profile-ip-ranges.png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../../../../../.gitbook/assets/image (4906).png" alt="" width="375"><figcaption></figcaption></figure>
 

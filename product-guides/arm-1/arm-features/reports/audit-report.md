@@ -10,11 +10,11 @@ To generate a report:
     In the dropdown, choose the target **Salesforce Org**.\
     <br>
 
-    <figure><img src="../../../../.gitbook/assets/image (2818).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../../../../.gitbook/assets/deploy-27-audit-select-org.png" alt=""><figcaption></figcaption></figure>
 2. **Set a date range.**\
    Specify the **From** and **To** dates for the period you want to analyze.
 3.  **Run the search.**\
-    Click **Search** to generate the report. When the results appear, click **Download** to save the CSV locally.\
+    Click **Search** to generate the report. When the results appear, click **Export CSV** to save the CSV locally.\
     <br>
 
     <figure><img src="../../../../.gitbook/assets/image (2819).png" alt=""><figcaption></figcaption></figure>
@@ -50,4 +50,3 @@ For each build the report includes:
 * Review dates
 * ALM IDs (if provided)
 * Differential revision details
-

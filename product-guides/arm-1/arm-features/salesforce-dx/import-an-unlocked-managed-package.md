@@ -6,8 +6,8 @@ Learn how to bring an existing unlocked or managed package into AutoRABIT for fu
 ### Step 1: Import a Package <a href="#step-1-importing-a-package" id="step-1-importing-a-package"></a>
 
 1. **Open Packages**\
-   Hover over **Salesforce DX** and select **Packages**.
-2.  **Click Import Package**
+   Hover over **SFDX** and select **Packages**.
+2.  **Click Import package**
 
     <figure><img src="../../../../.gitbook/assets/image (3006).png" alt="Import Package button"><figcaption></figcaption></figure>
 3. Choose the **Repository** and **Branch** that contain the package manifest.

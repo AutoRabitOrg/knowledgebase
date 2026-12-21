@@ -23,7 +23,7 @@ Deployment is useful in the following scenarios:
 Once you are done with your development, you need to migrate your code from your development organization to the organization where business users can use your code. So, in this section, we will learn different methods of deploying the changes to a target/production org:
 
 * **Deploy from Salesforce Org:** Deploys the latest changes made in your source sandbox to a destination sandbox, using either a selective deployment of only the metadata types you’ve chosen or full deployment of all the objects in a build.
-*   **Deploy from AutoRABIT Build:** This feature allows teams to reuse a previously generated CI build and deploy it to any environment manually without running the CI job again. Instead of running the CI job again, you can reuse an existing successful build.
+*   **Deploy from ARM Build:** This feature allows teams to reuse a previously generated CI build and deploy it to any environment manually without running the CI job again. Instead of running the CI job again, you can reuse an existing successful build.
 
     Example: A CI job generates Build #45 after developers commit code. QA tests this build successfully. Later, the release manager selects Build #45 from the Deployment module and deploys it to the UAT org. This ensures the same tested build is promoted across environments without rebuilding. This option is useful in following scenarios:
 
@@ -43,7 +43,7 @@ Once you are done with your development, you need to migrate your code from your
 * **Deploy from Revision Range:** Deployment based on a range of committed revisions.
 * **Deploy from Release label:** Deploy using the Release Labels. A release label is simply a group of single revisions combined.
 * **Deploy from Commit Label:** Deploy the EZ-Commit labels to your target sandbox. The commit label will send the entire file from the latest commit, rather than utilizing a delta approach.
-* **Deploy from Validate & Commit Label:** Deploy from Validate & Commit Label” allows teams to deploy commit labels that have already been successfully validated against a target org. Instead of validating the same changes again, you can directly promote a pre-validated commit label to the destination environment.  \
+* **Deploy from Validate & Commit Label:** Deploy from Validate & Commit Label” allows teams to deploy commit labels that have already been successfully validated against a target org. Instead of validating the same changes again, you can directly promote a pre-validated commit label to the destination environment.\
   Example: A developer creates a commit label for a set of changes and runs validation against the UAT org. The validation completes successfully with no errors. Later, the release manager selects that validated commit label from the Deployment module and deploys it to Production. This ensures that only pre-validated and approved changes are promoted. This option is useful in the following scenarios:
   * You want to deploy only changes that have already passed validation.
   * Multiple commit labels exist, and you need to promote a specific validated one.
@@ -51,7 +51,7 @@ Once you are done with your development, you need to migrate your code from your
   * A release process requires prior validation approval before Production deployment.
   * You want controlled promotion of tested changes across environments.
 * **Deploy from Previous Deployment Labels:** Redeploy a previously used deployment label to your destination org.
-* **Deploy from Unlocked Package:** Deploy using the Salesforce DX unlocked package.
+* **Deploy from Packages:** Deploy using the Salesforce DX unlocked package.
 * **Deploy from Tag:** Deploy using the version control GIT tags.
 * **Deploy from Vlocity Components:** Deploy the Vlocity components to your target org.
 

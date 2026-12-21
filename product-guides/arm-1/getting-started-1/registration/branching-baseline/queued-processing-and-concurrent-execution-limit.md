@@ -1,7 +1,7 @@
 # Queued Processing and Concurrent Execution Limit
 
 **Product:** AutoRABIT ARM\
-**Module:** Version Control – Branch Baseline\
+**Module:** Settings – Branching Baseline\
 **Availability:** Classic UI and New UI
 
 ### Overview
@@ -33,7 +33,7 @@ With this enhancement, a maximum of **2 Branch Baseline operations can run concu
 
 ### How It Works
 
-1. Navigate to **Version Control > Branch Baseline**.
+1. Navigate to **Settings > Branching Baseline**.
 2. Initiate a new Branch Baseline operation.
 3. If fewer than two baselines are running for your account and execution capacity is available, the request can start processing.
 

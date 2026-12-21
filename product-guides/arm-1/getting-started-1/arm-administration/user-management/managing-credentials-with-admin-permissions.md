@@ -26,9 +26,9 @@ Only the Super Admin (the organization's registered administrator) can enable or
 
 1. Log in to AutoRABIT ARM using the **New UI** with Super Admin credentials.
 2. From the left navigation menu, go to **Settings → Users**.
-3. The **Manage Users** page appears.
+3. The **Manage users** tab appears.
 4. Locate the Standard Admin for whom you want to enable credential management.
-5. In the **Manage Credentials** column, turn the toggle **ON**.
+5. In the **Manage credentials** column, turn the toggle **ON**.
 6. Click **Save** to apply the changes.
 
 Once enabled, the selected Standard Admin can manage Global credentials belonging to other users and delete Private credentials belonging to other users.
@@ -40,7 +40,7 @@ Once enabled, the selected Standard Admin can manage Global credentials belongin
 * Regular users and Custom Admins are not eligible for this permission.
 * To revoke access, the Super Admin can turn the toggle OFF and save the changes. The additional credential-management capability is then removed.
 
-<figure><img src="../../../../../.gitbook/assets/6BE9271D-525A-436F-845F-C8F69FB774D4.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/users-01-manage-users (4).png" alt=""><figcaption></figcaption></figure>
 
 ***
 

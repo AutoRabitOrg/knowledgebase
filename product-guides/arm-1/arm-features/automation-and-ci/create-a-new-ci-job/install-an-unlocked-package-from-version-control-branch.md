@@ -1,4 +1,4 @@
-# Install an Unlocked Package from Version Control Branch
+# Installing an Unlocked Package from Version Control Branch
 
 {% hint style="info" %}
 The **CI Jobs** screen is best viewed at **80%** zoom in Chrome/Firefox browsers.
@@ -21,8 +21,8 @@ Unlocked packages support tracking of metadata changes and simplify app upgrades
 ### How to Install an Unlocked Package from a Branch
 
 1. Log in to your AutoRABIT account.
-2. Navigate to **Create New > New CI Job**.
-3. Select **Install an Unlocked Package from a Version Control Branch**.
+2. Navigate to **Create new > CI job**.
+3. Select **Install an unlocked package or managed package from version control branch**.
 
 #### Build
 

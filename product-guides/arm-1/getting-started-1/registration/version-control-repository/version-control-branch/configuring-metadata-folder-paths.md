@@ -12,7 +12,7 @@ If your non-SFDX repository is structured using a folder named src (or any other
 
 **Navigate to:**
 
-Admin > VC Repos > Branches > Branch Settings\
+Settings > Repositories > Branches > Branch Settings\
 Update the Metadata Folder Path with the appropriate folder name (e.g., src)\
 This step must be completed immediately after branch creation or registration.
 
@@ -36,7 +36,7 @@ If the Metadata Folder Path was incorrectly configured whether for a custom fold
 **To Correct This:**
 
 Remove the incorrect metadata folder path under:\
-Admin > VC Repos > Branches > Branch Settings
+Settings > Repositories > Branches > Branch Settings
 
 Then, go to the associated CI Job:
 

@@ -15,14 +15,14 @@ ARM offers an easy and centralized solution for a **Registered User** of your or
 1. Log in to your ARM account using the **Registered User/ADMIN** credentials.
 2.  Hover your mouse over the **`Settings`** tab and click on **`Subscriptions`**.<br>
 
-    <figure><img src="../../../../.gitbook/assets/image (2479).png" alt="" width="229"><figcaption></figcaption></figure>
+    <figure><img src="../../../../.gitbook/assets/admin-10-settings-menu-subscriptions.png" alt=""><figcaption></figcaption></figure>
 3. Your active plan details will be shown on the dashboard with details like:
    * **`Total Subscriptions:`** Number of licenses purchased by the organization. Only the Registered User/ADMIN of your organization can view the Subscription Management section.
    * **`Total Subscription Allotted:`** Number of licenses utilized to date.
    *   **`Total Subscription Available:`** Total number of licenses available.\
        <br>
 
-       <figure><img src="../../../../.gitbook/assets/Screenshot 2025-08-16 at 9.32.42 PM.png" alt=""><figcaption></figcaption></figure>
+       <figure><img src="../../../../.gitbook/assets/admin-09-subscriptions-teams.png" alt=""><figcaption></figcaption></figure>
 
 {% hint style="info" %}
 **Important Note**: By default, ARM considers you as part of a team, and if the subscription available denotes 'zero', it means you completely utilize the entire team subscription for your team only.
@@ -87,7 +87,7 @@ You must submit a support ticket to purchase extra licenses for your organizatio
 
 **Step 1: Upload License Key**
 
-Navigate to **`Admin > Subscription Management`** once you've received the license key file from us. You'll see a summary of the _Total Subscription_ count, _Total Subscription Allotted_ so far, and _Total Subscription Available_ (which can be assigned to a user or team).
+Navigate to **`Settings > Subscriptions`** once you've received the license key file from us. You'll see a summary of the _Total Subscription_ count, _Total Subscription Allotted_ so far, and _Total Subscription Available_ (which can be assigned to a user or team).
 
 Click on **`Choose File`** and upload the **`license key`** (.l4j file format). Click **`Upload`**.
 
@@ -104,12 +104,12 @@ After uploading the license key, the administrator can allot the available subsc
 1. Look for the desired team on the **Subscription Management** page.
 2.  Then, under the **`Actions`** tab, click on the **Edit (**![](<../../../../.gitbook/assets/image (4553).png>)**)** icon to update the subscription count for a team.<br>
 
-    <figure><img src="../../../../.gitbook/assets/image (2481).png" alt="" width="563"><figcaption></figcaption></figure>
+    <figure><img src="../../../../.gitbook/assets/admin-11-team-actions.png" alt=""><figcaption></figcaption></figure>
 3. The number of user licenses available for your account is displayed in the **`Subscriptions Available`** field.
 4.  In the **`Team Subscriptions`** section, click on the **`-`** or **`+`** buttons to update the license count, then click **`Update`**.\
     <br>
 
-    <figure><img src="../../../../.gitbook/assets/Screenshot 2025-08-16 at 9.36.39 PM.png" alt="" width="375"><figcaption></figcaption></figure>
+    <figure><img src="../../../../.gitbook/assets/admin-12-edit-team.png" alt=""><figcaption></figcaption></figure>
 
 All fields on the **Subscription Management** page will get updated.
 
@@ -152,10 +152,10 @@ AutoRABIT Support and Operations teams do not have visibility into which users s
 2. Navigate to Settings › Users.
 3.  Locate the user you want to modify<br>
 
-    <figure><img src="../../../../.gitbook/assets/image (4881).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../../../../.gitbook/assets/admin-13-users-list.png" alt=""><figcaption></figcaption></figure>
 4.  Delete User – Select the User and click on Delete Selected and Confirm the pop up icon to erase the account permanently.<br>
 
-    <figure><img src="../../../../.gitbook/assets/image (4882).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../../../../.gitbook/assets/admin-14-users-delete-selected.png" alt=""><figcaption></figcaption></figure>
 5. Confirm the action by clicking OK in the dialog.
 
 ### **What Happens Next?**
@@ -172,4 +172,4 @@ AutoRABIT Support and Operations teams do not have visibility into which users s
 
 ### Why does my account show the outdated subscription list rather than the amended count list? <a href="#my-account-shows-the-outdated-subscription-list-rather-than-the-amended-count-list" id="my-account-shows-the-outdated-subscription-list-rather-than-the-amended-count-list"></a>
 
-Update the total subscription allotted on your account. To do so, go to the **Admin > Subscriptions Management** section and update the **Subs. Allotted** and **Sub. Consumed** count.
+Update the total subscription allotted on your account. To do so, go to the **Settings > Subscriptions** section and update the **Subs. Allotted** and **Sub. Consumed** count.

@@ -12,22 +12,22 @@ AutoRABIT can connect to popular **Application Lifecycle Management (ALM)** plat
 * Sync work-item status automatically during merges, commits, and CI jobs.
 * Enforce release governance with smart-commit patterns and webhook automation.
 
-The **ALM Management** page (added in ARM 21.6) lives under **Admin** and lets you register new ALM connections, set integration rules, and manage repository mappings.
+The **ALM Management** page (added in ARM 21.6) lives under **Settings** and lets you register new ALM connections, set integration rules, and manage repository mappings.
 
 ***
 
 ## Register an ALM <a href="#registering-an-alm" id="registering-an-alm"></a>
 
 1. Log in to ARM as an administrator.
-2. Navigate to **Settings › ALM Mgmt**.
+2. Navigate to **Settings › ALM**.
 3.  Click **Register ALM**.<br>
 
-    <figure><img src="../../../../../.gitbook/assets/image (2491).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../../../../../.gitbook/assets/admin-18-alm-list.png" alt=""><figcaption></figcaption></figure>
 4.  Fill the form:
 
     **IBM RTC, CA Agile Central, Salesforce, ServiceNow VersionOne, or Azure DevOps**\
     \
-    ![](<../../../../../.gitbook/assets/image (2493).png>)<br>
+    ![](../../../../../.gitbook/assets/admin-19-register-alm-types.png)<br>
 
     * **ALM Name** – friendly label.
     * **ALM Type** – choose the platform.
@@ -48,8 +48,6 @@ The **ALM Management** page (added in ARM 21.6) lives under **Admin** and lets y
 * Jira **OAuth** is supported for **Cloud** editions only.
 * OAuth appears only after you register Jira OAuth credentials in **ALM Settings**. Learn how [here](../../../../arm/arm-administration/user-management/manage-users-account-settings.md).
 * **Access Token** expires after 1 hour; **Refresh Token** after 90 days.
-
-
 {% endhint %}
 
 5. Click **Test Connection** to verify access, then **Save**.
@@ -64,7 +62,7 @@ An _Authentication Failed_ error on the EZ-Commit screen often stems from VPN is
 {% endhint %}
 
 6. The new ALM appears in the **ALM List**.
-   * Toggle **AR Comments** to disable AutoRABIT-generated comments in Jira.
+   * Toggle **Comments from ARM** to disable AutoRABIT-generated comments in Jira.
    * For Jira, you can switch **Access Type** between _Standard_ and _OAuth_ and click **Re-Authenticate** when tokens expire.
 
 {% hint style="info" %}
@@ -100,7 +98,7 @@ git commit -m "\[PROJECT-123] add README"
 
 ```
 
-<figure><img src="../../../../../.gitbook/assets/image (4584).png" alt="Smart Commits pattern settings" width="488"><figcaption></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/admin-20-alm-smart-commits.png" alt="Smart Commits pattern settings"><figcaption></figcaption></figure>
 
 * **Enable auto update on webhook** – reveals a webhook URL you can add to your VCS so external commits update the ALM automatically. See setup guides [here](../../../arm-features/webhooks/).
 * Optionally **sync external smart commits** made outside AutoRABIT.
@@ -114,11 +112,9 @@ Repository mappings let AutoRABIT update ALM work-item status after a successful
 {% hint style="info" %}
 * A mapping is **required** for smart-commit syncing.
 * Status changes apply **only** to merges performed through merge requests.
-
-
 {% endhint %}
 
-<figure><img src="../../../../../.gitbook/assets/image (2496).png" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/admin-21-alm-merge-request-settings.png" alt=""><figcaption></figcaption></figure>
 
 1. Choose the version-control **Repository**.
 2. Select the **Source Branch** (click _Register here_ if it’s missing).
@@ -138,9 +134,7 @@ Branches and repos you **can’t** access won’t appear in the dropdowns.
 6.  Suppress ALM email noise by listing addresses in **Notify exception status updates to**.\
     <br>
 
-    <figure><img src="../../../../../.gitbook/assets/Screenshot 2025-08-16 at 10.01.11 PM.png" alt="" width="563"><figcaption></figcaption></figure>
-
-
+    <figure><img src="../../../../../.gitbook/assets/admin-22-alm-mr-settings-notify.png" alt=""><figcaption></figcaption></figure>
 
 ### For Salesforce as ALM <a href="#registering-an-alm-1" id="registering-an-alm-1"></a>
 
@@ -148,12 +142,12 @@ Branches and repos you **can’t** access won’t appear in the dropdowns.
 2. Navigate to Settings **› ALM**.
 3. Click **Register ALM**.\\
 
-<figure><img src="../../../../../.gitbook/assets/image (4835).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/admin-24-alm-header.png" alt=""><figcaption></figcaption></figure>
 
 1. Fill the form:
    1. **ALM Name** – friendly label.
 
-<figure><img src="../../../../../.gitbook/assets/image (4836).png" alt="" width="188"><figcaption></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/admin-23-register-alm-salesforce.png" alt=""><figcaption></figcaption></figure>
 
 **Field Mapping for Work Item Updates in Salesforce**
 

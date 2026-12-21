@@ -1,7 +1,7 @@
 # Update Repository Remote URL in Version Control Repositories (New UI)
 
 **Product:** AutoRABIT ARM\
-**Module:** Admin – Version Control Repositories\
+**Module:** Settings – Repositories\
 **Availability:** New UI\
 **Access:** Registered Organization Super Admin only
 
@@ -17,7 +17,7 @@ This enhancement simplifies repository management when a repository URL changes 
 
 * A new **Edit** option is available next to the Repository URL in the **Details** tab.
 
-<figure><img src="../../../../../.gitbook/assets/image (39).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/vcrepo-15-repo-details-full.png" alt=""><figcaption></figcaption></figure>
 
 * Clicking Edit opens an **Update Repository URL** dialog displaying the current URL and allowing users to enter a new URL.
 
@@ -49,7 +49,7 @@ This helps maintain consistency across existing repository references.
 ### How to Update a Repository URL
 
 1. Log in to AutoRABIT ARM as the **Registered Organization Super Admin**.
-2. Navigate to **Admin > Version Control Repositories**.
+2. Navigate to **Settings > Repositories**.
 3. Select the required repository and open the **Details** tab.
 4. Click the **Edit** icon next to the Repository URL.
 5. Enter the new URL in the **Update Repository URL** dialog.
@@ -67,7 +67,7 @@ This helps maintain consistency across existing repository references.
 * If the repository URL has changed since the page was loaded, ARM requests that the user refresh the page before proceeding.
 * If the update completes with partial failures, ARM displays a warning. The same update can be submitted again to complete the remaining changes.
 * Existing local Git workspaces are not updated immediately. Subsequent checkouts use the updated repository URL.
-* Repository URL update activities and outcomes are recorded under **Admin > Audit**.
+* Repository URL update activities and outcomes are recorded under **Reports > Audit**.
 
 ### Benefits
 

@@ -11,19 +11,19 @@ When a teammate is on vacation or otherwise unavailable, an administrator can **
 ## Delegate a User’s Responsibilities
 
 1. Log in to **AutoRABIT**.
-2.  Hover over **`Admin`** and click **`Users`**.<br>
+2.  Hover over **`Settings`** and click **`Users`**.<br>
 
-    <figure><img src="../../../../../.gitbook/assets/image (2031).png" alt="" width="375"><figcaption></figcaption></figure>
+    <figure><img src="../../../../../.gitbook/assets/users-02-settings-users-menu (2).png" alt=""><figcaption></figcaption></figure>
 3.  Locate the **user** whose responsibilities you need to delegate and click on **Actions** drop down and then click on **Delegate**.<br>
 
-    <figure><img src="../../../../../.gitbook/assets/image (2540).png" alt="" width="269"><figcaption></figcaption></figure>
+    <figure><img src="../../../../../.gitbook/assets/users-08-delegate-menu.png" alt=""><figcaption></figcaption></figure>
 4. The delegation wizard opens and lists everything tied to the departing user:
    * **Salesforce Orgs** registered in their name.
    * **Version Control Repositories** and branch permissions.
    *   Any **scheduled tasks** or **approval queues**.\
        <br>
 
-       <figure><img src="../../../../../.gitbook/assets/image (2541).png" alt=""><figcaption></figcaption></figure>
+       <figure><img src="../../../../../.gitbook/assets/users-09-delegate-user-page.png" alt=""><figcaption></figcaption></figure>
 
 {% hint style="info" %}
 * To ensure the delegate can reach private repos, choose a **default global credential** from the drop-down.
@@ -32,10 +32,10 @@ When a teammate is on vacation or otherwise unavailable, an administrator can **
 {% endhint %}
 
 5. At the bottom of the wizard, Click on drop down and choose the **delegate user** from the drop-down list of active users.
-6.  Click **Release User** to finalize the transfer.\
+6.  Click **Release user** to finalize the transfer.\
     <br>
 
-    <figure><img src="../../../../../.gitbook/assets/image (2542).png" alt="" width="375"><figcaption></figcaption></figure>
+    <figure><img src="../../../../../.gitbook/assets/users-10-delegate-release.png" alt=""><figcaption></figcaption></figure>
 
 {% hint style="info" %}
 * The delegate **must be active**.
@@ -46,9 +46,9 @@ When a teammate is on vacation or otherwise unavailable, an administrator can **
 
 ## View Delegation Logs and Reports
 
-After delegation, you’ll find two helpful links next to the user record in **Admin › Users**:
+After delegation, you’ll find two helpful links next to the user record in **Settings › Users**:
 
-* **Log Details** – a detailed audit trail of the delegation process (successes, warnings, errors).
-* **User Delegation Report** – a summary of all tasks, approvals, and schedules now owned by the delegate.
+* **Delegate user logs** – a detailed audit trail of the delegation process (successes, warnings, errors).
+* **Delegate user report** – a summary of all tasks, approvals, and schedules now owned by the delegate.
 
 <figure><img src="../../../../../.gitbook/assets/image (4615).png" alt="Users list with Log Details and User Delegation Report icons"><figcaption></figcaption></figure>

@@ -9,16 +9,16 @@ The **New EZ-Commit** screen is best viewed when the zoom setting is set to **80
 #### Step 1: Initial Phase <a href="#step-1-initial-phase" id="step-1-initial-phase"></a>
 
 1. Log in to your ARM account.
-2.  Hover over **Create**, click the drop-down menu, and select **EZ-Commit**.\
+2.  Hover over **Create new** and select **EZ-Commit**.\
     <br>
 
-    <figure><img src="../../../../../.gitbook/assets/image (2446).png" alt="" width="206"><figcaption></figcaption></figure>
-3. On the next screen, select the source **`Salesforce Org`** from which the changes will be retrieved.
+    <figure><img src="../../../../../.gitbook/assets/ezcommit-12-create-new-menu.png" alt=""><figcaption></figcaption></figure>
+3. On the next screen, select the source **`Salesforce org`** from which the changes will be retrieved.
 4. Select the user registered for the above Salesforce org.
 5.  Select the version control **`Repository`** and the **`Branch`** where the changes will be committed. For Version Control as GIT type, the user can create a new branch from the EZ-Commit user interface.\
     <br>
 
-    <figure><img src="../../../../../.gitbook/assets/image (2447).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../../../../../.gitbook/assets/ezcommit-13-new-commit-form.png" alt=""><figcaption></figcaption></figure>
 
 _**\*\*\*\*\*The branch creation process in ARM has been enhanced to improve responsiveness by creating the branch instantly using the GitHub API when the user initiates the action. This allows users to access and start working on the branch immediately without any delay. The required registration process is handled asynchronously in the background, ensuring a seamless experience without impacting performance or existing repository integrity.**_
 
@@ -27,13 +27,13 @@ _**Note: This optimized flow is applicable only when GitHub Pull Request functio
 {% hint style="info" %}
 **Important Notes:**
 
-1. There is a provision to choose **`All`** in the **`Salesforce Org Author`** field. Upon selection, this commits changes across the org irrespective of the user registered to that Salesforce org.
+1. There is a provision to choose **`All`** in the **`Salesforce org author`** field. Upon selection, this commits changes across the org irrespective of the user registered to that Salesforce org.
 2. In addition to the ALL provision, any Salesforce Org Authors who have access to create, edit, or delete data through either profile or permission-set assignments will be listed and can be selected individually.
 3. These options are accessible only to ARM administrators or users who have permission to commit on behalf of others.
 4. When **Skip Mapping** is set to false, users cannot choose associated child branches of a mapped branch. In the recent release, ARM reads the mapped branch for your version control repository and displays the related child branches during commit, even if skip mapping is disabled.<br>
 {% endhint %}
 
-7. Under the **`Fetch Changes`** tab, select how the components are to be fetched from the above-selected source org.<br>
+7. Under the **`Fetch changes`** tab, select how the components are to be fetched from the above-selected source org.<br>
    * **`Metadata Components:`** When selected, this retrieves all the metadata components available in the source Salesforce Org. Different ways to fetch the [**`Metadata Components`**](https://www.autorabit.com/blog/7-salesforce-security-concerns-relating-to-metadata/)are:
      1.  **`Auto Draft:`** This brings all the changes the author has made in the Salesforce org that is not yet committed to the Version Control (ARM does the calculation by using the last modified date in the Salesforce Org and comparing it against the last commit date to Version Control branch).<br>
 
@@ -136,8 +136,8 @@ The next screen is displayed based on your commit process selection (prevalidate
 ARM allows performing a validation deployment before actually committing the changes.
 
 1. Under the **`Validation Report`** section, you can:
-   1. **`Generate Diff Report at current Head:`**&#x53;elect this option to auto-generate a code difference report upon commit completion.Important Note:In some scenarios, this option is selected by default. This usually occurs if you set the criteria for the commit process globally, which enables you to generate a Diff Report by default. Your commit criteria are under the **`My Account > Commit Validation - Approval Settings`** section. However, remember that once the criteria is set, the commit is automatically rejected if you deselect the **`Generate Diff Report`** checkbox.
-   2. **`Run Static Code Analysis:`** You can initiate a [Static Code Analysis tool](https://www.autorabit.com/products/codescan/) to identify potential software quality issues before the code moves to production. Like **`Generate Diff Report at current HEAD`**, this option is auto-selected by default if the criteria are set globally (under the **`My Account > Commit Validation - Approval Settings`** section).
+   1. **`Generate Diff Report at current Head:`**&#x53;elect this option to auto-generate a code difference report upon commit completion.Important Note:In some scenarios, this option is selected by default. This usually occurs if you set the criteria for the commit process globally, which enables you to generate a Diff Report by default. Your commit criteria are under the **`Settings > Admin settings > Commit Validation - Approval Settings`** section. However, remember that once the criteria is set, the commit is automatically rejected if you deselect the **`Generate Diff Report`** checkbox.
+   2. **`Run Static Code Analysis:`** You can initiate a [Static Code Analysis tool](https://www.autorabit.com/products/codescan/) to identify potential software quality issues before the code moves to production. Like **`Generate Diff Report at current HEAD`**, this option is auto-selected by default if the criteria are set globally (under the **`Settings > Admin settings > Commit Validation - Approval Settings`** section).
       * For _ApexPMD_, _Checkmarx_, _CodeScan_, and _SonarQube_: ARM allows you to set the criteria for running the SCA tool, whether to run on all supported metadata types from the full source or to run on the newly added components:
         * **All Supported Metadata Types:** This option executes a comprehensive security analysis across all selected metadata components, irrespective of their creation or modification timestamps. This approach is recommended for complete security audits.
         * **Only Newly Added Supported Metadata Types:** This option performs a targeted analysis, focusing solely on metadata components created on a specific date. It is designed to evaluate recent additions efficiently.
@@ -195,7 +195,7 @@ ARM allows performing a validation deployment before actually committing the cha
 3.  **`Apply Search and Substitute Rules:`** If you created search and substitute rules to define custom find and replace rules which ARM applies whenever you commit and deploy files from one Sandbox to another Sandbox, one Sandbox to Version Control, or vice-versa, that rule can be found here.<br>
 
     <figure><img src="../../../../../.gitbook/assets/image (2459).png" alt=""><figcaption></figcaption></figure>
-4. Click **`Finish`**. View your recently created EZ-Commit in the [Commits](../../../../arm/arm-features/version-control/ez-commits/commits-summary.md) screen.
+4. Click **`Finish`**. View your recently created EZ-Commit in the [Commit History](../../../../arm/arm-features/version-control/ez-commits/commits-summary.md) screen.
 
 **B. For Commit Only (Without Validation)**
 
@@ -215,7 +215,7 @@ Directly commit to your Version Control System without extra validations. Differ
    * If you check the **`Remove User Permissions`** checkbox without selecting the **`Commit Options for PermissionSets`** checkbox, the Remove User Permissions will only apply to profiles, not permissionsets.
 6. **`Apply Search and Substitute Rules:`** If you created search and substitute rules to define custom find and replace rules, which ARM applies when you commit and deploy files from one Sandbox to another Sandbox, one Sandbox to Version Control, or vice-versa, that rule can be found here.
 7. **`Commit Comment:`** Comment or add additional information, if any.
-8. Click **`Submit`**. View your recently created EZ-Commit in the [Commits](../../../../arm/arm-features/version-control/ez-commits/commits-summary.md) screen.
+8. Click **`Submit`**. View your recently created EZ-Commit in the [Commit History](../../../../arm/arm-features/version-control/ez-commits/commits-summary.md) screen.
 
 {% hint style="info" %}
 **Note:** For Non-DX Branches, if you wish to commit only the minimal metadata structure of a custom object, you can use the following XML template. This can be achieved by enabling the review artifact feature in AutoRABIT EZ-Commit. Use the inline IDE editor to adjust the XML as needed (ensure the XML is valid and remains deployable before committing).
@@ -262,7 +262,7 @@ Salesforce Orgs are displayed on the EZ-Commit screen if an admin selects the **
 
 <figure><img src="../../../../../.gitbook/assets/image (2460).png" alt="" width="345"><figcaption></figcaption></figure>
 
-If the admin does not enable **Skip Mappings**, users must map their respective **Version Control repository** branch to their **Salesforce Org:** Go to **Admin > Salesforce Org Mgmt > Selected Salesforce Org > Salesforce Org- Mapping**, then map the respective branches individually.
+If the admin does not enable **Skip Mappings**, users must map their respective **Version Control repository** branch to their **Salesforce Org:** Go to **Settings > Salesforce Org > Selected Salesforce Org > Salesforce Org- Mapping**, then map the respective branches individually.
 
 <figure><img src="../../../../../.gitbook/assets/image (2461).png" alt="" width="563"><figcaption></figcaption></figure>
 

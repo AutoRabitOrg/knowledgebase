@@ -2,16 +2,16 @@
 
 Numerous configuration options are available to users when setting up their profile in ARM. The **`Profile`** section allows users to view and update their basic information, personal email settings, etc.<br>
 
-To access user preferences, click your user name in the upper right corner and select **`Profile`**.<br>
+To access user preferences, click the user icon in the upper right corner and select **`Profile`**.<br>
 
-<figure><img src="../../../../../.gitbook/assets/Screenshot 2025-08-11 at 1.56.20 PM.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/user-profiles-01-user-menu (1).png" alt=""><figcaption></figcaption></figure>
 
 ### Personal Details <a href="#personal-details" id="personal-details"></a>
 
 The **`Personal Details`** section displays your full name, ARM user name, email address, phone number, etc. Your personal details will be populated, as the system administrator must enter this information when creating a new user account. In this section, you can update your name, phone number, address, etc., accordingly.\
 <br>
 
-<figure><img src="../../../../../.gitbook/assets/image (2041).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/user-profiles-02-personal-details (1).png" alt=""><figcaption></figcaption></figure>
 
 {% hint style="info" %}
 **Important Note:**
@@ -90,7 +90,7 @@ According to the filter set, only specific work items will get fetched. When the
    * Select the repository.
    * Assign the user.
 4. Click **Save**.
-5. Go to **Admin > SF Org Mgmt**:
+5. Go to **Settings > Salesforce Org**:
    * Select your org.
    * Open **Salesforce Org – Mappings**.
    * Choose the mapping for the version control you set up.

@@ -14,20 +14,20 @@ You can choose to display 25, 50, 75, or 100 records per page or use **Previous*
 
 ## Create a New Pull Request <a href="#create-a-new-pull-request" id="create-a-new-pull-request"></a>
 
-Click the **Create Pull Request** button on the right side of the screen.
+Click the **Create pull request** button below the page title.
 
-<figure><img src="../../../../../.gitbook/assets/image (1533).png" alt="Create Pull Request button"><figcaption><p>Create Pull Request button</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/ezmerge-20-external-pull-requests.png" alt="Create Pull Request button"><figcaption><p>Create Pull Request button</p></figcaption></figure>
 
 Complete the form on the pop-up screen:
 
-<figure><img src="../../../../../.gitbook/assets/image (1534).png" alt="Pull Request creation form" width="406"><figcaption><p>Pull Request creation form</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/ezmerge-21-create-pull-request (1).png" alt="Pull Request creation form"><figcaption><p>Pull Request creation form</p></figcaption></figure>
 
 1. Select a **repository** (only enabled ones are listed).
 2. Choose the **Source Branch** and **Target Branch**.
 3. Enter a **Title** and a **Description**.
 4. Add **Reviewers** (Optional Reviewers field appears for Azure-supported PRs).
 5. Enable **Delete source branch after Pull Request closure** if needed.
-6. Click **OK** to create the pull request. It will appear at the top of the list.
+6. Click **Create pull request** to create the pull request. It will appear at the top of the list.
 
 ## View Pull Request Differences <a href="#view-the-pull-request-difference" id="view-the-pull-request-difference"></a>
 

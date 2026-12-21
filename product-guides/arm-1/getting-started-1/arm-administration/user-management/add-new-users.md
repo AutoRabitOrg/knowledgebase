@@ -9,17 +9,17 @@ Only **Org Administrators** can create or modify users.
 
 1. Log in to **ARM**.
 2. Hover over **`Settings`** and click **`Users`**.
-3.  Click **Add User**.<br>
+3.  Click **Add user**.<br>
 
-    <figure><img src="../../../../../.gitbook/assets/image (2036).png" alt=""><figcaption></figcaption></figure>
-4. Complete **User Details** and assign a **Role Permission Set** that matches the person’s responsibilities.
+    <figure><img src="../../../../../.gitbook/assets/users-01-manage-users.png" alt=""><figcaption></figcaption></figure>
+4. Complete **User Details** and assign a **role** that matches the person’s responsibilities.
 5. Choose one of the activation options:
-   * **Save & Activate** – sends the invitation email immediately.
-   *   **Save Now & Activate Later** – save the profile and activate at a future time.<br>
+   * **Save & activate** – sends the invitation email immediately.
+   *   **Save now & activate later** – save the profile and activate at a future time.<br>
 
-       <figure><img src="../../../../../.gitbook/assets/Screenshot 2025-08-16 at 2.48.52 PM.png" alt="" width="375"><figcaption></figcaption></figure>
+       <figure><img src="../../../../../.gitbook/assets/users-03-add-user-drawer.png" alt=""><figcaption></figcaption></figure>
 6. The new user receives an email to set their password and log in.
-7. Newly created users appear in **Admin › Users**.
+7. Newly created users appear in **Settings › Users**.
 
 ***
 
@@ -30,7 +30,7 @@ You can edit most profile fields and permissions after creation—except **Usern
 1. Go to **Settings › Users** and locate the user.
 2.  Click on Actions and then **Edit** icon.<br>
 
-    <figure><img src="../../../../../.gitbook/assets/image (2037).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../../../../../.gitbook/assets/users-04-actions-menu.png" alt=""><figcaption></figcaption></figure>
 3. Update fields as needed and click **Save**.
 
 ***

@@ -74,9 +74,9 @@ Date:   Sun May 6 14:34:35 2022 +0530
 
 All you have to do is select the **Squash and Merge** checkbox while creating a merge request.
 
-Explore: **Version Control > Merge Request History > New Merge Request**.
+Explore: **Version Control > Merge Request History > Create merge request**.
 
-<figure><img src="../../../../../.gitbook/assets/image (1622).png" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/ezmerge-19-create-merge-request (1).png" alt=""><figcaption></figcaption></figure>
 
 ### When to delete the source branch in squash merge? <a href="#when-to-delete-source-branch-in-squash-merge" id="when-to-delete-source-branch-in-squash-merge"></a>
 

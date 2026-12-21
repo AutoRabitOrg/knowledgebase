@@ -10,7 +10,7 @@ You can specify which branch you'd like to merge your changes into when you crea
 
 **Merge Request** and **Pull Request** are equivalent. Both are means of pulling changes from another branch or fork into your branch and merging the changes with your existing code.
 
-#### Merge Request  <a href="#merge-request" id="merge-request"></a>
+#### Merge Request <a href="#merge-request" id="merge-request"></a>
 
 Merge Request is essentially a **request** to merge one branch into another. With Merge Request, AutoRABIT allows you (the reviewer) to go through the suggested changes. From here, you can choose to apply them or add comments to make further changes to the code. It is particularly useful as it helps merge code from different branches and make sure the code that gets deployed to production is bug-free.
 
@@ -44,24 +44,24 @@ There is also a provision to approve the pull request within the AutoRABIT appli
 ### Before You proceed for External Pull Request <a href="#before-you-proceed-for-external-pull-request" id="before-you-proceed-for-external-pull-request"></a>
 
 1. **Enable Pull Request** support for users in AutoRABIT. The account owner or admin must perform this function.
-2. Users have appropriate **roles** or **permissions** to integrate their Version Control Repository for pull requests. Such privileges are granted by their account owner or admin. They can assign the required permission to the employees by visiting the **Admin > Roles** tab and selecting the **'Create Pull Request'** checkbox under the **'Special Permissions In** [**Version Control**](https://www.autorabit.com/blog/do-i-really-need-salesforce-version-control/)**'** section.
+2. Users have appropriate **roles** or **permissions** to integrate their Version Control Repository for pull requests. Such privileges are granted by their account owner or admin. They can assign the required permission to the employees by visiting the **Settings > Users > Roles** tab and selecting the **'Create Pull Request'** checkbox under the **'Special Permissions In** [**Version Control**](https://www.autorabit.com/blog/do-i-really-need-salesforce-version-control/)**'** section.
 3. The Approver should have the **Pull Request Approver** permission.
 
 <figure><img src="../../../../../.gitbook/assets/image (5025).png" alt=""><figcaption></figcaption></figure>
 
-1. Users are allowed to access the **'External Pull Requests'** page. The account owner or admin can assign the required permission to the users by visiting the **Admin > Roles** tab and selecting the **'External Pull Requests'** checkbox under the **Version Control** section.
+1. Users are allowed to access the **'External Pull Requests'** page. The account owner or admin can assign the required permission to the users by visiting the **Settings > Users > Roles** tab and selecting the **'External Pull Requests'** checkbox under the **Version Control** section.
 
 <figure><img src="../../../../../.gitbook/assets/image (5026).png" alt=""><figcaption></figcaption></figure>
 
 ### Enable Pull Request Support <a href="#enable-pull-request-support" id="enable-pull-request-support"></a>
 
-1. Go to the **My Account** page.
-2. Under **Plugins**, select the hosting service to manage your repositories. AutoRABIT currently supports both GitHub/Bitbucket (cloud and server) and Azure Cloud in raising a pull request.
+1. Go to the **Settings > Admin settings** page.
+2. Under **Integration Settings**, select the hosting service to manage your repositories. AutoRABIT currently supports both GitHub/Bitbucket (cloud and server) and Azure Cloud in raising a pull request.
 
 <figure><img src="../../../../../.gitbook/assets/image (5027).png" alt=""><figcaption></figcaption></figure>
 
 1. Click **Save**.
-2. Next, go to the **Version Control Repository** page.
+2. Next, go to the **Settings > Repositories** page.
 3. On this page, select your [**Version Control Repository**](../../../../arm/arm-features/version-control/) from which you like to enable the pull request support.
 
 <figure><img src="../../../../../.gitbook/assets/image (5029).png" alt=""><figcaption></figcaption></figure>
@@ -91,7 +91,7 @@ Pull requests are a mechanism for a developer to notify team members that they h
 
 **During EZ-Commit**
 
-1. From the top navigation pane, go to **Create New > New EZ-Commit**.
+1. From the left navigation, go to **Create new > EZ-Commit**.
 
 <figure><img src="../../../../../.gitbook/assets/image (5030).png" alt=""><figcaption></figcaption></figure>
 
@@ -122,19 +122,19 @@ Pull requests are a mechanism for a developer to notify team members that they h
 <figure><img src="../../../../../.gitbook/assets/image (5034).png" alt=""><figcaption></figcaption></figure>
 
 12. Once all the fields are filled in, click on **Finish**. This concludes the creation of a pull request and is ready for review. After you create a pull request, you can ask a specific person to review your proposed changes.
-13. Once the commit process is initiated, you will be redirected to the **Commits** screen where you can view the progress of your commit operation initiated.
+13. Once the commit process is initiated, you will be redirected to the **Commit History** screen where you can view the progress of your commit operation initiated.
 
 <figure><img src="../../../../../.gitbook/assets/image (5035).png" alt=""><figcaption></figcaption></figure>
 
 #### Creating Pull Request during CI Job <a href="#creating-pull-request-during-ci-job" id="creating-pull-request-during-ci-job"></a>
 
-Now since you have enabled pull requests for your Version Control Repository, you can trigger CI Job via AutoRABIT using the pull request webhook.&#x20;
+Now since you have enabled pull requests for your Version Control Repository, you can trigger CI Job via AutoRABIT using the pull request webhook.
 
 The CI Job will get triggered for the newly created pull requests and are in the **OPEN** state.
 
-1. Go to **Create New > New CI Job**.
+1. Go to **Create new > CI job**.
 2. On the next screen, select one of the below criteria for running the CI Job:
-   * _Package from Version Control_&#x20;
+   * _Package from Version Control_
    * _Deploy from Version Control_
    * _Deploy SFDX source from Version Control_
 
@@ -149,6 +149,6 @@ The CI Job will get triggered for the newly created pull requests and are in the
 4. Pull Request facilitation is provided for both GitHub and Bitbucket (cloud and enterprise) services.
 5. When Pull Request is validated via CI job, the **'Validate Only'** option (under **Deploy** section) will be in the selected mode. The user won't be able to deselect it.
 6. Choose the remaining fields that best fit your needs and click **Save**.
-7. &#x20;Go to the **'External Pull Requests'** page, where you can find the CI Job details that were triggered via webhook pull request. Upon successful Build/Deploy, comments get updated to the pull request. The revisions associated with the pull request will be packaged. These changes will be validated and the results will get updated back to the pull request as a comment.
+7. Go to the **'External Pull Requests'** page, where you can find the CI Job details that were triggered via webhook pull request. Upon successful Build/Deploy, comments get updated to the pull request. The revisions associated with the pull request will be packaged. These changes will be validated and the results will get updated back to the pull request as a comment.
 
 <figure><img src="../../../../../.gitbook/assets/image (5038).png" alt=""><figcaption></figcaption></figure>

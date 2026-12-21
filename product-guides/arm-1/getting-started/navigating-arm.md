@@ -4,41 +4,41 @@
 
 You'll see this when you log in to your ARM account.<br>
 
-<figure><img src="../../../.gitbook/assets/image (2500).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/navigating-arm-01-dashboard.png" alt=""><figcaption></figcaption></figure>
 
 Let's get to know the main areas of the ARM application.
 
 ## The Menu <a href="#the-menu" id="the-menu"></a>
 
-You see a list of icons with the context in the top-right corner.<br>
+You see a list of icons with the context in the top-right corner and at the top of the left navigation bar.<br>
 
-<figure><img src="../../../.gitbook/assets/image (2498).png" alt="" width="375"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/navigating-arm-02-top-right-icons.png" alt=""><figcaption></figcaption></figure>
 
 **Let's examine each of these links in detail:**\
 \
-**New Experience**\
-\
-The **Experience Toggle** allows users to switch between the classic interface and the new, enhanced experience. The new experience is built on **Angular** and follows a **reactive design**, providing faster performance, smoother navigation, and a more intuitive user interface. This option ensures users can explore the modernized layout while retaining access to the classic view when needed.\
-\
+**New Experience**
+
+The **Experience Toggle** allows users to switch between the classic interface and the new, enhanced experience. The new experience is built on **Angular** and follows a **reactive design**, providing faster performance, smoother navigation, and a more intuitive user interface. This option ensures users can explore the modernized layout while retaining access to the classic view when needed.
+
 **Create New**
 
 A **`Create New`** drop-down is available, which allows users to perform the primary and most used features in ARM, such as creating a CI job or a merge operation, etc., The users can also find the listed **`Create New`** operations within the ARM sub-module.
 
-Hover your mouse over the **`Create New`** menu and click the drop-down icon. The drop-down field will allow the users to select a value from a predefined set of choices.\
+Hover your mouse over the **`Create New`** menu at the top of the left navigation bar. The menu will allow the users to select a value from a predefined set of choices.\
 <br>
 
-<figure><img src="../../../.gitbook/assets/image (2499).png" alt="" width="195"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/navigating-arm-03-create-new.png" alt=""><figcaption></figcaption></figure>
 
 ### **User Details** <a href="#user-details" id="user-details"></a>
 
 Here you can:
 
-1. View your profile or update your basic information, personal email settings, etc.
+1. View your profile or update your basic information, Salesforce org, version control and ALM mappings, default page, etc.
 2. Change your current password
 3.  Logout from your ARM account\
     <br>
 
-    <figure><img src="../../../.gitbook/assets/Screenshot 2025-08-11 at 1.56.20 PM.png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../../../.gitbook/assets/navigating-arm-04-user-details.png" alt=""><figcaption></figcaption></figure>
 
 ## Left Navigation Bar <a href="#left-navigation-bar" id="left-navigation-bar"></a>
 
@@ -47,11 +47,11 @@ On the left-hand side of the application, you see a list of icons with the conte
 Let's examine each of these links in detail:\
 <br>
 
-<figure><img src="../../../.gitbook/assets/image (3570).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/navigating-arm-05-left-navigation.png" alt=""><figcaption></figcaption></figure>
 
 ### [Dashboard](../../arm/arm-features/dashboard-and-pipelines/dashboards-and-widgets.md) <a href="#dashboard" id="dashboard"></a>
 
-The ARM Dashboards enable you to display multiple performance analytics, reporting, and other widgets on a single screen. ARM includes pre-defined widgets that can be customized and displayed on the Classic Dashboards page. These widgets are displayed as graphs, tables, and text. Each user can choose the widgets to populate their dashboard.
+The ARM Dashboards enable you to display multiple performance analytics, reporting, and other widgets on a single screen. ARM includes pre-defined widgets that can be customized and displayed on the Dashboard page. These widgets are displayed as graphs, tables, and text. Each user can choose the widgets to populate their dashboard.
 
 ### [Version Control (VC)](../../arm/arm-features/version-control/introduction-to-version-control/) <a href="#version-control-vc" id="version-control-vc"></a>
 

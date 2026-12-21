@@ -1,17 +1,17 @@
 # User Profiles
 
-Numerous configuration options are available to users when setting up their profile in ARM. The **`Profile`** section allows users to view and update their basic information, personal email settings, etc.<br>
+Numerous configuration options are available to users when setting up their profile in ARM. The **`Profile`** section allows users to view and update their basic information, Salesforce org, version control and ALM mappings, default page, etc.<br>
 
-To access user preferences, click your user name in the upper right corner and select **`Profile`**.<br>
+To access user preferences, click the user icon in the upper right corner and select **`Profile`**.<br>
 
-<figure><img src="../../../../.gitbook/assets/Screenshot 2025-08-11 at 1.56.20 PM.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/user-profiles-01-user-menu.png" alt=""><figcaption></figcaption></figure>
 
 ### Personal Details <a href="#personal-details" id="personal-details"></a>
 
-The **`Personal Details`** section displays your full name, ARM user name, email address, phone number, etc. Your personal details will be populated, as the system administrator must enter this information when creating a new user account. In this section, you can update your name, phone number, address, etc., accordingly.\
+The **`Personal Details`** section displays your first name, last name, email address, ARM user name, time zone, etc. Your personal details will be populated, as the system administrator must enter this information when creating a new user account. In this section, you can update your name, organization, job title, date format, etc., accordingly.\
 <br>
 
-<figure><img src="../../../../.gitbook/assets/image (2041).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/user-profiles-02-personal-details.png" alt=""><figcaption></figcaption></figure>
 
 {% hint style="info" %}
 **Important Note:**
@@ -41,7 +41,7 @@ NOTE:
 
     To resolve this issue, the admin must grant the sub-user access to the **"**&#x53;F ORG MGM&#x54;**"** page. This can be done by selecting the human icon in the screenshot below.
 
-<img src="../../../../.gitbook/assets/Screenshot 2026-02-04 at 14.22.29.png" alt="" data-size="original"> <img src="../../../../.gitbook/assets/Screenshot 2026-02-04 at 14.20.41.png" alt="" data-size="original">
+<img src="../../../../.gitbook/assets/Screenshot 2026-02-04 at 14.22.29.png" alt="" data-size="original"><img src="../../../../.gitbook/assets/Screenshot 2026-02-04 at 14.20.41.png" alt="" data-size="original">
 
 1. Then, the sub-users can view the mapped Salesforce Orgs in the EZ Commit screen once the user is added.
 {% endhint %}

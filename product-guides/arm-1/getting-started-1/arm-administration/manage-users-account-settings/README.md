@@ -8,20 +8,20 @@ You can create, edit, and view user account details as an Org administrator. Adm
 
 ### View User Account <a href="#view-user-account" id="view-user-account"></a>
 
-*   Hover your mouse over the **Settings** tile and select **`My Account`**.<br>
+*   Hover your mouse over the **Settings** tile and select **`Admin settings`**.<br>
 
-    <figure><img src="../../../../../.gitbook/assets/image (2506).png" alt="" width="236"><figcaption></figcaption></figure>
-*   The **`My Account`** page appears. You’ll then be presented with a screen divided into different sections, as depicted below:\
+    <figure><img src="../../../../../.gitbook/assets/admin-settings-01-settings-menu.png" alt=""><figcaption></figcaption></figure>
+*   The **`Admin settings`** page appears. You’ll then be presented with a screen divided into different sections, as depicted below:\
     <br>
 
-    <figure><img src="../../../../../.gitbook/assets/Screenshot 2025-08-16 at 3.38.22 PM.png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../../../../../.gitbook/assets/admin-settings-02-overview.png" alt=""><figcaption></figcaption></figure>
 
 #### 1. Account Contact Details (Read only) <a href="#id-1-account-contact-details-read-only" id="id-1-account-contact-details-read-only"></a>
 
 **`The Account Contact Details`** section contains your account's primary information and your subscription period with ARM.\
 <br>
 
-<figure><img src="../../../../../.gitbook/assets/Screenshot 2025-08-16 at 3.39.38 PM.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/admin-settings-03-account-details.png" alt=""><figcaption></figcaption></figure>
 
 #### 2. Viewing Subscriptions <a href="#id-2-subscription-type-read-only" id="id-2-subscription-type-read-only"></a>
 
@@ -30,13 +30,13 @@ Go to **Settings > Subscriptions**.
 * This section displays the number of subscriptions assigned to the customer, including **Standard Users** and **Platform Integration Users**.
 *   You can also view the **Activation Date** and the **Termination Date** for each subscription.<br>
 
-    <figure><img src="../../../../../.gitbook/assets/Screenshot 2025-08-16 at 6.44.09 PM.png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../../../../../.gitbook/assets/admin-settings-04-subscriptions.png" alt=""><figcaption></figcaption></figure>
 
 Go to the **Teams** tab.
 
 *   This section shows the **Total Subscriptions**, **Total Allocated**, and **Total Used**.<br>
 
-    <figure><img src="../../../../../.gitbook/assets/Screenshot 2025-08-16 at 6.44.59 PM.png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../../../../../.gitbook/assets/admin-settings-05-subscriptions-teams.png" alt=""><figcaption></figcaption></figure>
 
 #### 3. SSO Configuration <a href="#id-3-sso-configuration" id="id-3-sso-configuration"></a>
 
@@ -71,7 +71,7 @@ However, an Org Admin can override SSO for specific users or groups:
     * Always verify SSO settings with your IdP before saving.
     * Incorrect configuration may prevent users from accessing ARM.
 
-<figure><img src="../../../../../.gitbook/assets/Screenshot 2025-08-16 at 6.46.45 PM.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/admin-settings-06-sso.png" alt=""><figcaption></figcaption></figure>
 
 {% hint style="info" %}
 **Note:** When the **`Disable login with AutoRABIT credentials`** option is selected, the **`Enforce SSO`** checkboxes are automatically checked for all the users.
@@ -82,14 +82,14 @@ However, an Org Admin can override SSO for specific users or groups:
 The admin can add different mail extensions based on the organization's requirements in this section.\
 <br>
 
-<figure><img src="../../../../../.gitbook/assets/image (2507).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/admin-settings-07-mail-extensions (1).png" alt=""><figcaption></figcaption></figure>
 
 This allows new users to sign up for the ARM account by giving their mail extensions.\
 <br>
 
 <figure><img src="../../../../../.gitbook/assets/image (2508).png" alt="" width="375"><figcaption></figcaption></figure>
 
-#### 5. Plugins <a href="#id-5-plugins" id="id-5-plugins"></a>
+#### 5. Integration Settings <a href="#id-5-plugins" id="id-5-plugins"></a>
 
 This section lists various plugins that are configured in ARM. Based on the organization's requirements, admins can select the desired plugins to be used and register by giving the correct credentials.
 
@@ -102,16 +102,16 @@ Browsers Supported:
 *   Firefox 3+\
     <br>
 
-    <figure><img src="../../../../../.gitbook/assets/image (2509).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../../../../../.gitbook/assets/admin-settings-08-integration-settings.png" alt=""><figcaption></figcaption></figure>
 
-#### 6. Configure Default SCA Baseline Branches <a href="#id-6-configure-default-sca-baseline-branches" id="id-6-configure-default-sca-baseline-branches"></a>
+#### 6. CodeScan/SonarQube configuration <a href="#id-6-configure-default-sca-baseline-branches" id="id-6-configure-default-sca-baseline-branches"></a>
 
 Developers must select the appropriate baseline branch to compare against. If they don't, a new branch will be created, which causes problems.
 
-Admins can configure the default baseline branches for CodeScan and SonarQube SCA plugins in the **`My Account`** section. This resolves the confusion developers previously faced when selecting baseline branches for SCA and. It also helps Admins control the default baseline branches.\
+Admins can configure the default baseline branches for CodeScan and SonarQube SCA plugins in the **`Admin settings`** section. This resolves the confusion developers previously faced when selecting baseline branches for SCA and. It also helps Admins control the default baseline branches.\
 <br>
 
-![](<../../../../../.gitbook/assets/unknown (2).webp>)
+![](../../../../../.gitbook/assets/admin-settings-09-codescan-sonarqube-config.png)
 
 ![](<../../../../../.gitbook/assets/unknown (3).webp>)
 
@@ -133,13 +133,13 @@ Admins can configure the default baseline branches for CodeScan and SonarQube SC
 With the current release, users can set the global criteria to enforce **`Static Code Analysis (SCA)`** tools across CI jobs and merge jobs. Based on the priority set, the build will be successful only if the criteria are met. The build will only succeed if the **Apex Classes**, **Triggers**, and **Visualforce** pages pass the priority set.\
 <br>
 
-<figure><img src="../../../../../.gitbook/assets/image (2511).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/admin-settings-10-validation-criteria-sca.png" alt=""><figcaption></figcaption></figure>
 
 #### 8. Commit Validation - Approval Settings <a href="#id-8-commit-validation-approval-settings" id="id-8-commit-validation-approval-settings"></a>
 
 Here the admin can specify specific evaluation criteria for which the commit will get reviewed before being committed to the version control branch.<br>
 
-<figure><img src="../../../../../.gitbook/assets/image (2512).png" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/admin-settings-11a-commit-validation.png" alt=""><figcaption></figcaption></figure>
 
 **Auto reject commit after XX days**
 
@@ -150,7 +150,7 @@ Auto rejects an approval for pre-validation commit after the days mentioned here
 Select the **`User criteria based Review Process`** checkbox to enable the commit criteria.\
 <br>
 
-<figure><img src="../../../../../.gitbook/assets/image (2513).png" alt="" width="375"><figcaption></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/admin-settings-11-commit-validation-approval.png" alt=""><figcaption></figcaption></figure>
 
 Next, choose the approval criteria based on your requirement:
 
@@ -164,7 +164,7 @@ Next, choose the approval criteria based on your requirement:
 * **`Auto approve on commit validation success:`** If all the criteria selected under **`Enable criteria based Review Process`** are successfully validated, selecting this checkbox will automatically approve the commit.
 
 {% hint style="info" %}
-**Important Note:** The user can set the commit validation criteria under the **`Validation Criteria- Static Code Analysis`** section on the **`My Account`** page.
+**Important Note:** The user can set the commit validation criteria under the **`Validation Criteria- Static Code Analysis`** section on the **`Admin settings`** page.
 {% endhint %}
 
 **Auto commit on Approval**
@@ -177,9 +177,9 @@ Once the reviewer has approved the changes, or if you have opted to auto-approve
 
 Admins can configure the approvals process for the **Custom Deployment** module directly from their profile settings.
 
-1. Go to **Settings > My Profile > Deployment Approval Settings**.
+1. Go to **Settings > Admin settings > Deployment - Approval Settings**.
 2. From the **Salesforce Org** drop-down, select the org that requires approval before deployment.
-   * The list will display only the orgs already configured in **SF Org Mgmt**.
+   * The list will display only the orgs already configured in **Settings > Salesforce Org**.
    * You can configure the approval process for multiple orgs.
 3. For each selected org, configure the approvers:
    * Use the drop-down menus to assign **Level 1** and **Level 2** approvers.
@@ -188,7 +188,7 @@ Admins can configure the approvals process for the **Custom Deployment** module 
 
 You cannot select the same user as an approver for both **Level 1** and **Level 2**.
 
-<figure><img src="../../../../../.gitbook/assets/image (2517).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/admin-settings-13-deployment-approval.png" alt=""><figcaption></figcaption></figure>
 
 #### 9. Merge Settings <a href="#id-9-merge-settings" id="id-9-merge-settings"></a>
 
@@ -196,7 +196,7 @@ Here the administrator can specify specific evaluation criteria on which the mer
 
 Select the **`User criteria based Review Process`** checkbox to enable the merge setting.<br>
 
-<figure><img src="../../../../../.gitbook/assets/Screenshot 2025-08-16 at 7.11.27 PM.png" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/admin-settings-12-merge-settings.png" alt=""><figcaption></figcaption></figure>
 
 **Merge Criteria**
 
@@ -211,18 +211,18 @@ Select the **`User criteria based Review Process`** checkbox to enable the merge
 
 #### 10. Salesforce Settings <a href="#id-10-salesforce-settings" id="id-10-salesforce-settings"></a>
 
-ARM supports all the metadata types based on the **`Salesforce API Version`**. ARM now supports the Salesforce API **64.0** version, which means it can support any Salesforce standard or custom objects that require Salesforce API version 64. The newly supported Salesforce objects for each API version can be found [here](../user-management/salesforce-api-version.md).
+These settings are on the Global Settings tab of Settings > Salesforce Org. ARM supports all the metadata types based on the **`Salesforce API Version`**. ARM now supports the Salesforce API **64.0** version, which means it can support any Salesforce standard or custom objects that require Salesforce API version 64. The newly supported Salesforce objects for each API version can be found [here](../user-management/salesforce-api-version.md).
 
 Select the API version to see the supported metadata types and avoid errors while accessing Salesforce orgs in Version Control, CI Jobs, Deployment, or SFDX modules.
 
-![](<../../../../../.gitbook/assets/unknown (5).webp>)
+![](../../../../../.gitbook/assets/admin-settings-16-sf-api-version.png)
 
 1. **`Configuration for recordTypes picklistValues:`** This topic is covered separately. Click [here](../../../troubleshoot/how-tos/configure-record-types-picklist-values.md) to go directly to the mentioned topic.
 2. **`Configuration for Translations:`** Options to choose the configuration for the LabelTranslations, i.e., either replace or append. When selecting the _Replace_ option for the Configuration for LabelTranslations option for every EZ-commit operation, if the Label Translation has no custom label metadata type, it will override the LabelTranslations in Version Control, even if it has more than one custom label metadata type value. For the _Append_ option, instead of overriding the custom label metadata types, it keeps adding to the existing one.
 3.  **`Configuration for running delta on RecordType Picklist values:`** On selection, this allows you to check delta on RecordType Picklist values during a Deployment.\
     <br>
 
-    <figure><img src="../../../../../.gitbook/assets/image (2521).png" alt="" width="563"><figcaption></figcaption></figure>
+    <figure><img src="../../../../../.gitbook/assets/admin-settings-17-sf-global-settings (1).png" alt=""><figcaption></figcaption></figure>
 4.  **Packaging and Deployment Settings:** Several options can be configured in this section:
 
     1. **Manageable States**: In Salesforce, the `ManageableState` attribute indicates the status of a component within a package, reflecting its lifecycle stage and editability. The possible states are:
@@ -235,7 +235,7 @@ Select the API version to see the supported metadata types and avoid errors whil
        * **InstalledEditable**: The component is part of an installed managed package but can be edited by the subscriber.
        * **DeprecatedEditable**: The component is deprecated but remains editable.
 
-    <figure><img src="../../../../../.gitbook/assets/image (2522).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../../../../../.gitbook/assets/admin-settings-18-sf-manageable-states.png" alt=""><figcaption></figcaption></figure>
 
     &#x62;**. Include Default Apex Tests For Run Tests Based On Changes**: When selected, the default configured tests are added to the set, even if Test classes or Apex Class Apex Triggers are unavailable. Apex Test Level executes as _RunSpecifiedTests_. However, if the checkbox is unchecked, no default tests are added, and no Apex Test Level is set. Salesforce default behavior is expected in such cases.
 
@@ -244,7 +244,7 @@ Select the API version to see the supported metadata types and avoid errors whil
     d. **`Include/Exclude Metadata Types`**: Be sure to exclude them to avoid retrieving unwanted metadata types during the deployment or merge.\
     <br>
 
-    <figure><img src="../../../../../.gitbook/assets/image (2523).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../../../../../.gitbook/assets/admin-settings-19-sf-metadata-types.png" alt=""><figcaption></figcaption></figure>
 
 {% hint style="info" %}
 **Important Note:**
@@ -256,13 +256,13 @@ Enabling the **`Configuration for running delta on RecordType Picklist values`**
 
 Ensure you exclude them to avoid retrieving unwanted metadata types during deployment or commits rollback.
 
-<figure><img src="../../../../../.gitbook/assets/image (2524).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/admin-settings-20-sf-rollback-settings.png" alt=""><figcaption></figcaption></figure>
 
 **Profile/PermissionSets Settings**
 
 This section pertains to granting or revoking permissions to the **`Profiles/PermissionSets`** of any org. Based on the permission granted or revoked, the same is affected after committing the custom object in the Version Control.\
 \
-![](<../../../../../.gitbook/assets/image (2525).png>)
+![](<../../../../../.gitbook/assets/admin-settings-21-sf-profile-permissionsets (1).png>)
 
 **What is a Profile?**
 
@@ -325,7 +325,7 @@ Vlocity Version Supported: v1.17.1
      3. When MaxDepth Values is set to **`1`** means, it will execute only first-level dependencies of the selected data pack record.
    *   **`Data Pack Types:`** This gives you an option to choose your specific Vlocity components that will be committed to your destination org/branch.<br>
 
-       <figure><img src="../../../../../.gitbook/assets/image (2526).png" alt=""><figcaption></figcaption></figure>
+       <figure><img src="../../../../../.gitbook/assets/admin-settings-14-vlocity.png" alt=""><figcaption></figcaption></figure>
 3. Click **`Save`**.
 
 #### 12. Session Settings <a href="#id-12-session-settings" id="id-12-session-settings"></a>
@@ -342,7 +342,7 @@ In this section, the admin can define the period for which data is retained by A
 Clearing historical and irrelevant data from the database helps prevent the application from lagging, resulting in better performance in all modules. The default retention period is set as **`12 months`**. Data older than 12 months will be automatically cleaned. Admins can later change it to **`6 months`** or **`3 months`**.\
 <br>
 
-<figure><img src="../../../../../.gitbook/assets/image (2528).png" alt="" width="375"><figcaption></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/admin-settings-15-retention-policy.png" alt=""><figcaption></figcaption></figure>
 
 This is applicable to the historical data on the following pages:
 

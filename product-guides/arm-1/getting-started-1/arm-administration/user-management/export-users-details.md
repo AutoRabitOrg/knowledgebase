@@ -37,13 +37,13 @@ When a user signs in, ARM requests browser permission to access location service
 
 ## Export All Users to CSV
 
-1.  In **Settings** **› Manage Users**, click **Export All Users** in the upper-right corner.<br>
+1.  In **Settings** **› Users**, click **Export all users** in the upper-right corner.<br>
 
-    <figure><img src="../../../../../.gitbook/assets/image (2029).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../../../../../.gitbook/assets/users-11-users-header-buttons.png" alt=""><figcaption></figcaption></figure>
 2.  In the pop-up, choose which fields to include, then click **Export**.\
     <br>
 
-    <figure><img src="../../../../../.gitbook/assets/Screenshot 2025-08-16 at 2.59.36 PM.png" alt="" width="375"><figcaption></figcaption></figure>
+    <figure><img src="../../../../../.gitbook/assets/users-05-export-users-drawer.png" alt=""><figcaption></figcaption></figure>
 
 {% hint style="info" %}
 Core identity fields—**First Name, Last Name, Status, Email, Login Name**—are preselected.\

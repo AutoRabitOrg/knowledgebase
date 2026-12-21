@@ -16,12 +16,12 @@ A single organization setting governs both. You can run either, both, or neither
 {% hint style="info" %}
 **Beta**
 
-The AutoRABIT Slack App is not published on the Slack Marketplace yet. During Connect Slack, you ccan install and enable the app locally in your workspace.&#x20;
+The AutoRABIT Slack App is not published on the Slack Marketplace yet. During Connect Slack, you can install and enable the app locally in your workspace.&#x20;
 
 Marketplace listing will follow; the setup in CodeScan does not change.
 {% endhint %}
 
-### Part 1 — Setting up notifications
+### Part 1 — Setting up notifications in CodeScan UI
 
 Notifications are configured once per organization. Developers do not see this page.
 
@@ -29,19 +29,29 @@ Notifications are configured once per organization. Developers do not see this p
 
 Sign in to CodeScan and open the organization you want to connect.
 
+<figure><img src="../../../.gitbook/assets/Screenshot 2026-12-21 at 1.12.21 PM.png" alt=""><figcaption></figcaption></figure>
+
 #### Step 2 — Administration → Slack Integration
 
 Open the **Administration** menu and choose **Slack Integration**. This entry is visible only to organization administrators.
+
+<figure><img src="../../../.gitbook/assets/Screenshot 2026-12-21 at 12.39.18 PM.png" alt=""><figcaption></figcaption></figure>
 
 #### Step 3 — Connect the Slack workspace and enable the bot
 
 The page opens on the **AutoRABIT Slack App** panel: a unified Slack app for CodeScan notifications and MCP.
 
+<figure><img src="../../../.gitbook/assets/Screenshot 2026-12-21 at 12.39.32 PM.png" alt=""><figcaption></figcaption></figure>
+
 1. Click **Connect Slack**.
-2. Slack opens its installation screen. Pick the workspace, review the permissions (posting messages, listing public channels and private channels the bot is already in, joining public channels), then click **Allow**.
+2.  Slack opens its installation screen. Pick the workspace, review the permissions (posting messages, listing public channels and private channels the bot is already in, joining public channels), then click **Allow**.<br>
+
+    <figure><img src="../../../.gitbook/assets/Screenshot 2026-12-21 at 12.54.30 PM.png" alt=""><figcaption></figcaption></figure>
 3. This installs and enables the CodeScan bot in that workspace. You are returned to CodeScan.
 
 The panel then shows the connected workspace with a **Connected** badge. Enabling the bot is a one-time step per workspace.
+
+<figure><img src="../../../.gitbook/assets/Screenshot 2026-12-21 at 12.55.00 PM.png" alt=""><figcaption></figcaption></figure>
 
 Other states:
 
@@ -59,9 +69,13 @@ Click **Add a channel**, then:
 3. Tick **Quality gate**, **Analysis failure**, or both.
 4. Click **Add channel**. You should see: _Channel added — CodeScan will post notifications there._
 
+<figure><img src="../../../.gitbook/assets/Screenshot 2026-12-21 at 1.20.55 PM.png" alt=""><figcaption></figcaption></figure>
+
 For a **public** channel, the bot joins by itself. For a **private** channel, invite the bot in Slack first — channels it cannot see are not offered.
 
 #### Step 5 — Managing channels afterwards
+
+<figure><img src="../../../.gitbook/assets/Screenshot 2026-12-21 at 1.00.17 PM.png" alt=""><figcaption></figcaption></figure>
 
 The table lists **Channel**, **Projects**, **Notifications**, and **Actions**. You can:
 
@@ -76,14 +90,20 @@ Each message names the project, the branch or pull request, the result, the time
 * A **quality gate** message reports Passed or Failed.
 * An **analysis failure** message says the analysis failed and points at the logs. The raw failure output is **never** posted, because it can contain source code.
 
+<figure><img src="../../../.gitbook/assets/Screenshot 2026-12-21 at 1.31.34 PM.png" alt=""><figcaption></figcaption></figure>
+
 If a notification cannot be delivered, the analysis itself still succeeds.
 
 ### Part 2 — Using our MCP from Slack
 
 This half is self-service. An administrator does not connect on anyone’s behalf.
 
-1. In Slack, open **Apps** in the sidebar and open the **CodeScan** app.
-2. Select the MCP connector for the CodeScan instance you have access to, then click **Connect to CodeScan**. CodeScan opens in the browser.
+1.  In Slack, open **Apps** in the sidebar and open the **CodeScan** app.<br>
+
+    <figure><img src="../../../.gitbook/assets/Screenshot 2026-12-21 at 1.25.15 PM.png" alt=""><figcaption></figcaption></figure>
+2.  Select the MCP connector for the CodeScan instance you have access to, then click **Connect to CodeScan**. CodeScan opens in the browser.<br>
+
+    <figure><img src="../../../.gitbook/assets/Screenshot 2026-12-21 at 1.02.56 PM (1).png" alt=""><figcaption></figcaption></figure>
 3. Sign in as normal, then review the consent screen. It names the CodeScan instance being connected.
 4. Click **Allow**. You are returned to Slack, connected.
 5. Enable the connector: in the Slack AI sidebar, open the apps list and switch on the CodeScan connector you just connected.
@@ -97,5 +117,7 @@ You can then ask questions in the Slack AI sidebar, for example:
 * Show me the open pull requests and their quality gate status.
 
 Answers are limited to what that user can already see in CodeScan — connecting grants no extra access. Every available action is **read-only**: nothing can be created, changed, or deleted, and no source code is exposed.
+
+<figure><img src="../../../.gitbook/assets/Screenshot 2026-12-21 at 1.34.09 PM.png" alt=""><figcaption></figcaption></figure>
 
 To disconnect, use **Apps → CodeScan → Disconnect** in Slack. Access stops immediately.

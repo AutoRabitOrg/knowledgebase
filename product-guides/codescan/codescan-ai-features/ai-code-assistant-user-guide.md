@@ -124,12 +124,6 @@ Once the AI agent generates a fix, a new "Fixed by AI" tab appears in the issue 
 * Changes are highlighted for easy comparison.
 * Each AI-fixed issue is assigned a project-based unique UI ID, which is displayed in the UI and included in any Pull Request created from the fix — providing clear traceability.
 
-#### Inline Editing
-
-* You can edit the AI-generated code directly within the diff view.
-* All modifications are auto-saved.
-* This allows you to refine the AI's output before creating a Pull Request, ensuring the final fix meets your standards.
-
 #### Fix Statuses
 
 \

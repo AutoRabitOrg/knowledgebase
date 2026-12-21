@@ -182,6 +182,90 @@ Tooltips explain why an action is unavailable, helping users resolve configurati
 
 <figure><img src="../../.gitbook/assets/image (923).png" alt="" width="375"><figcaption></figcaption></figure>
 
+### **16. Branching Baseline**
+
+Navigate to **Settings → Branching Baseline → New Baseline**.
+
+When users click **Create** without completing the required fields, ARM displays inline validation messages for all missing or invalid inputs, including:
+
+* Label Name
+* Salesforce Org
+* Repository
+* Branch
+* Retrieval Types
+* Manageable States (when Salesforce retrieval is selected)
+* Package Directory (when a DX-enabled repository and Salesforce retrieval are selected)
+* Batch Size for Profile Components and Other Components (when Salesforce bulk retrieval is selected)
+
+ARM automatically scrolls to the first invalid field, and validation messages disappear as users provide valid inputs.
+
+The **Create** button remains enabled even when required fields are incomplete. When baseline creation is in progress, the button is disabled with an appropriate tooltip.
+
+<figure><img src="../../.gitbook/assets/image (948).png" alt="" width="375"><figcaption></figcaption></figure>
+
+**Additional Improvements**
+
+* Automatically refreshes the baseline list every 10 seconds while baselines are queued or running.
+* Retains existing search filters, pagination, and expanded rows during automatic refresh.
+* Improves status tracking for newly created and re-run baselines.
+* Provides improved queue management, live status reporting, and action-specific tooltips.
+
+### **17. Credentials Management**
+
+Navigate to **Settings → Credentials → Create/Edit Credentials**.
+
+When users click **Save** or **Validate & Save** without completing the required fields, ARM displays inline validation messages for all missing or invalid inputs based on the selected credential type, including:
+
+* Credential Name
+* Credential Type
+* Username, when applicable
+* Password, when applicable
+* Additional credential-specific fields for Vault, SSH, and certificate-based credentials, when applicable
+
+ARM automatically scrolls to the first invalid field, and validation messages disappear as users provide valid inputs.
+
+The **Save** and **Validate & Save** buttons remain enabled even when required fields are incomplete. When an action is disabled during processing, an appropriate tooltip explains the reason.
+
+<figure><img src="../../.gitbook/assets/image (950).png" alt="" width="375"><figcaption></figcaption></figure>
+
+### **18. API Token Manager**
+
+Navigate to **Settings → API Token Manager → Create Token**.
+
+When users click **Create** without completing the required fields, ARM displays inline validation messages for all missing or invalid inputs, including:
+
+* Token Name
+* Token Type
+* Token Name format and length requirements
+
+ARM automatically scrolls to the first invalid field, and validation messages disappear as users provide valid inputs.
+
+The **Create** button remains enabled even when required fields are incomplete. When token creation is in progress, the button is disabled with an appropriate tooltip.
+
+The **Description** field remains optional.
+
+<figure><img src="../../.gitbook/assets/image (951).png" alt="" width="375"><figcaption></figcaption></figure>
+
+### **19. Search and Substitute**
+
+Navigate to **Settings → Search and Substitute → Create/Update Rule**.
+
+When users click **Save** or **Update** without completing the required fields, ARM displays inline validation messages for all missing or invalid inputs, including:
+
+* Rule Name
+* Metadata Type
+* Element (when applicable)
+* From String (when applicable)
+* To String (when applicable)
+
+Validation also applies to incomplete sub-element rows based on the existing validation rules.
+
+ARM automatically scrolls to the first invalid field or sub-element, and validation messages disappear as users provide valid inputs.
+
+The **Save** and **Update** buttons remain enabled even when required fields are incomplete. When an action is disabled during processing, an appropriate tooltip explains the reason.
+
+<figure><img src="../../.gitbook/assets/image (952).png" alt="" width="375"><figcaption></figcaption></figure>
+
 ### **Benefits**
 
 * Consistent validation experience across ARM workflows.

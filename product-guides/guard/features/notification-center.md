@@ -24,7 +24,7 @@ Each notification shows:
 
 Click the notification name to open its notification detail page.
 
-Guard Admins can see all notifications across the platform, not just those that they are assigned to. Select **All Notifications** in the toggle under the inbox to move to this view.
+Tenant Managers can see all notifications across the platform, not just those that they are assigned to. Select **All Notifications** in the toggle under the inbox to move to this view.
 
 <figure><img src="../../../.gitbook/assets/image (5206).png" alt=""><figcaption></figcaption></figure>
 
@@ -90,7 +90,7 @@ The notification detail page inside Guard shows the full, unmasked values. Use t
 
 ## AI notification summaries
 
-AI notification summaries give a short, plain-language explanation of each notification. They are turned on or off by an Admin in [Feature Controls](../getting-started-with-guard/feature-controls.md), not in Notification Settings.
+AI notification summaries give a short, plain-language explanation of each notification. They are turned on or off by a Tenant Manager in [Feature Controls](../getting-started-with-guard/feature-controls.md), not in Notification Settings.
 
 Each summary uses 1 AI credit. You can see how many credits summaries have used on the AI Credit Usage page, listed as Notification Summary.
 
@@ -163,10 +163,11 @@ In-app notifications are delivered in addition to email.
 
 ## Role-Based Access
 
-| Action                                                           | Admin | Guard User | Notification user |
-| ---------------------------------------------------------------- | ----- | ---------- | ----------------- |
-| View their own inbox and archive notifications                   | ✅     | ✅          | ❌                 |
-| Open the notification detail page for notifications sent to them | ✅     | ✅          | ✅                 |
-| Create, edit and delete Notification Groups                      | ✅     | ❌          | ❌                 |
-| Turn notification detail on or off                               | ✅     | ❌          | ❌                 |
-| Create notification users                                        | ✅     | ❌          | ❌                 |
+| Action                                                           | Tenant Manager | Guard Admin | Guard User | Notification user |
+| ---------------------------------------------------------------- | -------------- | ----------- | ---------- | ----------------- |
+| View their own inbox and archive notifications                   | ✅              | ✅           | ✅          | ❌                 |
+| View all notifications in the tenant                             | ✅              | ❌           | ❌          | ❌                 |
+| Open the notification detail page for notifications sent to them | ✅              | ✅           | ✅          | ✅                 |
+| Create, edit and delete Notification Groups                      | ✅              | ✅           | ❌          | ❌                 |
+| Turn notification detail on or off                               | ✅              | ✅           | ❌          | ❌                 |
+| Create notification users                                        | ✅              | ✅           | ❌          | ❌                 |

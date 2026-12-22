@@ -44,7 +44,7 @@ In the SAML app, open Sign On (or edit SAML settings) and add attribute statemen
 
 If your Okta org already uses different attribute names, keep them consistent and tell us the exact names so Keycloak mappers can be aligned.
 
-For admin elevation, also release a role or group attribute that we can map to `TENANT-MANAGER`. Common options:
+For Tenant Manager access, also release a role or group attribute that we can map to `TENANT-MANAGER`. Common options:
 
 Option A – group attribute
 
@@ -54,7 +54,7 @@ Option A – group attribute
 
 Option B – custom user attribute
 
-Create a user profile attribute (for example `guardRole`) and set it to `TENANT-MANAGER` for admins. Release it as a SAML attribute named `role`.
+Create a user profile attribute (for example `guardRole`) and set it to `TENANT-MANAGER` for Tenant Managers. Release it as a SAML attribute named `role`.
 
 Agree the exact attribute name and value with us before go-live. The value we map is `TENANT-MANAGER`.
 
@@ -62,7 +62,7 @@ Agree the exact attribute name and value with us before go-live. The value we ma
 
 1. Open the Guard app → Assignments.
 2. Assign every person or group that should use Guard.
-3. Make sure Guard admins are in the admin group or have the custom attribute that releases `TENANT-MANAGER`.
+3. Make sure Tenant Managers are in the Tenant Manager group or have the custom attribute that releases `TENANT-MANAGER`.
 4. Everyone else receives standard Guard user access after we finish Keycloak mapping.
 
 ### Step 5: Download IdP metadata and send it to us
@@ -76,7 +76,7 @@ Reply to us with:
 
 * The IdP metadata XML file
 * The attribute statement names you configured (`firstName`, `lastName`, `email`, `username`, `role` or equivalent)
-* How admins are identified (group name or custom attribute value `TENANT-MANAGER`)
+* How Tenant Managers are identified (group name or custom attribute value `TENANT-MANAGER`)
 * Confirmation that Application username / username attribute matches existing Guard logins (usually email)
 * Your preferred button label on the Guard login page
 
@@ -89,7 +89,7 @@ We will complete the Keycloak side and confirm when you can proceed with testing
 3. Sign in with an Okta test user.
 4. Confirm:
    * A standard user lands with normal Guard access
-   * An admin still has admin access after SSO
+   * A Tenant Manager still has Tenant Manager access after SSO
    * Existing Guard users are matched to their previous accounts
 
 ### Optional: assertion encryption
@@ -105,7 +105,7 @@ Some organisations require encrypted SAML assertions. If you need this:
 | Symptom                                                  | What to check                                                                                               |
 | -------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- |
 | User reaches Guard as the wrong person / opaque username | Application username or `username` attribute does not match Guard login. Prefer email.                      |
-| Admin loses admin rights after next SSO login            | `TENANT-MANAGER` is not present in the SAML assertion, or the attribute name does not match what we mapped. |
+| Tenant Manager loses their role after next SSO login     | `TENANT-MANAGER` is not present in the SAML assertion, or the attribute name does not match what we mapped. |
 | First or last name blank in Guard                        | `firstName` / `lastName` attribute statements missing or named differently than we expected.                |
 | Login fails after URL change                             | Single sign-on URL / Audience URI in Okta no longer match our Keycloak values. Ask us before changing them. |
 

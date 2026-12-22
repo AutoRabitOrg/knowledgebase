@@ -226,7 +226,7 @@ The MCP server does not retry automatically. If a tool call fails:
 
 You can ask your AI assistant to create a Guard policy by describing what you want. You do not need to know which type of policy you need. Guard works it out for you.
 
-Only Guard Admins can create policies through the MCP.
+Only Tenant Managers and Guard Admins can create policies through the MCP.
 
 #### How it works
 
@@ -311,7 +311,7 @@ A review summary with notable events, policy deviations, suggested evidence, ope
 3. For Codex: run `codex mcp login guard` to re-authenticate.
 4. For Cursor: check **Settings → Features → Model Context Protocol** and confirm `guard` is green. Check **Output → MCP Logs** for errors.
 5. For Claude Code and Codex, also check that the Skill is loaded if you expect Skill-specific behaviour.
-6. Check that Guard CLI and MCP access is turned on for your tenant. An Admin can turn it on in [Feature Controls](../getting-started-with-guard/feature-controls.md).
+6. Check that Guard CLI and MCP access is turned on for your tenant. A Tenant Manager can turn it on in [Feature Controls](../getting-started-with-guard/feature-controls.md).
 
 ***
 

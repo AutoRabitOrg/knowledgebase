@@ -21,7 +21,7 @@ Currently, Guard manages SSO through Keycloak. To set up SSO for your tenant:
 
 Guard supports a tenant setting called Only SSO Authentication. When this option is enabled:
 
-* Local Admin users are automatically disabled.
+* Local Tenant Manager users are automatically disabled.
 * The User Management section is hidden in the Guard app.
 * API-based user management is disabled.
 * Only SSO-authenticated users can log in.
@@ -33,6 +33,6 @@ This mode ensures Guard access is exclusively controlled through your IdP, provi
 * Coordinate with your IT/IdP administrators when enabling SSO.
 * Assign Guard access through IdP groups instead of creating users manually.
 * Enable SSO-only Authentication once you’re confident your IdP is fully managing user access.
-* Maintain at least two Admins in Guard during the transition to prevent lockouts.
+* Maintain at least two Tenant Managers in Guard during the transition to prevent lockouts.
 
 SSO in Guard provides a secure and scalable way to manage authentication, while shifting User Management to your organization’s IdP.

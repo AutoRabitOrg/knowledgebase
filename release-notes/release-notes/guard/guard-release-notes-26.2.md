@@ -60,7 +60,7 @@ To run all available checks, the integration user needs Metadata API access. Gua
 
 #### Create policies with Guard MCP
 
-Admins can describe the policy they need in plain language and use the Guard MCP to create Authorization, Change Monitoring, or Drift policies. Guard checks the request, asks for missing information, and links to the resulting policy, helping teams move from an idea to a configured policy more directly.
+Tenant Managers and Guard Admins can describe the policy they need in plain language and use the Guard MCP to create Authorization, Change Monitoring, or Drift policies. Guard checks the request, asks for missing information, and links to the resulting policy, helping teams move from an idea to a configured policy more directly.
 
 If you have older Change Monitoring policies with multiple rules, review them before editing. Recreate them as separate policies if needed, since editing these older policies in the UI can remove their additional rules.
 
@@ -72,7 +72,7 @@ To help protect sensitive information, notification emails contain the subject a
 
 #### Manage tenant features in Settings
 
-Admins can control access to features such as Automated Data Classification, Ask AutoRABIT, Guard CLI and MCP, Risk Auto Resolve, and AI notification summaries from Settings. Guard asks for confirmation before changes and records them in the audit log.
+Tenant Managers can control access to features such as Automated Data Classification, Ask AutoRABIT, Guard CLI and MCP, Risk Auto Resolve, and AI notification summaries from Settings. Guard asks for confirmation before changes and records them in the audit log.
 
 ### Enhancements
 
@@ -162,11 +162,11 @@ Automatic assessments now run:
 * After an org is connected
 * After Auto-Resolve
 
-Guard Admins can select Refresh to run an assessment manually at any time. If a refresh fails, the latest successful results remain available with a failure status.
+Tenant Managers and Guard Admins can select Refresh to run an assessment manually at any time. If a refresh fails, the latest successful results remain available with a failure status.
 
 #### API Security: Scheduled Assessments and Manual Refresh
 
-Similar to Risk Assessment, API Security assessments run daily and after an org is connected. Guard Admins can manually refresh assessments across orgs at any time.
+Similar to Risk Assessment, API Security assessments run daily and after an org is connected. Tenant Managers and Guard Admins can manually refresh assessments across orgs at any time.
 
 Refresh progress and completion information are visible in Guard. Failed refreshes identify the affected orgs and preserve their latest successful results. History highlights changes such as apps being added, removed or reclassified.
 
@@ -324,7 +324,7 @@ Risk Assessment auto-resolve now works for Salesforce orgs where multi-factor au
 
 Guard now provides a central location for reviewing notifications from Drift Policies, Authorization Policies, Change Monitoring Policies, and Transaction Security Policies.
 
-A notification bell available throughout Guard indicates when there are unseen notifications. Users can review their personal Inbox and Archive, search notifications, filter by policy type, time, and Salesforce org, and open the associated policy. Administrators can also switch between their own notifications and all notifications in the tenant.
+A notification bell available throughout Guard indicates when there are unseen notifications. Users can review their personal Inbox and Archive, search notifications, filter by policy type, time, and Salesforce org, and open the associated policy. Tenant Managers can also switch between their own notifications and all notifications in the tenant.
 
 Notifications can be archived individually or in bulk. They are automatically archived 30 days after creation and permanently deleted after 90 days.
 

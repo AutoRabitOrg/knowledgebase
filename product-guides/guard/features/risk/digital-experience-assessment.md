@@ -116,7 +116,7 @@ Sites where a risk has been accepted are called risk accepted sites. Earlier ver
 
 **Who can and cannot accept a risk?**
 
-* **Admin** – **can accept a risk** from a scan finding and can add or remove risk accepted sites in the Security Risks Library
+* **Tenant Manager** and **Guard Admin** – **can accept a risk** from a scan finding and can add or remove risk accepted sites in the Security Risks Library
 * **Standard users** – can run scans and review findings, but **cannot accept a risk**
 * **Support Engineers and Realm Managers** – can view the library, risk accepted sites and activity log, but cannot manage them
 

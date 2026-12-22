@@ -173,7 +173,7 @@ Because Salesforce handles evaluation, the speed and reliability of detection de
 #### Roles and permissions
 
 {% hint style="info" %}
-Only Guard **Admins** can create, edit, enable, disable or delete Transaction Security Policies. Standard users and Support Engineers can view policies and event history, but cannot change them.
+Only **Tenant Managers** and **Guard Admins** can create, edit, enable, disable or delete Transaction Security Policies. Standard users and Support Engineers can view policies and event history, but cannot change them.
 {% endhint %}
 
 #### Troubleshooting

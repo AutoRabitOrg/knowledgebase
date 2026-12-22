@@ -46,9 +46,9 @@ In Attributes & Claims, make sure these claims are released. Guard maps them on 
 The username claim must match the existing Guard login where users already have accounts. If Entra sends email as the unique login instead of Name, tell us so we can map the email claim as username.
 {% endhint %}
 
-### Step 4: Create the admin app role
+### Step 4: Create the Tenant Manager app role
 
-Guard admins must receive the role claim `TENANT-MANAGER` from Entra. A role assigned only inside Keycloak or Guard does not stick across SSO logins.
+Tenant Managers must receive the role claim `TENANT-MANAGER` from Entra. A role assigned only inside Keycloak or Guard does not stick across SSO logins.
 
 1. Open App registrations and select the same Guard application (or the linked app registration).
 2. Go to App roles → Create app role.
@@ -56,7 +56,7 @@ Guard admins must receive the role claim `TENANT-MANAGER` from Entra. A role ass
    * Display name: `TENANT-MANAGER`
    * Allowed member types: Users/Groups
    * Value: `TENANT-MANAGER`
-   * Description: Guard Admin
+   * Description: Guard Tenant Manager
    * Enable the role
 4. Save.
 
@@ -68,7 +68,7 @@ Also confirm the SAML token includes the role claim:
 
 1. In the enterprise application, open Users and groups.
 2. Assign every user or group that should access Guard.
-3. For Guard admins, assign them the TENANT-MANAGER app role.
+3. For Tenant Managers, assign them the TENANT-MANAGER app role.
 4. Everyone else can be assigned without that role. They receive standard Guard user access after Support finishes Keycloak mapping.
 
 ### Step 6: Download federation metadata and send it to us
@@ -76,7 +76,7 @@ Also confirm the SAML token includes the role claim:
 1. In Single sign-on → SAML, under SAML Certificates, download Federation Metadata XML.
 2. Reply to us with:
    * The Federation Metadata XML file
-   * Confirmation of which users or groups are Guard admins (`TENANT-MANAGER`)
+   * Confirmation of which users or groups are Tenant Managers (`TENANT-MANAGER`)
    * Confirmation that the username claim matches existing Guard logins (usually email)
    * Your preferred button label on the Guard login page (for example `Contoso SSO`)
 
@@ -89,7 +89,7 @@ We will then complete the Keycloak side and confirm when you can proceed with te
 3. Sign in with an Entra test user.
 4. Confirm:
    * A standard user lands with normal Guard access
-   * An admin still has admin access after SSO
+   * A Tenant Manager still has Tenant Manager access after SSO
    * Existing Guard users are matched to their previous accounts (no unexpected duplicates)
 
 ### Troubleshooting
@@ -97,7 +97,7 @@ We will then complete the Keycloak side and confirm when you can proceed with te
 | Problem                                                  | What to check                                                                                          |
 | -------------------------------------------------------- | ------------------------------------------------------------------------------------------------------ |
 | User reaches Guard as the wrong person / opaque username | Username claim does not match Guard login. Align Name/email claim with us.                             |
-| Admin loses admin rights after next SSO login            | `TENANT-MANAGER` app role missing in Entra, or role claim not released.                                |
+| Tenant Manager loses their role after next SSO login     | `TENANT-MANAGER` app role missing in Entra, or role claim not released.                                |
 | Login fails after Redirect URI change                    | Reply URL / Identifier in Entra no longer match the values we configured. Ask us before changing them. |
 
 <br>

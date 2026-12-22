@@ -42,7 +42,7 @@ A Drift Policy can be applied to one or more Salesforce orgs. Guard evaluates th
 
 #### Receive email notifications
 
-When notifications are enabled, Guard sends an email when a Drift Policy is triggered. Only Guard admins can configure email notifications.
+When notifications are enabled, Guard sends an email when a Drift Policy is triggered. Only Tenant Managers and Guard Admins can configure email notifications.
 
 #### Manage policies over time
 

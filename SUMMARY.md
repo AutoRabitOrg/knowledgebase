@@ -19,6 +19,7 @@
   * [Automatic Cleanup of Deactivated Picklist Values](fundamentals/faq/automatic-cleanup-of-deactivated-picklist-values.md)
   * [Azure DevOps Global PAT Retirement FAQs](fundamentals/faq/azure-devops-global-pat-retirement-faqs.md)
 * [Announcements](fundamentals/announcements/README.md)
+  * [CVE-2026-105519 & CVE-2026-145705 — IIS Path Equivalence RCE & IIS2Bleed](fundamentals/announcements/autorabit-response-iis-cve-2026-105519-cve-2026-145705-advisory.md)
   * [CVE-2026-142748 — NemesIIS](fundamentals/announcements/autorabit-response-nemesiis-vulnerability-advisory.md)
   * [Salesforce SOAP API Login Retirement](fundamentals/announcements/salesforce-soap-api-login-retirement/README.md)
     * [Salesforce SOAP API login(): Authentication Changes and Configuration Guide](fundamentals/announcements/salesforce-soap-api-login-retirement/salesforce-soap-api-login-authentication-changes-and-configuration-guide.md)

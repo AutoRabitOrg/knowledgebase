@@ -67,6 +67,7 @@
   * [Salesforce Org Connection Errors](fundamentals/whats-new/salesforce-org-connection-errors.md)
   * [GitHub App JWT Authentication](fundamentals/whats-new/github-app-jwt-authentication.md)
   * [Static Code Analysis in VS Code](fundamentals/whats-new/static-code-analysis-in-vs-code.md)
+  * [AutoRABIT Connector](fundamentals/whats-new/autorabit-connector.md)
 
 ## Release Notes
 

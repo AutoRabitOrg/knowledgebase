@@ -108,7 +108,7 @@ Once the Microsoft Entra ID application is configured, return to the **Register 
 3. Enter the **Directory (tenant) ID**.
 4. Verify that the **Callback URL** matches the Redirect URI configured in Microsoft Entra ID.
 
-credentials.png
+<figure><img src="../../.gitbook/assets/image (955).png" alt=""><figcaption></figcaption></figure>
 
 #### Step 4. Validate and Authorize the Connection
 
@@ -201,4 +201,3 @@ Azure DevOps Services repositories registered using Microsoft Entra ID OAuth aut
 | Reauthorization is required.                   | Reauthorize the affected repository from **Settings → Repositories**.                                                              |
 | 403 Forbidden error.                           | Verify that your Microsoft work account has access to the repository and contact your administrator to review access restrictions. |
 | OAuth is unavailable for the repository URL.   | Verify that the repository belongs to Azure DevOps Services (Cloud).                                                               |
-

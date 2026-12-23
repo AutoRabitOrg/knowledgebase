@@ -4,6 +4,125 @@
 
 {% @mailchimp/mailchimpSubscribe cta="Sign up to receive updated release notes!" listId="a085e26e7e" %}
 
+## ARM 26.4.13
+
+**Release date:** 27 December 2026
+
+#### Branching Baseline – Required Field Validation (New UI)
+
+Enhanced required-field validation in **Settings → Branching Baseline → New Baseline** with inline error messages and automatic scrolling to the first invalid field.
+
+Improved automatic refresh and status tracking for queued and running baselines while preserving search filters, pagination, and expanded rows.
+
+{% embed url="https://knowledgebase.autorabit.com/fundamentals/whats-new/required-field-validation" %}
+
+#### Credentials Management – Required Field Validation (New UI)
+
+Enhanced required-field validation in **Settings → Credentials → Create/Edit Credentials** with credential type-specific inline error messages and automatic scrolling to invalid fields.
+
+{% embed url="https://knowledgebase.autorabit.com/fundamentals/whats-new/required-field-validation" %}
+
+#### API Token Manager – Required Field Validation (New UI)
+
+Enhanced required-field validation in **Settings → API Token Manager → Create Token** with inline error messages for missing or invalid token names, types, formats, and length requirements.
+
+{% embed url="https://knowledgebase.autorabit.com/fundamentals/whats-new/required-field-validation" %}
+
+#### Search and Substitute – Required Field Validation (New UI)
+
+Enhanced required-field validation in **Settings → Search and Substitute → Create/Update Rule** with inline error messages and automatic scrolling to the first invalid field.
+
+{% embed url="https://knowledgebase.autorabit.com/fundamentals/whats-new/required-field-validation" %}
+
+#### Azure DevOps Services – Microsoft Entra ID OAuth Support
+
+Added support for Microsoft Entra ID OAuth authentication for Azure DevOps Services repositories, eliminating the need for Personal Access Tokens (PATs) when using OAuth.
+
+ARM automatically refreshes OAuth tokens and allows administrators to migrate existing repositories from Standard authentication to OAuth without re-registering them.
+
+**Note:** This enhancement applies only to Azure DevOps Services (Cloud). Existing PAT-based connections remain unaffected.
+
+#### DORA Metrics Dashboard (New UI)
+
+Introduced the **DORA Metrics** tab under the ARM Dashboard to monitor Salesforce deployment performance, delivery efficiency, and release quality.
+
+The dashboard provides six key metrics.
+
+* Deployment Frequency
+* Deployment Activity
+* Lead Time for Changes
+* Change Failure Rate
+* Quality of Releases
+* Time to Restore
+
+Users can monitor performance trends and view detailed metrics across different time periods. Administrators can configure which Salesforce orgs contribute to these metrics.
+
+#### CI Job Configuration Update API
+
+Introduced a new API to update existing CI Job configurations using an ARM API token.
+
+The API supports partial updates, validates the submitted configuration, and returns the updated CI Job details while enforcing existing permissions and audit logging.
+
+#### GitHub Signed Commits Support
+
+Added support for digitally signed commits in ARM for GitHub repositories that enforce signed commit requirements.
+
+Authorized users can configure signing credentials to generate commits that display the **Verified** badge upon successful verification by GitHub.
+
+**Note:** ARM does not fall back to unsigned commits when signing is enabled.
+
+#### GitHub App – JWT Authentication Support
+
+Added support for GitHub App authentication using JSON Web Tokens (JWT), enabling ARM to connect to GitHub repositories without PATs, service accounts, or individual user authorization.
+
+ARM securely manages private keys and automatically renews short-lived installation access tokens across supported Git workflows. Existing authentication methods remain unaffected.
+
+#### Salesforce Org Connection Error Messages
+
+Improved Salesforce org connection error messages across ARM to display the affected org name, username, and specific failure reason, when available.
+
+Users are guided to re-authenticate the affected org, simplifying troubleshooting and avoiding unnecessary re-authentication.
+
+#### VS Code Extension – Static Code Analysis Tool Selection
+
+Enhanced the ARM VS Code extension to dynamically display supported Static Code Analysis tools based on the connected ARM account’s plug-in configuration.
+
+Developers can now select CodeScan or other configured analysis tools during pre-validation, in addition to Apex PMD/Lint.
+
+#### Apache Tomcat Upgrade – On-Premises
+
+Upgraded Apache Tomcat to version **11.0.30** for applicable On-Premises environments running ARM versions **26.4.8 and 26.4.9**, incorporating security and stability improvements.
+
+#### Apache Tomcat Upgrade – SaaS and Dedicated
+
+Upgraded Apache Tomcat to version **11.0.30** for SaaS and Dedicated environments running ARM version **26.4.13 and later**, improving platform security and reliability.
+
+#### Dev Hub Access Permissions
+
+Fixed an issue where updating Salesforce org permissions unintentionally revoked a user's Dev Hub access when both shared the same name. Salesforce org and Dev Hub permissions are now managed independently.
+
+#### Deactivated Picklist Value Cleanup
+
+Fixed an issue where automatic cleanup of deactivated picklist values did not handle multi-select picklists or values containing special characters.
+
+Deactivated values are now removed from all associated Record Types across Metadata and SFDX repositories, supporting **Replace**, **Replace All**, and **Append** configurations.
+
+#### Deployment Approval Visibility
+
+Fixed an issue where non-admin users configured as Level 1 or Level 2 deployment approvers could not view pending Metadata.zip deployments.
+
+Configured approvers can now view and approve pending deployments regardless of the source type, without requiring additional administrative privileges.
+
+#### Deployment Approval – nCino Org Selection
+
+Fixed an issue where an nCino org configured in Data Deployment Approval settings was unavailable for selection in Deployment Approval settings.
+
+The same org can now be configured independently in both approval settings, regardless of the configuration order.
+
+#### Bulk CI Job Update API – Group Validation
+
+Fixed an issue where the Bulk CI Job Update API accepted nonexistent group names. The API now validates group names and rejects invalid entries with an appropriate error message
+
 ## ARM 26.4.12
 
 **Release date:** 20 December 2026

@@ -11,11 +11,11 @@ Creating a new branch for each task is a common practice because it allows other
 1. Log in to your ARM account.
 2.  From the ARM home page, click on the **`Settings`** module and go to the **`Repositories`** tab.<br>
 
-    <figure><img src="../../../../../../.gitbook/assets/vcrepo-01-settings-repositories-menu (3).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../../../../../../.gitbook/assets/vcrepo-01-settings-repositories-menu.png" alt=""><figcaption></figcaption></figure>
 3. Select a **GIT** repository for which the branch needs to be created.Note:If your GIT repository is **nCino** enabled, the nCino logo will be marked in front of your repository.
 4.  Under **`Branches`**, click on **`Create`** button.<br>
 
-    <figure><img src="../../../../../../.gitbook/assets/vcrepo-05-branches-tab (1).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../../../../../../.gitbook/assets/vcrepo-05-branches-tab.png" alt=""><figcaption></figcaption></figure>
 5.  In **`Create Branch`** screen, give a **`Display Name`** and select **`Parent Branch`** and **`Type`** from the list. If the **`Parent Branch`** configures a metadata folder path, the same configuration will map to the newly created branch.\
     <br>
 

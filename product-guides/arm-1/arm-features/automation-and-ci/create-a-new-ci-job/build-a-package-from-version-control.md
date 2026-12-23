@@ -16,11 +16,11 @@ A development team completes several user stories during a sprint and commits th
 1. Log in to your ARM account.
 2. From the left navigation, navigate to **Create new >** CI job.
 
-<figure><img src="../../../../../.gitbook/assets/ci-01-create-new-ci-job-menu (2).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/ci-01-create-new-ci-job-menu.png" alt=""><figcaption></figcaption></figure>
 
 1. Choose the tile: **Package from** version control.
 
-<figure><img src="../../../../../.gitbook/assets/ci-02-ci-job-types (2).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/ci-02-ci-job-types.png" alt=""><figcaption></figcaption></figure>
 
 1. Enter a descriptive **Job name**.
 2. Add a brief **Description**.

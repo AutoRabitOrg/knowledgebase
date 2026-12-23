@@ -37,7 +37,7 @@ You’ll see the list of metadata components in your target org but not in your 
 
 You can also delete some undesired components from your target org by going to **`Modify`** and selecting the components and their destructive natures.
 
-<figure><img src="../../../../.gitbook/assets/deploy-06-destructive-members (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/deploy-06-destructive-members.png" alt=""><figcaption></figcaption></figure>
 
 Use the **`Clear all`** button to clear all the components you've opted for destructive changes (pre- and post-destructive). The **`Reset`** button resets the entire components selection except for the auto-populated components.
 

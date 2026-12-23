@@ -1,8 +1,8 @@
 # Slack Integration: User Guide
 
-| Status                                                                                                                                                                                                                      | Who can use it                                                         | Time required    |
-| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------- | ---------------- |
-| <p><strong>Beta</strong></p><p>Available from 26.0.27 CodeScan release. </p><p></p><p>The Slack app is <strong>not yet listed on the Slack Marketplace</strong> and is installed <strong>locally</strong> during setup.</p> | Organization administrators (notifications) and individual users (MCP) | About 10 minutes |
+| Status                                                                                                                                                                                                              | Who can use it                                                         | Time required    |
+| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------- | ---------------- |
+| <p><strong>Beta</strong></p><p>Available from 26.0.27 CodeScan release.</p><p>The Slack app is <strong>not yet listed on the Slack Marketplace</strong> and is installed <strong>locally</strong> during setup.</p> | Organization administrators (notifications) and individual users (MCP) | About 10 minutes |
 
 CodeScan Slack Integration covers two parts, both using the same AutoRABIT Slack App:
 
@@ -16,7 +16,7 @@ A single organization setting governs both. You can run either, both, or neither
 {% hint style="info" %}
 **Beta**
 
-The AutoRABIT Slack App is not published on the Slack Marketplace yet. During Connect Slack, you can install and enable the app locally in your workspace.&#x20;
+The AutoRABIT Slack App is not published on the Slack Marketplace yet. During Connect Slack, you can install and enable the app locally in your workspace.
 
 Marketplace listing will follow; the setup in CodeScan does not change.
 {% endhint %}
@@ -103,7 +103,7 @@ This half is self-service. An administrator does not connect on anyone’s behal
     <figure><img src="../../../.gitbook/assets/Screenshot 2026-12-21 at 1.25.15 PM.png" alt=""><figcaption></figcaption></figure>
 2.  Select the MCP connector for the CodeScan instance (codescan\_us, codescan\_eu, codescan\_aus) you have access to, then click **Connect to CodeScan**. CodeScan opens in the browser.<br>
 
-    <figure><img src="../../../.gitbook/assets/Screenshot 2026-12-21 at 1.02.56 PM (1).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../../../.gitbook/assets/Screenshot 2026-12-21 at 1.02.56 PM.png" alt=""><figcaption></figcaption></figure>
 3. Sign in as normal, then review the consent screen. It names the CodeScan instance being connected.
 4. Click **Allow**. You are returned to Slack, connected.
 5. Enable the connector: in the Slack AI sidebar, open the apps list and switch on the CodeScan connector you just connected.

@@ -39,10 +39,10 @@ General users work in ARM modules according to permissions their Admin assigns. 
 1. Log in to ARM.
 2.  Go to **Settings › Users** and click **Add user**.<br>
 
-    <figure><img src="../../../../../.gitbook/assets/users-01-manage-users (2).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../../../../../.gitbook/assets/users-01-manage-users.png" alt=""><figcaption></figcaption></figure>
 3.  Fill **User Details** and assign **roles**.<br>
 
-    <figure><img src="../../../../../.gitbook/assets/users-03-add-user-drawer (1).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../../../../../.gitbook/assets/users-03-add-user-drawer.png" alt=""><figcaption></figcaption></figure>
 4. Choose **Save & activate** (immediate) or **Save now & activate later**.
 5. The new user receives an email to set a password.
 6. The user appears in **Settings › Users**.
@@ -53,7 +53,7 @@ General users work in ARM modules according to permissions their Admin assigns. 
 
 1.  In **Settings › Users**, Locate the user and Click on **Actions** and click **Edit**.<br>
 
-    <figure><img src="../../../../../.gitbook/assets/users-04-actions-menu (3).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../../../../../.gitbook/assets/users-04-actions-menu.png" alt=""><figcaption></figcaption></figure>
 2. Update fields (Username and Email are immutable).
 3. Click **Save**.
 
@@ -63,11 +63,11 @@ General users work in ARM modules according to permissions their Admin assigns. 
 
 *   **Delete User** – permanently remove the account.<br>
 
-    <figure><img src="../../../../../.gitbook/assets/users-01-manage-users (3).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../../../../../.gitbook/assets/users-01-manage-users.png" alt=""><figcaption></figcaption></figure>
 *   **Active** – toggle suspension.\
     <br>
 
-    <figure><img src="../../../../../.gitbook/assets/users-12-active-toggle (1).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../../../../../.gitbook/assets/users-12-active-toggle.png" alt=""><figcaption></figcaption></figure>
 
 Confirm the action to proceed.
 
@@ -94,10 +94,10 @@ Admins can download all user data as CSV.
 
 1.  In **Settings › Users**, click **Export all users**.<br>
 
-    <figure><img src="../../../../../.gitbook/assets/users-11-users-header-buttons (1).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../../../../../.gitbook/assets/users-11-users-header-buttons.png" alt=""><figcaption></figcaption></figure>
 2.  Select fields and click **Export**.<br>
 
-    <figure><img src="../../../../../.gitbook/assets/users-05-export-users-drawer (1).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../../../../../.gitbook/assets/users-05-export-users-drawer.png" alt=""><figcaption></figcaption></figure>
 3. A CSV downloads to your computer.
 
 > **Location privacy** – If a user blocks location sharing, ARM uses IP-based location.
@@ -108,14 +108,14 @@ Admins can download all user data as CSV.
 
 1.  Go to **Settings › Users › Roles**.<br>
 
-    <figure><img src="../../../../../.gitbook/assets/users-02-settings-users-menu (3).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../../../../../.gitbook/assets/users-02-settings-users-menu.png" alt=""><figcaption></figcaption></figure>
 2.  Click **Create role**.<br>
 
-    <figure><img src="../../../../../.gitbook/assets/users-06-roles-tab (1).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../../../../../.gitbook/assets/users-06-roles-tab.png" alt=""><figcaption></figcaption></figure>
 3.  Provide a **Name**, **Description**, and tick permissions.\
     <br>
 
-    <figure><img src="../../../../../.gitbook/assets/users-07-create-role-drawer (1).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../../../../../.gitbook/assets/users-07-create-role-drawer.png" alt=""><figcaption></figcaption></figure>
 4. Click **Save**.
 
 > _The default **Admin** role has full permissions and cannot be edited or renamed._
@@ -126,16 +126,16 @@ Admins can download all user data as CSV.
 
 1.  Open **Settings › Users › Permissions**.<br>
 
-    <figure><img src="../../../../../.gitbook/assets/users-13-permissions-tab (3).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../../../../../.gitbook/assets/users-13-permissions-tab.png" alt=""><figcaption></figcaption></figure>
 2.  Select two or more users and click **Bulk assignment**.\
     <br>
 
-    <figure><img src="../../../../../.gitbook/assets/users-13-permissions-tab (4).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../../../../../.gitbook/assets/users-13-permissions-tab.png" alt=""><figcaption></figcaption></figure>
 3. Go to **Roles** and select the required role\
    \- Repeat the same process for **Salesforce Orgs**, **CI Jobs**, and **Version Control**.\
    \- Once all selections are made, click **Assign permissions**.
 
-<figure><img src="../../../../../.gitbook/assets/users-14-assign-permissions-roles (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/users-14-assign-permissions-roles.png" alt=""><figcaption></figcaption></figure>
 
 Admins are hidden on this screen because they already hold full access.
 

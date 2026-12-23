@@ -16,11 +16,11 @@ A development team completes a set of enhancements in a sandbox over a two-week 
 1. Log in to ARM.
 2. From the left navigation, select **`Create new > CI job`**.
 
-<figure><img src="../../../../../.gitbook/assets/ci-01-create-new-ci-job-menu (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/ci-01-create-new-ci-job-menu.png" alt=""><figcaption></figcaption></figure>
 
 1. Click the **Package from Salesforce** tile.
 
-<figure><img src="../../../../../.gitbook/assets/ci-02-ci-job-types (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/ci-02-ci-job-types.png" alt=""><figcaption></figcaption></figure>
 
 1. Enter a descriptive **Job name**.
 2. Add a brief **Description**.

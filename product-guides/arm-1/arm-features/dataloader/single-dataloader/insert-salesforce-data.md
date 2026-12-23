@@ -7,7 +7,7 @@
 1. Navigate to Dataloader > Dataloader Basic by logging in to the ARM application.
 2.  Click on the Create new job button to observe the **"Insert"** option to initiate the creation of the **"Basic DL"** job.
 
-    <figure><img src="../../../../../.gitbook/assets/dataloader-02-basic-create-new-job-menu (4).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../../../../../.gitbook/assets/dataloader-02-basic-create-new-job-menu.png" alt=""><figcaption></figcaption></figure>
 3.  Clicking on "Insert" will navigate the flow to the "Login and select object" section.
 
     <figure><img src="../../../../../.gitbook/assets/dataloader-03-insert-login-select-object.png" alt=""><figcaption></figcaption></figure>

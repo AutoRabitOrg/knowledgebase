@@ -257,7 +257,7 @@ Use these options to customize and control your pre-validation merge operations,
 * **Ignore installed components:** When selected, ARM will scan for the components that are deployed, and if there are any managed package components located in the destination branch, these components will be excluded from the metadata.zip files while the remaining components are deployed.
 * **Apex Test Level:** Choose your [Apex Test Level](https://knowledgebase.autorabit.com/product-guides/arm/arm-features/deployment/apex-unit-tests) to validate your merge.
 
-<figure><img src="../../../../../.gitbook/assets/ezmerge-15-validate-deployment (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/ezmerge-15-validate-deployment.png" alt=""><figcaption></figcaption></figure>
 
 * **Apex Test Class selection:**
 

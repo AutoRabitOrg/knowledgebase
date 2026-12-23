@@ -60,6 +60,7 @@
   * [CI Job Clone API](fundamentals/whats-new/ci-job-clone-api.md)
   * [CI Job Lifecycle APIs](fundamentals/whats-new/ci-job-lifecycle-apis.md)
   * [Bulk CI Job Update API](fundamentals/whats-new/bulk-ci-job-update-api.md)
+  * [Azure DevOps OAuth](fundamentals/whats-new/azure-devops-oauth.md)
 
 ## Release Notes
 

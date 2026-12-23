@@ -22,7 +22,7 @@ Welcome, and thank you for joining the ARM 2.0 Early Access Program (EAP). ARM 2
 
 The left navigation is the main way to move around ARM 2.0. Use **Create new** at the top of the left navigation to start an EZ-Commit, EZ-Merge, merge request, deployment, CI job and more.
 
-<figure><img src="../../.gitbook/assets/navigating-arm-01-dashboard (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/navigating-arm-01-dashboard.png" alt=""><figcaption></figcaption></figure>
 
 | What you want to do                  | Where to go in ARM 2.0                          |
 | ------------------------------------ | ----------------------------------------------- |
@@ -50,19 +50,19 @@ Your ARM 2.0 admin can add users and assign roles in **Settings > Users**. Add t
 
 Go to **Settings > Salesforce Org** and click **Register Salesforce org**. Enter a name, choose the type, and choose **Standard**, **OAuth** or **OAuth via ECA** as the access type. Register one sandbox for each stage you want to test.
 
-<figure><img src="../../.gitbook/assets/sforg-03-register-oauth (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/sforg-03-register-oauth.png" alt=""><figcaption></figcaption></figure>
 
 #### 3. Register a repository
 
 Go to **Settings > Repositories** and click **Register repository**. Choose your Git provider, then enter the URL and credentials. We recommend a test repository for the program, not the repository you use for production releases.
 
-<figure><img src="../../.gitbook/assets/vcrepo-03-register-repository (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/vcrepo-03-register-repository.png" alt=""><figcaption></figcaption></figure>
 
 #### 4. Create or register your branches
 
 Open the repository and go to the **Branches** tab. Create or register the branches you want to use, for example the branches in the suggested strategy below.
 
-<figure><img src="../../.gitbook/assets/vcrepo-06-create-branch (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/vcrepo-06-create-branch.png" alt=""><figcaption></figcaption></figure>
 
 #### 5. Connect your ALM (optional)
 
@@ -87,35 +87,35 @@ We suggest you try this flow with a small change, such as one Apex class or one 
 
 Go to **Create new > EZ-Commit**. Choose the sandbox to retrieve from and the repository and branch to commit to. Fetch your changes, select the components, and commit. You can validate the changes before the commit.
 
-<figure><img src="../../.gitbook/assets/ezcommit-13-new-commit-form (2).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/ezcommit-13-new-commit-form.png" alt=""><figcaption></figcaption></figure>
 
 #### Step 2: Check the commit in Commit History
 
 Go to **Version Control > Commit History**. Find your commit, check its status, and click **View details** to see the files that changed.
 
-<figure><img src="../../.gitbook/assets/ezcommit-01-commit-history (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/ezcommit-01-commit-history.png" alt=""><figcaption></figcaption></figure>
 
 #### Step 3: Merge with EZ-Merge
 
 Go to **Create new > EZ-Merge**. Merge your feature branch into develop. Use **Dryrun** to check the merge first, or **Validate and merge** to validate the changes against the org as part of the merge.
 
-<figure><img src="../../.gitbook/assets/ezmerge-01b-create-new-ezmerge (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/ezmerge-01b-create-new-ezmerge.png" alt=""><figcaption></figcaption></figure>
 
 #### Step 4: Deploy with a CI job
 
 Go to **Create new > CI job** and choose a job type, for example **Deploy from version control**. Point it at the develop branch and your Dev or QA sandbox, then run it.
 
-<figure><img src="../../.gitbook/assets/ci-02-ci-job-types (7).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/ci-02-ci-job-types.png" alt=""><figcaption></figcaption></figure>
 
 Check the result in **CI Jobs > CI Job History**. You can see the build status, the deployment status and the logs for each run.
 
-<figure><img src="../../.gitbook/assets/ci-14-ci-job-history (2).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/ci-14-ci-job-history.png" alt=""><figcaption></figcaption></figure>
 
 #### Step 5: Review the deployment
 
 Go to **Deployment > History**. Select a deployment to see its status, components, Apex test results and audit log.
 
-<figure><img src="../../.gitbook/assets/deploy-14-history (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/deploy-14-history.png" alt=""><figcaption></figcaption></figure>
 
 #### Step 6: Check reports and the Kanban board
 

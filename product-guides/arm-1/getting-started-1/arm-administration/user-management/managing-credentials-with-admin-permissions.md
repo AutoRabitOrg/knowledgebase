@@ -40,7 +40,7 @@ Once enabled, the selected Standard Admin can manage Global credentials belongin
 * Regular users and Custom Admins are not eligible for this permission.
 * To revoke access, the Super Admin can turn the toggle OFF and save the changes. The additional credential-management capability is then removed.
 
-<figure><img src="../../../../../.gitbook/assets/users-01-manage-users (4).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/users-01-manage-users.png" alt=""><figcaption></figcaption></figure>
 
 ***
 

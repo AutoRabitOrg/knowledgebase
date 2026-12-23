@@ -38,7 +38,7 @@ To reset a user's password:
 4.  Click on **Actions** and then Click on **`Send reset password email`**.\
     <br>
 
-    <figure><img src="../../../../../.gitbook/assets/users-04-actions-menu (2).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../../../../../.gitbook/assets/users-04-actions-menu.png" alt=""><figcaption></figcaption></figure>
 5. On the next screen, there are two options to choose from:
    * **`Auto-generate password:`** This option automatically generates a new password and is emailed to the user account. Once the password is received, users must log in and change it to something they can easily remember.
    *   **`Let me create the password:`** This option allows users with the 'Admin' role or 'Manage Users' role permissions to create a password on behalf of users.\

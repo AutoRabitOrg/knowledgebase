@@ -97,7 +97,7 @@ Step-By-Step Guide
     * From the **Dataloader Basic** page, locate the list of available jobs.
     *   Use the **Job name** search field to quickly filter and locate a specific job.
 
-        <figure><img src="../../../../../.gitbook/assets/dataloader-01-basic-list (1).png" alt=""><figcaption></figcaption></figure>
+        <figure><img src="../../../../../.gitbook/assets/dataloader-01-basic-list.png" alt=""><figcaption></figcaption></figure>
     * Enter the job name or partial keywords to narrow down the list of displayed results.
 15. Job Management
     * From the **Dataloader Basic** page, filter jobs by selecting a **Job type**.
@@ -129,7 +129,7 @@ Step-By-Step Guide
 19. Run Delete Job
     *   From the **Dataloader Basic** page, select **Run** under the Actions column for the required job.
 
-        <figure><img src="../../../../../.gitbook/assets/dataloader-01-basic-list (2).png" alt=""><figcaption></figcaption></figure>
+        <figure><img src="../../../../../.gitbook/assets/dataloader-01-basic-list.png" alt=""><figcaption></figcaption></figure>
 20. #### Run Configuration
     *   In the configuration panel, review job settings before execution.
 
@@ -156,7 +156,7 @@ Step-By-Step Guide
 24. **Schedule Job**
     *   From the **Dataloader Basic** page, select the ellipsis (**⋮**) for a job.
 
-        <figure><img src="../../../../../.gitbook/assets/dataloader-22-basic-job-actions-menu (1).png" alt=""><figcaption></figcaption></figure>
+        <figure><img src="../../../../../.gitbook/assets/dataloader-22-basic-job-actions-menu.png" alt=""><figcaption></figcaption></figure>
     * Choose **Schedule** to configure or modify the job schedule.
 25. #### Schedule Configuration
     *   In the **Schedule** panel, select the scheduling type (**No Schedule, Daily, Weekly**).
@@ -166,7 +166,7 @@ Step-By-Step Guide
 26. **Delete Job**
     *   From the **Dataloader Basic** page, select the ellipsis (**⋮**) for a job.
 
-        <figure><img src="../../../../../.gitbook/assets/dataloader-22-basic-job-actions-menu (2).png" alt=""><figcaption></figcaption></figure>
+        <figure><img src="../../../../../.gitbook/assets/dataloader-22-basic-job-actions-menu.png" alt=""><figcaption></figcaption></figure>
     * Choose **Delete** to remove the selected job.
 27. #### Delete Confirmation
     *   A confirmation prompt appears asking to confirm deletion.
@@ -176,7 +176,7 @@ Step-By-Step Guide
 28. #### Clone Job
     *   From the **Dataloader Basic** page, select the ellipsis (**⋮**) for a job.
 
-        <figure><img src="../../../../../.gitbook/assets/dataloader-22-basic-job-actions-menu (3).png" alt=""><figcaption></figcaption></figure>
+        <figure><img src="../../../../../.gitbook/assets/dataloader-22-basic-job-actions-menu.png" alt=""><figcaption></figcaption></figure>
     * Choose **Clone** to create a duplicate job configuration.
 29. #### Clone Configuration
     *   The **Clone Job** panel displays the job details.
@@ -186,7 +186,7 @@ Step-By-Step Guide
 30. #### View Job Log
     *   From the **Dataloader Basic** page, select the ellipsis (**⋮**) for a job.
 
-        <figure><img src="../../../../../.gitbook/assets/dataloader-22-basic-job-actions-menu (4).png" alt=""><figcaption></figcaption></figure>
+        <figure><img src="../../../../../.gitbook/assets/dataloader-22-basic-job-actions-menu.png" alt=""><figcaption></figcaption></figure>
     * Choose **Log** to view job execution details.
 31. #### Job Log Details
     *   The **Log Details** panel displays execution logs for the selected job.

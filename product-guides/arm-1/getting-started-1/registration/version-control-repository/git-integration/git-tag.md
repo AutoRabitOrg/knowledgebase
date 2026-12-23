@@ -13,7 +13,7 @@ GIT tags are a simple and effective way to keep track of your code's different v
 3.  Select your [Version Control ](https://www.autorabit.com/blog/8-benefits-of-version-control-in-salesforce-development/)Repository under **Repository List.**\
     <br>
 
-    <figure><img src="../../../../../../.gitbook/assets/vcrepo-02-repositories-page (1).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../../../../../../.gitbook/assets/vcrepo-02-repositories-page.png" alt=""><figcaption></figcaption></figure>
 4.  Go to the **Tags** tab and click on the **Create** button.\
     <br>
 

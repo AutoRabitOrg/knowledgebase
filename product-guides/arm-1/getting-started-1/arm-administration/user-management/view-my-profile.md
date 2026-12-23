@@ -4,14 +4,14 @@ Numerous configuration options are available to users when setting up their prof
 
 To access user preferences, click the user icon in the upper right corner and select **`Profile`**.<br>
 
-<figure><img src="../../../../../.gitbook/assets/user-profiles-01-user-menu (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/user-profiles-01-user-menu.png" alt=""><figcaption></figcaption></figure>
 
 ### Personal Details <a href="#personal-details" id="personal-details"></a>
 
 The **`Personal Details`** section displays your full name, ARM user name, email address, phone number, etc. Your personal details will be populated, as the system administrator must enter this information when creating a new user account. In this section, you can update your name, phone number, address, etc., accordingly.\
 <br>
 
-<figure><img src="../../../../../.gitbook/assets/user-profiles-02-personal-details (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/user-profiles-02-personal-details.png" alt=""><figcaption></figcaption></figure>
 
 {% hint style="info" %}
 **Important Note:**

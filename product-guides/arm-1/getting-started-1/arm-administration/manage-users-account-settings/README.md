@@ -222,7 +222,7 @@ Select the API version to see the supported metadata types and avoid errors whil
 3.  **`Configuration for running delta on RecordType Picklist values:`** On selection, this allows you to check delta on RecordType Picklist values during a Deployment.\
     <br>
 
-    <figure><img src="../../../../../.gitbook/assets/admin-settings-17-sf-global-settings (1).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../../../../../.gitbook/assets/admin-settings-17-sf-global-settings.png" alt=""><figcaption></figcaption></figure>
 4.  **Packaging and Deployment Settings:** Several options can be configured in this section:
 
     1. **Manageable States**: In Salesforce, the `ManageableState` attribute indicates the status of a component within a package, reflecting its lifecycle stage and editability. The possible states are:
@@ -262,7 +262,7 @@ Ensure you exclude them to avoid retrieving unwanted metadata types during deplo
 
 This section pertains to granting or revoking permissions to the **`Profiles/PermissionSets`** of any org. Based on the permission granted or revoked, the same is affected after committing the custom object in the Version Control.\
 \
-![](<../../../../../.gitbook/assets/admin-settings-21-sf-profile-permissionsets (1).png>)
+![](../../../../../.gitbook/assets/admin-settings-21-sf-profile-permissionsets.png)
 
 **What is a Profile?**
 

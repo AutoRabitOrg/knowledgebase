@@ -38,7 +38,7 @@ Here you can:
 3.  Logout from your ARM account\
     <br>
 
-    <figure><img src="../../../.gitbook/assets/navigating-arm-04-user-details.png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../../../.gitbook/assets/user-profiles-01-user-menu.png" alt=""><figcaption></figcaption></figure>
 
 ## Left Navigation Bar <a href="#left-navigation-bar" id="left-navigation-bar"></a>
 

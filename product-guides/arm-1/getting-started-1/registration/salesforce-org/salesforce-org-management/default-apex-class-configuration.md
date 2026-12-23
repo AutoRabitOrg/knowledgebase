@@ -11,7 +11,7 @@ To configure the default **Apex Test Class** for your Salesforce org, follow the
 1. Log in to your ARM account.
 2. Hover your mouse over the Settings tab and click on the option: **`Salesforce Org`**.
 
-<figure><img src="../../../../../../.gitbook/assets/sforg-01-settings-menu (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/sforg-01-settings-menu.png" alt=""><figcaption></figcaption></figure>
 
 3. Select your **`Salesforce Org`** from the list and go to the Configure default Apex test classes section. While deploying through ARM, this works in sync with the **Run Test** based on the **Changes Test** level option. If ARM cannot find dependent test classes, these default classes will run as Specified Tests.
 

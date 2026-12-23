@@ -13,7 +13,7 @@ When a teammate is on vacation or otherwise unavailable, an administrator can **
 1. Log in to **AutoRABIT**.
 2.  Hover over **`Settings`** and click **`Users`**.<br>
 
-    <figure><img src="../../../../../.gitbook/assets/users-02-settings-users-menu (2).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../../../../../.gitbook/assets/users-02-settings-users-menu.png" alt=""><figcaption></figcaption></figure>
 3.  Locate the **user** whose responsibilities you need to delegate and click on **Actions** drop down and then click on **Delegate**.<br>
 
     <figure><img src="../../../../../.gitbook/assets/users-08-delegate-menu.png" alt=""><figcaption></figcaption></figure>

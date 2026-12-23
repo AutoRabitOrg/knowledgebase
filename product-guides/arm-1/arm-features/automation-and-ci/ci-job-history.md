@@ -12,7 +12,7 @@ The CI Job History page allows you to:
 * Trigger a new build for an existing CI job
 * Access build and deployment details, SCA reports, and more
 
-<figure><img src="../../../../.gitbook/assets/ci-14-ci-job-history (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/ci-14-ci-job-history.png" alt=""><figcaption></figcaption></figure>
 
 **Deployment Workspace:** On the CI Job History page, click Deployment queue. The Deployment Queue panel displays builds in the deployment queue and the reasons for their queue status.
 

@@ -20,7 +20,7 @@ Click the **Create pull request** button below the page title.
 
 Complete the form on the pop-up screen:
 
-<figure><img src="../../../../../.gitbook/assets/ezmerge-21-create-pull-request (1).png" alt="Pull Request creation form"><figcaption><p>Pull Request creation form</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/ezmerge-21-create-pull-request.png" alt="Pull Request creation form"><figcaption><p>Pull Request creation form</p></figcaption></figure>
 
 1. Select a **repository** (only enabled ones are listed).
 2. Choose the **Source Branch** and **Target Branch**.

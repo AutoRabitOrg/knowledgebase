@@ -11,11 +11,11 @@ _Users with the **Admin** role manage their own permissions under that role and 
 
 1.  Open **Settings › Users › Permissions**.<br>
 
-    <figure><img src="../../../../../.gitbook/assets/users-13-permissions-tab (1).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../../../../../.gitbook/assets/users-13-permissions-tab.png" alt=""><figcaption></figcaption></figure>
 2.  Select two or more users and click **Bulk assignment**.\
     <br>
 
-    <figure><img src="../../../../../.gitbook/assets/users-13-permissions-tab (2).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../../../../../.gitbook/assets/users-13-permissions-tab.png" alt=""><figcaption></figcaption></figure>
 3. Go to **Roles** and select the required role\
    \- Repeat the same process for **Salesforce Orgs**, **CI Jobs**, and **Version Control**.\
    \- Once all selections are made, click **Assign permissions**.

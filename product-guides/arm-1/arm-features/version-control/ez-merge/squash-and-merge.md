@@ -76,7 +76,7 @@ All you have to do is select the **Squash and Merge** checkbox while creating a 
 
 Explore: **Version Control > Merge Request History > Create merge request**.
 
-<figure><img src="../../../../../.gitbook/assets/ezmerge-19-create-merge-request (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/ezmerge-19-create-merge-request.png" alt=""><figcaption></figcaption></figure>
 
 ### When to delete the source branch in squash merge? <a href="#when-to-delete-source-branch-in-squash-merge" id="when-to-delete-source-branch-in-squash-merge"></a>
 

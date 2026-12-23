@@ -8,7 +8,7 @@ Step-By-Step Guide:
    * From the **Dataloader Basic** page, select **Create new job**.
    *   Choose **Upsert** as the operation type.
 
-       <figure><img src="../../../../../.gitbook/assets/dataloader-02-basic-create-new-job-menu (6).png" alt=""><figcaption></figcaption></figure>
+       <figure><img src="../../../../../.gitbook/assets/dataloader-02-basic-create-new-job-menu.png" alt=""><figcaption></figcaption></figure>
 2. #### Choose Sandbox
    * In the **Create upsert process** window, select a **Salesforce Org**.
    *   Provide details such as **Environment, Login URL, and Username**.

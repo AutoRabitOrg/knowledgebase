@@ -41,6 +41,12 @@ To use Data Classification in Guard:
 3. **Run Data Scans**: Your organization is scanned automatically, but you can also Refresh data manually as needed
 4. **Review and Act**: Use filters to analyze classification results and implement necessary security controls or policy adjustments.
 
+### Salesforce permissions
+
+Assign Customize Application to the Salesforce user Guard is connected as. Guard needs this permission to refresh Data Classification and to sync classification values back to Salesforce.
+
+Check the [Integration User](../../getting-started-with-guard/integration-user-license.md) page for more details on permissions.
+
 ### New Capabilities
 
 #### Deep Data Scanning

@@ -61,6 +61,10 @@
   * [CI Job Lifecycle APIs](fundamentals/whats-new/ci-job-lifecycle-apis.md)
   * [Bulk CI Job Update API](fundamentals/whats-new/bulk-ci-job-update-api.md)
   * [Azure DevOps OAuth](fundamentals/whats-new/azure-devops-oauth.md)
+  * [DORA Metrics](fundamentals/whats-new/dora-metrics.md)
+  * [Update CI Job API](fundamentals/whats-new/update-ci-job-api.md)
+  * [GitHub Signed Commits](fundamentals/whats-new/github-signed-commits.md)
+  * [Salesforce Org Connection Errors](fundamentals/whats-new/salesforce-org-connection-errors.md)
 
 ## Release Notes
 

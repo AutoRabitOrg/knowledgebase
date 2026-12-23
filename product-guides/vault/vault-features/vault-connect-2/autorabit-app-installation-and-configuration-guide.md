@@ -290,6 +290,10 @@ CHOOSING A FLOW
 
 From Setup, open “External Client App Manager”. The External Client App (ECA) itself — selecting the right entry, editing its policies, and enabling the correct flow — is configured per authentication flow in the subsections below.
 
+{% hint style="info" %}
+**Name change:** The External Client App is now named “AutoRABIT”. It was previously named “AutoRABIT Connector”, so you may still see the earlier name if you installed the app before this change.
+{% endhint %}
+
 <figure><img src="../../../../.gitbook/assets/image (320).png" alt=""><figcaption></figcaption></figure>
 
 <p align="center"><em>External Client App Manager in Salesforce Setup.</em></p>
@@ -304,11 +308,11 @@ WHERE DO THE CLIENT ID AND CLIENT SECRET COME FROM? These values are entered in 
 
 1\. Enable the flow on the External Client App
 
-In Setup, open External Client App Manager and select the standard “AutoRABIT Connector” entry (not “AutoRABIT Connector (Dev)”).
+In Setup, open External Client App Manager and select the “AutoRABIT” entry.
 
-<figure><img src="../../../../.gitbook/assets/image (322).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/autorabit-connector-select-autorabit-entry-external-client-app-manager-b12e51.jpg" alt="Select the “AutoRABIT” entry in External Client App Manager."><figcaption></figcaption></figure>
 
-<p align="center"><em>Select the standard “AutoRABIT Connector” entry. Do not use “AutoRABIT Connector (Dev)”.</em></p>
+<p align="center"><em>Select the “AutoRABIT” entry in External Client App Manager.</em></p>
 
 2\. Open OAuth Policies and locate Client Credentials Flow
 
@@ -356,19 +360,19 @@ _Inbound connection authorized under Client Credentials Flow._
 
 7.2 Authorization Code and Credentials Flow
 
-This is the flow most orgs already use, and matches the default behavior of the AutoRABIT Connector. Before you can turn this flow on in System Connections, the AutoRABIT Connector External Client App (ECA) must have Guest User access enabled. Complete the ECA setup steps below first, then continue to the System Connections steps that follow.
+This is the flow most orgs already use, and matches the default behavior of the AutoRABIT Connector. Before you can turn this flow on in System Connections, the AutoRABIT External Client App (ECA) must have Guest User access enabled. Complete the ECA setup steps below first, then continue to the System Connections steps that follow.
 
 {% hint style="info" %}
 WHERE DO THE CLIENT ID AND CLIENT SECRET COME FROM? These values are entered in the Outbound Connection, completed in Section 6 above. Refer to Section 6 if you still need to obtain and enter them before continuing here.
 {% endhint %}
 
-1\. Open the AutoRABIT Connector External Client App
+1\. Open the AutoRABIT External Client App
 
-In Setup, open External Client App Manager, select the standard “AutoRABIT Connector” entry (not “AutoRABIT Connector (Dev)”), open the Policies tab, and click “Edit”.
+In Setup, open External Client App Manager, select the “AutoRABIT” entry, open the Policies tab, and click “Edit”.
 
-<figure><img src="../../../../.gitbook/assets/image (322).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/autorabit-connector-select-autorabit-entry-external-client-app-manager-b12e51.jpg" alt="Select the “AutoRABIT” entry in External Client App Manager."><figcaption></figcaption></figure>
 
-<p align="center"><em>Select the standard “AutoRABIT Connector” entry. Do not use “AutoRABIT Connector (Dev)”.</em></p>
+<p align="center"><em>Select the “AutoRABIT” entry in External Client App Manager.</em></p>
 
 2\. Enable Code and Credentials Flow for Guest Users
 
@@ -420,7 +424,7 @@ After you click Allow, Salesforce returns you to System Connections and Inbound 
 
 7.3 JWT Bearer Flow
 
-JWT Bearer Flow authorizes AutoRABIT to act as a specific Salesforce user without an interactive sign-in. Before you can turn this flow on in System Connections, the AutoRABIT Connector External Client App (ECA) itself must be configured to permit it. Complete the ECA setup steps below first, then continue to the System Connections steps that follow.
+JWT Bearer Flow authorizes AutoRABIT to act as a specific Salesforce user without an interactive sign-in. Before you can turn this flow on in System Connections, the AutoRABIT External Client App (ECA) itself must be configured to permit it. Complete the ECA setup steps below first, then continue to the System Connections steps that follow.
 
 {% hint style="info" %}
 <mark style="color:blue;">**WHERE DO THE CLIENT ID AND CLIENT SECRET COME FROM?**</mark> These values are entered in the Outbound Connection, completed in Section 6 above. Refer to Section 6 if you still need to obtain and enter them before continuing here.
@@ -466,13 +470,13 @@ Click “Save”.
 <mark style="color:blue;">REMOTE SITE SETTING COMPLETE</mark> With the Remote Site Setting saved, Salesforce will allow the outbound callout to the AutoRABIT product’s domain needed for JWT Bearer Flow. Continue with the External Client App configuration below.
 {% endhint %}
 
-2\. Open the AutoRABIT Connector External Client App
+2\. Open the AutoRABIT External Client App
 
-In Setup, open External Client App Manager, select the standard “AutoRABIT Connector” entry (not “AutoRABIT Connector (Dev)”), open the Policies tab, and click “Edit”.
+In Setup, open External Client App Manager, select the “AutoRABIT” entry, open the Policies tab, and click “Edit”.
 
-<figure><img src="../../../../.gitbook/assets/image (322).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/autorabit-connector-select-autorabit-entry-external-client-app-manager-b12e51.jpg" alt="Select the “AutoRABIT” entry in External Client App Manager."><figcaption></figcaption></figure>
 
-<p align="center"><em>Select the standard “AutoRABIT Connector” entry. Do not use “AutoRABIT Connector (Dev)”.</em></p>
+<p align="center"><em>Select the “AutoRABIT” entry in External Client App Manager.</em></p>
 
 3\. Review the current OAuth Policies state
 
@@ -548,6 +552,10 @@ In the Username field, search for and select the SAME Salesforce user whose Prof
 
 {% hint style="info" %}
 <mark style="color:blue;">ABOUT THIS FLOW JWT</mark> Bearer Flow lets AutoRABIT authenticate as the selected Salesforce user without an interactive login, using a signed token in place of a username/password prompt or an OAuth consent screen. AutoRABIT Connector manages the certificate and key pair used to sign these tokens, so no separate certificate upload is required on this screen.
+{% endhint %}
+
+{% hint style="info" %}
+**Note:** JWT Bearer Flow authentication through AuthHub uses the AutoRABIT-managed certificate. Customers who require authentication using their own certificate should configure and use a local External Client App (ECA) instead of AuthHub.
 {% endhint %}
 
 11\. Authorize
@@ -778,7 +786,7 @@ Before handing the configuration over for use, verify each item below.
 
 ☐ “Lock sessions to the IP address from which they originated” and “Lock sessions to the domain in which they were first used” are both disabled in Session Settings.
 
-☐ The standard “AutoRABIT Connector” ECA is selected; “AutoRABIT Connector (Dev)” is not used for normal configuration.
+☐ The “AutoRABIT” External Client App (ECA) is selected for configuration.
 
 ☐ An inbound connection flow has been chosen (Client Credentials, Authorization Code and Credentials, or JWT Bearer) and shows as authorized in System Connections.
 

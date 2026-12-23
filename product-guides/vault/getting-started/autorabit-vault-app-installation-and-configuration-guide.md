@@ -234,6 +234,10 @@ With the Outbound Connection authorized, open “System Connections” if it isn
 
 From Setup, open “External Client App Manager”. The External Client App (ECA) itself — selecting the right entry, editing its policies, and enabling the correct flow — is configured per authentication flow in the subsections below.
 
+{% hint style="info" %}
+**Name change:** The External Client App is now named “AutoRABIT”. It was previously named “AutoRABIT Connector”, so you may still see the earlier name if you installed the app before this change.
+{% endhint %}
+
 <figure><img src="../../../.gitbook/assets/autorabit-connector-external-client-app-manager-salesforce-setup-bf62aa.jpg" alt="External Client App Manager in Salesforce Setup."><figcaption><p><em>Figure 25. External Client App Manager in Salesforce Setup.</em></p></figcaption></figure>
 
 ### 7.1 Client Credentials Flow

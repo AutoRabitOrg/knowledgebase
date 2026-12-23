@@ -65,6 +65,8 @@
   * [Update CI Job API](fundamentals/whats-new/update-ci-job-api.md)
   * [GitHub Signed Commits](fundamentals/whats-new/github-signed-commits.md)
   * [Salesforce Org Connection Errors](fundamentals/whats-new/salesforce-org-connection-errors.md)
+  * [GitHub App JWT Authentication](fundamentals/whats-new/github-app-jwt-authentication.md)
+  * [Static Code Analysis in VS Code](fundamentals/whats-new/static-code-analysis-in-vs-code.md)
 
 ## Release Notes
 

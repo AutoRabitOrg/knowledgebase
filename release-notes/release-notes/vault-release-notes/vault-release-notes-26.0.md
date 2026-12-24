@@ -8,89 +8,94 @@
 
 **Release date:** 30 December 2026
 
-
 ## One-Time Scheduled Runs Across Modules
 
 Added the option to schedule a single future run without changing your recurring schedule. In the Run dialog, choose **Schedule one-time** and pick a date, time, and time zone.
 
-- Available in Backup, Archive, Live Data Masking, Replicate, Search & Compare, Restore, and Compare.
-- The Next Run column shows the pending one-time run, and you can cancel it there.
-- Each configuration can have one pending one-time run. If you schedule another, Vault asks whether to replace the existing one.
-- If a one-time run falls in the same minute as the recurring run, only the recurring run starts. Vault warns you when you schedule it.
-- If the same configuration is already running at the scheduled time, the one-time run is skipped. Vault emails you when a run is skipped for either reason or fails to start.
+* Available in Backup, Archive, Live Data Masking, Replicate, Search & Compare, Restore, and Compare.
+* The Next Run column shows the pending one-time run, and you can cancel it there.
+* Each configuration can have one pending one-time run. If you schedule another, AutoRABIT Vault asks whether to replace the existing one.
+* If a one-time run falls in the same minute as the recurring run, only the recurring run starts. AutoRABIT Vault warns you when you schedule it.
+* If the same configuration is already running at the scheduled time, the one-time run is skipped. AutoRABIT Vault emails you when a run is skipped for either reason or fails to start.
 
 ## Clone Backup and Archive Configurations
 
 Added the ability to clone a Backup or Archive configuration to the same org, to other connected orgs, or both. Object and metadata selections are copied for you. You can change the name, backup type, schedule, retention, and notification recipients as you clone.
 
-- Vault checks compatibility when you clone to a different org, and warns you about schedule overlaps.
-- If a configuration with the same name exists, you can create a new copy, overwrite it, or skip that org.
-- You clone one configuration at a time. Clones are inactive by default, so activate each one when you are ready for it to run.
-- Clones are independent. Later changes to the original are not applied to them.
+* Vault checks compatibility when you clone to a different org and warns you about schedule overlaps.
+* If a configuration with the same name exists, you can create a new copy, overwrite it, or skip that org.
+* You clone one configuration at a time. Clones are inactive by default, so activate each one when you are ready for it to run.
+* Clones are independent. Later changes to the original are not applied to them.
 
 ## Delete and Restore Registered Salesforce Orgs
 
-Added self-service deletion of registered Salesforce orgs for Vault Admins, under **Setup \> Salesforce Orgs List**. Previously, removing an org required a support request. Admins can choose between two methods:
+Added self-service deletion of registered Salesforce orgs for AutoRABIT Vault Admins, under **Setup > Salesforce Orgs List**. Previously, removing an org required a support request. Admins can choose between two methods:
 
-- **Soft Delete:** Removes the org from active use and hides its data. An Admin can restore it from **Deleted ORGs** within 14 calendar days. After that, the org can no longer be restored and is permanently deleted.
-- **Permanently Delete:** Deletes the org, its configurations, backups, and restore points. This cannot be undone.
+* **Soft Delete:** Removes the org from active use and hides its data. An Admin can restore it from **Deleted ORGs** within 14 calendar days. After that, the org can no longer be restored and is permanently deleted.
+* **Permanently Delete:** Deletes the org, its configurations, backups, and restore points. This cannot be undone.
 
 **Before you delete an org:**
 
-- Both methods stop all in-progress jobs and schedules for that org.
-- Restoring an org resumes the schedules that were active before deletion. Stopped jobs are not restarted.
-- A soft-deleted org still counts toward your org license limit. A permanently deleted org does not.
-- Storage cleanup after a permanent deletion takes 2 to 5 days on AWS, and 1 to 2 days on Azure or Google Cloud. It takes longer if your Azure or Google Cloud storage has its own soft delete retention.
-- You can register the org again once permanent deletion is complete.
+* Both methods stop all in-progress jobs and schedules for that org.
+* Restoring an org resumes the schedules that were active before deletion. Stopped jobs are not restarted.
+* A soft-deleted org still counts toward your org license limit. A permanently deleted org does not.
+* Storage cleanup after a permanent deletion takes 2 to 5 days on AWS, and 1 to 2 days on Azure or Google Cloud. It takes longer if your Azure or Google Cloud storage has its own soft delete retention.
+* You can register the org again once permanent deletion is complete.
 
 ## More Precise Anomaly Detection Thresholds
 
-Improved Anomaly Detection so you can set separate thresholds for deletions, additions, and modifications. Previously, one percentage applied to all three.
+Improved Anomaly Detection, so you can set separate thresholds for deletions, additions, and modifications. Previously, one percentage applied to all three.
 
-- Set each threshold as a percentage or an absolute count.
-- Set global thresholds once, then override them for individual objects or metadata types.
-- Select any number of data objects. The previous limit of 10 no longer applies. Metadata types remain limited to 10.
-- A blank threshold means that change type is not monitored.
-- Alerts now list deletions first.
+* Set each threshold as a percentage or an absolute count.
+* Set global thresholds once, then override them for individual objects or metadata types.
+* Select any number of data objects. The previous limit of 10 no longer applies. Metadata types remain limited to 10.
+* A blank threshold means that change type is not monitored.
+* Alerts now list deletions first.
 
 New configurations start at 5% for deletions and 20% for additions and modifications. Existing configurations keep their current behavior until you edit them.
 
 ## Alert Rules Move to Anomaly Detection
 
-Vault Alert rules are being replaced by Anomaly Detection. Vault moves supported rules automatically and emails the rule recipients a summary of the old and new thresholds. The original rules are disabled but kept for reference, and past alert results stay available on the Alerts tab. New Alert rules can no longer be created.
+AutoRABIT Vault Alert rules are being replaced by Anomaly Detection. AutoRABIT Vault moves supported rules automatically and emails the rule recipients a summary of the old and new thresholds. The original rules are disabled but kept for reference, and past alert results stay available on the Alerts tab. New Alert rules can no longer be created.
 
-Anomaly Detection checks each change type separately. If a rule counted several change types together, its threshold is divided between them. For example, “Added + Deleted: more than 10” becomes 5 or more added, and 5 or more deleted. These rules may alert more often than before.
+Anomaly Detection checks each change type separately. If a rule counted several change types together, its threshold is divided between them. For example, “Added + Deleted: more than 10” becomes 5 or more added and 5 or more deleted. These rules may alert more often than before.
 
 **Action required:** Review your migrated thresholds in Anomaly Detection and raise any that are too sensitive. Rules that could not be moved, such as those with a percentage threshold or no objects selected, continue to run as Alert rules.
 
 ## Terms & Conditions Acceptance at Sign-In
 
-Vault now asks each user to accept the current Terms & Conditions before continuing. This applies to every sign-in method, including single sign-on. Users accept once, and are asked again only when a new version is published.
+AutoRABIT Vault now asks each user to accept the current Terms & Conditions before continuing. This applies to every sign-in method, including single sign-on. Users accept once and are asked again only when a new version is published.
 
-**Action required:** Let your Vault users know to expect this prompt the next time they sign in.
+{% hint style="warning" %}
+**Action required:** Let your AutoRABIT Vault users know to expect this prompt the next time they sign in.
+{% endhint %}
 
-## Job IDs Visible in Vault
+## Job IDs Visible in AutoRABIT Vault
 
-Added the Job ID to the Vault interface. Previously, finding it required browser developer tools. Include the Job ID when you contact Support so the team can locate your job faster.
+Added the Job ID to the AutoRABIT Vault interface. Previously, finding it required browser developer tools. Include the Job ID when you contact Support so the team can locate your job faster.
 
 ## Stronger Encryption Enforcement for New Amazon S3 Buckets
 
-When Vault creates an encrypted Amazon S3 bucket, it now also applies a bucket policy that rejects uploads using a different encryption setting. For buckets that use a KMS key, uploads that specify a different key are rejected. Existing buckets and their policies are not changed.
+When AutoRABIT Vault creates an encrypted Amazon S3 bucket, it now also applies a bucket policy that rejects uploads using a different encryption setting. For buckets that use a KMS key, uploads that specify a different key are rejected. Existing buckets and their policies are not changed.
 
-This release also resolves an issue where some Vault uploads were denied on buckets that already had an encryption policy.
+This release also resolves an issue where some AutoRABIT Vault uploads were denied on buckets that already had an encryption policy.
 
 **Action required, only if Vault creates new S3 buckets in your AWS account:**
 
-- Grant Vault the `s3:PutBucketPolicy` permission before you set up the new storage.
-- For KMS encryption, enter the full key ARN, starting with `arn:aws:kms:`. Vault does not accept key aliases, or AWS GovCloud and China key ARNs, for new buckets.
+* Grant Vault the `s3:PutBucketPolicy` permission before you set up the new storage.
+* For KMS encryption, enter the full key ARN, starting with `arn:aws:kms:`. Vault does not accept key aliases, or AWS GovCloud and China key ARNs, for new buckets.
 
 ## Improved Reliability for Concurrent Backups
 
-Resolved an issue where backups running at the same time could compete for the same database records, causing timeouts and temporary slowness in Vault. Vault now makes fewer database updates during each backup. Salesforce API usage counts are also recorded more reliably under heavy load.
+Resolved an issue where backups running at the same time could compete for the same database records, causing timeouts and temporary slowness in AutoRABIT Vault. AutoRABIT Vault now makes fewer database updates during each backup. Salesforce API usage counts are also recorded more reliably under heavy load.
 
 ## Improved Application Security
 
-Strengthened safeguards around account and role management. Vault now limits repeated account activation emails, password reset emails, and role creation requests. Registration messages have also been updated to protect account privacy.
+Strengthened safeguards around account and role management. AutoRABIT Vault now limits repeated account activation emails, password reset emails, and role creation requests. Registration messages have also been updated to protect account privacy.
+
+
+
+***
 
 ## AutoRABIT Vault 26.2.11
 

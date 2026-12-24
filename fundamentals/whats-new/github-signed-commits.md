@@ -1,245 +1,524 @@
 # GitHub Signed Commits
 
-AutoRABIT Release Management (ARM) supports digitally signed commits for GitHub repositories that enforce signed commit requirements.
+AutoRABIT Release Management (ARM) supports digitally signed Git commits using GNU Privacy Guard (GPG) keys.
 
-With this feature, authorized users can configure commit signing credentials in ARM to generate digitally signed commits during supported version control operations. Once GitHub successfully verifies the commit signature, a **Verified** badge is displayed against the corresponding commit.
+This feature allows users to generate digitally signed commits through ARM for repositories that enforce signed commit requirements. Once the Git provider successfully verifies the commit signature, a **Verified** badge is displayed against the corresponding commit.
 
-This allows organizations to maintain their existing GitHub repository security policies while performing version control operations through ARM.
+Signed commits help organizations maintain commit authenticity, traceability, and compliance with their repository security policies.
 
-### Benefits
+### Supported Git Providers
 
-* Supports GitHub repositories that enforce signed commits.
-* Improves commit authenticity, integrity, and traceability.
-* Helps organizations comply with repository security and governance policies.
-* Eliminates the need to disable existing GitHub signed commit requirements.
-* Allows signing credentials to be updated without re-registering the repository.
-* Prevents unsigned commits when commit signing is enabled.
+ARM supports GPG-based commit signing for the following Git providers:
+
+* GitHub
+* Bitbucket Cloud
+* GitLab
+
+### How Git Signed Commits Work
+
+GPG commit signing uses a pair of cryptographic keys consisting of a public key and a private key.
+
+The public key is configured in your Git provider account, while the private key and its associated passphrase are configured in ARM.
+
+| Component       | Where to Configure                         | Purpose                                                 |
+| --------------- | ------------------------------------------ | ------------------------------------------------------- |
+| **Public Key**  | GitHub, Bitbucket Cloud, or GitLab account | Allows the Git provider to verify the commit signature. |
+| **Private Key** | ARM Credentials or My Profile              | Allows ARM to digitally sign commits.                   |
+| **Passphrase**  | ARM Credentials or My Profile              | Unlocks the private key during commit signing.          |
+
+When a commit is initiated through ARM, the configured private key is used to generate a digital signature. The Git provider verifies the signature using the corresponding public key.
+
+> **Important:** The committer email address used by ARM must match an email address associated with the GPG key. The same email address must also be verified on the Git provider account for the commit to receive the Verified badge.
 
 ### Prerequisites
 
 Before configuring signed commits in ARM, ensure that you have the following:
 
-* A GitHub repository registered in ARM.
-* A valid GitHub account with the required repository permissions.
-* Valid commit signing credentials compatible with ARM and GitHub.
-* A signing identity configured for signature verification in GitHub.
-* The required permissions in ARM to configure and manage signing credentials.
-* Access to the repository and branches where commit operations will be performed.
+* An active ARM account with the required permissions.
+* A supported Git repository registered in ARM.
+* Access to the Git provider account associated with the repository credentials.
+* GnuPG installed on your local machine.
+* The email address used by ARM when generating commits.
+* The same email address added and verified in your Git provider account.
 
-> **Note:** Commit signing is optional for GitHub repositories that do not enforce signed commit requirements. Existing repository configurations continue to function without additional configuration when commit signing is disabled.
+### Step 1. Install GnuPG
 
-### Understanding Signed Commits
+GnuPG is required to generate and export GPG keys.
 
-A signed commit includes a digital signature that allows GitHub to verify the authenticity and integrity of the commit.
+Open a terminal or command prompt and execute the following command to verify whether GnuPG is installed.
 
-GitHub administrators can enforce signed commits through repository rulesets or branch protection rules. When the **Require signed commits** rule is enabled, GitHub checks commit signatures before accepting applicable changes to protected branches. [GitHub Docs](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/available-rules-for-rulesets?ref=jessehouwing.net\&utm_source=chatgpt.com)
+```
+gpg --version
+```
 
-ARM supports generating signed commits using the configured signing credentials.
+If GnuPG is already installed, the command displays the installed version details.
 
-| Commit Type           | Description                                                                       |
-| --------------------- | --------------------------------------------------------------------------------- |
-| **Signed Commit**     | A commit generated with a digital signature using configured signing credentials. |
-| **Verified Commit**   | A signed commit whose signature has been successfully verified by GitHub.         |
-| **Unsigned Commit**   | A commit generated without a digital signature.                                   |
-| **Unverified Commit** | A signed commit whose signature GitHub could not successfully verify.             |
+Otherwise, follow the installation instructions based on your operating system.
 
-### Verify Signed Commit Requirements in GitHub
+#### macOS
 
-Before configuring commit signing in ARM, you can verify whether your GitHub repository requires signed commits.
+Install GnuPG using Homebrew.
+
+```
+brew install gnupg
+```
+
+#### Windows
+
+Download and install [Gpg4win](https://www.gpg4win.org/).
+
+#### Linux
+
+For Ubuntu or Debian-based distributions, execute the following command.
+
+```
+sudo apt install gnupg
+```
+
+Once the installation is complete, execute `gpg --version` again to verify the installation.
+
+### Step 2. Generate a GPG Key
+
+1. Open a terminal or command prompt.
+2. Execute the following command.
+
+```
+gpg --full-generate-key
+```
+
+3. Provide the required information when prompted.
+
+| Parameter         | Recommended Value                     | Description                                               |
+| ----------------- | ------------------------------------- | --------------------------------------------------------- |
+| **Kind of Key**   | RSA and RSA                           | Specifies the key algorithm.                              |
+| **Key Size**      | 4096                                  | Specifies the RSA key length.                             |
+| **Expiration**    | `1y` or as per organizational policy  | Determines the validity period of the key.                |
+| **Real Name**     | Your name or integration user name    | Identifies the owner of the signing key.                  |
+| **Email Address** | Email address used by ARM for commits | Associates the signing key with the committer's identity. |
+| **Passphrase**    | A strong passphrase                   | Protects the private key.                                 |
+
+4. Confirm the entered information and complete the key generation process.
+
+_📷 \[Insert Screenshot – GPG Key Generation showing RSA key selection, key size, expiration, and email configuration]_
+
+> **Note:** RSA 4096 is the key type tested with ARM's commit signing functionality. Compatibility with other key types has not been confirmed.
+
+#### Retrieve the GPG Key ID
+
+Once the key is generated, execute the following command to list the available private keys.
+
+```
+gpg --list-secret-keys --keyid-format=long
+```
+
+**Sample Output**
+
+```
+sec   rsa4096/3AA5C34371567BD2 2026-12-14 [SC]
+uid   ARM Integration <integration@example.com>
+```
+
+The value displayed after the forward slash (`/`) represents the GPG Key ID.
+
+In this example, the Key ID is `3AA5C34371567BD2`.
+
+Copy the Key ID for use in the following steps.
+
+_📷 \[Insert Screenshot – GPG Key listing highlighting the Key ID]_
+
+### Step 3. Export the GPG Keys
+
+After generating the GPG key, export the public and private keys into separate files.
+
+Replace the sample Key ID in the following commands with your generated GPG Key ID.
+
+#### Export the Public Key
+
+Execute the following command.
+
+```
+gpg --armor --export 3AA5C34371567BD2 > public-key.asc
+```
+
+This generates a file named `public-key.asc`.
+
+The public key contains the following format.
+
+```
+-----BEGIN PGP PUBLIC KEY BLOCK-----
+
+<Public Key Content>
+
+-----END PGP PUBLIC KEY BLOCK-----
+```
+
+The public key must be added to your Git provider account.
+
+#### Export the Private Key
+
+Execute the following command.
+
+```
+gpg --armor --export-secret-keys 3AA5C34371567BD2 > private-key.asc
+```
+
+Enter the passphrase associated with the GPG key when prompted.
+
+This generates a file named `private-key.asc`.
+
+The private key contains the following format.
+
+```
+-----BEGIN PGP PRIVATE KEY BLOCK-----
+
+<Private Key Content>
+
+-----END PGP PRIVATE KEY BLOCK-----
+```
+
+The private key must be configured in ARM.
+
+| File              | Configuration Location | Sharing Restrictions       |
+| ----------------- | ---------------------- | -------------------------- |
+| `public-key.asc`  | Git provider account   | Can be shared publicly.    |
+| `private-key.asc` | ARM                    | Must be kept confidential. |
+
+> **Important:** Export only one GPG key per file. ARM does not accept multiple keys in a single private key configuration.
+>
+> Never share the private key or passphrase through email, chat, support tickets, or screenshots.
+
+### Step 4. Configure the Public Key in Your Git Provider
+
+Add the exported public key to the Git provider account associated with the credentials or OAuth connection used by ARM.
+
+Copy the complete contents of `public-key.asc`, including the **BEGIN** and **END** lines.
+
+Follow the instructions applicable to your Git provider.
+
+#### GitHub
 
 1. Log in to your GitHub account.
-2. Navigate to the required repository.
-3. Click **Settings**.
-4. Navigate to **Rules → Rulesets**.
-5. Select the applicable branch ruleset.
-6. Verify whether the **Require signed commits** option is enabled.
+2. Click your profile picture and select **Settings**.
+3. Navigate to **SSH and GPG keys**.
+4. Click **New GPG key**.
+5. Enter a title for the GPG key, if prompted.
+6. Paste the complete contents of `public-key.asc`.
+7. Click **Add GPG key**.
 
-_📷 \[Insert Screenshot – GitHub Repository Ruleset highlighting Require signed commits]_
+_📷 \[Insert Screenshot – GitHub SSH and GPG Keys screen highlighting New GPG key]_
 
-If your organization manages repository rulesets centrally, contact your GitHub administrator to confirm the applicable signing requirements.
+For more information, refer to [Adding a GPG Key to Your GitHub Account](https://docs.github.com/en/authentication/managing-commit-signature-verification/adding-a-gpg-key-to-your-github-account?utm_source=chatgpt.com). [GitHub Docs](https://docs.github.com/en/authentication/managing-commit-signature-verification/adding-a-gpg-key-to-your-github-account?utm_source=chatgpt.com)
 
-> **Note:** You do not need to disable or modify existing GitHub security rulesets to use signed commits in ARM.
+#### Bitbucket Cloud
 
-### Configure Signed Commits in ARM
+1. Log in to your Bitbucket Cloud account.
+2. Click the **Settings** icon.
+3. Navigate to **Personal Bitbucket settings**.
+4. Under **Security**, select **GPG keys**.
+5. Click **Add key**.
+6. Paste the complete contents of `public-key.asc`.
+7. Save the GPG key.
 
-Authorized users can configure signing credentials for GitHub repositories registered in ARM.
+_📷 \[Insert Screenshot – Bitbucket Cloud GPG Keys configuration]_
+
+For more information, refer to [Use GPG Keys to Sign Commits in Bitbucket Cloud](https://support.atlassian.com/bitbucket-cloud/docs/use-gpg-keys-to-sign-commits/?utm_source=chatgpt.com). [Atlassian Support](https://support.atlassian.com/bitbucket-cloud/docs/use-gpg-keys-to-sign-commits/?utm_source=chatgpt.com)
+
+#### GitLab
+
+1. Log in to your GitLab account.
+2. Click your profile picture.
+3. Select **Edit profile**.
+4. Navigate to **GPG keys**.
+5. Click **Add new key**.
+6. Paste the complete contents of `public-key.asc`.
+7. Save the GPG key.
+
+_📷 \[Insert Screenshot – GitLab GPG Keys configuration]_
+
+For more information, refer to [Sign Commits with GPG in GitLab](https://docs.gitlab.com/user/project/repository/signed_commits/gpg/?utm_source=chatgpt.com). [GitLab Docs](https://docs.gitlab.com/user/project/repository/signed_commits/gpg/?utm_source=chatgpt.com)
+
+> **Important:** Ensure that the email address associated with the GPG key is added and verified in the same Git provider account. A valid signature may still appear as Unverified if the email addresses do not match.
+
+### Step 5. Configure the Private Key in ARM
+
+The configuration of GPG signing credentials in ARM depends on the authentication method used to connect to the Git repository.
+
+| Authentication Method | Configuration Location                   |
+| --------------------- | ---------------------------------------- |
+| Username and Password | Settings → Credentials                   |
+| Personal Access Token | Settings → Credentials                   |
+| SSH Key               | Settings → Credentials                   |
+| OAuth                 | My Profile → My Version Control Mappings |
+| CA Certificate        | GPG signing configuration is unavailable |
+
+#### Option 1. Configure GPG Keys for Standard Credentials
+
+For repositories connected using username and password, tokens, or SSH credentials, configure the GPG key within the associated ARM credential.
 
 1. Log in to your AutoRABIT account.
-2. Navigate to **Settings → Repositories**.
-3. Locate the GitHub repository for which you want to configure signed commits.
-4. Open the applicable commit signing configuration.
-5. Enable commit signing for the repository.
+2. Navigate to **Settings → Credentials**.
+3. Create a new credential or edit the existing credential associated with the Git repository.
+4. Locate the following fields.
 
-_📷 \[Insert Screenshot – GitHub Repository Configuration highlighting the Signed Commits option]_
+| Field                  | Description                                               |
+| ---------------------- | --------------------------------------------------------- |
+| **GPG Private Key**    | Complete contents of the exported `private-key.asc` file. |
+| **GPG Key Passphrase** | Passphrase configured during GPG key generation.          |
 
-6. Configure the required signing identity and signing credentials.
-7. Validate the signing configuration.
-8. Save the configuration.
+5. Paste the complete private key into the **GPG Private Key** field, including the BEGIN and END lines.
+6. Enter the corresponding passphrase in the **GPG Key Passphrase** field.
+7. Click **Save**.
 
-_📷 \[Insert Screenshot – Signing Credentials Configuration with sensitive information masked]_
+_📷 \[Insert Screenshot – Settings → Credentials highlighting GPG Private Key and GPG Key Passphrase fields with sensitive information masked]_
 
-Once the signing configuration is successfully validated and saved, ARM uses the configured credentials to digitally sign commits generated through supported version control operations.
+ARM validates the GPG key and passphrase before saving the credential.
 
-> **Important:** Signing credentials contain sensitive information. Ensure that only authorized users have permission to configure or modify them.
+Once successfully configured, ARM uses the GPG key to sign commits generated using that credential.
 
-### Perform a Signed Commit Using EZ-Commit
+> **Note:**
+>
+> * Both GPG fields are optional when configuring a credential that does not require commit signing.
+> * Leave the passphrase empty only if the private key is not passphrase-protected.
+> * When editing an existing credential, leaving the GPG Private Key field blank retains the previously configured key.
+> * GPG signing fields are unavailable for CA certificate credentials.
 
-Once commit signing is configured, users can continue performing commit operations through the existing EZ-Commit workflow.
+#### Option 2. Configure GPG Keys for OAuth Repositories
+
+For repositories connected using OAuth authentication, users can configure their GPG signing key through their individual version control mappings.
+
+1. Log in to your AutoRABIT account.
+2. Navigate to **My Profile**.
+3. Open **My Version Control Mappings**.
+4. Locate the required OAuth repository.
+5. Click the **Key** icon associated with the repository.
+
+The following tooltip is displayed when you hover over the icon.
+
+> Add a GPG key to sign commits
+
+_📷 \[Insert Screenshot – My Version Control Mappings highlighting the GPG Key icon against an OAuth repository]_
+
+6. In the **GPG Key** dialog, enter the following details.
+
+| Field                  | Description                                           |
+| ---------------------- | ----------------------------------------------------- |
+| **GPG Private Key**    | Paste the complete contents of `private-key.asc`.     |
+| **GPG Key Passphrase** | Enter the passphrase associated with the private key. |
+
+7. Click **Save**.
+
+_📷 \[Insert Screenshot – GPG Key dialog displaying GPG Private Key and GPG Key Passphrase fields]_
+
+Upon successful configuration, ARM displays the following confirmation message.
+
+> GPG key saved. Commits to this repository will be signed with it.
+
+The Key icon appears filled once a GPG key has been successfully configured.
+
+_📷 \[Insert Screenshot – Successfully configured GPG Key with the filled Key icon]_
+
+> **Important:** For OAuth repositories, the configured GPG key applies only to commits performed by the respective user against that repository through their OAuth connection. Other users must configure their own signing keys as required.
+
+### Step 6. Perform a Signed Commit
+
+Once the public key is configured in the Git provider and the corresponding private key is configured in ARM, users can continue performing their existing commit operations.
+
+For example, to perform a signed commit using EZ-Commit:
 
 1. Navigate to **Version Control → EZ-Commit**.
-2. Select the GitHub repository configured for signed commits.
-3. Select the required target branch.
-4. Select the Salesforce org and metadata components to be committed.
-5. Enter the required commit details and commit message.
-6. Complete the remaining EZ-Commit configuration.
+2. Select the repository associated with the configured GPG key.
+3. Select the required destination branch.
+4. Select the Salesforce org and metadata components.
+5. Enter the commit message.
+6. Complete the remaining commit configuration.
 7. Initiate the commit operation.
 
-_📷 \[Insert Screenshot – EZ-Commit screen with the configured GitHub repository and target branch]_
+ARM automatically signs the commit using the configured GPG private key.
 
-ARM uses the configured signing credentials to generate a digitally signed commit and push the changes to GitHub.
+_📷 \[Insert Screenshot – Successful EZ-Commit execution displaying the commit revision]_
 
-Once the operation is completed successfully, review the execution status and commit details in ARM.
+> **Important:** When a GPG key is configured and signing fails, ARM stops the commit operation. It does not fall back to generating an unsigned commit.
 
-_📷 \[Insert Screenshot – Successful EZ-Commit execution showing the Git commit revision]_
+### Step 7. Verify the Signed Commit
 
-> **Note:** When commit signing is enabled, ARM does not fall back to generating an unsigned commit if the signing operation fails.
+After successfully performing a commit through ARM, verify the commit signature in your Git provider.
 
-### Verify Signed Commits in GitHub
-
-After successfully performing a commit operation through ARM, you can verify the commit signature in GitHub.
-
-1. Log in to your GitHub account.
-2. Navigate to the corresponding repository.
-3. Select the branch where the changes were committed.
-4. Click **Commits** to view the commit history.
+1. Log in to your Git provider account.
+2. Open the corresponding repository.
+3. Navigate to the target branch.
+4. Open the commit history.
 5. Locate the commit generated through ARM.
 6. Verify that the **Verified** badge appears against the commit.
-7. Click the **Verified** badge to view additional signature verification details. [GitHub Docs](https://docs.github.com/en/authentication/troubleshooting-commit-signature-verification/checking-your-commit-and-tag-signature-verification-status?utm_source=chatgpt.com)
+7. Click the badge to review the signature verification details, where available.
 
 _📷 \[Insert Screenshot – GitHub Commit History displaying the Verified badge for an ARM-generated commit]_
 
-_📷 \[Insert Screenshot – GitHub Commit Signature Verification Details]_
+_📷 \[Insert Screenshot – Commit Signature Verification Details]_
 
-#### GitHub Signature Verification Status
+#### Understanding Commit Verification Status
 
-GitHub displays signature verification statuses based on the result of its verification process.
+| Status           | Description                                                                    | Recommended Action                                                                        |
+| ---------------- | ------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------- |
+| **Verified**     | The Git provider successfully verified the commit signature.                   | No action required.                                                                       |
+| **Unverified**   | A signature is present, but the Git provider could not successfully verify it. | Verify the public key and committer email address.                                        |
+| **No Signature** | The commit was generated without a digital signature.                          | Verify that the credential or OAuth mapping used for the commit has a GPG key configured. |
 
-| Status                    | Description                                                                                                              |
-| ------------------------- | ------------------------------------------------------------------------------------------------------------------------ |
-| 🟢 **Verified**           | GitHub successfully verified the commit signature.                                                                       |
-| 🟠 **Partially verified** | GitHub verified the signature, but additional verification conditions apply, such as an author's vigilant mode settings. |
-| 🔴 **Unverified**         | GitHub could not successfully verify the commit signature.                                                               |
+#### Verify a Commit Locally
 
-For more information, refer to [About Commit Signature Verification](https://docs.github.com/en/authentication/managing-commit-signature-verification/about-commit-signature-verification?utm_source=chatgpt.com). [GitHub Docs](https://docs.github.com/en/authentication/managing-commit-signature-verification/about-commit-signature-verification?utm_source=chatgpt.com)
+You can also verify the latest commit signature using Git after importing the corresponding public key into your local GPG keyring.
 
-### Signed Commits in ARM Workflows
+Execute the following command from the local repository.
 
-When commit signing is enabled, ARM uses the configured signing credentials for supported workflows that generate Git commits.
+```
+git log --show-signature -1
+```
 
-The following workflows are relevant to commit signing.
+The output displays the latest commit details and the associated GPG signature verification information.
 
-| Workflow                      | Signing Behavior                                                                         |
-| ----------------------------- | ---------------------------------------------------------------------------------------- |
-| **EZ-Commit**                 | Signs commits generated while committing Salesforce metadata changes to GitHub.          |
-| **EZ-Merge**                  | Applies signing when the merge operation generates a new Git commit.                     |
-| **Merge Conflict Resolution** | Applies signing to new commits generated after resolving merge conflicts.                |
-| **Back Sync**                 | Applies signing when synchronizing changes back to the source branch generates a commit. |
-| **CI Jobs**                   | Applies signing to supported CI Job operations that generate Git commits.                |
-| **API-Based Commits**         | Applies signing to supported commit operations initiated through ARM APIs.               |
+### GPG Key Validation
 
-> **Note:** Commit signing applies only to supported operations that generate Git commits. Operations that only retrieve, compare, or validate metadata do not require commit signing.
+ARM validates the GPG private key when the credential is saved and again when a signed commit is initiated.
 
-### Update Signing Credentials
+The configured GPG key must meet the following requirements:
 
-Signing credentials may need to be updated when they expire, are revoked, or are replaced as part of your organization's security policies.
+* The key must be a valid GPG private key.
+* Only one private key must be provided.
+* The key must support digital signing.
+* The key must not be expired.
+* The key must not be revoked.
+* The private key must contain the required private key material.
+* The correct passphrase must be provided for a passphrase-protected key.
 
-Authorized users can update signing credentials without re-registering the GitHub repository.
+If any of these validations fail, ARM displays an appropriate error message.
 
-1. Navigate to **Settings → Repositories**.
-2. Locate the GitHub repository configured for signed commits.
-3. Open the applicable commit signing configuration.
-4. Replace the existing signing credentials with valid credentials.
-5. Update the signing identity, if required.
-6. Validate the updated configuration.
-7. Save the changes.
-
-_📷 \[Insert Screenshot – Update Signing Credentials Configuration]_
-
-After updating the credentials, perform a commit operation and verify that GitHub displays the **Verified** badge for the newly generated commit.
-
-### Error Handling
-
-ARM validates the signing configuration before performing signed commit operations.
-
-If the signing credentials are missing, invalid, expired, or revoked, ARM displays an error message and prevents the unsigned commit from being generated or pushed.
-
-#### Missing or Invalid Signing Credentials
-
-An example error message is shown below.
-
-> Commit failed because the GitHub repository requires verified signed commits. Please configure valid commit signing credentials and retry.
-
-#### Commit Signing Failure
-
-An example error message is shown below.
-
-> Commit signing failed. Please verify the configured signing credentials and try again.
-
-_📷 \[Insert Screenshot – Commit Signing Failure with the corresponding error message]_
-
-> **Important:** When commit signing is enabled, ARM does not automatically retry the operation using an unsigned commit. The signing issue must be resolved before retrying the operation.
+_📷 \[Insert Screenshot – GPG Key Validation Error displaying an invalid key or passphrase message]_
 
 ### Troubleshooting
 
-| Issue                                                             | Resolution                                                                                                                                            |
-| ----------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Feature branch creation succeeds, but the commit operation fails. | Verify whether the target branch enforces signed commits and ensure that signing credentials are configured correctly in ARM.                         |
-| Signing credentials are missing.                                  | Configure valid signing credentials for the GitHub repository.                                                                                        |
-| Signing credentials are invalid.                                  | Verify the signing identity and credentials configured in ARM.                                                                                        |
-| Signing credentials have expired or been revoked.                 | Replace the existing credentials with valid signing credentials and validate the configuration again.                                                 |
-| GitHub displays an Unverified badge.                              | Review the signature verification details in GitHub and verify that the signing identity and associated signing credentials are configured correctly. |
-| GitHub rejects the signed commit.                                 | Verify the applicable repository rulesets, branch protection requirements, signing configuration, and repository permissions.                         |
-| Unable to configure or update signing credentials.                | Contact your ARM administrator to verify the required permissions.                                                                                    |
-| Commit signing operation fails.                                   | Review the ARM execution logs, verify the signing configuration, and retry the operation.                                                             |
+The following table describes the validation messages displayed by ARM and the recommended corrective actions.
 
-### Important Considerations
+| Error Message                                                                                               | Possible Cause                                                         | Resolution                                                                              |
+| ----------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------- | --------------------------------------------------------------------------------------- |
+| The GPG key is not a private key. Paste the block that starts with `-----BEGIN PGP PRIVATE KEY BLOCK-----`. | A public key or invalid content was provided.                          | Export and paste the correct private key.                                               |
+| The GPG key holds more than one key. Export a single key and paste it again.                                | Multiple GPG keys were provided.                                       | Export a single key using its specific Key ID.                                          |
+| The GPG key is protected by a passphrase. Enter the passphrase.                                             | The passphrase field is empty.                                         | Enter the passphrase associated with the private key.                                   |
+| The passphrase does not unlock the GPG key.                                                                 | An incorrect passphrase was provided.                                  | Verify the passphrase and check for additional spaces.                                  |
+| The GPG key has expired.                                                                                    | The configured key or its primary key has expired.                     | Extend the key validity or generate a new key and update both ARM and the Git provider. |
+| The GPG key has been revoked.                                                                               | The configured key is revoked.                                         | Generate and configure a new GPG key.                                                   |
+| The GPG key has no key that can sign. Export the full private key, including its signing key.               | The key does not support signing, or the signing component is missing. | Export the complete private key using `--export-secret-keys`.                           |
+| The GPG key has no private part. Export the private key and paste it again.                                 | The exported key does not contain the required private key material.   | Export the key again from the machine containing the original private key.              |
+| The GPG key could not be encrypted, so it was not saved.                                                    | ARM could not securely store the private key.                          | Retry the operation and contact AutoRABIT Support if the issue persists.                |
 
-* Signed commit support applies to supported GitHub repositories registered in ARM.
-* Commit signing is optional for repositories that do not require signed commits.
-* Only authorized users can configure or modify signing credentials.
-* Signing credentials are securely managed and must not be exposed in the user interface, execution logs, or API responses.
-* Existing GitHub authentication configurations continue to function.
-* Signing credentials can be replaced without re-registering the repository.
-* ARM does not generate or push unsigned commits when signing is enabled and the signing operation fails.
-* GitHub determines the final signature verification status.
-* Existing repository security rulesets do not need to be disabled or bypassed.
+#### Commit Displayed as Unverified
+
+If a commit is successfully generated through ARM but appears as **Unverified** in the Git provider, verify the following:
+
+* The corresponding public key is added to the correct Git provider account.
+* The email address associated with the GPG key matches the committer email address used by ARM.
+* The email address is verified in the Git provider account.
+* The public and private keys belong to the same GPG key pair.
+
+#### Commit Generated Without a Signature
+
+If a commit does not contain a signature, verify that the GPG private key is configured against the credential used for the commit.
+
+For OAuth repositories, verify that the GPG key is configured against the correct repository under **My Profile → My Version Control Mappings**.
+
+#### Commit Fails After the GPG Key Expires
+
+ARM validates the GPG key at commit time. If a previously configured key expires, ARM prevents the commit from being created and displays an error identifying the affected credential.
+
+Replace or renew the expired key before retrying the commit.
+
+### Update or Replace a GPG Key
+
+Administrators and authorized users can replace existing signing keys without re-registering the Git repository.
+
+#### Replace a GPG Key for Standard Credentials
+
+1. Generate a new GPG key pair.
+2. Export the new public and private keys.
+3. Add the new public key to your Git provider account.
+4. Navigate to **Settings → Credentials** in ARM.
+5. Edit the existing credential.
+6. Paste the new private key into the **GPG Private Key** field.
+7. Enter the corresponding **GPG Key Passphrase**.
+8. Click **Save**.
+
+#### Replace a GPG Key for OAuth Repositories
+
+1. Add the new public key to your Git provider account.
+2. Navigate to **My Profile → My Version Control Mappings**.
+3. Locate the required repository.
+4. Click the filled **Key** icon.
+5. Enter the new GPG private key and passphrase.
+6. Click **Save**.
+
+After replacing the key, perform a commit and verify that the Git provider displays the **Verified** badge.
+
+> **Important:** Add the new public key to your Git provider before replacing the private key in ARM to avoid signature verification failures during key rotation.
+
+### Security Best Practices
+
+* Use a dedicated GPG key for ARM to simplify credential management and key rotation.
+* Protect the GPG private key using a strong passphrase.
+* Store private keys and passphrases securely.
+* Remove the exported `private-key.asc` file from your local machine after successfully configuring it in ARM, while retaining an appropriate secure backup according to your organization's policies.
+* Never include private keys or passphrases in support tickets, screenshots, emails, or chat messages.
+* Monitor GPG key expiration dates and rotate keys before they expire.
+* Retain previous public keys in the Git provider where appropriate to preserve historical signature verification, subject to your organization's security policies.
+* Replace compromised or revoked keys immediately.
+
+ARM encrypts the configured GPG private key and passphrase before storing them. Once saved, these values are not displayed again or returned to the browser.
 
 ### Frequently Asked Questions
 
-#### Is commit signing mandatory for all GitHub repositories?
+#### Is GPG commit signing mandatory?
 
-No. Commit signing is optional unless your GitHub repository or branch security policies require signed commits.
+No. GPG commit signing is optional unless your Git repository enforces signed commit requirements. Credentials without a configured GPG key continue to generate unsigned commits.
 
-#### Do I need to re-register my existing GitHub repository?
+#### Which Git providers support GPG signed commits?
 
-No. Authorized users can configure or update signing credentials for an existing registered GitHub repository.
+ARM supports GitHub, Bitbucket Cloud, and GitLab.
 
-#### Do I need to disable the Require signed commits rule in GitHub?
+#### Which GPG key type should I use?
 
-No. Signed commit support allows ARM to generate digitally signed commits while retaining existing GitHub repository security policies.
+RSA 4096 is the key type tested with ARM's commit signing functionality. Other key types have not been confirmed.
 
-#### How can I confirm whether a commit is successfully signed?
+#### Can I use my existing GPG key?
 
-Navigate to the commit history in GitHub and verify whether the **Verified** badge appears against the commit. Click the badge to review the signature verification details.
+Yes, provided the key meets ARM's validation requirements and the associated email address matches the committer email used by ARM.
 
-#### What happens if commit signing fails?
+Using a dedicated GPG key for ARM is recommended.
 
-ARM stops the commit operation and displays an error message. It does not fall back to an unsigned commit.
+#### Do I need to re-register my existing Git repository?
 
-#### Will enabling signed commits affect my existing GitHub authentication?
+No. You can configure the GPG key through the associated credential or your OAuth repository mapping.
 
-Existing GitHub authentication configurations continue to function. Commit signing provides an additional mechanism for verifying commit authenticity.
+#### Can I configure GPG signing for an OAuth repository?
 
-#### Can I replace expired signing credentials?
+Yes. Navigate to **My Profile → My Version Control Mappings** and click the Key icon associated with the OAuth repository.
 
-Yes. Authorized users can replace existing signing credentials, validate the updated configuration, and continue performing signed commit operations without re-registering the repository.
+#### Can I configure GPG signing for CA certificate credentials?
+
+No. GPG signing fields are unavailable for CA certificate credentials.
+
+#### Can I configure multiple GPG keys in a single credential?
+
+No. ARM accepts only one GPG private key per configuration.
+
+#### What happens if I leave the GPG Private Key field blank while editing an existing credential?
+
+ARM retains the previously configured GPG private key.
+
+#### What happens if the GPG key expires?
+
+ARM prevents the signed commit from being created and displays an error identifying the affected credential. Replace or renew the key before retrying the operation.
+
+#### Will ARM generate an unsigned commit if signing fails?
+
+No. When a signing key is configured, ARM stops the operation if the key cannot be used to sign the commit.
+
+#### Is GitHub App JWT authentication the same as GPG commit signing?
+
+No. GitHub App JWT authentication establishes repository access, while GPG signing provides a digital signature for individual Git commits. These capabilities serve different purposes.

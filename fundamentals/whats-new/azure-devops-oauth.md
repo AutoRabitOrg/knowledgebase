@@ -62,14 +62,10 @@ To establish an OAuth connection between ARM and Azure DevOps Services, register
 7. Paste the **Callback URL** copied from ARM.
 8. Click **Register**.
 
-_📷 \[Insert Screenshot – Microsoft Entra ID Application Registration with Redirect URI]_
-
 Once the application is registered, navigate to the **Overview** page and copy the following details:
 
 * **Application (client) ID**
 * **Directory (tenant) ID**
-
-_📷 \[Insert Screenshot – Application Overview highlighting Client ID and Directory ID]_
 
 ##### Configure API Permissions
 
@@ -82,8 +78,6 @@ _📷 \[Insert Screenshot – Application Overview highlighting Client ID and Di
 7. Click **Add permissions**.
 8. If required by your organization's policies, request administrator consent.
 
-_📷 \[Insert Screenshot – Azure DevOps API Permissions]_
-
 For more information, refer to [Microsoft Entra ID OAuth for Azure DevOps](https://learn.microsoft.com/en-us/azure/devops/integrate/get-started/authentication/entra-oauth?view=azure-devops\&utm_source=chatgpt.com).
 
 ##### Generate a Client Secret
@@ -94,8 +88,6 @@ For more information, refer to [Microsoft Entra ID OAuth for Azure DevOps](https
 4. Enter a description and select an expiration period.
 5. Click **Add**.
 6. Copy the generated client secret **Value** and store it securely.
-
-_📷 \[Insert Screenshot – Client Secret Generation with Sensitive Information Masked]_
 
 > **Important:** Copy the client secret value immediately after creation. The complete value cannot be viewed again after leaving the page. Use the secret **Value** when configuring ARM. The **Secret ID** cannot be used for authentication.
 
@@ -115,9 +107,6 @@ Once the Microsoft Entra ID application is configured, return to the **Register 
 1. Click **Validate**.
 2. When redirected to the Microsoft sign-in page, sign in using your Microsoft work account.
 3. Review the requested permissions and approve access.
-
-_📷 \[Insert Screenshot – Microsoft Sign-in and Authorization Screen]_
-
 4. Once authorization is successful, return to the repository registration screen in ARM.
 5. Select the **Default branch** from the dropdown.
 6. Select the appropriate **Default branch type**.
@@ -133,8 +122,6 @@ Once the repository is successfully registered, it appears under **Settings → 
 
 The **Access type** column indicates whether the repository uses **Standard** or **OAuth** authentication.
 
-_📷 \[Insert Screenshot – Successfully Registered Azure DevOps Repository with OAuth Access Type]_
-
 ### Switch from Standard to OAuth
 
 Existing Azure DevOps Services repositories registered using Standard authentication can be switched to OAuth without re-registering the repository.
@@ -143,9 +130,6 @@ Existing Azure DevOps Services repositories registered using Standard authentica
 2. Locate the Azure DevOps repository you want to update.
 3. Open the repository for editing.
 4. Change the **Access type** from **Standard** to **OAuth**.
-
-_📷 \[Insert Screenshot – Changing Access Type from Standard to OAuth]_
-
 5. Enter the following Microsoft Entra ID application details:
    * **Client ID**
    * **Client secret**
@@ -173,8 +157,6 @@ To reauthorize a repository:
 4. Sign in using your Microsoft work account.
 5. Review and approve the requested permissions.
 6. Retry the previously interrupted operation to verify that the connection has been restored.
-
-_📷 \[Insert Screenshot – Repository Reauthorization Option]_
 
 > **Important:** ARM automatically refreshes OAuth access tokens. However, the Microsoft Entra ID client secret has a separate expiration date. Administrators must generate a new client secret and update the repository configuration in ARM before the existing secret expires.
 

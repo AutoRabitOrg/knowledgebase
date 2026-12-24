@@ -33,7 +33,7 @@ Administrators can configure which Salesforce orgs contribute to DORA metrics. T
 4. Open the Salesforce org configuration for editing.
 5. Enable the **Include in DORA metrics** checkbox.
 
-_📷 \[Insert Screenshot – Salesforce Org Configuration highlighting the Include in DORA metrics checkbox]_
+<figure><img src="../../.gitbook/assets/image (956).png" alt=""><figcaption></figcaption></figure>
 
 6. Click **Save**.
 7. Repeat the above steps for any additional Salesforce orgs you want to include.
@@ -44,8 +44,6 @@ Once enabled, deployments to the selected Salesforce orgs are considered when ca
 
 If no Salesforce orgs are configured, the DORA Metrics dashboard displays a message with a link to the Salesforce Org settings.
 
-_📷 \[Insert Screenshot – DORA Metrics Dashboard when no Salesforce orgs are configured]_
-
 ### Access the DORA Metrics Dashboard
 
 1. Log in to your AutoRABIT account.
@@ -54,7 +52,7 @@ _📷 \[Insert Screenshot – DORA Metrics Dashboard when no Salesforce orgs are
 4. Select the required reporting period from the available options.
 5. Review the metrics displayed in the **Overview** section.
 
-_📷 \[Insert Screenshot – DORA Metrics Dashboard Overview displaying all six metric cards]_
+<figure><img src="../../.gitbook/assets/image (958).png" alt=""><figcaption></figcaption></figure>
 
 ### DORA Metrics Overview
 
@@ -72,8 +70,6 @@ Each metric card displays the current value for the selected reporting period, a
 
 The Overview section also provides trend charts for individual metrics and highlights the most frequently deployed metadata types during the selected period.
 
-_📷 \[Insert Screenshot – Metric Trends and Top Deployed Metadata Types]_
-
 #### Select a Reporting Period
 
 Users can select a reporting period to analyze deployment performance over different time intervals.
@@ -87,7 +83,7 @@ Users can select a reporting period to analyze deployment performance over diffe
 
 Users can also switch between **Weeks** and **Months** to view the graphical representation of deployment trends.
 
-_📷 \[Insert Screenshot – Reporting Period dropdown and Weeks/Months selection]_
+<figure><img src="../../.gitbook/assets/image (959).png" alt="" width="375"><figcaption></figcaption></figure>
 
 > **Note:** Switching between Weeks and Months changes only the chart's time axis. The calculated metric values for the selected reporting period remain unchanged.
 
@@ -117,7 +113,7 @@ If 40 successful deployments are completed over four weeks, the Deployment Frequ
 
 The chart displays the number of deployments and components deployed during the selected reporting period.
 
-_📷 \[Insert Screenshot – Deployment Frequency chart with Org filter]_
+<figure><img src="../../.gitbook/assets/image (964).png" alt=""><figcaption></figcaption></figure>
 
 #### 2. Deployment Activity
 
@@ -144,7 +140,7 @@ Deployment Activity = Total number of components in successful deployments durin
 
 The bubble chart represents deployment activity by user and metadata type. The size of each bubble indicates the number of components deployed.
 
-_📷 \[Insert Screenshot – Deployment Activity bubble chart with User, Branch, and Metadata Type filters]_
+<figure><img src="../../.gitbook/assets/image (967).png" alt=""><figcaption></figcaption></figure>
 
 > **Note:** Deployment Activity measures the volume of changes deployed. An increase or decrease in deployment volume does not automatically indicate better or worse performance. Therefore, this metric does not have a performance rating.
 
@@ -173,7 +169,7 @@ If a branch is created on December 1 at 10:00 AM and successfully deployed on De
 
 The chart displays the average lead time for each week. The size of each bubble represents the number of deployments, while the color indicates the relative lead time.
 
-_📷 \[Insert Screenshot – Lead Time for Changes chart displaying Average, Median, and deployment count]_
+<figure><img src="../../.gitbook/assets/image (971).png" alt="" width="563"><figcaption></figcaption></figure>
 
 > **Note:** Lead Time for Changes is calculated only for successful deployments associated with a branch, such as Version Control deployments and branch-based CI Job deployments. Package ZIP and Org-to-Org deployments are excluded because they do not have an associated branch.
 
@@ -205,7 +201,7 @@ If 100 deployments are completed, of which 95 are successful and 5 fail, the Cha
 
 The chart displays the deployment failure rate along with a comparison of successful and failed deployments.
 
-_📷 \[Insert Screenshot – Change Failure Rate chart displaying successful and failed deployments]_
+<figure><img src="../../.gitbook/assets/image (972).png" alt=""><figcaption></figcaption></figure>
 
 > **Note:** A successful deployment that is subsequently rolled back continues to be considered successful for Change Failure Rate. The rollback is reflected in the Quality of Releases metric.
 
@@ -233,7 +229,7 @@ If 100 deployments are successful and 5 of those deployments are subsequently ro
 
 The chart displays release quality percentages along with a comparison of deployments and rollbacks.
 
-_📷 \[Insert Screenshot – Quality of Releases chart displaying deployments and rollbacks]_
+<figure><img src="../../.gitbook/assets/image (973).png" alt=""><figcaption></figcaption></figure>
 
 > **Note:** A deployment that is subsequently rolled back reduces the Quality of Releases percentage. Validate-only rollback operations are excluded.
 
@@ -261,7 +257,7 @@ If a deployment completes at 10:00 AM and its corresponding rollback completes a
 4. Apply the **Org** filter to view recovery times for specific Salesforce orgs.
 5. Review the recovery time associated with each successful rollback.
 
-_📷 \[Insert Screenshot – Time to Restore chart displaying Average and Median recovery times]_
+<figure><img src="../../.gitbook/assets/image (974).png" alt=""><figcaption></figcaption></figure>
 
 > **Note:** Only successful rollback operations are considered when calculating Time to Restore. Validate-only rollback operations are excluded.
 
@@ -299,8 +295,6 @@ The available filters vary depending on the selected metric.
 | Change Failure Rate   | Org                         |
 | Quality of Releases   | Org                         |
 | Time to Restore       | Org                         |
-
-_📷 \[Insert Screenshot – Metric Details with Filter Panel]_
 
 #### How Filters Work
 

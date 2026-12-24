@@ -99,8 +99,6 @@ gpg --full-generate-key
 
 4. Confirm the entered information and complete the key generation process.
 
-_📷 \[Insert Screenshot – GPG Key Generation showing RSA key selection, key size, expiration, and email configuration]_
-
 > **Note:** RSA 4096 is the key type tested with ARM's commit signing functionality. Compatibility with other key types has not been confirmed.
 
 #### Retrieve the GPG Key ID
@@ -123,8 +121,6 @@ The value displayed after the forward slash (`/`) represents the GPG Key ID.
 In this example, the Key ID is `3AA5C34371567BD2`.
 
 Copy the Key ID for use in the following steps.
-
-_📷 \[Insert Screenshot – GPG Key listing highlighting the Key ID]_
 
 ### Step 3. Export the GPG Keys
 
@@ -205,8 +201,6 @@ Follow the instructions applicable to your Git provider.
 6. Paste the complete contents of `public-key.asc`.
 7. Click **Add GPG key**.
 
-_📷 \[Insert Screenshot – GitHub SSH and GPG Keys screen highlighting New GPG key]_
-
 For more information, refer to [Adding a GPG Key to Your GitHub Account](https://docs.github.com/en/authentication/managing-commit-signature-verification/adding-a-gpg-key-to-your-github-account?utm_source=chatgpt.com). [GitHub Docs](https://docs.github.com/en/authentication/managing-commit-signature-verification/adding-a-gpg-key-to-your-github-account?utm_source=chatgpt.com)
 
 #### Bitbucket Cloud
@@ -219,8 +213,6 @@ For more information, refer to [Adding a GPG Key to Your GitHub Account](https:/
 6. Paste the complete contents of `public-key.asc`.
 7. Save the GPG key.
 
-_📷 \[Insert Screenshot – Bitbucket Cloud GPG Keys configuration]_
-
 For more information, refer to [Use GPG Keys to Sign Commits in Bitbucket Cloud](https://support.atlassian.com/bitbucket-cloud/docs/use-gpg-keys-to-sign-commits/?utm_source=chatgpt.com). [Atlassian Support](https://support.atlassian.com/bitbucket-cloud/docs/use-gpg-keys-to-sign-commits/?utm_source=chatgpt.com)
 
 #### GitLab
@@ -232,8 +224,6 @@ For more information, refer to [Use GPG Keys to Sign Commits in Bitbucket Cloud]
 5. Click **Add new key**.
 6. Paste the complete contents of `public-key.asc`.
 7. Save the GPG key.
-
-_📷 \[Insert Screenshot – GitLab GPG Keys configuration]_
 
 For more information, refer to [Sign Commits with GPG in GitLab](https://docs.gitlab.com/user/project/repository/signed_commits/gpg/?utm_source=chatgpt.com). [GitLab Docs](https://docs.gitlab.com/user/project/repository/signed_commits/gpg/?utm_source=chatgpt.com)
 
@@ -269,8 +259,6 @@ For repositories connected using username and password, tokens, or SSH credentia
 6. Enter the corresponding passphrase in the **GPG Key Passphrase** field.
 7. Click **Save**.
 
-_📷 \[Insert Screenshot – Settings → Credentials highlighting GPG Private Key and GPG Key Passphrase fields with sensitive information masked]_
-
 ARM validates the GPG key and passphrase before saving the credential.
 
 Once successfully configured, ARM uses the GPG key to sign commits generated using that credential.
@@ -296,8 +284,6 @@ The following tooltip is displayed when you hover over the icon.
 
 > Add a GPG key to sign commits
 
-_📷 \[Insert Screenshot – My Version Control Mappings highlighting the GPG Key icon against an OAuth repository]_
-
 6. In the **GPG Key** dialog, enter the following details.
 
 | Field                  | Description                                           |
@@ -307,15 +293,11 @@ _📷 \[Insert Screenshot – My Version Control Mappings highlighting the GPG K
 
 7. Click **Save**.
 
-_📷 \[Insert Screenshot – GPG Key dialog displaying GPG Private Key and GPG Key Passphrase fields]_
-
 Upon successful configuration, ARM displays the following confirmation message.
 
 > GPG key saved. Commits to this repository will be signed with it.
 
 The Key icon appears filled once a GPG key has been successfully configured.
-
-_📷 \[Insert Screenshot – Successfully configured GPG Key with the filled Key icon]_
 
 > **Important:** For OAuth repositories, the configured GPG key applies only to commits performed by the respective user against that repository through their OAuth connection. Other users must configure their own signing keys as required.
 
@@ -335,8 +317,6 @@ For example, to perform a signed commit using EZ-Commit:
 
 ARM automatically signs the commit using the configured GPG private key.
 
-_📷 \[Insert Screenshot – Successful EZ-Commit execution displaying the commit revision]_
-
 > **Important:** When a GPG key is configured and signing fails, ARM stops the commit operation. It does not fall back to generating an unsigned commit.
 
 ### Step 7. Verify the Signed Commit
@@ -350,10 +330,6 @@ After successfully performing a commit through ARM, verify the commit signature 
 5. Locate the commit generated through ARM.
 6. Verify that the **Verified** badge appears against the commit.
 7. Click the badge to review the signature verification details, where available.
-
-_📷 \[Insert Screenshot – GitHub Commit History displaying the Verified badge for an ARM-generated commit]_
-
-_📷 \[Insert Screenshot – Commit Signature Verification Details]_
 
 #### Understanding Commit Verification Status
 
@@ -390,8 +366,6 @@ The configured GPG key must meet the following requirements:
 * The correct passphrase must be provided for a passphrase-protected key.
 
 If any of these validations fail, ARM displays an appropriate error message.
-
-_📷 \[Insert Screenshot – GPG Key Validation Error displaying an invalid key or passphrase message]_
 
 ### Troubleshooting
 

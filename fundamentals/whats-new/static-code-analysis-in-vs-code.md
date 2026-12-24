@@ -28,8 +28,6 @@ The Static Code Analysis tools available in the VS Code Extension depend on the 
 6. Click **Test Connection** to verify the connectivity, where applicable.
 7. Save the configuration.
 
-_📷 \[Insert Screenshot – ARM Plug-in Configuration highlighting CodeScan and successful Test Connection]_
-
 Once the plug-in is successfully configured and enabled, the supported analysis tool becomes available for selection during pre-validation in the ARM VS Code Extension.
 
 > **Note:** Only supported Static Code Analysis tools enabled and available to the connected ARM account are displayed in the VS Code Extension.
@@ -43,8 +41,6 @@ Once the plug-in is successfully configured and enabled, the supported analysis 
 3. Access the **AutoRABIT ARM Extension**.
 4. Connect to your ARM instance using the configured authentication method.
 5. Verify that the extension is connected to the required ARM account.
-
-_📷 \[Insert Screenshot – VS Code Extension displaying the connected ARM instance]_
 
 #### Step 2. Configure Pre-Validation
 
@@ -60,16 +56,12 @@ _📷 \[Insert Screenshot – VS Code Extension displaying the connected ARM ins
 3. Select the required metadata components for pre-validation.
 4. Enable **Static Code Analysis**.
 
-_📷 \[Insert Screenshot – Pre-Validation form highlighting the Static Code Analysis option]_
-
 #### Step 3. Select a Static Code Analysis Tool
 
 Once Static Code Analysis is enabled, the extension retrieves the available analysis tools from the connected ARM account.
 
 1. Click the **Analysis Tool** dropdown.
 2. Select the required Static Code Analysis tool from the available options.
-
-_📷 \[Insert Screenshot – Analysis Tool dropdown displaying CodeScan and Apex PMD/Lint]_
 
 The available tools depend on the plug-in configuration in ARM.
 
@@ -93,8 +85,6 @@ The available tools depend on the plug-in configuration in ARM.
 3. The extension sends the request to ARM, including the selected Static Code Analysis tool.
 4. ARM executes the analysis using the selected tool.
 
-_📷 \[Insert Screenshot – Pre-Validation request with CodeScan selected before submission]_
-
 For example, if **CodeScan** is selected, ARM performs Static Code Analysis using the configured CodeScan integration.
 
 ### View Static Code Analysis Results
@@ -106,8 +96,6 @@ Once the pre-validation request has completed, users can review the Static Code 
 3. Navigate to the Static Code Analysis results.
 4. Verify the analysis tool used for the request.
 5. Review the reported code quality issues and violations, where applicable.
-
-_📷 \[Insert Screenshot – Pre-Validation results displaying CodeScan as the analysis tool and associated violations]_
 
 Resolve the identified code quality issues and submit another pre-validation request, if required.
 
@@ -125,8 +113,6 @@ This occurs when no supported Static Code Analysis tools are enabled or availabl
 2. Ensure that at least one supported Static Code Analysis tool is enabled.
 3. Verify the connection to the configured analysis tool, where applicable.
 4. Reopen the pre-validation form and select the required analysis tool.
-
-_📷 \[Insert Screenshot – Pre-Validation message when no analysis tools are available]_
 
 #### Unable to Retrieve Static Code Analysis Tools
 

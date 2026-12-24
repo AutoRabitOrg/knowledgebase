@@ -239,12 +239,7 @@ The CI Job is associated with the specified group.
 8. Select **raw** and choose **JSON** from the dropdown.
 9. Enter the required request body.
 10. Click **Send**.
-
-_📷 \[Insert Screenshot – Postman PATCH Request with Endpoint and Request Body]_
-
 11. Review the response returned by ARM to verify the updated CI Job configuration.
-
-_📷 \[Insert Screenshot – Successful API Response displaying the updated CI Job configuration]_
 
 ### API Response
 
@@ -303,8 +298,6 @@ If the specified destination Salesforce org is invalid, ARM returns a validation
 
 The source branch is also left unchanged, even if the provided branch name is valid.
 
-_📷 \[Insert Screenshot – API Validation Error displaying the invalid configuration value]_
-
 #### Common Errors
 
 | Scenario                               | Resolution                                                                              |
@@ -332,8 +325,6 @@ Every successful configuration change is recorded in the ARM Audit Log with the 
 * Configuration setting modified.
 * Previous value.
 * Updated value.
-
-_📷 \[Insert Screenshot – Audit Log displaying CI Job configuration changes with old and new values]_
 
 ### Important Considerations
 

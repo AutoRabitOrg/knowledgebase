@@ -39,8 +39,6 @@ If the destination org's authentication token has expired, ARM displays the foll
 
 > Production Org ([integration@example.com](mailto:integration@example.com)): The saved Salesforce login expired or was revoked. Re-authenticate the org in Settings > Salesforce Org.
 
-_📷 \[Insert Screenshot – Create Deployment screen displaying the connection error for the destination org]_
-
 In this scenario, you only need to re-authenticate the **Production Org**. The UAT org does not require re-authentication.
 
 Similarly, if the source org experiences a connection failure, the error message identifies the source org and its associated username.
@@ -63,8 +61,6 @@ This error occurs when the saved Salesforce authentication token has expired or 
 2. Locate the affected Salesforce org.
 3. Re-authenticate the org using the appropriate Salesforce credentials.
 4. Retry the operation.
-
-_📷 \[Insert Screenshot – Expired or Revoked Salesforce Authentication Token Error]_
 
 #### 2. Salesforce User Is Inactive
 
@@ -227,8 +223,6 @@ This error occurs when Salesforce rejects the username and password authenticati
 4. Contact your Salesforce administrator to verify the **Use Any API Auth** permission.
 5. Update the required configuration and retry the operation.
 
-_📷 \[Insert Screenshot – Standard Authentication Invalid Login Error]_
-
 #### 2. Missing Use Any API Auth Permission
 
 This error occurs when the Salesforce user does not have the required **Use Any API Auth** permission for SOAP API login.
@@ -263,8 +257,6 @@ This error occurs when Salesforce requires a security token to authenticate the 
 5. Save the configuration and verify the connection.
 6. Retry the operation.
 
-_📷 \[Insert Screenshot – Salesforce Org Configuration highlighting the Security Token field with sensitive information masked]_
-
 #### 4. Salesforce SOAP Login Unavailable
 
 This error occurs when Salesforce SOAP API login is unavailable for the configured connection.
@@ -282,8 +274,6 @@ This error occurs when Salesforce SOAP API login is unavailable for the configur
 5. Complete the Salesforce authorization process.
 6. Verify the connection and retry the operation.
 
-_📷 \[Insert Screenshot – Salesforce Org OAuth Authentication using External Client App]_
-
 > **Important:** Salesforce is retiring SOAP API `login()` authentication. Customers using Standard authentication are encouraged to migrate their Salesforce org connections to OAuth using an External Client App (ECA). [Salesforce Help](https://help.salesforce.com/s/articleView?id=005132110\&language=en_US\&type=5\&utm_source=chatgpt.com)
 
 For more information, refer to [Salesforce SOAP API Login Retirement and Security Requirements](https://help.salesforce.com/s/articleView?id=005132110\&language=en_US\&type=5\&utm_source=chatgpt.com).
@@ -297,14 +287,9 @@ If the error message recommends re-authentication, follow the steps below to res
 3. Locate the Salesforce org identified in the error message.
 4. Verify that the org name and username match the details displayed in the error message.
 5. Select the **Re-Authenticate** option for the affected Salesforce org.
-
-_📷 \[Insert Screenshot – Salesforce Org screen highlighting the Re-Authenticate option]_
-
 6. Complete the authentication process using the configured authentication method.
 7. Verify that the connection is successful.
 8. Return to the previous workflow and retry the operation.
-
-_📷 \[Insert Screenshot – Successful Salesforce Org Re-authentication]_
 
 > **Note:** If the connection failure is caused by an inactive user, insufficient permissions, IP restrictions, or invalid application credentials, resolve the underlying issue before re-authenticating the Salesforce org.
 
@@ -327,8 +312,6 @@ Production Org (integration@example.com): The saved Salesforce login expired or 
 
 {"error":"invalid_grant","error_description":"expired access/refresh token"}
 ```
-
-_📷 \[Insert Screenshot – Execution Log displaying the Salesforce connection failure and technical error details]_
 
 #### Salesforce Connection Error Reference
 

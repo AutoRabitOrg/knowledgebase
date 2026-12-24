@@ -70,8 +70,6 @@ If you already have a GitHub App configured with the required permissions and re
 7. Configure the required repository permissions.
 8. Click **Create GitHub App**.
 
-_📷 \[Insert Screenshot – GitHub App registration screen highlighting application details and installation scope]_
-
 For more information, refer to [Registering a GitHub App](https://docs.github.com/en/apps/creating-github-apps/registering-a-github-app/registering-a-github-app).
 
 #### Step 2. Configure Repository Permissions
@@ -97,8 +95,6 @@ The following table provides guidance on permissions commonly associated with re
 6. Click **Save changes**.
 7. Complete any required permission approvals for the GitHub App installation.
 
-_📷 \[Insert Screenshot – GitHub App Repository Permissions configuration]_
-
 > **Important:** Grant only the permissions required for your ARM workflows. Insufficient permissions may prevent specific repository operations from completing successfully.
 
 #### Step 3. Obtain the GitHub App ID
@@ -107,8 +103,6 @@ _📷 \[Insert Screenshot – GitHub App Repository Permissions configuration]_
 2. Select the GitHub App configured for ARM.
 3. Navigate to the **General** section.
 4. Locate and copy the **App ID**.
-
-_📷 \[Insert Screenshot – GitHub App General Settings highlighting the App ID]_
 
 You will need the App ID when registering the GitHub repository in ARM.
 
@@ -123,8 +117,6 @@ A private key is required for ARM to generate and sign JWTs when authenticating 
 3. Click **Generate a private key**.
 4. GitHub downloads the generated private key in `.pem` format.
 5. Store the downloaded private key securely.
-
-_📷 \[Insert Screenshot – GitHub App Private Keys section highlighting Generate a private key]_
 
 The generated private key will be used when configuring JWT authentication in ARM.
 
@@ -152,8 +144,6 @@ The GitHub App must be installed on the GitHub organization containing the repos
 8. Review the requested permissions.
 9. Click **Install** to complete the installation.
 
-_📷 \[Insert Screenshot – GitHub App Installation highlighting organization and repository access selection]_
-
 Make a note of the GitHub organization and installation details. These will be required when configuring the repository in ARM.
 
 > **Note:** Installing the GitHub App grants the application access to the selected repositories. Individual ARM users do not need to authorize the application separately.
@@ -170,9 +160,6 @@ Once the GitHub App is configured and installed, register the repository in ARM.
 4. Select **GIT** from the **Version control system** dropdown.
 5. Select **GitHub** from the **Git provider** dropdown.
 6. Under **Access type**, select **GitHub App (JWT)**.
-
-_📷 \[Insert Screenshot – Register Repository screen highlighting GitHub App (JWT) Access Type]_
-
 7. Enter the following repository and authentication details.
 
 | Field                           | Description                                                                                     |
@@ -189,8 +176,6 @@ _📷 \[Insert Screenshot – Register Repository screen highlighting GitHub App
 https://github.com/example-organization/salesforce-project.git
 ```
 
-_📷 \[Insert Screenshot – GitHub App JWT configuration displaying App ID, Installation, and masked Private Key]_
-
 > **Note:** GitHub App JWT authentication does not require a username, password, PAT, or individual OAuth authorization.
 
 #### Step 2. Validate the Connection
@@ -199,8 +184,6 @@ _📷 \[Insert Screenshot – GitHub App JWT configuration displaying App ID, In
 2. Click **Validate**.
 3. ARM authenticates with GitHub using the configured GitHub App credentials.
 4. Upon successful validation, ARM retrieves the repository's default branch information.
-
-_📷 \[Insert Screenshot – Successful GitHub App JWT connection validation with the default branch populated]_
 
 Unlike the GitHub OAuth authentication workflow, users are not redirected to GitHub to complete an **Authorize** step.
 
@@ -212,8 +195,6 @@ Unlike the GitHub OAuth authentication workflow, users are not redirected to Git
 4. Click **Save**.
 
 The repository is registered successfully and becomes available for supported ARM operations.
-
-_📷 \[Insert Screenshot – Registered GitHub repository displaying GitHub App JWT authentication under Access Type]_
 
 ### Switch an Existing Repository to JWT Authentication
 
@@ -230,8 +211,6 @@ Administrators can update an existing GitHub repository to use GitHub App JWT au
 6. Click **Validate**.
 7. Verify that the connection is successful and the default branch is retrieved.
 8. Click **Save**.
-
-_📷 \[Insert Screenshot – Edit Repository screen showing the change to GitHub App JWT authentication]_
 
 Once the configuration is updated, ARM uses the GitHub App installation to authenticate subsequent repository operations.
 
@@ -293,8 +272,6 @@ This is useful when rotating private keys or updating GitHub App configurations 
 8. Verify that the connection is successful.
 9. Click **Save**.
 
-_📷 \[Insert Screenshot – Edit Repository screen highlighting the masked Private Key field]_
-
 After confirming that all applicable connections using the previous private key have been updated successfully, remove the previous private key from GitHub according to your organization's key rotation policy.
 
 > **Important:** ARM stores the configured private key in encrypted form and masks it in the user interface. The private key is not exposed in execution logs or API responses.
@@ -336,8 +313,6 @@ ARM displays an appropriate error message when GitHub App authentication or repo
 | Commit or push operation fails       | The application lacks write permissions or the branch has additional protection rules.        | Verify Contents permissions and applicable branch protection requirements.        |
 | Pull request operation fails         | Required pull request permissions are unavailable.                                            | Verify the GitHub App's Pull requests permissions.                                |
 | Authentication fails during a CI Job | The private key has been revoked, the installation has been suspended, or access has changed. | Verify the GitHub App configuration and validate the repository connection again. |
-
-_📷 \[Insert Screenshot – GitHub App validation error identifying missing installation or insufficient permissions]_
 
 ### Important Considerations
 

@@ -34,6 +34,16 @@ Enhanced required-field validation in **Settings → Search and Substitute → C
 
 {% embed url="https://knowledgebase.autorabit.com/fundamentals/whats-new/required-field-validation" %}
 
+### Salesforce Org Registration – AutoRABIT Connector <a href="#salesforce-org-registration-autorabit-connector" id="salesforce-org-registration-autorabit-connector"></a>
+
+Introduced AutoRABIT Connector to centralize Salesforce org authentication and access token management in ARM.
+
+The connector supports Client Credentials, Authorization Code and Credentials, and JWT Bearer authentication flows for new Salesforce org registrations.
+
+Existing Salesforce org connections remain unaffected.
+
+{% embed url="https://knowledgebase.autorabit.com/fundamentals/whats-new/autorabit-connector" %}
+
 #### Azure DevOps Services – Microsoft Entra ID OAuth Support
 
 Added support for Microsoft Entra ID OAuth authentication for Azure DevOps Services repositories, eliminating the need for Personal Access Tokens (PATs) when using OAuth.
@@ -41,6 +51,8 @@ Added support for Microsoft Entra ID OAuth authentication for Azure DevOps Servi
 ARM automatically refreshes OAuth tokens and allows administrators to migrate existing repositories from Standard authentication to OAuth without re-registering them.
 
 **Note:** This enhancement applies only to Azure DevOps Services (Cloud). Existing PAT-based connections remain unaffected.
+
+{% embed url="https://knowledgebase.autorabit.com/fundamentals/whats-new/azure-devops-oauth" %}
 
 #### DORA Metrics Dashboard (New UI)
 
@@ -57,11 +69,15 @@ The dashboard provides six key metrics.
 
 Users can monitor performance trends and view detailed metrics across different time periods. Administrators can configure which Salesforce orgs contribute to these metrics.
 
+{% embed url="https://knowledgebase.autorabit.com/fundamentals/whats-new/dora-metrics" %}
+
 #### CI Job Configuration Update API
 
 Introduced a new API to update existing CI Job configurations using an ARM API token.
 
 The API supports partial updates, validates the submitted configuration, and returns the updated CI Job details while enforcing existing permissions and audit logging.
+
+{% embed url="https://knowledgebase.autorabit.com/fundamentals/whats-new/update-ci-job-api" %}
 
 #### GitHub Signed Commits Support
 
@@ -71,11 +87,15 @@ Authorized users can configure signing credentials to generate commits that disp
 
 **Note:** ARM does not fall back to unsigned commits when signing is enabled.
 
+{% embed url="https://knowledgebase.autorabit.com/fundamentals/whats-new/github-signed-commits" %}
+
 #### GitHub App – JWT Authentication Support
 
 Added support for GitHub App authentication using JSON Web Tokens (JWT), enabling ARM to connect to GitHub repositories without PATs, service accounts, or individual user authorization.
 
 ARM securely manages private keys and automatically renews short-lived installation access tokens across supported Git workflows. Existing authentication methods remain unaffected.
+
+{% embed url="https://knowledgebase.autorabit.com/fundamentals/whats-new/github-app-jwt-authentication" %}
 
 #### Salesforce Org Connection Error Messages
 
@@ -83,11 +103,15 @@ Improved Salesforce org connection error messages across ARM to display the affe
 
 Users are guided to re-authenticate the affected org, simplifying troubleshooting and avoiding unnecessary re-authentication.
 
+{% embed url="https://knowledgebase.autorabit.com/fundamentals/whats-new/salesforce-org-connection-errors" %}
+
 #### VS Code Extension – Static Code Analysis Tool Selection
 
 Enhanced the ARM VS Code extension to dynamically display supported Static Code Analysis tools based on the connected ARM account’s plug-in configuration.
 
 Developers can now select CodeScan or other configured analysis tools during pre-validation, in addition to Apex PMD/Lint.
+
+{% embed url="https://knowledgebase.autorabit.com/fundamentals/whats-new/static-code-analysis-in-vs-code" %}
 
 #### Apache Tomcat Upgrade – On-Premises
 

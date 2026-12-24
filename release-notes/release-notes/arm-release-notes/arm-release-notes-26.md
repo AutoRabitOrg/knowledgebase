@@ -99,7 +99,7 @@ ARM securely manages private keys and automatically renews short-lived installat
 
 #### Salesforce Org Connection Error Messages
 
-Improved Salesforce org connection error messages across ARM to display the affected org name, username, and specific failure reason, when available.
+Improved Salesforce org connection error messages across ARM display the affected org name, username, and specific failure reason, when available.
 
 Users are guided to re-authenticate the affected org, simplifying troubleshooting and avoiding unnecessary re-authentication.
 
@@ -145,7 +145,9 @@ The same org can now be configured independently in both approval settings, rega
 
 #### Bulk CI Job Update API – Group Validation
 
-Fixed an issue where the Bulk CI Job Update API accepted nonexistent group names. The API now validates group names and rejects invalid entries with an appropriate error message
+Fixed an issue where the Bulk CI Job Update API accepted nonexistent group names. The API now validates group names and rejects invalid entries with an appropriate error message.
+
+***
 
 ## ARM 26.4.12
 

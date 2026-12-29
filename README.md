@@ -4,7 +4,7 @@ description: Guides, release notes and answers for every AutoRABIT product
 
 # Welcome to the Knowledge Base
 
-Find setup steps, product guides, release notes and security announcements for ARM, CodeScan, Vault, Guard and nCino.
+Find setup steps, product guides, release notes and security announcements for ARM, CodeScan, Vault, Guard, Integral Zone and nCino.
 
 Ask a question to search the documentation with AI, or start with one of the links below.
 

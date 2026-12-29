@@ -174,7 +174,7 @@ In an Agent chat, ask: "List all the organizations in CodeScan." If you see your
 
 ### Claude Desktop / other MCP clients
 
-Hypothetically, any MCP client that supports a remote HTTPS endpoint with custom request headers can connect. Point it at our remote MCP endpoint and supply the two headers CODESCAN-URL and CODESCAN-TOKEN with your instance URL and user token. Then verify by asking the client to "list all the organizations in CodeScan."
+In principle, any MCP client that supports a remote HTTPS endpoint with custom request headers can connect. Point it at our remote MCP endpoint and supply the two headers CODESCAN-URL and CODESCAN-TOKEN with your instance URL and user token. Then verify by asking the client to "list all the organizations in CodeScan."
 
 ## Authentication
 

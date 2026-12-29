@@ -19,7 +19,7 @@ Quality Rules serve as the guidelines utilized for conducting static code analys
       2. CODE SMELL
       3. VULNERABILITY
       4. SECURITY HOTSPOT
-3.  Click on **`Activate Rule`** action to activate the rule in any of the Quality Profile\
+3.  Click on **`Activate Rule`** action to activate the rule in any of the Quality Profiles\
     &#x20;
 
     <figure><img src="../../../../../.gitbook/assets/activate-rule-in-profile.png" alt=""><figcaption></figcaption></figure>

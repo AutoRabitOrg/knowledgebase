@@ -33,7 +33,7 @@ No, lines that consist solely of whitespace or are part of comments are not incl
 
 ### What Blocks of Code are Billable?
 
-Only non-commented lines of code for Apex, Aura Lightning, and Visual Force languages are billable. JavaScript, HTML, CSS, and Salesforce Metadata languages are not considered.
+Only non-commented lines of code for Apex, Aura Lightning, and Visualforce languages are billable. JavaScript, HTML, CSS, and Salesforce Metadata languages are not considered.
 
 ### Where can I find the current Lines of Code Consumed?
 

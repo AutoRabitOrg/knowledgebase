@@ -49,7 +49,7 @@ About nCino Package Enabled: Selecting the **Enable nCino package** previously r
 
 1. **`Clone:`** ARM clone functionality creates duplicate records to reduce unnecessary retyping.
 2. **`View audit log / Download audit log:`** The audit log shows the recent changes made to your org. It lists the date of the change, who made it, and what the change was. All objects include fields to store the name of the user who created the record and who last modified the record. This provides some basic auditing information. Use the **`Download audit log`** button to save the audit log in your local system.
-3.  **`Generate Code Coverage Report:`** This function allows you to run all available Apex Test Classes in the Salesforce org and generate a code coverage report. The code coverage report will be emailed to your registered email id with the CSV file attached. The CSV file will contain the failed test classes that require the user's attention to resolve. Select **`Do you want us to update the test classes?`** checkbox to avoid classes from getting overwritten after deployment.<br>
+3.  **`Generate Code Coverage Report:`** This function allows you to run all available Apex Test Classes in the Salesforce org and generate a code coverage report. The code coverage report will be emailed to your registered email address with the CSV file attached. The CSV file will contain the failed test classes that require the user's attention to resolve. Select the **`Do you want us to update the test classes?`** checkbox to avoid classes from getting overwritten after deployment.<br>
 
     <figure><img src="../../../../../../.gitbook/assets/image (1995).png" alt="" width="563"><figcaption></figcaption></figure>
 4.  Attached is the sample email that will be sent to the user whenever the code coverage is run.
@@ -58,20 +58,20 @@ About nCino Package Enabled: Selecting the **Enable nCino package** previously r
 
 ### Salesforce Org - Mappings <a href="#salesforce-org-mappings" id="salesforce-org-mappings"></a>
 
-Mapping your Salesforce org with your version control system or ALM configured in ARM. This helps create a control during a commit, merge, or deployment action performed on your Salesforce org or version control branch.<br>
+Map your Salesforce org to your version control system or ALM configured in ARM. This helps create a control during a commit, merge, or deployment action performed on your Salesforce org or version control branch.<br>
 
 ![Mappings](../../../../../../.gitbook/assets/sforg-09-mappings-source-control.png)
 
 <br>
 
-Suppose you want to connect your Salesforce Org with Version Control as a **`GIT`**.
+Suppose you want to connect your Salesforce Org with Version Control as **`GIT`**.
 
 1. Click on the **`Mapping`** button for Version Control as **`GIT`**.
 2. Select the respective version control **`Repository`** and the **`Branch`** for your GIT.
 3.  Click **`Test Connection`** to authenticate your connection.<br>
 
     ![Test Connection](<../../../../../../.gitbook/assets/unknown (26).webp>)
-4. Remember to click on **`Save`** to save the details, or else you need to repeat the above steps.
+4. Remember to click on **`Save`** to save the details; otherwise, you will need to repeat the steps above.
 
 In another scenario, let us assume you also prefer to configure JIRA (ALM tool) with your Salesforce org.
 
@@ -92,13 +92,13 @@ In this section, you can add certain metadata members from your Salesforce org t
 
 <figure><img src="../../../../../../.gitbook/assets/Screenshot 2025-08-17 at 7.28.02 PM.png" alt=""><figcaption></figcaption></figure>
 
-Suppose you want to skip **Analytics Cloud Integration User**, **Analytics Cloud Security User**, and **Authenticated Website** metadata members for the **`Profile`** metadata type. In such a case, select the **`Type`** as **`Profile`** under and click the **`Fetch Members`** button.
+Suppose you want to skip **Analytics Cloud Integration User**, **Analytics Cloud Security User**, and **Authenticated Website** metadata members for the **`Profile`** metadata type. In such a case, select the **`Type`** as **`Profile`** and click the **`Fetch Members`** button.
 
 Select the metadata members from the list. These members will be skipped each time the deployment is performed on the above Salesforce org. Click **`OK`**.
 
 <figure><img src="../../../../../../.gitbook/assets/image (732).png" alt="" width="563"><figcaption></figcaption></figure>
 
-Similarly, you can add different metadata members for various metadata types. Additionally, if you remember certain members you like to add manually, you can enter the **`Enter members manually`** field and click **`Add`**.
+Similarly, you can add different metadata members for various metadata types. Additionally, if there are certain members you would like to add manually, you can enter them in the **`Enter members manually`** field and click **`Add`**.
 
 The Salesforce Org- Skip Members section shows a summary of the selected metadata members. Click on **`Save`** to save the steps configured.
 
@@ -119,4 +119,4 @@ The list of users allowed to work with your Salesforce Org is available in this 
 
 ### How do I update or change the username in all of the Salesforce Orgs specified in AutoRABIT? <a href="#how-would-i-go-about-updating-or-changing-the-username-in-all-of-the-salesforce-orgs-specified-in-au" id="how-would-i-go-about-updating-or-changing-the-username-in-all-of-the-salesforce-orgs-specified-in-au"></a>
 
-To update the username on all registered orgs, re-authenticate the orgs in **Settings > Salesforce Org** page.
+To update the username on all registered orgs, re-authenticate the orgs on the **Settings > Salesforce Org** page.

@@ -1,7 +1,7 @@
 # Code Analysis in Studio
 
 {% hint style="warning" %}
-Before analyzing the source code in Studio, make sure you have either
+Before analyzing the source code in Studio, make sure you have either:
 
 * Installed and configured IZ Analyzer - [Anypoint Studio Plugin](../../iz-suite-legacy/iz-scan/anypoint-studio/installation/install-iz-analyzer-studio.md).
 * Installed and configured IZ Analyzer - [WSO2 Integration Studio Plugin](../../iz-suite-legacy/iz-scan/anypoint-studio/installation/install-iz-analyzer-studio.md).
@@ -11,7 +11,7 @@ Before analyzing the source code in Studio, make sure you have either
 
 **`On The Fly Results`** table/view will display the issues related to the project that user is working on. Project is determined based on the current active file (i.e. the file that user is working on) in Anypoint Studio.
 
-Issues will be detected and reported as and when the connectors are configured in the editor. With this, the issues can be fixed even before they exists.
+Issues will be detected and reported as and when the connectors are configured in the editor. With this, the issues can be fixed even before they exist.
 
 Follow the below steps to explore **`On The Fly Results`** view.
 
@@ -37,7 +37,7 @@ The Results tab provides options such as start or stop analysis, sync rules from
 3.  Your organization might have added new rules or updated the rules in server. By clicking on the **`Sync Rules`** option, you will be importing these updated rules onto Anypoint studio.<br>
 
     <figure><img src="../../../../.gitbook/assets/on-the-fly-results-tab-options-sync-rules.png" alt=""><figcaption></figcaption></figure>
-4.  By Clicking on **`Reload on the fly results`** option, your project will be validated against the rules to refresh the tab so as to display any new issues along with the previously displayed issues.<br>
+4.  By clicking on **`Reload on the fly results`** option, your project will be validated against the rules to refresh the tab so as to display any new issues along with the previously displayed issues.<br>
 
     <figure><img src="../../../../.gitbook/assets/on-the-fly-results-tab-reload-results.png" alt=""><figcaption></figcaption></figure>
 5. The Issues seen in the On The Fly Results tab can be grouped based on file type, component type and severity.
@@ -53,10 +53,10 @@ The Results tab provides options such as start or stop analysis, sync rules from
 
 ### Issue Fix Recommendation
 
-**`On The Fly Results`** precisely point out the problem in each file with line number, but many users might not be aware of issue fix.\
+**`On The Fly Results`** precisely points out the problem in each file with a line number, but many users might not know how to fix the issue.\
 Issue fix recommendation helps to deal with this scenario with detailed description and examples on how to fix the issue.
 
-1.  Double click on any issue that need a fix to open up the **`Rule Description`** view.<br>
+1.  Double click on any issue that needs a fix to open up the **`Rule Description`** view.<br>
 
     <figure><img src="../../../../.gitbook/assets/studio_rule_description_view.png" alt=""><figcaption></figcaption></figure>
 2. **`Rule Description`** view provides information about:

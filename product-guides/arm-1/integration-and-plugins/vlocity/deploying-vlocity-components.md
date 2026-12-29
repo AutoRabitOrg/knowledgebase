@@ -36,14 +36,14 @@ Before you proceed with the deployment, it is mandatory to configure your OmniSt
 7. Enter your **target org**.
 8. Based on the source pack selection, you will have different fields to fill in to proceed with the OmniStudio deployments.
 9. Click on **Retrieve Metadata**.
-10. Based on the above selection, the metadata components will be fetched and will be displayed on the next screen. Select the metadata and their corresponding members that will be deployed. Click **Deploy**.
+10. Based on the above selection, the metadata components will be fetched and displayed on the next screen. Select the metadata and the corresponding members to deploy. Click **Deploy**.
 
 <figure><img src="../../../../.gitbook/assets/image (1732).png" alt=""><figcaption></figcaption></figure>
 
 11. On the **Deployment Settings** page, you will be presented with the filters below to use in the deployment:
 
-    * **Pack Update:** This option will refresh the data packs settings to the version included in the project in the destination org. However, this is recommended only if you are on the latest major version of the OmniStudio managed package. For example, if some of the records that exist as part of the data pack data were not upserted into Salesforce, then it means that there is a mismatch between the configuration data in the target org compared to the source org, so by enabling **Pack Update** checkbox and performing the deployment, then this will update the data pack settings in the target org and will resolve the issue.
-    * **Pack Retry**: Continues a Job, retrying all errors to redeploy once again. _**For example**_, if the job contains 10 data packs and where seven were successfully deployed since we enabled the **Pack Retry** option, then the three errors will be set back to redeploy again.
+    * **Pack Update:** This option will refresh the data packs settings to the version included in the project in the destination org. However, this is recommended only if you are on the latest major version of the OmniStudio managed package. For example, if some of the records that exist as part of the data pack data were not upserted into Salesforce, then it means that there is a mismatch between the configuration data in the target org compared to the source org, so enabling the **Pack Update** checkbox and performing the deployment will update the data pack settings in the target org and resolve the issue.
+    * **Pack Retry**: Continues a Job, retrying all errors to redeploy once again. _**For example**_, if the job contains 10 data packs and seven were successfully deployed, then with the **Pack Retry** option enabled, the three errors will be set to redeploy again.
 
     <figure><img src="../../../../.gitbook/assets/image (1733).png" alt="" width="563"><figcaption></figcaption></figure>
 12. **Static Code Analysis (SCA)**: Choose the SCA tool to detect bugs, code smells, and security vulnerabilities before the deployment begins. SCA-Supported Metadata Types:
@@ -54,13 +54,13 @@ Before you proceed with the deployment, it is mandatory to configure your OmniSt
 
 <figure><img src="../../../../.gitbook/assets/image (1734).png" alt="" width="476"><figcaption></figcaption></figure>
 
-15. Under **Deployment Notes**, specify the reason for the deployment and what has changed across your Salesforce org. This is optional too.
+15. Under **Deployment Notes**, specify the reason for the deployment and what has changed across your Salesforce org. This is also optional.
 16. Click **OK**. The **Deployment Summary** page will be displayed, where you can view the components one final time before deploying them.
 17. Finally, click on **Deploy**. You will now be redirected to the **Deployment History** screen, which will show you the progress of the deployment. We just included new functionality to the **ARM 22.3** version that allows users to terminate an ongoing OmniStudio deployment process or abort it if it becomes stuck. The **Deployment History** screen contains the **Abort** option, which allows you to terminate the deployment process.
 
 <figure><img src="../../../../.gitbook/assets/image (1735).png" alt=""><figcaption></figcaption></figure>
 
-18. The detailed report can be viewed on this page, such as total OmniStudio components successfully deployed, failed components (if any), code coverage details, etc. In addition to viewing the report, you can also download the OmniStudio components packs for the selected deployment.
+18. The detailed report can be viewed on this page, such as total OmniStudio components successfully deployed, failed components (if any), code coverage details, etc. In addition to viewing the report, you can also download the OmniStudio component packs for the selected deployment.
 
 {% hint style="info" %}
 **Important Note:** **Redeploy** and **Rollback** are currently not supported for OmniStudio deployments.

@@ -2,7 +2,7 @@
 
 The user can schedule an Apex class that implements the 'Schedulable' interface to be automatically executed monthly using this template.
 
-To create this template, follow the below steps:
+To create this template, follow the steps below:
 
 1. Log in to your AutoRABIT account.
 2. Click on **Env. Pro.** module.

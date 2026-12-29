@@ -17,10 +17,10 @@ For more information, see: [**Bitbucket App Password Deprecation – Action Requ
 GitHub and Bitbucket are hosting platforms that offer developers access to both public and private repositories. The functionality of Bitbucket and GitHub is very similar, and both allow you to perform basic operations, such as:
 
 * Create and manage repositories
-* Utilizing **Two-Factor Authentication (2FA)**
+* Use **Two-Factor Authentication (2FA)**
 * Make pull requests
 * Perform code reviews
-* Enhances team collaboration and efficiency of the process.
+* Enhance team collaboration and process efficiency
 * Make use of inline editing and Markdown support
 * Keep track of issues, etc.
 
@@ -28,25 +28,25 @@ GitHub and Bitbucket are hosting platforms that offer developers access to both 
 
 #### Prerequisites for registering Bitbucket with ARM <a href="#prerequisites-for-registering-bitbucket-with-arm" id="prerequisites-for-registering-bitbucket-with-arm"></a>
 
-* You must have a Bitbucket account. If you don’t already have a Bitbucket account, you can create one at [https://start.atlassian.com/](https://start.atlassian.com/) Once you have a Bitbucket account, you can create a new repository or use an existing one.
+* You must have a Bitbucket account. If you don’t already have a Bitbucket account, you can create one at [https://start.atlassian.com/](https://start.atlassian.com/). Once you have a Bitbucket account, you can create a new repository or use an existing one.
 * You must have permission to register a repository.
-* Store your Bitbucket’s credentials in ARM.
+* Store your Bitbucket credentials in ARM.
 
 #### Store your Bitbucket credential in ARM <a href="#store-your-bitbucket-credential-in-arm" id="store-your-bitbucket-credential-in-arm"></a>
 
-This is an initial step where you store your user's credential (usually a username, password, or token) in ARM.
+This is an initial step where you store your user credentials (usually a username, password, or token) in ARM.
 
 To authenticate Bitbucket, you’ll have to use **API Tokens** instead of the regular password to log in to your Bitbucket account.
 
 **Steps to generate a Bitbucket API Token**
 
 1. Log in to your Bitbucket account.
-2. Click your account’s **`profile picture`** in the top right-corner of the Bitbucket webpage.
+2. Click your account’s **`profile picture`** in the top-right corner of the Bitbucket webpage.
 3. Click the **`Personal Settings`** link in the dropdown menu.
 4. Navigate to **`API Tokens`**.
 5. Select the link on the left labeled **`Create API Token with Scopes`**. It is under the **`Access Management`** heading.
-6. Click on **`Create API Tokens`** button.
-7. Enter a **`label name`** and check all the necessary permissions that you’d want to provide.
+6. Click the **`Create API Tokens`** button.
+7. Enter a **`label name`** and check all the necessary permissions you want to provide.
    1. Select the following required scopes:
       * admin:project:bitbucket
       * admin:repository:bitbucket
@@ -88,7 +88,7 @@ If you wish to set up a Bitbucket repository, ensure that you have an account cr
 
 1. Log in to your ARM account.
 2. Hover your mouse over the **`Settings`** module and click on **`Repositories`**.
-3. Click on the **`Register Repository`** available on the right corner of the screen.
+3. Click the **`Register Repository`** button in the right corner of the screen.
 4. On the **`Register Repository`** page, select the **`Git provider`** as **`Bitbucket`**.
 5. Enter the **`name`** of the repository to display it locally.
 6. Paste the **`Clone URL`** that Bitbucket provides you.
@@ -96,13 +96,13 @@ If you wish to set up a Bitbucket repository, ensure that you have an account cr
 > Follow the steps to copy the URL from the Bitbucket account:\
 > a. Select your registered Bitbucket repository.\
 > b. Click on **`Clone`** and select **`HTTPS`**.\
-> c. **`Copy the URL`** to paste in the ARM.\
+> c. **`Copy the URL`** to paste into ARM.\
 > **Note:** _Make sure to remove “git clone” before pasting the URL._
 
 7. Choose the correct user's **`Credentials`** from the list that you saved earlier.
-8. The **`Default Branch`** selection will be in disabled mode by default. Click on the **`refresh`** button to fetch and list down all the available branches on your remote repository.
+8. The **`Default Branch`** selection will be in disabled mode by default. Click on the **`refresh`** button to fetch and list all the available branches on your remote repository.
 9. Select one of the default branches from the list.
-10. Once the registration is successfully done, you can find the newly added repository on **`Repositories`** home page.
+10. Once the registration is complete, you can find the newly added repository on the **`Repositories`** home page.
 
 ### Troubleshooting
 

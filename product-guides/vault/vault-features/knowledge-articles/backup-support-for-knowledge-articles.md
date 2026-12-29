@@ -1,6 +1,6 @@
 # Backup Support for Knowledge Articles
 
-AutoRABIT Vault introduced the ability to back up Salesforce Knowledge articles as part of the AutoRABIT Vault Data backup feature.
+AutoRABIT Vault can back up Salesforce Knowledge articles as part of the AutoRABIT Vault Data backup feature.
 
 During the backup process, these articles are saved under their respective Article Types, with the addition of a suffix **"\_\_kav,"** aligning with Salesforce's classification of Articles. Default Knowledge articles are saved as **knowledge\_\_kav** records.
 

@@ -12,8 +12,8 @@ Developers can create a branch to work on a new version of an existing applicati
 2.  From the ARM home page, click on the **`Admin`** module and go to the **`VC Repo's`** tab.<br>
 
     <figure><img src="https://cdn.document360.io/8711f4e7-c040-4616-aac9-d947f87e4619/Images/Documentation/image-1677732985245.png" alt="" width="375"><figcaption></figcaption></figure>
-3. Select a **GIT** repository for which the branch needs to be created.Note:If your GIT repository is **nCino** enabled, the nCino logo will be marked in front of your repository.&#x20;
-4.  Under **`Branches`**, click on **`Create`** button.<br>
+3. Select a **GIT** repository for which the branch needs to be created. Note: If your GIT repository is **nCino** enabled, the nCino logo will be marked in front of your repository.&#x20;
+4.  Under **`Branches`**, click the **`Create`** button.<br>
 
     <figure><img src="https://cdn.document360.io/8711f4e7-c040-4616-aac9-d947f87e4619/Images/Documentation/image-1677733082796.png" alt="" width="563"><figcaption></figcaption></figure>
 5.  In **`Create Branch`** screen, give a **`Branch name`** and select **`Parent Branch`** and **`Branch Type`** from the list. If the **`Parent Branch`** configures a metadata folder path, the same configuration will map to the newly created branch.<br>
@@ -32,7 +32,7 @@ Developers can create a branch to work on a new version of an existing applicati
 2.  Click **`Register`**.<br>
 
     <figure><img src="https://cdn.document360.io/8711f4e7-c040-4616-aac9-d947f87e4619/Images/Documentation/image-1677738927958.png" alt=""><figcaption></figcaption></figure>
-3. Checkbox the branches you need to register and enter the following details:
+3. Select the checkboxes for the branches you need to register and enter the following details:
    * **`Parent Branch:`** Choose its parent branch from the drop-down.
    * **`Last commit date`**: The last commit date is fetched from Salesforce Org in EZ-Commit based on the specified date.
 4.  Once done, click **`Register`** to complete the branch registration.<br>
@@ -45,7 +45,7 @@ Developers can create a branch to work on a new version of an existing applicati
 2.  Click **`Register`**.<br>
 
     <figure><img src="https://cdn.document360.io/8711f4e7-c040-4616-aac9-d947f87e4619/Images/Documentation/image-1677739864841.png" alt=""><figcaption></figcaption></figure>
-3. Checkbox the branches you need to register and select its **`Parent Branch`** and last commit date _(the last commit date is used to fetch changes from Salesforce Org in EZ-Commit based on the specified date)._
+3. Select the checkboxes for the branches you need to register, and select each one's **`Parent Branch`** and last commit date _(the last commit date is used to fetch changes from Salesforce Org in EZ-Commit based on the specified date)._
 4.  Click the **`Register`** button to complete the branch registration.<br>
 
     <figure><img src="https://cdn.document360.io/8711f4e7-c040-4616-aac9-d947f87e4619/Images/Documentation/image-1677739962070.png" alt="" width="563"><figcaption></figcaption></figure>

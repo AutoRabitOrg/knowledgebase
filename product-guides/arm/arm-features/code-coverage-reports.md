@@ -1,8 +1,8 @@
 # Code Coverage Reports
 
-The code coverage report provides information about the apex tests that are run, the covered classes, the assertions that have failed, and the percentage of the code covered by the test execution for an org.
+The code coverage report provides information about the Apex tests that are run, the covered classes, the assertions that have failed, and the percentage of the code covered by the test execution for an org.
 
-* To view the code coverage report, it needs to generate first.&#x20;
+* To view the code coverage report, you need to generate it first.&#x20;
 * Also, it's a good idea to delete the existing apex class data from your Salesforce org before performing the code coverage.
 
 ### Generating the code coverage report <a href="#generating-the-code-coverage-report" id="generating-the-code-coverage-report"></a>
@@ -15,7 +15,7 @@ The code coverage report provides information about the apex tests that are run,
 
 <figure><img src="../../../.gitbook/assets/image (9) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
-3. Next, fill in the details to run the apex test class for the selected Salesforce Org. Click **Update & Run**.
+3. Next, fill in the details to run the Apex test class for the selected Salesforce Org. Click **Update & Run**.
 
 <figure><img src="../../../.gitbook/assets/image (10) (1) (1) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
@@ -47,7 +47,7 @@ Each code coverage report generated reflects the details listed below:
 
 #### Log Details <a href="#log-details" id="log-details"></a>
 
-View the apex test results log information by clicking on the **Log** icon.
+View the Apex test results log information by clicking on the **Log** icon.
 
 <figure><img src="../../../.gitbook/assets/image (12) (1) (1) (1) (1) (1) (1) (1) (1).png" alt="" width="239"><figcaption></figcaption></figure>
 
@@ -65,7 +65,7 @@ View the _apex class coverage_ and the _apex test coverage_ on the **Apex Test R
 
 {% hint style="info" %}
 * The **Apex Test Summary** tab was included in the **ARM 21.5** release. However, it will not be available to users who are still using prior versions.
-* For newly generated code coverage reports, the apex test summary will be available; for old ones, you may see the following error: _**Code coverage summary file not found.**_
+* For newly generated code coverage reports, the Apex test summary will be available; for old ones, you may see the following error: _**Code coverage summary file not found.**_
 {% endhint %}
 
 After running tests, you can view code coverage information in the **Apex Test Summary** screen. This screen includes the following information:

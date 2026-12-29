@@ -35,12 +35,12 @@ To reset a user's password:
 1. Log in to your ARM account.
 2. Hover your mouse over the **`Settings`** tab and click on **`Manage Users`**.
 3. Locate the user whose password you want to reset.
-4.  Click on **Actions** and then Click on **`Reset`**.\
+4.  Click on **Actions** and then click on **`Reset`**.\
     <br>
 
     <figure><img src="../../../../.gitbook/assets/Screenshot 2025-08-16 at 7.26.30 PM.png" alt=""><figcaption></figcaption></figure>
 5. On the next screen, there are two options to choose from:
-   * **`Auto-generate password:`** This option automatically generates a new password and is emailed to the user account. Once the password is received, users must log in and change it to something they can easily remember.
+   * **`Auto-generate password:`** This option automatically generates a new password and emails it to the user. Once the password is received, users must log in and change it to something they can easily remember.
    *   **`Let me create the password:`** This option allows users with the 'Admin' role or 'Manage Users' role permissions to create a password on behalf of users.\
        <br>
 

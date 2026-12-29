@@ -8,7 +8,7 @@ Before scanning applications using IZ Scan, make sure you have:
 * Purchased a valid license for IZ Scan.
 * Downloaded and installed **`Apache Maven`** 3.6.3 or higher. Refer to [Installing Apache Maven](https://maven.apache.org/)
 * Downloaded and installed JDK 11
-* Follow the instructions on [Generating Security Token](generate-security-token.md) to generate a security token
+* Followed the instructions in [Generating Security Token](generate-security-token.md) to generate a security token
 {% endhint %}
 
 ### Adding Repositories
@@ -53,10 +53,10 @@ The maven command prior to version 26.3.1 will be `mvn com.integralzone.falcon:f
    _&#x4E;ame of the application being scanned_
 5. -Dsource=xxx\
    _&#x4F;ptional. Location of the project source directory. If ignored, the current directory will be used as the project source directory_
-6. -DscmBranchName=xxx + _Optional. SCM branch for which code is being analyzed. If ignored, the default value will be **`master`**_
-7. -DpullRequestId=xxx + \_Optional.SCM Pull request name for which code is being analyzed
-8. -Dorganization=xxx + _Optional. Organization under which the project should be categorized. If ignored, the default organization will be used. Value can be any of Organization Name / Id / Ext Id. NOTE: In a multi tenancy environment, this parameter is mandatory._&#x20;
-9. -DsarifReport=xxx + \_Optional. Used to generate issues in SARIF format. The output report file path must be specified using this parameter.
+6. -DscmBranchName=xxx _Optional. SCM branch for which code is being analyzed. If ignored, the default value will be **`master`**_
+7. -DpullRequestId=xxx _Optional._ SCM pull request name for which code is being analyzed
+8. -Dorganization=xxx _Optional. Organization under which the project should be categorized. If ignored, the default organization will be used. Value can be any of Organization Name / Id / Ext Id. NOTE: In a multi tenancy environment, this parameter is mandatory._&#x20;
+9. -DsarifReport=xxx _Optional._ Used to generate issues in SARIF format. The output report file path must be specified using this parameter.
 
 Please refer to the section [below](using-maven.md) for instructions on how to retrieve the organization ID.
 
@@ -95,7 +95,7 @@ If the system from which the projects are analyzed is configured with a proxy, t
 ```
 
 {% hint style="info" %}
-* Replace **`PROXY_HOST`** and **`PROXY_PORT`** with appropriate values for Porxy server host and port
+* Replace **`PROXY_HOST`** and **`PROXY_PORT`** with appropriate values for Proxy server host and port
 * If **`https.proxyPort`** is not specified default value will be 443
 * If **`http.proxyPort`** is not specified default value will be 80
 {% endhint %}

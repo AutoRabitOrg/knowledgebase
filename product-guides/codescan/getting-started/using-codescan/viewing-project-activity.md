@@ -6,7 +6,7 @@ The **Activity** tab in CodeScan, available under a project, allows you to visua
 
 <figure><img src="../../../../.gitbook/assets/image (3527).png" alt=""><figcaption><p>Activity Tab</p></figcaption></figure>
 
-Graphs on the **Activity** page help you understand the evolution of up to three measures of your choice against each other. Graph mouseovers show the measure values and events associated with particular analyses. Users can see whether the code quality is improving or deteriorating and take proactive measures accordingly. Users can check various measures under the “Activity tab.”
+Graphs on the **Activity** page help you understand the evolution of up to three measures of your choice against each other. Graph mouseovers show the measure values and events associated with particular analyses. Users can see whether the code quality is improving or deteriorating and take proactive measures accordingly. Users can check various measures under the **Activity** tab.
 
 You will have **four types of Graph** representation:
 
@@ -24,15 +24,15 @@ You will have **four types of Graph** representation:
 
 **Event filter:** You can filter the scan list by event type
 
-1: Version: The project's version changed
+1: Version: The project's version changed.
 
 2: Quality Gate: The status of the quality gate changed.
 
-3: Quality Profile: The quality profiles used to analyze the project changed - either the profile was edited, or a different profile was used to analyze the project
+3: Quality Profile: The quality profiles used to analyze the project changed - either the profile was edited, or a different profile was used to analyze the project.
 
 4: CodeScan Upgrade: This will show the analysis data based on CodeScan upgrades.
 
-5: Other: An event was manually created on a snapshot; these events typically represent events that are manually created or related to project configuration changes, rather than automated processes.
+5: Other: An event was manually created on a snapshot; these typically represent manually created events or project configuration changes, rather than automated processes.
 
 <figure><img src="../../../../.gitbook/assets/image (3525).png" alt=""><figcaption><p>Event Filters</p></figcaption></figure>
 

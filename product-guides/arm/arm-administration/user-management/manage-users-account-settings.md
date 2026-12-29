@@ -36,7 +36,7 @@ You can create, edit, and view user account details as an Org administrator. Adm
 
 SAML-based SSO enables two-way communication between an authentication server (the Identity Provider) and an application (the Service Provider). So, your account must be set up to declare who will be the authentication server and how the communication must work.
 
-Using the information you gathered from your IdP (the Identity Provider), fill in the below details:
+Using the information you gathered from your IdP (the Identity Provider), fill in the details below:
 
 * **`Entity ID:`** String that uniquely identifies your IdP (your IdP generally provides it).
 * **`Uploaded File Name:`** You must upload the XML file generated from IdP. (For more information, please refer to the Integration section on[ SSO](../../../arm-1/integration-and-plugins/sso/saml-sso-generic-idp.md).
@@ -44,7 +44,7 @@ Using the information you gathered from your IdP (the Identity Provider), fill i
 
 <figure><img src="../../../../.gitbook/assets/image (778).png" alt="" width="563"><figcaption></figcaption></figure>
 
-* How to override single sign-on (SSO)?Sub-users registered to that organization cannot log in to the ARM application using the standard (username + password) approach if the **`Disable login with AutoRABIT credentials`** checkbox is selected. If the org admin wants to override the **`SSO configuration`** for an individual user or group of users, he can do so under the **`Admin > Users`** section. Uncheck the **`Enforce SSO`** boxes after selecting the users from the list. Save the **`SSO Configuration`** by clicking **`Save`**.
+* How to override single sign-on (SSO)? Sub-users registered to that organization cannot log in to the ARM application using the standard (username + password) approach if the **`Disable login with AutoRABIT credentials`** checkbox is selected. If the org admin wants to override the **`SSO configuration`** for an individual user or group of users, they can do so under the **`Admin > Users`** section. Uncheck the **`Enforce SSO`** boxes after selecting the users from the list. Save the **`SSO Configuration`** by clicking **`Save`**.
 
 <figure><img src="../../../../.gitbook/assets/image (779).png" alt="" width="563"><figcaption></figcaption></figure>
 
@@ -80,7 +80,7 @@ Browsers Supported:
 
 Developers must select the appropriate baseline branch to compare against. If they don't, a new branch will be created, which causes problems.
 
-Admins can configure the default baseline branches for CodeScan and SonarQube SCA plugins in the **`My Account`** section. This resolves the confusion developers previously faced when selecting baseline branches for SCA and. It also helps Admins control the default baseline branches.
+Admins can configure the default baseline branches for CodeScan and SonarQube SCA plugins in the **`My Account`** section. This resolves the confusion developers previously faced when selecting baseline branches for SCA. It also helps Admins control the default baseline branches.
 
 <figure><img src="../../../../.gitbook/assets/image (783).png" alt=""><figcaption></figcaption></figure>
 
@@ -142,15 +142,15 @@ Once the reviewer has approved the changes, or if you have opted to auto-approve
 
 Admins are now able to configure the approvals process for the custom deployment module.
 
-1. By Admin → My Profile -> Deployment Approval Settings.
-2.  Select the Salesforce Org from the drop-down menu, which requires approval before deployment. (This menu provides a list of Orgs that you have already configured in SF Org MGMT.)<br>
+1. Go to Admin → My Profile → Deployment Approval Settings.
+2.  From the drop-down menu, select the Salesforce Org that requires approval before deployment. (This menu provides a list of Orgs that you have already configured in SF Org MGMT.)<br>
 
     <figure><img src="../../../../.gitbook/assets/image (3372).png" alt=""><figcaption><p>Deployment - Approval Settings</p></figcaption></figure>
 
     You can also configure the approval process for multiple Orgs.
 3. Click on the drop-down menu to select the approvers for Level 1 and Level 2. The list will contain only users who can access the deployment module.\
    \
-   Note : The App doesn't allow you to select the same approvers for Level 1 and Level 2.<br>
+   Note: The app doesn't allow you to select the same approvers for Level 1 and Level 2.<br>
 4. Click on Save to enable the approval process for deployments.
 
 #### 9. Merge Settings <a href="#id-9-merge-settings" id="id-9-merge-settings"></a>
@@ -165,10 +165,10 @@ Select the **`Enable criteria based Review Process`** checkbox to enable the mer
 
 * **`Enable file comparison reports:`** When selected, this generates a code difference report on completion of the merge operation.
 * **`Should pass validation criteria for Static Code Analysis:`** Select this checkbox to run one or more SCA tools to identify potential software quality issues before the code moves to production.
-* **`Should pass mock Deployment:`** This allows the users to perform a validation deployment before committing the changes. If the deployment is successful, the commit is executed. This option only permits the merge operation to proceed if the deployment is successfully validated. Here, you need to specify the code coverage percentage, beyond which allows proceeding for validation deployment, or else the deployment fails.What is a Code Coverage Report?The code coverage report details the apex tests run, the classes covered, and the failed assertions. It also provides a percentage of the code covered by the test execution.
+* **`Should pass mock Deployment:`** This allows the users to perform a validation deployment before committing the changes. If the deployment is successful, the commit is executed. This option only permits the merge operation to proceed if the deployment is successfully validated. Here, you need to specify the code coverage percentage, beyond which allows proceeding for validation deployment, or else the deployment fails. What is a Code Coverage Report? The code coverage report details the apex tests run, the classes covered, and the failed assertions. It also provides a percentage of the code covered by the test execution.
 * **`Disable Merge Self Approval:`** This option allows the Admin to prevent users who have committed to a merge request from approving it.
 * **`Auto commit on Approval:`** This option allows developers to work on their feature branches, and after review (approval), it gets automatically committed to the trunk. View the commit revision information when you click the Revisions link.
-* **`Enable Merge Approver:`** Enables the pprover to perform enforced code review by requiring specified people to approve a merge request before it can be unblocked for merging. Please set the number of necessary approvers before open merge requests can be merged under the **`Approval Levels`** drop-down box. The minimum approval level can be 1.
+* **`Enable Merge Approver:`** Enables the approver to perform enforced code review by requiring specified people to approve a merge request before it can be unblocked for merging. Please set the number of necessary approvers before open merge requests can be merged under the **`Approval Levels`** drop-down box. The minimum approval level can be 1.
 * **`Auto approve on merge validation success:`** If all the criteria selected under **`Enable criteria based Review Process`** are successfully validated, selecting this checkbox will automatically approve the merge. The merge will appear to have been approved by ARM. If the user has selected multiple approver levels, both levels will automatically be approved upon successful validation.
 * **`Notify All Criteria Overwrites To:`** The email address(es) specified here will receive an overwrite email notification every time the user tries to overwrite the evaluation criteria set in the **`Merge Settings`** section and tries to merge the files to a branch.
 
@@ -235,7 +235,7 @@ A permission set is a collection of settings and permissions that give users acc
 
 **Create a Profile or Permission Set permissions**
 
-Create permission sets to grant access among logical groupings of users, regardless of their primary job function. For example, if you have an Inventory custom object in your org. Many users need **Read** access to this object, and fewer users need **Edit** access. You can create a permission set that grants **Read** access and assign it to the appropriate users. You can then create another permission set that gives **Edit** access to the Inventory object and assign it to the other group of users.
+Create permission sets to grant access among logical groupings of users, regardless of their primary job function. For example, suppose you have an Inventory custom object in your org. Many users need **Read** access to this object, and fewer users need **Edit** access. You can create a permission set that grants **Read** access and assign it to the appropriate users. You can then create another permission set that gives **Edit** access to the Inventory object and assign it to the other group of users.
 
 1. Click the **`New`** button.
 2. Select the **`Salesforce Org`**.

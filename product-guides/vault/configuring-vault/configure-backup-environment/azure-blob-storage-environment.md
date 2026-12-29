@@ -2,7 +2,7 @@
 
 ### Customer-Hosted Storage Environment <a href="#customer-hosted-storage-environment" id="customer-hosted-storage-environment"></a>
 
-To utilize Azure Blob as your storage medium for backing up metadata and data objects, follow these steps to configure it within the AutoRABIT Vault application:
+To use Azure Blob to store your metadata and data backups, follow these steps to configure it in the AutoRABIT Vault application:
 
 1. Navigate to the **Backup Environment** tab under the **Settings** module.
 2. Select [**Azure Blob**](https://knowledgebase.autorabit.com/vault/docs/microsoft-azure-blob-retention-policy) as the **Storage Type**.

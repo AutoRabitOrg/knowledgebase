@@ -88,7 +88,7 @@ Refer to the attached ZIP file for the above recommended folder structure.
 
 The configuration files—`manifest.yaml`, `project-def`, the corresponding data file `1_nFORCE__Brand__c`, and the filter file `nFORCE__Brand__c`—must adhere to the following folder structure.
 
-1.  manifest,yaml
+1.  manifest.yaml
 
     ```yaml
     !!com.rabit.featuremigration.beans.vcstructure.ConfigManifest

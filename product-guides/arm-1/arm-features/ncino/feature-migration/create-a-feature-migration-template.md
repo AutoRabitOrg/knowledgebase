@@ -16,7 +16,7 @@ Community templates, just like the Standard ones, are designed to be long-lastin
 
 ## Record Configurations <a href="#record-configuration" id="record-configuration"></a>
 
-This section allows users to configure nCino records. The nCino platform that will be available to your end users solely depends on how the records are configured. Every record of nCino that the end user interacts with, you can configure a different outcome for the same. The entire platform’s behavior lies on these Record-Based Configurations (RBCs).&#x20;
+This section allows users to configure nCino records. The nCino platform that will be available to your end users solely depends on how the records are configured. You can configure a different outcome for every nCino record that the end user interacts with. The entire platform’s behavior depends on these Record-Based Configurations (RBCs).&#x20;
 
 1.  **Selected List**&#x20;
 

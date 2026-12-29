@@ -4,7 +4,7 @@
 
 SARIF (Static Analysis Results Interchange Format) is a standardized file format used to represent the results of static code analysis. SARIF reports help developers and security teams:
 
-* Track issues such as bugs, code smells, or vulnerabilities for your branch and PR requests.
+* Track issues such as bugs, code smells, or vulnerabilities for your branches and pull requests.
 * Understand issue metadata (e.g., severity, category/type)
 * Integrate results with tools like GitHub Advanced Security, Azure DevOps, or custom dashboards
 
@@ -40,12 +40,12 @@ Each has its own use case and default behavior.\
 
 | Input Key            | Default Value | Description                                                                                                                                                                                          |
 | -------------------- | ------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `generateSarifFile`  | `false`       | <p>If <code>true</code> SARIF file is generated on the <strong>server side</strong>.<br><br>If you don't mention this parameter in GitHub action .yml file by default it will <code>false</code></p> |
+| `generateSarifFile`  | `false`       | <p>If <code>true</code> SARIF file is generated on the <strong>server side</strong>.<br><br>If you don't mention this parameter in GitHub action .yml file by default it will be <code>false</code></p> |
 | `generateReportFile` | `true`        | If **true** (default), a SARIF report file is generated on the **client side**, useful for local or immediate analysis.                                                                              |
 
 ***
 
-**Why we have two different repo generations in CodeScan:**\
+**Why we have two different report generations in CodeScan:**\
 Functional Differences
 
 | Aspect                | **CodeScanReports**                                                   | **CodeScanSarif**                                                            |
@@ -68,7 +68,7 @@ Functional Differences
   * Historical tracking
   * Full integration with enterprise-grade systems
 
-We can also generate codescan reports using sfdx and sonarcanner cli by passing the correct parameters in the command\
+We can also generate CodeScan reports using the SFDX and SonarScanner CLI by passing the correct parameters in the command:\
 `-Dsonar.analysis.report.enabled=true` `-Dsonar.analysis.report.type=sarif`
 
 &#x20;
@@ -78,7 +78,7 @@ We can also generate codescan reports using sfdx and sonarcanner cli by passing 
   \
   <br>
 
-We can also generate codescan reports using sfdx and sonarcanner cli by passing the correct parameters in the command\
+We can also generate CodeScan reports using the SFDX and SonarScanner CLI by passing the correct parameters in the command:\
 `-Dcodescan.reports.enabled=true` `-Dcodescan.reports.type=sarif or sast`
 
 ***

@@ -1,10 +1,10 @@
 # Finding your Organization Key
 
-You can always find your org's organization key on the the top right corner of your **`Organization`** home page.
+You can always find your org's organization key on the top right corner of your **`Organization`** home page.
 
 <figure><img src="../../../../.gitbook/assets/Org Key 3.9.png" alt=""><figcaption></figcaption></figure>
 
-There is also an another way to find your organization key.
+There is also another way to find your organization key.
 
 1. Click on your **`Profile`** icon on the right corner of the screen and select **`My Organizations`**.
 

@@ -62,7 +62,7 @@ EZ-Restore copies everything from the source to the destination, including new, 
 4. Next, you can select the **criteria** for the restore to be performed:
    * **`Disable Workflows:`** On selection, all the workflows of the Salesforce objects are deactivated, and the data is transferred from the source to the destination sandbox. Once the restore is completed, workflows are reactivated.
    * **`Disable Validation Rules:`** Validation rules verify that the data a user enters in a record meets your specified criteria before the user can save the record. On selection, all the validation rules of the Salesforce objects are deactivated, and the data will be transferred from the source to the destination sandbox. Once the restore is done, validation rules are reactivated.
-   * **`Enable serial mode for Bulk API:`** Serial mode processes batch one at a time; however, it increases the processing time for a load.
+   * **`Enable serial mode for Bulk API:`** Serial mode processes batches one at a time; however, it increases the processing time for a load.
    * **`Disable Relationship Mapping:`** The child objects related to selected objects will not be fetched on selection.
    * **`Disable Triggers:`** To ensure a successful recovery when working with data and metadata, you may wish to disable any triggers you have set. _This feature disables Salesforce triggers only. Any managed package triggers will not be disabled._
 5. The list of **metadata** and **data** objects replicated will be displayed for the last time before the restore process begins. You will not have options to select individual objects as it is an entire restore process.
@@ -197,16 +197,16 @@ The next screen displays the metadata and data objects that will be replicated. 
         3. Enabling Only Matches limits results strictly to relevant search outcomes without altering selection state.
     14. **Summary**
 
-        The schema viewer feature in AutoRABIT Vault enables precise object selection, dependency awareness, and efficient navigation across complex schemas. Enhanced search controls, guided feedback, and visual indicators ensure clarity, accuracy, and confidence while configuring data operations
+        The schema viewer feature in AutoRABIT Vault enables precise object selection, dependency awareness, and efficient navigation across complex schemas. Enhanced search controls, guided feedback, and visual indicators ensure clarity, accuracy, and confidence while configuring data operations.
 
 *   Common Object Selection:
 
-    This provision is useful for selecting the “common objects” such as Task, Email etc, while performing the “Replicate” or “Restore” operations. This ensures that the selected common objects will be processed.
+    This provision is useful for selecting the “common objects” such as Task, Email, etc., while performing the “Replicate” or “Restore” operations. This ensures that the selected common objects will be processed.
 
     *   On the object selection page click on the icon under the “Common Child Objects”.
 
         <figure><img src="../../../../.gitbook/assets/Restore - Common Object Selection - 0 .png" alt=""><figcaption></figcaption></figure>
-    *   A pop-up will be opened on clicking the icon
+    *   Clicking the icon opens a pop-up.
 
         <figure><img src="../../../../.gitbook/assets/Restore - Common Object Selection - 1.png" alt=""><figcaption></figcaption></figure>
 * **`Selected Records:`** By default, all the records available in the objects will be auto-selected. To choose specific records, click **`All`** under **`Selected Records,`** which will lead you to a pop-up box where you can select the record. Post selection, the summary table should show the number of records set.
@@ -252,7 +252,7 @@ Based on your selection, the restore will happen only for selected fields. Post 
    * Next, select the criteria for the restore to be performed:
      1. **`Disable Workflows:`** On selection, all the workflows of the Salesforce objects are deactivated, and the data will be transferred from the source to the destination sandbox. Once the restore is completed, workflows are reactivated.
      2. **`Disable Validation Rules:`** Validation rules verify that the data a user enters in a record meets your specified criteria before the user can save the record. On selection, all the validation rules of the Salesforce objects are deactivated, and the data will be transferred from the source to the destination sandbox. Once the restore is done, validation rules are reactivated.
-     3. **`Enable serial mode for Bulk API:`** Serial mode processes batch one at a time; however, it increases the processing time for a load.
+     3. **`Enable serial mode for Bulk API:`** Serial mode processes batches one at a time; however, it increases the processing time for a load.
      4. **`Disable Relationship Mapping:`** The child objects related to selected objects are not fetched on selection.
      5. **`Disable Triggers:`** To ensure a successful recovery when working with data and metadata, you may disable any triggers you have set. _This feature disables Salesforce triggers only. Any managed package triggers are not disabled._
 5.  Click **`Restore Now`**.
@@ -288,6 +288,6 @@ For each restore activity triggered in AutoRABIT Vault, you will find the detail
 
 <figure><img src="../../../../.gitbook/assets/Restore - 1.png" alt=""><figcaption></figcaption></figure>
 
-<table><thead><tr><th width="210">Attribute</th><th>Description</th></tr></thead><tbody><tr><td><code>Label</code></td><td>The label name you assigned for your restore activity.<br>Click on the label to find the list of successful/failed metadata and data members that are part of the restore operation. Also, you can <strong>export</strong> to save the restored metadata/data info in CSV format locally.</td></tr><tr><td><code>Backup Info</code></td><td>Get a snapshot of your restore operation</td></tr><tr><td><code>Date/Time</code></td><td>Date and time stamp for your restore operation</td></tr><tr><td><code>Duration</code></td><td>Total time to complete the restore operation</td></tr><tr><td><code>MetaSuccess</code></td><td>The total count of metadata objects successfully restored</td></tr><tr><td><code>MetaFailure</code></td><td>Total count of metadata objects that failed to restore</td></tr><tr><td><code>SuccessRecords</code></td><td>The total count of data objects successfully restored</td></tr><tr><td><code>FailedRecords</code></td><td>Total count of data objects that was unable to restore</td></tr><tr><td><code>Status</code></td><td>Restore status (success or failure)</td></tr><tr><td><code>Actions</code></td><td><p>Additional actions:</p><ul><li><strong><code>Restore summary:</code></strong> View the restore summary report</li><li><strong><code>Log:</code></strong> Find the log details for your restore operation</li><li><strong><code>Abort:</code></strong> For an ongoing replicate operation, you can abort the process in between using the <strong><code>Abort</code></strong> icon</li></ul></td></tr></tbody></table>
+<table><thead><tr><th width="210">Attribute</th><th>Description</th></tr></thead><tbody><tr><td><code>Label</code></td><td>The label name you assigned for your restore activity.<br>Click on the label to find the list of successful/failed metadata and data members that are part of the restore operation. Also, you can <strong>export</strong> to save the restored metadata/data info in CSV format locally.</td></tr><tr><td><code>Backup Info</code></td><td>Get a snapshot of your restore operation</td></tr><tr><td><code>Date/Time</code></td><td>Date and time stamp for your restore operation</td></tr><tr><td><code>Duration</code></td><td>Total time to complete the restore operation</td></tr><tr><td><code>MetaSuccess</code></td><td>The total count of metadata objects successfully restored</td></tr><tr><td><code>MetaFailure</code></td><td>Total count of metadata objects that failed to restore</td></tr><tr><td><code>SuccessRecords</code></td><td>The total count of data objects successfully restored</td></tr><tr><td><code>FailedRecords</code></td><td>Total count of data objects that could not be restored</td></tr><tr><td><code>Status</code></td><td>Restore status (success or failure)</td></tr><tr><td><code>Actions</code></td><td><p>Additional actions:</p><ul><li><strong><code>Restore summary:</code></strong> View the restore summary report</li><li><strong><code>Log:</code></strong> Find the log details for your restore operation</li><li><strong><code>Abort:</code></strong> For an ongoing replicate operation, you can abort the process in between using the <strong><code>Abort</code></strong> icon</li></ul></td></tr></tbody></table>
 
 <br>

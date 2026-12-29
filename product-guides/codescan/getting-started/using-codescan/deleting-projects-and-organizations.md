@@ -1,6 +1,6 @@
 # Deleting Projects and Organizations
 
-CodeScan provides you with the option to delete unwanted projects/Organizations no longer in use.
+CodeScan provides you with the option to delete unwanted projects/organizations no longer in use.
 
 {% hint style="info" %}
 **Note:** Once you delete your projects/organizations from CodeScan, they cannot be recalled (no undo).

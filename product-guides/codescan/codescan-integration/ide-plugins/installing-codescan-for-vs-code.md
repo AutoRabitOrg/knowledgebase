@@ -8,7 +8,7 @@ After completing this unit, you'll be able to:
 * [Integrate VS Code with CodeScan](https://knowledgebase.autorabit.com/codescan/docs/installing-codescan-for-vs-code#integrate-vs-code-with-codescan-extension)
 * [Run VS Code behind a proxy](https://knowledgebase.autorabit.com/codescan/docs/installing-codescan-for-vs-code#visual-studio-code-behind-a-proxy)
 * [Compatibility with Agentforce](installing-codescan-for-vs-code.md#compatibility-with-agentforce)
-* [Troubleshooting steps if you experienced VS Code issues](https://knowledgebase.autorabit.com/codescan/docs/installing-codescan-for-vs-code#vs-code-troubleshooting)
+* [Troubleshooting steps if you experience VS Code issues](https://knowledgebase.autorabit.com/codescan/docs/installing-codescan-for-vs-code#vs-code-troubleshooting)
 
 ### Getting Started with VS Code <a href="#get-started-with-vs-code" id="get-started-with-vs-code"></a>
 
@@ -21,7 +21,7 @@ Make sure you:
 1. Install the latest VS Code version.
 2. Have a CodeScan **cloud** account:
    * Have a valid enterprise license (or a **cloud** trial version—trial **not** available with self-hosted)
-3. For CodeScan **Self Hosted**:
+3. For CodeScan **Self-Hosted**:
    * Have a working **SonarQube™ 9.9+ LTA** server
    * Have a licensed version (no trial available) of the latest **CodeScan** plugin to get started ([more info](https://knowledgebase.autorabit.com/codescan/docs/what-is-a-codescan-license-key)).
 4. In the **CodeScan UI**, ensure the user has permissions to execute the analysis; otherwise, a 'license not set' error will occur.
@@ -84,7 +84,7 @@ CodeScan should automatically find the JRE installed on your computer. Or you ca
     
 7. Click 'Allow Connection' to send the newly generated token back to your IDE.
 8. Add your organization key.
-9. You can always find your **organization key** at the top right of your \*\***organization**\*\* home page.<br>
+9. You can always find your **organization key** at the top right of your **organization** home page.<br>
 10. Enter a Unique Connection Name.
 11. Click on 'Save Connection.' You will see your connection appear in your connected mode window.
 
@@ -218,7 +218,7 @@ For **Node** installation, add the environment variable _**`NODEEXTRACA_CERTS`**
 
 This plugin is compatible with **Agentforce Vibes version 2.2.0 and up**.
 
-To allow CodeScan to run correctly add the following lines to your settings.json file:
+To allow CodeScan to run correctly, add the following lines to your settings.json file:
 
 ```
   "salesforce.einsteinForDevelopers.advanced": {
@@ -299,7 +299,7 @@ keytool -delete -noprompt **-alias** _{alias-name for the certificate}_ **-keyst
 
 #### CodeScan Update Binding Failed <a href="#codescan-update-binding-failed" id="codescan-update-binding-failed"></a>
 
-If the CodeScan update binding is getting failed, try disabling the VPN and antivirus, then try updating the binding again.
+If the CodeScan binding update fails, try disabling the VPN and antivirus, then try updating the binding again.
 
 **If the binding successfully updates,** the error occurred due to antivirus blocking CodeScan. Add CodeScan to the list of allowed sites for the antivirus in use.
 
@@ -360,7 +360,7 @@ New CodeScan Issue Filter: Quickly sort and filter issues by type and severity f
 
 <figure><img src="../../../../.gitbook/assets/image (4677).png" alt=""><figcaption></figcaption></figure>
 
-The released plugin can be updated directly from VSCode and also can be found in this link: [https://marketplace.visualstudio.com/items?itemName=codescansf.codescan-vscode](https://marketplace.visualstudio.com/items?itemName=codescansf.codescan-vscode)
+The released plugin can be updated directly from VS Code and can also be found at this link: [https://marketplace.visualstudio.com/items?itemName=codescansf.codescan-vscode](https://marketplace.visualstudio.com/items?itemName=codescansf.codescan-vscode)
 
 ***
 
@@ -368,7 +368,7 @@ The released plugin can be updated directly from VSCode and also can be found in
 
 Before raising a support ticket, perform the following checks in VS Code:
 
-* **Is the Sonarlint or ApexPMD plugin installed alongside CodeScan?** _If so, uninstall it._
+* **Is the SonarLint or ApexPMD plugin installed alongside CodeScan?** _If so, uninstall it._
 * **Is the Salesforce extension pack installed in VS Code?** _If not, install, as this is mandatory._
 * **What version of Java is installed?** Version 2.0.0 onward requires Java Runtime (JRE) / JDK versions 17 or later. Prior CS versions will still work with older JRE / JDK versions 11.
 * **Is the Java path passed to CodeScan (codescan.ls.javaHome)?** Verify by going to **`VS Code Settings > Settings > Extensions > CodeScan`** and under **`Codescan › Ls: Java Home (Not synced),`** you should see the **`JAVA_HOME`** path mentioned. If not present, please enter the **`JAVA_HOME`** path.

@@ -11,4 +11,4 @@ If you are unable to connect to the ARM instance and get this error, it is due t
 5. At the top, choose a **time range**. To delete everything, select **All time**.
 6. Next to **Cookies and other site data** and **Cached images and files,** check the boxes.
 7. Click **Clear data**.
-8. Now, log in to your instances using the new browser tab.
+8. Now, log in to your instance using the new browser tab.

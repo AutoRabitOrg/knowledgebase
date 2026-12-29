@@ -13,7 +13,7 @@ After the source org is registered successfully, AutoRABIT Vault displays the co
 | **Environment Details**                                | Captures the source org name, Salesforce username, org type, login URL, and Salesforce API Version. |
 | **Salesforce Admin Setup**                             | Provides the Salesforce-side setup checklist for creating and configuring the External Client App.  |
 | **Enter Credentials**                                  | Stores the Client ID and Client Secret generated in Salesforce for secure authorization.            |
-| **Authorize AutoRABIT** **Vault to Access Salesforce** | Redirects to Salesforce, requests access, and returns to AutoRABIT Vault after access is approved.  |
+| **Authorize AutoRABIT Vault to Access Salesforce** | Redirects to Salesforce, requests access, and returns to AutoRABIT Vault after access is approved.  |
 | **Validation & Confirmation**                          | Tests the API connection and completes the registration when validation succeeds.                   |
 
 ## Start Source Org Registration
@@ -71,7 +71,7 @@ Once the Salesforce setup is complete, AutoRABIT Vault displays the Enter Creden
 AutoRABIT Vault also displays guidance for locating the required values in Salesforce. The Client ID and Client Secret are available from the External Client App details after the consumer credentials are revealed in Salesforce.
 
 {% hint style="info" %}
-**Note**: A dedicated Salesforce integration account is recommended for API integrations. This provides better audit trails, permission control, and stability when personal accounts change
+**Note**: A dedicated Salesforce integration account is recommended for API integrations. This provides better audit trails, permission control, and stability when personal accounts change.
 {% endhint %}
 
 <figure><img src="../../../.gitbook/assets/15 (8).png" alt=""><figcaption></figcaption></figure>

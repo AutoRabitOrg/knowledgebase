@@ -11,7 +11,7 @@ AutoRABIT Vault can restore/replicate knowledge data `Knowledge__kav` records wi
 ### Point to Consider <a href="#point-to-consider" id="point-to-consider"></a>
 
 * Knowledge Articles should exist in your Salesforce org.
-* Restoring of the KAV (knowledge objects) to be always processed in a different job.
+* Always restore KAV (knowledge) objects in a separate job.
 * To restore/replicate other metadata/data objects, run a different job, including all the required metadata and data objects.
 
 ### Process <a href="#process" id="process"></a>
@@ -20,7 +20,7 @@ To restore Knowledge data objects with AutoRABIT Vault, follow the steps below:
 
 > Similar steps are to be followed for **replicating** KAV objects in Vault. Replicate the KAV objects by navigating to the `Replicate` module.
 
-1. Login to your **AutoRABIT Vault** account and navigate to the **`Restore`** module.
+1. Log in to your **AutoRABIT Vault** account and navigate to the **`Restore`** module.
 2. In the **`Restore`** page, select your **`Salesforce org`** configured with KAV objects.
 
 <figure><img src="../../../../.gitbook/assets/image (261).png" alt=""><figcaption></figcaption></figure>
@@ -55,7 +55,7 @@ If you choose to deploy KAV objects along with other metadata/data objects, the 
 
 13. On the **`Selected Data To Restore`** screen, enter the **label** of your choice or leave the auto-generated default label.
 14. Specify the **batch size** for components to retrieve records.
-15. Choose the recipients from the **`Email notification`** dropdown of who should receive notifications whenever the action is performed. The currently logged-in recipient will automatically be checked by default.
+15. Choose the recipients from the **`Email notification`** dropdown who should receive notifications whenever the action is performed. The currently logged-in recipient will automatically be checked by default.
 16. Select the criteria for performing the restore and click on **`Restore Now`**.
 
 <figure><img src="../../../../.gitbook/assets/image (264).png" alt="" width="563"><figcaption></figcaption></figure>

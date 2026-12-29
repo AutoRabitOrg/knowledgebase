@@ -11,7 +11,7 @@ When creating an analysis project from GitHub or Bitbucket repository in [CodeSc
 
 ### Pull Requests <a href="#pull-requests" id="pull-requests"></a>
 
-If you have set your main branch to master, any relevant pull request will be analyzed when it is created and updated every time. The results will be displayed on the same page as your main branch analysis under the branches’ dropdown menu.
+If you have set your main branch to master, any relevant pull request will be analyzed when it is created and every time it is updated. The results will be displayed on the same page as your main branch analysis under the branches’ dropdown menu.
 
 #### Salesforce <a href="#salesforce" id="salesforce"></a>
 
@@ -39,6 +39,6 @@ On your **Project Analysis** page, go to **Project Setting > Branches and Pull r
 
 <figure><img src="../../../../.gitbook/assets/Comparision status.png" alt="" width="563"><figcaption></figcaption></figure>
 
-Here you can view the branch and its Quality Gate status. Any new branch added this way will be automatically deleted after 30 days if not analyzed..
+Here you can view the branch and its Quality Gate status. Any new branch added this way will be automatically deleted after 30 days if not analyzed.
 
 If you have any further questions about CodeScan Cloud, please [contact us](https://www.codescan.io/contact/).

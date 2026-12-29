@@ -29,7 +29,7 @@ The filter bar has **Organization**, **Source** and **Asset type**; the **Filter
 | **Occurrences** | Open occurrences in the group. Sortable.                                                              |
 | **Assessed**    | When the assessment was recorded. Sortable.                                                           |
 
-Click **Inspect occurrences** on a group to list its occurrences (**Location**, **Application**, **Status on branch**, **Assessed**), and **Back to groups** to return. **Status on branch** is **New**, **Reopened**, **Already open**, or shows an exception request. Above the list, Refresh reloads it, Columns chooses the columns shown and Export this page downloads the current page.
+Click **Inspect occurrences** on a group to list its occurrences (**Location**, **Application**, **Status on branch**, **Assessed**), and **Back to groups** to return. **Status on branch** is **New**, **Reopened**, **Already open**, or shows an exception request. Above the list, **Refresh** reloads it, **Columns** chooses the columns shown and **Export this page** downloads the current page.
 
 ## Finding detail
 
@@ -47,7 +47,7 @@ Another person with edit access to the application decides the request. An appro
 
 ## Time to fix
 
-The **Time to fix** sub-tab estimates the work to fix the open findings: **By severity and category**, **By rule** (with **Per finding** effort and an **Auto-fix** tag) and **By application**. Select a severity in By severity and category to estimate only that severity. Findings under an approved exception are left out, and a day is 8 working hours. See [Platform Analysis Findings](../platform-analysis/findings.md) for the columns.
+The **Time to fix** sub-tab estimates the work to fix the open findings: **By severity and category**, **By rule** (with **Per finding** effort and an **Auto-fix** tag) and **By application**. Select a severity in **By severity and category** to estimate only that severity. Findings under an approved exception are left out, and a day is 8 working hours. See [Platform Analysis Findings](../platform-analysis/findings.md) for the columns.
 
 ## Exceptions
 

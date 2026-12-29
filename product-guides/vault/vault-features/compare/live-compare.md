@@ -9,7 +9,7 @@ To compare a backup with live Salesforce data:
 
 ### **Step-By-Step Guide: Live Compare**
 
-1. Click on the “Job Configs” section under the “Compare” module to observer the list of backups available for compare operations.
+1. Click on the “Job Configs” section under the “Compare” module to observe the list of backups available for compare operations.
 2.  Select a backup to perform a “Live Compare” operation.
 
 
@@ -18,7 +18,7 @@ To compare a backup with live Salesforce data:
 3. On selecting the object, observe the details of Snapshot1 and Snapshot2.
 4. Snapshot1 represents the backup selected for the comparison to be performed against the “LIVE ORG”.
 5. The label Snapshot2 will not display any data in it until the live compare is initiated.
-6. After selecting the required backup. Click “LIVE COMPARE” to initiate the compare operation.
+6. After selecting the required backup, click “LIVE COMPARE” to initiate the compare operation.
 7. The live compare operation will fetch and display the objects in the next screen.
 8. Observe the Snapshot2, which says **“Live Data”**.
 9.  Choose the object to perform the compare operation on.
@@ -36,7 +36,7 @@ To compare a backup with live Salesforce data:
     ![](<../../../../.gitbook/assets/Unknown image (188)>)
 
     ![](<../../../../.gitbook/assets/Unknown image (189)>)
-12. **The “Clickable Object” and the “Fields To Compare” is useful to specify the fields that should be part of the compare operation.**
+12. **The “Clickable Object” and the “Fields To Compare” are useful to specify the fields that should be part of the compare operation.**
     1. **Only the fields selected under these will be part of the compare operation.** Click on the “COMPARE” button to initiate the compare operation.
 13.
 
@@ -47,9 +47,9 @@ To compare a backup with live Salesforce data:
 
     ![](<../../../../.gitbook/assets/Unknown image (191)>)
 15. Observe the following fields on the screen:
-    1. **Label(required field):** Enter a label for the job
+    1. **Label (required field):** Enter a label for the job
     2. **Preserve the result for:** Will specify the retention period for the Compare results. _**The minimum retention period is for “7 Days” and the maximum retention period for the Compare results will be for “30 Days” only.**_
-    3. Description: Allows to enter a fitting description for the job.
+    3. Description: Allows you to enter a fitting description for the job.
 16. Click **“SAVE”** on entering all the required details.
 17. Clicking “SAVE” will show a pop-up saying, “Comparison is initiated successfully. Notification will be sent to your email once the comparison is completed.”
 18. Once the Compare job is completed, an email will be triggered to the user.
@@ -60,7 +60,7 @@ To compare a backup with live Salesforce data:
 
     ![](<../../../../.gitbook/assets/Unknown image (192)>)
 21. The recently triggered job will be initially in progress, until the job run is completed.
-22. Once the jobs run is completed successfully, a blue tick”![Tick with solid fill](data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAsAAAAPCAYAAAAyPTUwAAAAAXNSR0IArs4c6QAAAHhlWElmTU0AKgAAAAgABQESAAMAAAABAAEAAAEaAAUAAAABAAAASgEbAAUAAAABAAAAUgEoAAMAAAABAAIAAIdpAAQAAAABAAAAWgAAAAAAAACQAAAAAQAAAJAAAAABAAKgAgAEAAAAAQAAAAugAwAEAAAAAQAAAA8AAAAA0dUkjgAAAAlwSFlzAAAWJQAAFiUBSVIk8AAAAPdJREFUKBVjYBgFJISA284X3A77/7OAtDDh05d87ru8jLDAfAXOT25gxQ3//zOFrrrKhq4p7sI36f8M/ycxMv2XZ2RjegBWfPfEc3U+JaXIpCOveWEa0s580mD+/X/W/3//Of//ZYycb8R7DSTHwsTGz/Xv3590Bk5uneRjH9t/szHp/2ZkbmRg/H+N4S9j6zwzjscwQ1i+GXFd4Dr9ZQIzw/8yRnb2/8z//+gxMPy/8+fP787F5gJwhSANjCAC5O4HJz7YMbNzdf7782sH059/E+da8b8DySEDsGKQAEjD4+sfZH/9FnizWJ/xK7IirGyQBqwSUEEAnmpeCMrHoKEAAAAASUVORK5CYII=)” will be displayed at the status of the triggered job.
+22. Once the job run is completed successfully, a blue tick”![Tick with solid fill](data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAsAAAAPCAYAAAAyPTUwAAAAAXNSR0IArs4c6QAAAHhlWElmTU0AKgAAAAgABQESAAMAAAABAAEAAAEaAAUAAAABAAAASgEbAAUAAAABAAAAUgEoAAMAAAABAAIAAIdpAAQAAAABAAAAWgAAAAAAAACQAAAAAQAAAJAAAAABAAKgAgAEAAAAAQAAAAugAwAEAAAAAQAAAA8AAAAA0dUkjgAAAAlwSFlzAAAWJQAAFiUBSVIk8AAAAPdJREFUKBVjYBgFJISA284X3A77/7OAtDDh05d87ru8jLDAfAXOT25gxQ3//zOFrrrKhq4p7sI36f8M/ycxMv2XZ2RjegBWfPfEc3U+JaXIpCOveWEa0s580mD+/X/W/3//Of//ZYycb8R7DSTHwsTGz/Xv3590Bk5uneRjH9t/szHp/2ZkbmRg/H+N4S9j6zwzjscwQ1i+GXFd4Dr9ZQIzw/8yRnb2/8z//+gxMPy/8+fP787F5gJwhSANjCAC5O4HJz7YMbNzdf7782sH059/E+da8b8DySEDsGKQAEjD4+sfZH/9FnizWJ/xK7IirGyQBqwSUEEAnmpeCMrHoKEAAAAASUVORK5CYII=)” will be displayed at the status of the triggered job.
 
 
 

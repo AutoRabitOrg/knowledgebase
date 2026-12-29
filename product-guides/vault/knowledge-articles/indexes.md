@@ -1,6 +1,6 @@
 # Indexes
 
-Indexes are critical in Salesforce for improving the performance of data retrieval, especially when dealing with large volumes of records. Salesforce uses multi-tenant architecture, meaning multiple customers share the same infrastructure, so query efficiency is extremely important. Indexes play a crucial role in databases for improving performance, especially in querying large datasets, by using Indexing on Salesforce objects, we can achieve faster data retrieval, improved query performance, reduced load on large objects, and enhanced sorting and filtering functionality.
+Indexes are critical in Salesforce for improving the performance of data retrieval, especially when dealing with large volumes of records. Salesforce uses multi-tenant architecture, meaning multiple customers share the same infrastructure, so query efficiency is extremely important. Indexes play a crucial role in databases for improving performance, especially when querying large datasets. By using indexes on Salesforce objects, you can achieve faster data retrieval, improved query performance, reduced load on large objects, and enhanced sorting and filtering functionality.
 
 By effectively using Indexes on Salesforce objects, we can achieve efficiency in AutoRABIT Vault Backup, Compare operations, and Live replication of Salesforce orgs.
 

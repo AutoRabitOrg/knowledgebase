@@ -5,7 +5,7 @@ description: AWS Lambda
 # Lambda Functions
 
 {% hint style="info" %}
-o start scanning the functions, a schedule with the **`AWS Lambda Analysis`** job type has to be created - [Schedule Configuration](../schedule-configuration.md)
+To start scanning the functions, a schedule with the **`AWS Lambda Analysis`** job type has to be created - [Schedule Configuration](../schedule-configuration.md)
 {% endhint %}
 
 #### What Is Scanned <a href="#what-is-scanned" id="what-is-scanned"></a>

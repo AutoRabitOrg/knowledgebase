@@ -11,13 +11,13 @@ When you create an analysis project from Salesforce, the org or sandbox you auth
 
 <figure><img src="../../../../.gitbook/assets/PA Edit 4.7.png" alt="" width="563"><figcaption></figcaption></figure>
 
-3. Click on![](<../../../../.gitbook/assets/image (419).png>)button to add a new branch.
+3. Click on the ![](<../../../../.gitbook/assets/image (419).png>) button to add a new branch.
 
 <figure><img src="../../../../.gitbook/assets/SFAddBranch 4.8.png" alt=""><figcaption></figcaption></figure>
 
 4. Assign a name to your branch and choose the branch type:
 
-* **Comparison Branch:** This branch determines only the recent issues in a project branch based on comparing with the standard branch in your project.
+* **Comparison Branch:** This branch shows only the recent issues in a project branch, compared with the standard branch in your project.
 * **Standard Branch:** This branch will have your project's entire history and dashboards.
 
 <figure><img src="../../../../.gitbook/assets/SFNewBranch 4.9.png" alt="" width="563"><figcaption></figcaption></figure>
@@ -47,7 +47,7 @@ codescan.comparison.branches
 
 The comparison branches feature is enabled automatically when you:
 
-* create new comparison branch via CodeScan user interface inside project with Salesforce as the integration type or,
+* create a new comparison branch via the CodeScan user interface inside project with Salesforce as the integration type or,
 * run sonar-scanner or CodeScan SFDX utility with these two new scanner properties:
 
 > -Dsonar.comparison.branch=...\
@@ -89,18 +89,18 @@ On this page, you can:
 
 * View the branches you have created and segregated into master branches (including standalone branches) and comparison branches in two different tabs.
 * Delete all the branches except the main branch.
-* Renaming of the branch applies only to the main branch.
+* Rename the main branch (only the main branch can be renamed).
 
 #### Delete a branch <a href="#delete-a-branch" id="delete-a-branch"></a>
 
-For example, to delete a comparison branch, navigate to the **Comparisons Branches** tab, click on <img src="../../../../.gitbook/assets/image (2355).png" alt="" data-size="line">icon and click on **Delete Comparison Branch**. Note that this process cannot be undone.
+For example, to delete a comparison branch, navigate to the **Comparisons Branches** tab, click on <img src="../../../../.gitbook/assets/image (2355).png" alt="" data-size="line"> icon and click on **Delete Comparison Branch**. Note that this process cannot be undone.
 
 <figure><img src="../../../../.gitbook/assets/image (425).png" alt=""><figcaption></figcaption></figure>
 
 #### Rename the main branch <a href="#rename-the-main-branch" id="rename-the-main-branch"></a>
 
 To update the name of the main branch, navigate to the **Branches** tab, and look for the main branch.\
-Click on <img src="../../../../.gitbook/assets/image (2355).png" alt="" data-size="line">icon under the **Actions** tab and click on **Rename branch**.
+Click on <img src="../../../../.gitbook/assets/image (2355).png" alt="" data-size="line"> icon under the **Actions** tab and click on **Rename branch**.
 
 <figure><img src="../../../../.gitbook/assets/Rename Main.png" alt=""><figcaption></figcaption></figure>
 

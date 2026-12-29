@@ -20,7 +20,7 @@ This option is useful when:
 
 ### How can I connect and sync metadata between two Salesforce orgs? <a href="#how-can-i-connect-and-sync-metadata-between-two-salesforce-orgs" id="how-can-i-connect-and-sync-metadata-between-two-salesforce-orgs"></a>
 
-To perform org synchronization, follow the below steps:
+To perform org synchronization, follow the steps below:
 
 1. Log in to your ARM account.
 2. Click on the **`Deployment`** tile on the left side of the screen.
@@ -43,7 +43,7 @@ To perform org synchronization, follow the below steps:
 
 6.  On the next screen, you can:
 
-    * view the metadata list included in both source and target org
+    * view the metadata list included in both the source and target orgs
     * add or delete metadata components to/from the target org
     * view the metadata member's difference report (if any)
 
@@ -51,8 +51,8 @@ To perform org synchronization, follow the below steps:
 
     <figure><img src="../../../../.gitbook/assets/image (1220).png" alt=""><figcaption></figcaption></figure>
 7. Once done with your selection, click on **`Synchronize Orgs`**.
-8. On the next screen, check the **`Validate Deployment`** checkbox to verify whether the synchronization process will be successful or get failed. This is optional.
-9. Select the **`Apex Test Level`** to validate your deployment. For detailed information on each apex test level, refer to the article: [Apex Unit Tests](apex-unit-tests.md)
+8. On the next screen, check the **`Validate Deployment`** checkbox to verify whether the synchronization process will succeed or fail. This is optional.
+9. Select the **`Apex Test Level`** to validate your deployment. For detailed information on each Apex test level, refer to the article: [Apex Unit Tests](apex-unit-tests.md)
 
 <figure><img src="../../../../.gitbook/assets/image (1221).png" alt="" width="516"><figcaption></figcaption></figure>
 
@@ -61,7 +61,7 @@ To perform org synchronization, follow the below steps:
 
 #### More information on the Org Synchronization Summary page <a href="#more-information-on-the-org-synchronization-summary-page" id="more-information-on-the-org-synchronization-summary-page"></a>
 
-Synchronization summary information such as label name, source org, destination org, and so on.. can be seen on the **`Org Synchronization History`** page.
+Synchronization summary information such as label name, source org, destination org, and so on, can be seen on the **`Org Synchronization History`** page.
 
 <figure><img src="../../../../.gitbook/assets/image (1222).png" alt=""><figcaption></figcaption></figure>
 
@@ -72,7 +72,7 @@ Synchronization summary information such as label name, source org, destination 
 <figure><img src="../../../../.gitbook/assets/image (1224).png" alt="" width="503"><figcaption></figcaption></figure>
 
 2. **`Delete:`** Click on the![](<../../../../.gitbook/assets/image (1225).png>)icon to delete a sync process. A confirmation message is displayed asking whether you want to delete the label. This process cannot be undone.
-3. **`Schedule:`** Click the![](<../../../../.gitbook/assets/image (1226).png>)icon to set up when you want to carry out the org synchronization process. On the scheduled date and time, the org synchronization process runs automatically, and voila, you have a repeating schedule.
+3. **`Schedule:`** Click the![](<../../../../.gitbook/assets/image (1226).png>)icon to set up when you want to carry out the org synchronization process. On the scheduled date and time, the org synchronization process runs automatically, so you have a repeating schedule.
 4. **`Run:`** Click the![](<../../../../.gitbook/assets/image (1227).png>)icon to rerun the org synchronization process.
 5.  **`Status:`**&#x53;tatus of the synchronization process, i.e., successful or failed.
 

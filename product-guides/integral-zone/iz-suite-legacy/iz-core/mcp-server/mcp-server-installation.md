@@ -11,7 +11,7 @@
 
 1. The HTTP MCP server is available at http(s)://\<YOUR\_HOST\_NAME>/mcp as soon as the IZ Server is running.
 2. In a multi-tenant installation, use the tenant's hostname. The tenant is identified from the service URL sent by the MCP client; see [HTTP MCP Server Configuration](http-mcp-server-configuration.md).
-3. To check the list of available tools check available tools section
+3. To see the list of available tools, check the available tools section
 
 
 
@@ -30,14 +30,14 @@ The **`MCPServerMonitorSchedule`** entry under **`Audit`** -> **`Scheduler Audit
 ### Enabling / Starting MCP Server (only till 1.4.2 version)
 
 1. Navigate to **`Audit`** -> **`Scheduler Audit Logs`**
-2. Click on the **`Enable Schedule`** action item against **`MCPServerMonitorSchedule`** to start the MCP Sever.
+2. Click on the **`Enable Schedule`** action item against **`MCPServerMonitorSchedule`** to start the MCP Server.
 3. Once the schedule is enabled, the HTTP MCP server can be accessed at http(s)://\<YOUR\_HOT\_NAME>/mcp
-4. To check the list of available tools check available tools section
+4. To see the list of available tools, check the available tools section
 
 ### Stopping MCP Server (only till 1.4.2 version)
 
 1. Navigate to **`Audit`** -> **`Scheduler Audit Logs`**
-2. Click on the **`Disable Schedule`** action item to stop the MCP Sever.
+2. Click on the **`Disable Schedule`** action item to stop the MCP Server.
 
 ### See Also
 

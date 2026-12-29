@@ -4,7 +4,7 @@
 
 ### **Introduction**
 
-Salesforce, a highly customizable and dynamic CRM platform, presents unique challenges in data backup and recovery. Unlike traditional SQL databases, Salesforce does not offer straightforward methods to export and restore entire datasets, making full recovery of data nearly impossible under current constraints. This document aims to elucidate the challenges, best practices, and effective strategies for Salesforce data backup and recovery.
+Salesforce, a highly customizable and dynamic CRM platform, presents unique challenges in data backup and recovery. Unlike traditional SQL databases, Salesforce does not offer straightforward methods to export and restore entire datasets, making full recovery of data nearly impossible under current constraints. This document explains the challenges, best practices, and effective strategies for Salesforce data backup and recovery.
 
 ### **Shared Responsibility for Data Security**
 
@@ -97,12 +97,12 @@ This structured approach ensures files are properly attached to Email Messages d
 ### Backup Best Practices
 
 1. Configure your full backup, which includes all the Objects (standard and custom) in Salesforce org. The recommended frequency is weekly, preferably on the weekend.
-2. Configure backup for Special objects like history, system, audit logs, and KAV objects every week. Can be set to a daily basis, if needed.
+2. Configure backup for Special objects like history, system, audit logs, and KAV objects every week. You can set it to daily, if needed.
 3. Configure incremental backups to include all the objects in Salesforce. The recommended frequency for this backup is daily.
 4. Configure the scheduled time for full and incremental backups with enough of a time gap between them to avoid any bottlenecks in Salesforce, which may be caused due to queries being executed on the same objects in parallel.
 5. Create backup schedules that are in sync with your production deployment schedules. Back up your entire production instance or relevant instance data before deploying to a production instance.
 6. Identify a set of business-critical objects. Configure a backup specifically to include these objects to run at higher frequency levels (recommended frequency is multiple times a day) depending on RPO and RTO requirements.
-7. Use the option to exclude formula fields in case of objects with a large number of fields, without which Salesforce queries may be errorred out or give results slowly.
+7. Use the option to exclude formula fields in case of objects with a large number of fields, without which Salesforce queries may fail with errors or return results slowly.
 8. Configure email addresses of users who need to be notified upon completion or failure of backups. (By default, the user who configured the backup will be notified automatically).
 9. Go through logs and results of backups every week to ensure that automated backups are happening as expected.
 10. Adjust frequency and scheduled time of backup configurations based on API call limit and API call consumption by other systems.

@@ -10,14 +10,14 @@
 
 **New Metadata Rules**
 
-* **BETA metadata ruleset added**: our beta metadata ruleset has been added to this release. Currently, you will find rules covering security settings, custom fields, permissions, and record type ID's. This edition also includes a setting to define the metadata types to be downloaded. Find out more here for CodeScan Cloud and here for a Self Hosted package.xml file.
+* **BETA metadata ruleset added**: our beta metadata ruleset has been added to this release. Currently, you will find rules covering security settings, custom fields, permissions, and record type IDs. This edition also includes a setting to define the metadata types to be downloaded. Find out more here for CodeScan Cloud and here for a Self Hosted package.xml file.
 
 **New Apex Rules**
 
 * **Aura Controller Naming**: Aura Controllers should adhere to certain naming conventions. Only classes linked to a page as a controller or extension are considered.
 * **Track Usage of @SuppressWarnings**: overuse of the @SupressWarnings annotation can mean issues in your code are not picked up. This rule flags each usage to make sure it is needed.
 * **Track Usage of //NOSONAR**: overuse of the //NOSONAR rule suppression can mean issues in your code are not picked up. This rule flags each usage to make sure it is needed.
-* **Static can not be used in Inner Class (v4.4.5**): Static can only be used on fields, properties, and methods of top-level classes only.
+* **Static can not be used in Inner Class (v4.4.5)**: Static can only be used on fields, properties, and methods of top-level classes only.
 * **Avoid using Tab Characters Check (v4.4.5)**: Checks that there are no tab characters ('\t') in the source code.
 
 **New Visualforce Rules**

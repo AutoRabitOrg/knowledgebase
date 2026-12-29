@@ -10,8 +10,8 @@
 
 1. Navigate to **`IZ Eye`** -> **`Azure`**-> **`Azure Logic Apps`**. Overview includes -&#x20;
    1. **`Name`** - Name of the Logic App
-   2. **`Organization`** - Subscription to which the app belongs to
-   3. **`Environment`** - Resource Group to which the app belongs to
+   2. **`Organization`** - Subscription to which the app belongs
+   3. **`Environment`** - Resource Group to which the app belongs
 2. Click on the **`Plus`** icon to view the details&#x20;
 3. Summary details include -
    1. **`Total Issues`** - Indicates total number of issues once the application is scanned

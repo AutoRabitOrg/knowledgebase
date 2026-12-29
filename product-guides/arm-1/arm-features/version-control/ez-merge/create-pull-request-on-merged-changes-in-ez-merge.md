@@ -19,7 +19,7 @@ Navigate to **Version Control → ez-Merge** and select the required source and 
 
 <figure><img src="../../../../../.gitbook/assets/image (5124).png" alt=""><figcaption></figcaption></figure>
 
-Select the required Merge Type Such as Single Revision, Entire Branch,Commit Label, Release Label, ALM Label.
+Select the required Merge Type, such as Single Revision, Entire Branch, Commit Label, Release Label, or ALM Label.
 
 <figure><img src="../../../../../.gitbook/assets/image (5125).png" alt=""><figcaption></figcaption></figure>
 

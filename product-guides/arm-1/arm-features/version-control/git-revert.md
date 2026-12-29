@@ -14,9 +14,9 @@ The following users will have the privilege to revert commits in AutoRABIT:
 
 ### How to Revert a Commit in AutoRABIT? <a href="#how-to-revert-a-commit-in-autorabit" id="how-to-revert-a-commit-in-autorabit"></a>
 
-To revert a commit, simply click on three dots at the end of any commit from the **Commit History** page and select **Revert commit** from the drop-down. After that, you'll be asked to confirm that you want to reverse the commit and if you say yes, the commits will be reversed.
+To revert a commit, simply click on the three dots at the end of any commit from the **Commit History** page and select **Revert commit** from the drop-down. After that, you'll be asked to confirm that you want to reverse the commit and if you say yes, the commits will be reversed.
 
-The **New EZ-Commit** screen is best viewed when the zoom setting is set to **75%** on your chrome/firefox browser.
+The **New EZ-Commit** screen is best viewed when the zoom setting is set to **75%** on your Chrome/Firefox browser.
 
 <figure><img src="../../../../.gitbook/assets/ezcommit-02-commit-actions-menu.png" alt=""><figcaption></figcaption></figure>
 
@@ -42,6 +42,6 @@ The revert feature will revert the changes of a given commit, and it will compar
 
 <figure><img src="../../../../.gitbook/assets/image (1395).png" alt=""><figcaption></figcaption></figure>
 
-The next screen is the **Resolve Conflicts** screen, where you can see the files that are in conflict on the left side under the Conflicted Files section. Either you can download the conflict files in your local system, resolve them and upload them again and proceed with the commit or you can use the AutoRABIT inline editor to resolve the conflicted files. [Merge Conflicts](../../../arm/arm-features/version-control/ez-merge/merge-conflicts.md).
+The next screen is the **Resolve Conflicts** screen, where you can see the files that are in conflict on the left side under the Conflicted Files section. Either you can download the conflict files in your local system, resolve them and upload them again and proceed with the commit or you can use the AutoRABIT inline editor to resolve the conflicted files. For more information, see [Merge Conflicts](../../../arm/arm-features/version-control/ez-merge/merge-conflicts.md).
 
 <figure><img src="../../../../.gitbook/assets/image (1396).png" alt=""><figcaption></figcaption></figure>

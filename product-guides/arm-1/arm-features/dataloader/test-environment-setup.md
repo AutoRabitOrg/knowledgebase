@@ -32,7 +32,7 @@ The ARM test environment enables efficient data transfer from CSV files into des
 8.  After adding the file, click upload file to upload the file
 
     <figure><img src="../../../../.gitbook/assets/14 - Test Environment Setup.png" alt=""><figcaption></figcaption></figure>
-9.  To indicate the progress of the upload, a progress bar will be displayed. On successfull upload, a success message will be displayed
+9.  To indicate the progress of the upload, a progress bar will be displayed. On successful upload, a success message will be displayed
 
     <figure><img src="../../../../.gitbook/assets/15 - Test Environment Setup.png" alt=""><figcaption></figcaption></figure>
 10. Auto-Map Fields – Master Object
@@ -81,7 +81,7 @@ The ARM test environment enables efficient data transfer from CSV files into des
     <figure><img src="../../../../.gitbook/assets/22 - Test Environment Setup.png" alt=""><figcaption></figcaption></figure>
 17. #### View Job in Test Environment List
 
-    * Clicking "Save" will redirect to the "Test Environment" dashboard..
+    * Clicking "Save" will redirect to the "Test Environment" dashboard.
     * The newly created job appears in the list under the configured group.
     * Under **Actions**, click the **eye icon** to view job summary.
 

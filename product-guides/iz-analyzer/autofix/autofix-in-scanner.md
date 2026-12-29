@@ -51,7 +51,7 @@ Following parameters can be passed as system properties to API scanner.
 
 ### Multiple Plugins Scanning the Same Project
 
-While scanning the Mule projects, by default Mule and API Analyzer plugins would report the static code analysis issues. If there are any other open source plugins scanning files in the same project, then the **`Background Task`** might fail in the server with an error \_ Source of file has less/more lines than expected\_ .
+While scanning the Mule projects, by default Mule and API Analyzer plugins would report the static code analysis issues. If there are any other open source plugins scanning files in the same project, the **`Background Task`** might fail in the server with an error _Source of file has less/more lines than expected_.
 
 As a resolution the scanner command should be executed again without **`analyzer.<plugin>.auto.fix.all`** system property.
 

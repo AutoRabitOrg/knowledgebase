@@ -7,7 +7,7 @@ Taking a backup of the current database before upgrading plugins is strongly adv
 ### Update Plugin
 
 1. Go to **`SONAR_HOME/extensions/plugins`** to remove the old version of plugins. Either api-analyzer-plugin-x.x.jar or mule-analyzer-plugin-x.x.jar.
-2. Copy the latest plugin jar files (either api-analyzer-plugin-x.x.jar or mule-analyzer-plugin-x.x.jar) to **`SONAR_HOME/extensions/plugins` .**
+2. Copy the latest plugin jar files (either api-analyzer-plugin-x.x.jar or mule-analyzer-plugin-x.x.jar) to **`SONAR_HOME/extensions/plugins`**.
 3. Restart [SonarQube™](https://www.sonarqube.org) server.
 
 {% hint style="info" %}

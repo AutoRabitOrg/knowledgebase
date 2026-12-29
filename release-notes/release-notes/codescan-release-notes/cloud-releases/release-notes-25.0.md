@@ -26,10 +26,10 @@ Component details are listed in their corresponding sections within this documen
     \
     This enhancement provides an alternative for the rule by adding a parameter to ignore checks for the variable passed to the RunAs method.\
     \
-    The implantation of this enhancement is via a parameter which defines an execution:
+    The implementation of this enhancement is via a parameter which defines an execution:
 
-    * \*Parameter name\*: checkRunAsOnly
-    * \*Parameter desc\*: When true, this parameter tests only if RunAs is used in the method, not the arguments passed to it.\\
+    * **Parameter name**: checkRunAsOnly
+    * **Parameter desc**: When true, this parameter tests only if RunAs is used in the method, not the arguments passed to it.\\
 
     Note that the parameter default is false.
 
@@ -126,7 +126,7 @@ There are no new rules associated with this release.
 
 Several customers reported an issue when selecting a project in the new Project Search Window.
 
-This updated fully remediates this reported issue.
+This update fully remediates this reported issue.
 
 Further, we have validated the CodeScan export issue is resolved via the following scenario:
 
@@ -138,7 +138,7 @@ Further, we have validated the CodeScan export issue is resolved via the followi
 
 <figure><img src="../../../../.gitbook/assets/Screenshot 2025-01-31 at 3.44.50 PM.png" alt="" width="563"><figcaption><p>Error Msg</p></figcaption></figure>
 
-This was occurring when a user who had previously been either an Auth0 user or an SQ native user was attempting to log in via SAML, but the user is not part of the SAML org. This was occurring because CodeScan had been operating under the assumption that the user had previously logged in to CodeScan at least one time previously.
+This was occurring when a user who had previously been either an Auth0 user or an SQ native user was attempting to log in via SAML, but the user is not part of the SAML org. This was occurring because CodeScan had been operating under the assumption that the user had logged in to CodeScan at least once before.
 
 This assumption, which triggered the issue, has been fully corrected with this fix.
 
@@ -188,7 +188,7 @@ Component details are listed in their corresponding sections within this documen
    * **nCino Custom Fields with Duplicate Names**: Avoid naming conflicts with existing Managed Package Fields to minimize the risk of errors and conflicts within the system, ultimately enhancing system stability and reliability.
    * **nCino Data Integration User Configuration**: The Data Integration user is authenticated for background jobs such as nightly batched updates of records. Configure this user’s Permission Sets correctly to ensure updates by the Data Integration User don't execute additional tasks.
    * **nCino Deprecated Fields**: Deprecated fields in an nCino environment are labeled with a '-D' to make the deprecation visible when configuring the environment. This rule is to identify the location when deprecated fields are used and should be addressed.
-   * **nCino Trigger Handler Framework**: The Trigger Handler Framework removes logic from Triggers and enforces consistency across the platform. There are many ways to create a Trigger Framework/Factory; however, the nCino Managed Package can save users time and effort. By levering the nCino Trigger Framework, users can control the execution of triggers at runtime to simplify existing customizations and logic.
+   * **nCino Trigger Handler Framework**: The Trigger Handler Framework removes logic from Triggers and enforces consistency across the platform. There are many ways to create a Trigger Framework/Factory; however, the nCino Managed Package can save users time and effort. By leveraging the nCino Trigger Framework, users can control the execution of triggers at runtime to simplify existing customizations and logic.
    * **System Bypass Logic – Flows**: System bypass logic is required for custom Flows. Checking for the Exclude Flows Permission Set allows the system to cease further processing of the Flow if it is found at the outset. This improves the efficiency of flow execution and reduces unnecessary processing steps.
    * **System Bypass Logic – Triggers**: System bypass logic is required for custom triggers. Checks for the Exclude Trigger Permission Set allow the system to cease further processing of the Trigger if it is found at the outset. This improves the efficiency of Trigger execution and reduces unnecessary processing steps.
    * **System Bypass Logic - Validation Rules**: System bypass logic is required for Validation Rules. Checks for the Exclude Validation Permission Set allow the system to cease further processing of the rule if it is found at the outset. This improves the efficiency of Validation Rule execution and reduces unnecessary processing steps.
@@ -197,9 +197,9 @@ Component details are listed in their corresponding sections within this documen
 
 1. **Enhanced rule “Avoid Untrusted/Unescaped Variables in DML Query" to account for potential SOQL injections when “queryWithBinds” is used.**\
    \
-   Historically, CodeScan has offered our “Avoid Untrusted/Unescaped Variables in DML Query” rule to inspect customer’s code and flag where there are SOQL injection possibilities. Recently, one of our customers performed a test and expected this rule to flag an issue in their code, but it did not. We determined that the rule should be enhanced for when “queryWithBinds” is used.\
+   Historically, CodeScan has offered our “Avoid Untrusted/Unescaped Variables in DML Query” rule to inspect customers’ code and flag where there are SOQL injection possibilities. Recently, one of our customers performed a test and expected this rule to flag an issue in their code, but it did not. We determined that the rule should be enhanced for when “queryWithBinds” is used.\
    \
-   Our engineering team utilized specifications within Salesforce documentation (specifically, [Help and Training Community](https://help.salesforce.com/s/articleView?id=release-notes.rn_apex_bind_var_soql.htm\&release=242\&type=5)) to consider only the query for executed with queryWithBinds() for vulnerability check and violation, avoiding the other parameters such as: (Map, accessLevel) and Database.queryWithBinds (query, bindVariablesMap, accessLevel).\
+   Our engineering team utilized specifications within Salesforce documentation (specifically, [Help and Training Community](https://help.salesforce.com/s/articleView?id=release-notes.rn_apex_bind_var_soql.htm\&release=242\&type=5)) to consider only the query executed with queryWithBinds() for vulnerability check and violation, avoiding the other parameters such as: (Map, accessLevel) and Database.queryWithBinds (query, bindVariablesMap, accessLevel).\
    \
    Example:
 
@@ -229,7 +229,7 @@ Verified after the rule enhancement was engineered that users are able to see th
    Recently, we added a search function to the dropdown on the CSV export page to allow users to search for the name of the project they wish to export.
 2. **Fixed issue with rule “Flow DML Should Not Be Called In Loops"**\
    \
-   Recently, we observed that the rule “Flow DML Should Not Be Called In Loops" throws a null pointer exception because of access of parent node without a null check. This fix corrects the issue. We verified the fix by testing and confirming that the rule now throws a violation as expected, and, additionally, we are no longer getting the null pointer exception.
+   Recently, we observed that the rule “Flow DML Should Not Be Called In Loops" throws a null pointer exception because of access of a parent node without a null check. This fix corrects the issue. We verified the fix by testing and confirming that the rule now throws a violation as expected, and, additionally, we are no longer getting the null pointer exception.
 3. **Fixed issue with tracking IDE usage in CodeScan UI**\
    \
    Over the last few months, we have made several enhancements that allow admins to track IDE adoption and usage. However, we recently learned that the tokens associated with AutoRABIT ARM users were also being logged in the same report. This fix removes ARM users from the IDE user reports.

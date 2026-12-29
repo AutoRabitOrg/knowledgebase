@@ -5,7 +5,7 @@ This guide will walk you through the steps necessary to export a **.CSV** report
 #### Requirements <a href="#requirements" id="requirements"></a>
 
 1. A Bash terminal (such as Git Bash)
-2. The [codescan-export tool](https://www.npmjs.com/package/codescan-export) (This can be acquired through Node.JS or git)
+2. The [codescan-export tool](https://www.npmjs.com/package/codescan-export) (This can be acquired through Node.js or git)
 3. Your CodeScan credentials:
    * [Organization Key](https://knowledgebase.autorabit.com/codescan/docs/finding-your-organization-keys)
    * [Project Key](https://knowledgebase.autorabit.com/codescan/docs/finding-your-project-key)
@@ -19,7 +19,7 @@ Enter the following command to see a list of options.
 codescan-export -h
 ```
 
-**Example, usage of the plugin to pull all issues:**
+**Example usage of the plugin to pull all issues:**
 
 {% code overflow="wrap" fullWidth="false" %}
 ```
@@ -27,7 +27,7 @@ codescan-export MyOrganizationKey MyProjectKey --token=MyToken -f C:/MyDirectory
 ```
 {% endcode %}
 
-**Example, usage of the plugin to pull all issues with the severity of blocker or critical:**
+**Example usage of the plugin to pull all issues with the severity of blocker or critical:**
 
 {% code overflow="wrap" %}
 ```

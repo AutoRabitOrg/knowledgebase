@@ -58,7 +58,7 @@ The Results tab provides options such as start or stop analysis, sync rules from
 
     \== Issue Fix Recommendation
 
-**`On The Fly Results`** precisely point out the problem in each file with line number, but many users might not be aware of the issue fix.\
+**`On The Fly Results`** precisely points out the problem in each file with a line number, but many users might not know how to fix the issue.\
 Issue fix recommendation helps to deal with this scenario with a detailed description and examples on how to fix the issue.
 
 1.  Double-click on any issue that needs a fix to open up the **`Rule Description`** view.\
@@ -92,7 +92,7 @@ This step assumes that the server details are configured well in advance as ment
 3.  Detailed logs of upload/scanner process will be displayed in **`console`** view <br>
 
     <figure><img src="../../../../../../.gitbook/assets/studio_upload_soanr_qube.png" alt=""><figcaption></figcaption></figure>
-4.  Results of analysis can be further explored in web application dashboard<br>
+4.  Results of analysis can be further explored in the web application dashboard<br>
 
     <figure><img src="../../../../../../.gitbook/assets/sonar_server_results.png" alt=""><figcaption></figcaption></figure>
 

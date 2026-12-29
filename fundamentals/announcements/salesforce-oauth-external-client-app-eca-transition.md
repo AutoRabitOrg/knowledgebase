@@ -22,7 +22,7 @@ This is a Salesforce platform change intended to modernize the integration and a
 
 ### Who is affected by this change?
 
-You may be impacted if you are using connected app and registering a new Salesforce org/sandbox in AutoRABIT’s products.If your Salesforce org is already connected to AutoRABIT’s products, you are not impacted.
+You may be impacted if you are using a Connected App and registering a new Salesforce org/sandbox in AutoRABIT’s products. If your Salesforce org is already connected to AutoRABIT’s products, you are not impacted.
 
 ### What happens if I try to register a new org today?
 

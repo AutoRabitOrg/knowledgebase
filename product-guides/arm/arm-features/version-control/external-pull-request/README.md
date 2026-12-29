@@ -33,12 +33,12 @@ The reviewer can:
 
 #### External Pull Request <a href="#external-pull-request" id="external-pull-request"></a>
 
-AutoRABIT allows you to create a **new pull request** to pull changes from another branch. For each pull request created inside AutoRABIT, you will have a link that will redirect you to GitHub/Bitbucket application externally where you can view the code changes, merge the changes and close the pull request. But, if there are problems with the proposed changes, they can post feedback in the pull request. Follow-up commits will show up right next to the relevant comments.
+AutoRABIT allows you to create a **new pull request** to pull changes from another branch. For each pull request created inside AutoRABIT, you will have a link that will redirect you to GitHub/Bitbucket application externally where you can view the code changes, merge the changes and close the pull request. But, if there are problems with the proposed changes, feedback can be posted in the pull request. Follow-up commits will show up right next to the relevant comments.
 
 There is also a provision to approve the pull request within the AutoRABIT application as well.
 
 {% hint style="info" %}
-**Important Note:** AutoRABIT users with the pull request reviewer option enabled and a reviewer role in version control (Github/Bitbucket/Azure Cloud) can be added as external pull request reviewers.
+**Important Note:** AutoRABIT users with the pull request reviewer option enabled and a reviewer role in version control (GitHub/Bitbucket/Azure Cloud) can be added as external pull request reviewers.
 {% endhint %}
 
 ### Before You proceed for External Pull Request <a href="#before-you-proceed-for-external-pull-request" id="before-you-proceed-for-external-pull-request"></a>
@@ -62,7 +62,7 @@ There is also a provision to approve the pull request within the AutoRABIT appli
 
 3. Click **Save**.
 4. Next, go to the **Version Control Repository** page.
-5. On this page, select your [**Version Control Repository**](../) from which you like to enable the pull request support.
+5. On this page, select your [**Version Control Repository**](../) for which you would like to enable the pull request support.
 
 <figure><img src="../../../../../.gitbook/assets/image (1506).png" alt=""><figcaption></figcaption></figure>
 
@@ -102,7 +102,7 @@ Pull requests are a mechanism for a developer to notify team members that they h
 
 <figure><img src="../../../../../.gitbook/assets/image (1509).png" alt=""><figcaption></figcaption></figure>
 
-6. Leave the remaining field as default and click on the **Next** button to proceed ahead.
+6. Leave the remaining fields at their defaults and click the **Next** button to proceed.
 7. On the next page, select the metadata components and their members to be committed to the Version Control branch. Click **Next**.
 
 <figure><img src="../../../../../.gitbook/assets/image (1510).png" alt=""><figcaption></figcaption></figure>
@@ -114,22 +114,22 @@ Pull requests are a mechanism for a developer to notify team members that they h
     * Enter the **Commit Comment**. This is a mandatory step.
 
     <figure><img src="../../../../../.gitbook/assets/image (1511).png" alt="" width="563"><figcaption></figcaption></figure>
-9. Under **Create a Pull Request** section, choose where you like to commit i.e., in your base branch, or create a new branch and commit under it.
+9. Under **Create a Pull Request** section, choose where you want to commit, i.e., in your base branch, or create a new branch and commit under it.
 10. To create a new branch and later commit the changes, enter the new branch name.
 11. Give the Pull Request a **Label Name**.
 
 <figure><img src="../../../../../.gitbook/assets/image (1512).png" alt="" width="506"><figcaption></figcaption></figure>
 
-12. Once all the fields are filled in, click on **Finish**. This concludes the creation of a pull request and is ready for review. After you create a pull request, you can ask a specific person to review your proposed changes.
+12. Once all the fields are filled in, click on **Finish**. This concludes the creation of the pull request, which is now ready for review. After you create a pull request, you can ask a specific person to review your proposed changes.
 13. Once the commit process is initiated, you will be redirected to the **Commits** screen where you can view the progress of your commit operation initiated.
 
 <figure><img src="../../../../../.gitbook/assets/image (1513).png" alt=""><figcaption></figcaption></figure>
 
 #### Creating Pull Request during CI Job <a href="#creating-pull-request-during-ci-job" id="creating-pull-request-during-ci-job"></a>
 
-Now since you have enabled pull requests for your Version Control Repository, you can trigger CI Job via AutoRABIT using the pull request webhook.
+Now that you have enabled pull requests for your Version Control Repository, you can trigger CI Job via AutoRABIT using the pull request webhook.
 
-The CI Job will get triggered for the newly created pull requests and are in the **OPEN** state.
+The CI Job will get triggered for newly created pull requests that are in the **OPEN** state.
 
 1. Go to **Create New > New CI Job**.
 2.  On the next screen, select one of the below criteria for running the CI Job:

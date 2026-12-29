@@ -2,7 +2,7 @@
 
 ## What is a Deployment? <a href="#what-is-deployment" id="what-is-deployment"></a>
 
-The Deployment process allows you to easily and safely transfer new developments from your sandbox instance to a production instance. Using the deployment process, you will be able to transfer validation rules, custom objects, new fields, Apex codes, and many other components from your development environment to a live production environment.
+The Deployment process allows you to easily and safely transfer new developments from your sandbox instance to a production instance. Using the deployment process, you will be able to transfer validation rules, custom objects, new fields, Apex code, and many other components from your development environment to a live production environment.
 
 ## Different Deployment Methods <a href="#different-deployment-methods" id="different-deployment-methods"></a>
 
@@ -10,7 +10,7 @@ Once you are done with your development, you need to migrate your code from your
 
 ### Deployment via Revision Range <a href="#deployment-via-revision-range" id="deployment-via-revision-range"></a>
 
-Deployment via revision range is all about deploying the codes based on a range of committed revisions. Multiple revisions can be a part of this deployment based on the from and to revision selection.
+Deployment via revision range deploys code based on a range of committed revisions. Multiple revisions can be a part of this deployment based on the From and To revisions you select.
 
 **For example,** to deploy the below-mentioned commit revisions to your target org;
 
@@ -28,14 +28,14 @@ Let’s take a look at the changes when, for instance, a custom object is select
    * The custom object becomes part of the **Destructive Items** list.
    * Custom object-related fields become part of the **Destructive Items** list.
 2. The **custom object** is a part of the revision ranges selection
-   * The custom object is added in one of the revisions and deleted in other revisions. In this scenario, the custom object is not considered a **Destructive Items** or in the **Added/Modified** list.
-   * The custom object is modified in between the revision ranges. In this scenario, the custom objects will be treated as a **Modified Items** list.
+   * The custom object is added in one of the revisions and deleted in other revisions. In this scenario, the custom object is not included in the **Destructive Items** or **Added/Modified** list.
+   * The custom object is modified in between the revision ranges. In this scenario, the custom object will be added to the **Modified Items** list.
 3. The **custom object** is not a part of the initial revision, but is newly added in the revision ranges selection
-   * The custom object will be treated as an **Added Item** list and will get deployed to the target org.
+   * The custom object will be added to the **Added Item** list and deployed to the target org.
 
 #### **Changes on Profile**
 
-The profile is a collection of settings and permissions that define how a user access records. Let’s take a look at the changes when, for instance, a profile object is selected and deployed using the Revision Range operation:
+The profile is a collection of settings and permissions that define how a user accesses records. Let’s take a look at the changes when, for instance, a profile object is selected and deployed using the Revision Range operation:
 
 1. The **profile** is a part of the revision ranges selection.
    * The recent settings and the permissions changes allocated to the Profiles for the revision ranges are deployed.
@@ -54,7 +54,7 @@ Looking at the changes when, for instance, an Apex class is selected and deploye
    * The apex class is added in one of the revisions and deleted in other revisions. In this scenario, the apex class is not considered a **Destructive Items** or **Added/Modified** list.
    * The apex class is modified in between the revision ranges. In this scenario, the Apex class is treated as a **Modified Items** list.
 3. The **Apex class** is not a part of the initial revision, but is newly added in the revision ranges selection.
-   * The Apex class will be treated as an **Added Item** list and deployed to the target org.
+   * The Apex class will be added to the **Added Item** list and deployed to the target org.
 
 ### Deployment via Release Labels <a href="#deployment-via-release-labels" id="deployment-via-release-labels"></a>
 
@@ -71,10 +71,10 @@ Let’s take a look at the changes when, for instance, a custom object is select
 
 #### **Changes on Profile**
 
-The profile is a collection of settings and permissions that define how a user access records. Let’s take a look at the changes when, for instance, a profile object is selected and deployed using the Release Label operation:
+The profile is a collection of settings and permissions that define how a user accesses records. Let’s take a look at the changes when, for instance, a profile object is selected and deployed using the Release Label operation:
 
 1. The **profile** is part of the release label:
-   * The entire settings and the permissions allocated to the Profiles will be deployed.
+   * All settings and permissions allocated to the profile will be deployed.
 2. The **profile** is not part of the Release Label:
    * The profile and its related settings and permissions will not be deployed.
 

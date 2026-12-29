@@ -1,6 +1,6 @@
 # nCino Release Notes 22.3
 
-**March 2023 - Version 22.3 (nCino)**- **Key Features and Enhancements**
+**March 2023 - Version 22.3 (nCino)** - **Key Features and Enhancements**
 
 **Date of release:** _05 March 2023_\
 **Article last updated:** _05 March 2023_\
@@ -10,7 +10,7 @@
 
 #### Specify baseline revision in continuous integration for version control
 
-With this nCino release, we've added a new option called **Version Control** to facilitate deployment. The users will now be able to define a starting point from which commit needs to be picked for the range of revisions to be deployed via Continuous Integration (CI) jobs. The key features are:
+With this nCino release, we've added a new option called **Version Control** to facilitate deployment. The users will now be able to define a starting point from which commits need to be picked for the range of revisions to be deployed via Continuous Integration (CI) jobs. The key features are:
 
 * The user will be able to trigger builds for new revisions (delta deployments).
 * The user will be able to select baseline revisions as a starting point for CI jobs.
@@ -22,7 +22,7 @@ With this nCino release, we've added a new option called **Version Control** to 
 
 As a post-deployment success activity, we've provided the ability to reuse a package from a single build from a single CI job to deploy the same data in various Salesforce environments.
 
-While using the current nCino implementation, the user must create multiple CI jobs, one for each destination org, in order to build data from the same repository and branch and deploy it to multiple salesforce environments. This results in repeated effort in building from the same source and defining the same job over and over again merely to choose a different destination, making it difficult to manage several CI jobs.\
+While using the current nCino implementation, the user must create multiple CI jobs, one for each destination org, in order to build data from the same repository and branch and deploy it to multiple Salesforce environments. This results in repeated effort in building from the same source and defining the same job over and over again merely to choose a different destination, making it difficult to manage several CI jobs.\
 With this new functionality, the user can build once and reuse it for deploying to multiple Salesforce orgs using a single build from a CI job.
 
 The key features are:
@@ -57,6 +57,6 @@ The **Spreads Schedules Template** template includes the following objects:
 
 #### Salesforce Spring '23 (API version 57.0) Support
 
-To keep our product up to current with the most recent Salesforce upgrades, AutoRABIT supports the most recent API 57.0 version in this release. The most recent API version is aimed for customising the metadata schema and developing tools to manage it.
+To keep our product current with the most recent Salesforce upgrades, AutoRABIT supports the most recent API 57.0 version in this release. The most recent API version is aimed at customising the metadata schema and developing tools to manage it.
 
 [**Read more →**](../../../product-guides/arm/arm-administration/user-management/salesforce-api-version.md)

@@ -17,7 +17,7 @@ To create this template, follow the steps below:
    * **Existing Team Role:** Enter the team Role to be replaced.
    * You can even add multiple values for the above-generated test case. Click on the **+** symbol and fill in the fields mentioned in the earlier steps.
    * Click **OK**. Once done, click on **Save** to save this page.
-10. Next, Click **Save** to save the template.
+10. Next, click **Save** to save the template.
 11. Once the template is successfully created, you'll be redirected to the **Environment Provisioning History** screen.
 12. Click the **Run** button to run the template on your destination org.
 13. Select your **destination org** from the dropdown and enter the **email address(es)** to receive an email notification whenever the template is run.

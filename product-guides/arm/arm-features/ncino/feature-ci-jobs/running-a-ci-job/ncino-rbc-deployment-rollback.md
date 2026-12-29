@@ -54,7 +54,7 @@ To be able to perform rollbacks on the deployments, users must mark the deployme
 
 <figure><img src="../../../../../../.gitbook/assets/image (1129).png" alt=""><figcaption></figcaption></figure>
 
-11. Users can initiate the rollback from the '**Job Results**' page directly or the '**Details'** page.
+11. Users can initiate the rollback from the '**Job Results**' page directly or the '**Details**' page.
 12. Users can see the '**Rollback**' button in the following screenshot on the '**Job Details**' page.
 
 <figure><img src="../../../../../../.gitbook/assets/image (1130).png" alt=""><figcaption></figcaption></figure>
@@ -63,7 +63,7 @@ To be able to perform rollbacks on the deployments, users must mark the deployme
 
 <figure><img src="../../../../../../.gitbook/assets/image (2206).png" alt=""><figcaption></figcaption></figure>
 
-14. Click on the “Salesforce Orgs” to expand and observe the ORGs available. The list of ORGs include both the direct deployment and the post-deployment ORGs.
+14. Click on the “Salesforce Orgs” to expand and observe the ORGs available. The list of ORGs includes both the direct deployment and the post-deployment ORGs.
 
 <figure><img src="../../../../../../.gitbook/assets/image (2208).png" alt=""><figcaption></figcaption></figure>
 
@@ -81,13 +81,13 @@ To be able to perform rollbacks on the deployments, users must mark the deployme
 
 <figure><img src="../../../../../../.gitbook/assets/image (1133).png" alt=""><figcaption></figcaption></figure>
 
-16. A new build will be added to the list of the build in the following format: '**Rollback**' **- < Build No >**
+16. A new build will be added to the list of builds in the following format: '**Rollback**' **- < Build No >**
 17. Users can roll back the builds as often as needed.
 
 ### Feature Deployment
 
 1. Initiate a '**Feature Deployment**' by clicking on the '**Feature Deployment**' button.
-2. Continue to input the ‘**Source**’ and ‘**Destination’** configuration details.
+2. Continue to input the ‘**Source**’ and ‘**Destination**’ configuration details.
 3. On entering all the required details, click on the '**Create Dataset & Deploy**' button.
 4. On clicking the '**Create Dataset & Deploy**' button, a popup with the '**Enable Rollback**' option is displayed.
 5. Select the checkbox to enable the rollback of this deployment.
@@ -115,11 +115,11 @@ Observe the ‘**Rollback**’ option, both on the '**Deployment History**' page
 
 <figure><img src="../../../../../../.gitbook/assets/image (1139).png" alt=""><figcaption></figcaption></figure>
 
-11. On clicking the Rollback, a window will be displayed with the option to select the feature(s) intended to be rolledback.
+11. On clicking the Rollback, a window will be displayed with the option to select the feature(s) intended to be rolled back.
 
 <figure><img src="../../../../../../.gitbook/assets/image (2210).png" alt=""><figcaption></figcaption></figure>
 
-12. After doing the required selections continue with the “ROLLBACK”, by clicking on the rollback button.
+12. After making the required selections, continue with the “ROLLBACK” by clicking on the rollback button.
 13. While the '**Rollback**' is in progress, the '**Re-Deploy**' and '**Rollback**' buttons are grayed out until its completion.
 14. Once the '**Rollback**' is completed, then the iteration number will be updated.
 

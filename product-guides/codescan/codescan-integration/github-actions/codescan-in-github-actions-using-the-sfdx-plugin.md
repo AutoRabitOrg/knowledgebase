@@ -4,7 +4,7 @@ hidden: true
 
 # CodeScan in Github Actions using the SFDX Plugin
 
-Integrating CodeScan into your Github pipeline is easy with our sfdx plugin. There are only a few lines to add to your **.YML file** to run CodeScan when a build is triggered.
+Integrating CodeScan into your GitHub pipeline is easy with our sfdx plugin. There are only a few lines to add to your **.YML file** to run CodeScan when a build is triggered.
 
 {% hint style="info" %}
 **Note:** The following is based on a docker pipeline with **Java** and **Node** installed in the container.

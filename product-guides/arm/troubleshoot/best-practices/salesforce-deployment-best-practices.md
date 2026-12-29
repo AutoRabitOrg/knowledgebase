@@ -44,7 +44,7 @@ Salesforce supports various deployment options:
 
 1. **Plan Thoroughly:** Coordinate deployment across multiple sandboxes with a detailed, shared plan.
 2. **Avoid Development in Production:** Use sandboxes to replicate the production environment and test changes.
-3. **Backup Your Org:** Export production data and metadata to ensure you can revert in case of issues.
+3. **Back Up Your Org:** Export production data and metadata to ensure you can revert in case of issues.
 4. **Conduct End-to-End Testing:** Use the Apex framework to verify code quality, functionality, and coverage (minimum 75%).
 5. **Implement Version Control:** Track changes, manage branches, and enable collaboration using tools like Git.
 6. **Create a Release Strategy:** Define release cycles, approval workflows, and rollback procedures.

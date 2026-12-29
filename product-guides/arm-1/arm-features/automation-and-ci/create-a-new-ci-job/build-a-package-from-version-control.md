@@ -14,11 +14,11 @@ A development team completes several user stories during a sprint and commits th
 ## Procedure <a href="#procedure" id="procedure"></a>
 
 1. Log in to your ARM account.
-2. From the left navigation, navigate to **Create new >** CI job.
+2. From the left navigation, navigate to **Create new > CI job**.
 
 <figure><img src="../../../../../.gitbook/assets/ci-01-create-new-ci-job-menu.png" alt=""><figcaption></figcaption></figure>
 
-1. Choose the tile: **Package from** version control.
+1. Choose the tile: **Package from version control**.
 
 <figure><img src="../../../../../.gitbook/assets/ci-02-ci-job-types.png" alt=""><figcaption></figcaption></figure>
 

@@ -1,6 +1,6 @@
 # Setting a Default Quality Profile
 
-By setting a default Quality Profile, you assign every project without a specific Quality Profile to use the default one.
+By setting a default Quality Profile, every project without a specific Quality Profile uses the default one.
 
 1.  To assign Quality Profiles to specific Projects, use the **Project Settings > Quality Profiles** menu for your project and select the one you would like to use.<br>
 

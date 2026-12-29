@@ -21,11 +21,11 @@ AutoRABIT Vault suits the Salesforce environment and is built for our customers 
 
 ### Backing Up Your Data and Metadata <a href="#backing-up-your-data-and-metadata" id="backing-up-your-data-and-metadata"></a>
 
-1. Login to your AutoRABIT Vault account.
+1. Log in to your AutoRABIT Vault account.
 2. Go to the **`Backup`** module.
-3. Select your **`Salesforce Org`**, **`Environment (Salesforce/nCino),`** and backup **`Configurations`** from the drop-down.Note:
+3. Select your **`Salesforce Org`**, **`Environment (Salesforce/nCino),`** and backup **`Configurations`** from the drop-down. Note:
    * A list of all scheduled and manual backups triggered to date will get displayed under the **`Backup Summary`** section.
-   * To know more about the list of metadata and data being backed up or the configurations set for each backup, you can find it by clicking on the **`Backup Summary`** (<img src="../../../../.gitbook/assets/image (433).png" alt="" data-size="line">) icon under the **`Actions`** tab.
+   * To see the metadata and data being backed up or the configurations set for each backup, click the **`Backup Summary`** (<img src="../../../../.gitbook/assets/image (433).png" alt="" data-size="line">) icon under the **`Actions`** tab.
 4. To initiate a new backup, click on **`Backup Now`**.
 
 <figure><img src="../../../../.gitbook/assets/image (461).png" alt=""><figcaption><p>Backup Now</p></figcaption></figure>
@@ -88,7 +88,7 @@ For each backup performed inside AutoRABIT Vault, you will find the details belo
 
 ### Downloading Files
 
-Having this feature to download the files from the backup will enable the user to download the files directly from the AutoRABIT Vault backup of the actual Salesforce data.
+You can download files directly from the AutoRABIT Vault backup of your Salesforce data.
 
 Steps to download files:
 
@@ -124,7 +124,7 @@ iii. Once the download is concluded, based on the actual state of the download, 
 <figure><img src="../../../../.gitbook/assets/Files Download Option - 8.png" alt=""><figcaption></figcaption></figure>
 
 9. Once the download is concluded, based on the actual state of the download, emails with different statuses will be triggered to the registered emails in the AutoRABIT Vault environment.
-10. Using the “Download Files” column. The individual files related to the respective records can be downloaded.
+10. Using the “Download Files” column, the individual files related to the respective records can be downloaded.
 
 <figure><img src="../../../../.gitbook/assets/Files Download Option - 9.png" alt=""><figcaption></figcaption></figure>
 
@@ -134,7 +134,7 @@ The new provision is useful in filtering the “backed up” and archived record
 
 **Step-By-Step Guide:**
 
-Follow the following flow for the backup records download:
+Follow these steps to download backup records:
 
 1. Go to the backup module of the AutoRABIT Vault application
 2. Click on the “Label Name” to open the backup details

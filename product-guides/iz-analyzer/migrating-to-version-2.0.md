@@ -11,8 +11,8 @@ Details for migrating from 1.x version to 2.x can be found below for various dep
 
 ### On-Premises Users
 
-1. Navigate to **`SONAR_HOME/extensions/plugins`** remove the old version of plugin (iz-analyzer-server-plugin-x.x.jar)
-2. Download the latest versions on Mule and API Analyzer plugins from [Releases](https://support.integralzone.com)
+1. Navigate to **`SONAR_HOME/extensions/plugins`** and remove the old version of the plugin (iz-analyzer-server-plugin-x.x.jar)
+2. Download the latest versions of the Mule and API Analyzer plugins from [Releases](https://support.integralzone.com)
 3. Copy the latest plugin jar files (mule-analyzer-plugin-x.x.jar & api-analyzer-plugin-x.x.jar) to **`SONAR_HOME/extensions/plugins`**
 4. Restart [SonarQube™](https://www.sonarqube.org) server
 5. Update Anypoint Studio plugin by following the document [here](../integral-zone/iz-analyzer/manage-anypoint-studio-plugin/update-plugin.md)

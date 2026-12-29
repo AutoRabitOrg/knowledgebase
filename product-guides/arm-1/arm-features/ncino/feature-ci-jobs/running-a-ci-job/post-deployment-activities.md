@@ -2,7 +2,7 @@
 
 ## Introduction
 
-Using this feature, users can perform the deployments to the Orgs selected on the post-deployment activities.
+Using this feature, users can deploy to the orgs selected in the post-deployment activities.
 
 #### Feature Overview
 
@@ -25,7 +25,7 @@ While configuring the CI Job, users can designate up to five target orgs for pos
 
 <figure><img src="https://github.com/AutoRabitOrg/knowledgebase/raw/7744f310785293503dd3729fd9d0403cae3b8211/.gitbook/assets/8.1%20-%20Feature%20CI%20Jobs.png" alt=""><figcaption></figcaption></figure>
 
-4. Continue to the preview screen after completing the selections on the "Post Deployment" activities
+4. Continue to the preview screen after completing the selections on the "Post Deployment" activities.
 5.  **Preview**: The preview screen provides a holistic view of the configurations selected for the deployment.
 
 
@@ -33,7 +33,7 @@ While configuring the CI Job, users can designate up to five target orgs for pos
     <figure><img src="https://github.com/AutoRabitOrg/knowledgebase/raw/7744f310785293503dd3729fd9d0403cae3b8211/.gitbook/assets/5-%20Post%20Deployment%20(1).png" alt=""><figcaption></figcaption></figure>
 6. Click **Save** to create a CI Job. On clicking "Save", the interface will navigate to the "CI Job List" page.
 7. Initiate the job build by clicking on the "Play" icon available at the job level.
-8.  After verifying all the details of the build, the post-deployment selected can be observed here, click on the "Trigger build" to initiate the job build.
+8.  After verifying all the details of the build, you can see the selected post-deployment activities here. Click on the "Trigger build" to initiate the job build.
 
 
 

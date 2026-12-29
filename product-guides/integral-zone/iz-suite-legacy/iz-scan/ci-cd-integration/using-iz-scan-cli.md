@@ -7,7 +7,7 @@ Before scanning applications using IZ Scan, make sure you have:
 
 * Purchased a valid license for IZ Scan.
 * Downloaded and installed **`IZ Scan CLI`** plugin. Download the latest version of **`IZ Scan CLI`** from [latest](../../releases/iz-scan-cli/latest.md)
-* Follow the instructions on [Generating Security Token](generate-security-token.md) to generate a security token
+* Followed the instructions in [Generating Security Token](generate-security-token.md) to generate a security token
 * The CLI downloaded prior to 26.3.1 will be in format falcon-scan-cli-\<version>.zip . Rest of the parameters will remain the same
 {% endhint %}
 
@@ -26,10 +26,10 @@ Before scanning applications using IZ Scan, make sure you have:
       _&#x4E;ame of the application being scanned_
    5. -source=xxx\
       _&#x4F;ptional. Location of the project source directory. If ignored, the current directory will be used as the project source directory_
-   6. -scmBranchName=xxx + _Optional. SCM branch for which code is being analyzed. If ignored, the default value will be **`master`**_
-   7. -pullRequestId=xxx + \_Optional.SCM Pull request name for which code is being analyzed
-   8. -organization=xxx + _Optional. Organization under which the project should be categorized. If ignored, the default organization will be used. Value can be any of Organization Name / Id / Ext Id_
-   9. -sarifReport=xxx + \_Optional. Used to generate issues in SARIF format. The output report file path must be specified using this parameter.
+   6. -scmBranchName=xxx _Optional. SCM branch for which code is being analyzed. If ignored, the default value will be **`master`**_
+   7. -pullRequestId=xxx _Optional._ SCM pull request name for which code is being analyzed
+   8. -organization=xxx _Optional. Organization under which the project should be categorized. If ignored, the default organization will be used. Value can be any of Organization Name / Id / Ext Id_
+   9. -sarifReport=xxx _Optional._ Used to generate issues in SARIF format. The output report file path must be specified using this parameter.
 4.  The complete example may look like&#x20;
 
     ```

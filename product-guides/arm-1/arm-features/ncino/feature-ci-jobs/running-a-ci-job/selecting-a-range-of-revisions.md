@@ -32,7 +32,7 @@ This method provides controlled, incremental deployments by targeting a precise 
    5. **VC Fetch Type**: Select the required "Fetch Type" from the available list.
    6. **From Revision**: Select the starting revision to define the lower boundary of the revision range.
    7. **To Revision**: Select the ending revision to define the upper boundary of the revision range.
-4. **VC Fetch Type:** Select the Revision Range as the option to select the range commits required for the commits
+4. **VC Fetch Type:** Select Revision Range as the option to choose the range of commits required.
 5.  Select the "From Revision" in this field
 
     &#x20;&#x20;
@@ -59,7 +59,7 @@ This method provides controlled, incremental deployments by targeting a precise 
 
 
     <figure><img src="../../../../../../.gitbook/assets/Screenshot 2026-02-27 at 7.36.31 PM.png" alt=""><figcaption></figcaption></figure>
-9.  Preview: At this section the selections made for the "CI Job" configuration can be reviewed here
+9.  Preview: In this section, you can review the selections made for the "CI Job" configuration.
 
 
 

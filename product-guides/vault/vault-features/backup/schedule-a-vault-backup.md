@@ -2,7 +2,7 @@
 
 ### Overview <a href="#overview" id="overview"></a>
 
-AutoRABIT Vault gives you the possibility of a one-time backup configuration, setting frequency, e.g., every day at 03:00 PM for your Salesforce, and... that is all you need to have your data/metadata backed up in AutoRABIT Vault.&#x20;
+With AutoRABIT Vault, you configure a backup once and set its frequency, e.g., every day at 03:00 PM for your Salesforce org. Your data/metadata is then backed up in AutoRABIT Vault on that schedule.&#x20;
 
 ### Before you Begin <a href="#before-you-begin" id="before-you-begin"></a>
 
@@ -46,7 +46,7 @@ When you are done with the metadata/data selection, you will be navigated to the
 
 <figure><img src="../../../../.gitbook/assets/image (472).png" alt=""><figcaption></figcaption></figure>
 
-7. You can specify until what period you want to retain the backed-up data under the **`Backup Retention period`** field.
+7. You can specify how long you want to retain the backed-up data under the **`Backup Retention period`** field.
 8. Click **`Save Config`**.
 9. The next screen will display the summary list of metadata and data members selected for your Salesforce and how the backup will be carried out.
    * Click **`Save`**. A confirmation message stating the backup is successfully configured for your Salesforce org will be displayed.
@@ -60,5 +60,5 @@ When you are done with the metadata/data selection, you will be navigated to the
 * **Additional options**:
   1. **`Schedule`**: You can temporarily enable or disable the backup schedule of a Salesforce org by sliding the **`Schedule`** icon to either the right or left side.
   2. **`Backup Config Details`**: View the list of metadata/data members of Salesforce org that will be backed up based on the process scheduled.
-  3. **`Actions (Edit/Delete)`**: Delete the backup scheduled using the **`Delete`** icon or update the metadata/data components from being backed up using the **`Edit`** icon.
+  3. **`Actions (Edit/Delete)`**: Delete the backup scheduled using the **`Delete`** icon or update the metadata/data components being backed up using the **`Edit`** icon.
   4. **`Last Backup Status`**: Last backup activity status will be displayed in this section.

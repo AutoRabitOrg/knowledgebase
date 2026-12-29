@@ -28,16 +28,16 @@ To create or edit a role:
 
 <figure><img src="../../../.gitbook/assets/image (591).png" alt="" width="563"><figcaption></figcaption></figure>
 
-7. The newly created role will be displayed on the **Manage Users'** home page. Note:
+7. The newly created role will be displayed on the **Manage Users** home page. Note:
    * The account with the **Admin** role has the maximum permissions possible and cannot be edited or renamed.
    * The permissions you select determine which dashboard controls are in the user's console and what settings the user can manage.
-8. You can also update or delete a role by clicking on the **Edit** and **Delete** icon on the **Manage Users** screen.
+8. You can also update or delete a role by clicking the **Edit** or **Delete** icon on the **Manage Users** screen.
 
 <figure><img src="../../../.gitbook/assets/image (592).png" alt="" width="563"><figcaption></figcaption></figure>
 
 ### Creating Users <a href="#creating-users" id="creating-users"></a>
 
-You can create a new user with just a few clicks. It’s as simple as entering the first name, middle, and last name, an email, and selecting a role, Salesforce Orgs (if required), and designation. After you invite users, they receive a confirmation email with a link to create their login password.
+You can create a new user with just a few clicks. It’s as simple as entering the first, middle, and last name and an email address, and selecting a role, Salesforce Orgs (if required), and designation. After you invite users, they receive a confirmation email with a link to create their login password.
 
 {% hint style="info" %}
 **Note:** You need **Administrator Privileges** to add user accounts.
@@ -58,14 +58,14 @@ You can create a new user with just a few clicks. It’s as simple as entering t
 <figure><img src="../../../.gitbook/assets/image (594).png" alt="" width="563"><figcaption></figcaption></figure>
 
 5. The user will receive an email inviting them to select a password and log in. Newly created users are updated on the **Manage User** homepage. Note:
-   * The account with **the Admin** role has the maximum roles and permissions possible and cannot be edited or renamed. By default, the roles will be displayed as **All**, which means the admin has all of the privileges inside AutoRABIT Vault.
+   * The account with the **Admin** role has the maximum roles and permissions possible and cannot be edited or renamed. By default, the roles will be displayed as **All**, which means the admin has all of the privileges inside AutoRABIT Vault.
    * The logged-in administrator details are non-editable and therefore will be in disabled mode.
    * The permissions you select determine which dashboard controls are in the user's console and what settings the user can manage.
    * The account verification link emailed to new users expires after **7 days.** Users who do not click the account verification link need an Admin to resend the account verification link to their email address.
    * Users must change their password the first time they log in.
    * The newly added users will be able to view their authorized Salesforce Orgs on the **Salesforce Org List (Setup)** and in the **Manage Users** section.
    * The Org Administrator will have access to all existing orgs or newly added orgs in AutoRABIT Vault™.
-   * Any sub-user who registers a new org will have full access to it, as well as Admin.
+   * Any sub-user who registers a new org will have full access to it, as will the Admin.
 
 ### Editing Users <a href="#editing-users" id="editing-users"></a>
 
@@ -108,7 +108,7 @@ You can suspend users if you have Manage Users permissions or Administrator priv
 
 <figure><img src="../../../.gitbook/assets/image (605).png" alt=""><figcaption></figcaption></figure>
 
-5. Click on the **Email** icon to resend email activation to a user email id.
+5. Click on the **Email** icon to resend the activation email to the user.
 
 ## Download User Information
 

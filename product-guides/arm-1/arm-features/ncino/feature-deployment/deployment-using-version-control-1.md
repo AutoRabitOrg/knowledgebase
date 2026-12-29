@@ -9,13 +9,13 @@ This article describes the process of deploying nCino data via Version Control.
 2.  Click on the "Deployment History" under the nCino tab to access "Create feature deployment."
 
     <figure><img src="../../../../../.gitbook/assets/1.1 - Feature Deployment.png" alt=""><figcaption></figcaption></figure>
-3.  Upon clicking on the **"Create Feature Deployment"** or selecting the **"Feature Deployment,"** the Source Type screen will appear—choose from the available options to proceed.
+3.  Upon clicking on the **"Create Feature Deployment"** or selecting **"Feature Deployment,"** the Source Type screen will appear—choose from the available options to proceed.
 
     <figure><img src="../../../../../.gitbook/assets/2 - Deployment From Version Control.png" alt=""><figcaption></figcaption></figure>
 4.  Continue to input the fields on the screen with the required inputs
 
     <figure><img src="../../../../../.gitbook/assets/3 - Deployment From Version Control.png" alt=""><figcaption></figcaption></figure>
-5. The following fields are available on the screen to from:
+5. The following fields are available on the screen:
    1. **Label name:** Enter a label name for the deployment.
    2. **Description:** Enter a description that suits the deployment.
    3. **Version Control**: Select the version control type.
@@ -58,7 +58,7 @@ This article describes the process of deploying nCino data via Version Control.
         <figure><img src="../../../../../.gitbook/assets/2 (33).png" alt=""><figcaption></figcaption></figure>
 
     A checkmark indicates the selected sort option.
-7. **Destination:** Select the destinations onto which the data can be deployed to.
+7. **Destination:** Select the destinations to which the data can be deployed.
    1. **Deploy To:** lists the ORGs that can be selected for deployment.
    2. **Commit To:** Lists the branches selected for deployment to "Version Control".
 8.
@@ -68,7 +68,7 @@ This article describes the process of deploying nCino data via Version Control.
 ```
 
 {% hint style="info" %}
-**Note**: The dataset is already prepared at the time of the commit, so you can’t edit it at this point. However, if you like to edit the filter, use the feature: [Deployment via Version Control using Salesforce org](../../../../arm/arm-features/ncino/feature-deployment/deployment-via-version-control-using-salesforce-org.md)
+**Note**: The dataset is already prepared at the time of the commit, so you can’t edit it at this point. However, if you would like to edit the filter, use the feature: [Deployment via Version Control using Salesforce org](../../../../arm/arm-features/ncino/feature-deployment/deployment-via-version-control-using-salesforce-org.md)
 {% endhint %}
 
 {% hint style="info" %}
@@ -132,7 +132,7 @@ When ARM captures lookup references in a workflow where an External ID mapping i
 
     <figure><img src="../../../../../.gitbook/assets/7 - Deployment From Version Control.png" alt=""><figcaption></figcaption></figure>
 
-* **Disable Workflow Rules:** This option will deactivate the workflow rules associated with objects part of the deployment.
+* **Disable Workflow Rules:** This option will deactivate the workflow rules associated with objects that are part of the deployment.
 * **Use Bulk API (Batch API will be used if the option is not enabled):** You can transfer bulk records all at one time from the source and destination org.
 * **Use UTF-8 file encoding for file read and write operations:** Use **UTF-8** as the internal representation for all string data. Text is automatically transcoded between the local encoding and UTF-8 when reading from or writing to files.
   * **Enable UTF-8** if your data contains **only English alphabets**.
@@ -149,6 +149,6 @@ When ARM captures lookup references in a workflow where an External ID mapping i
 15. Based on your destination selection, you will have different deployment options to choose from:
     1. **Create Dataset:** Create a dataset from your Salesforce Org.
     2. **Create Dataset Commit & Deploy:** Create a dataset and proceed for both commit and deployment.
-16. Clicking on ether of the deployment options available above, you will be redirected to the "Deployment History" page.
+16. After you click either of the deployment options above, you will be redirected to the "Deployment History" page.
 
     <figure><img src="../../../../../.gitbook/assets/9 - Deployment From Version Control.png" alt=""><figcaption></figcaption></figure>

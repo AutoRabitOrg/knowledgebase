@@ -39,13 +39,13 @@ The log report is now better than before. View your project analysis job's detai
 
 #### CodeScan integration with Github
 
-In this release, the CodeScan integration with GitHub actions has been improved. When working on Github actions, the report generation feature has been included, which displays accurate findings based on analysis.
+In this release, the CodeScan integration with GitHub Actions has been improved. When working on GitHub Actions, the report generation feature has been included, which displays accurate findings based on analysis.
 
 ### Enhancements
 
-Minor performance, bug fixes, and security improvement can also be observed in the CodeScan portal.
+Minor performance, bug fixes, and security improvements can also be observed in the CodeScan portal.
 
 ### Fixes
 
 * Fixed a minor bug where the scheduled Salesforce jobs were not running in an instance because of several hardcoded values in the product sources.
-* Fixed an issue where the project analysis job took a long time to accomplish and displayed the "Job took too long" error in some instances.
+* Fixed an issue where the project analysis job took a long time to complete and displayed the "Job took too long" error in some instances.

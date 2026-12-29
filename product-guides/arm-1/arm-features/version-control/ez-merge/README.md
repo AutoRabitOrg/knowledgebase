@@ -2,7 +2,7 @@
 
 ### What is EZ-Merge? <a href="#what-is-ezmerge" id="what-is-ezmerge"></a>
 
-Merging is simply putting a forked history back together again. Say you have a new branch feature based on the master branch. You now want to merge this feature branch into the master. Using the merge process in ARM will merge the specified branch feature into the current branch...we'll assume the master.
+Merging is simply putting a forked history back together again. Say you have a new feature branch based on the master branch. You now want to merge this feature branch into the master. The merge process in ARM will merge the specified feature branch into the current branch (here, we'll assume the master).
 
 ### Before you begin <a href="#before-you-begin" id="before-you-begin"></a>
 
@@ -20,7 +20,7 @@ The merge process is generally performed when a feature is ready for user testin
 
 <mark style="color:blue;">**Important Note**</mark>**:** The merge process in ARM remains valid for **seven days**. Make sure you resolve the merge conflicts (if any) for your merge label and commit the changes to another branch within **seven days** or the merge expires. All merge-related reports such as Static Code Analysis reports, Deployment Validation reports, or Difference reports generated also expire after **seven days**.
 
-1. Click **Create** new in the left navigation and select **EZ-Merge**.
+1. Click **Create new** in the left navigation and select **EZ-Merge**.
 
 <figure><img src="../../../../../.gitbook/assets/ezmerge-01-create-new-menu.png" alt=""><figcaption></figcaption></figure>
 
@@ -48,7 +48,7 @@ The merge process is generally performed when a feature is ready for user testin
 
 #### **A. Entire Branch**
 
-This option will merge the entire change from one branch to another branch.
+This option will merge all changes from one branch to another.
 
 **Different options for `"Entire Branch"` merge type**
 
@@ -64,7 +64,7 @@ Merge a Single Revision from the Commits that you have performed. You can either
 
 ![](../../../../../.gitbook/assets/ezmerge-06-latest-head.png)
 
-**`Get Latest HEAD`** points out the last commit in the current checkout branch.
+**`Get Latest HEAD`** points to the last commit in the current checkout branch.
 
 There could be a situation where you have entered an incorrect revision number and hit the **`Search`** button. In this case, an error message indicates that the revision number entered is incorrect.
 
@@ -275,11 +275,11 @@ Select Org 2 by clicking on the drop-down of destination:
 
 **Points to Remember**:
 
-1. **Prevalidate Merge** section will only be visible if the Admin has enabled the **'Merge Setting'** checkbox under the **Settings > Admin settingsSettings > Admin settings** section.
+1. **Prevalidate Merge** section will only be visible if the Admin has enabled the **'Merge Setting'** checkbox under the **Settings > Admin settings** section.
 2. Users with the **'Merge Review Overridable'** role have special permission to check or uncheck the pre-validate option. However, each time they try to commit to the branch, a notification alert mail gets triggered to the email ID as specified in **Settings > Admin settings > Merge Settings**.
 3. **Prevalidate Merge** section will not be displayed for Version control repositories registered in the **'SFDX'** structure.
 4. Suppose the meta-XML file does not exist in the Destination Branch and is available in the Source Branch. The meta-XML file is copied from the source to the destination branch before committing to the remote repository. The newly added meta-XML file will be added to the files list, committed to the remote repository, and added to the **Validate Deployment** package.
-5. Based on the permission assigned by your Admin, you will see the options in the active state. Suppose your Admin has assigned you permission to run a static code analysis tool only to review your code before merging them. In that case, the **Run Static Code Analysis** option will remain inactive, while other options will remain disabled or won't be seen.
+5. Based on the permission assigned by your Admin, you will see the options in the active state. Suppose your Admin has assigned you permission to run a static code analysis tool only to review your code before merging it. In that case, the **Run Static Code Analysis** option will remain inactive, while other options will remain disabled or won't be seen.
 6. Based on the Approval Reviewer level set in '**Merge Settings'** (under the **My Account** section), you need to specify the email address of the reviewers for a given proposed code change and to approve merge requests.
 
 ### ALM Integration <a href="#alm-integration" id="alm-integration"></a>
@@ -309,7 +309,7 @@ You can update the status of the ALM work item through the **ALM Integration** s
 
 ### Troubleshooting <a href="#troubleshooting" id="troubleshooting"></a>
 
-For merge labels that are either in progress or have some conflicts, in such a scenario, you will find a popup that will appear as shown below when you press the **Validate & Merge** button. _**These merge conflict statuses will only be shown for the merges created within seven days**._
+For merge labels that are in progress or have conflicts, the popup shown below appears when you press the **Validate & Merge** button. _**These merge conflict statuses will only be shown for the merges created within seven days**._
 
 <figure><img src="../../../../../.gitbook/assets/image (1575).png" alt=""><figcaption><p>In-Progress Merge Labels</p></figcaption></figure>
 
@@ -319,11 +319,11 @@ For merge labels that are either in progress or have some conflicts, in such a s
 
 #### While performing an EZ-Merge, inaccurate file changes are being merged into the destination branch.
 
-**Issue references in stackoverflow link:** [https://stackoverflow.com/questions/63365836/git-is-showing-a-file-as-moved-on-bitbucket-i-want-it-as-a-new-file-for-pull-r](https://stackoverflow.com/questions/63365836/git-is-showing-a-file-as-moved-on-bitbucket-i-want-it-as-a-new-file-for-pull-r)
+**Related Stack Overflow discussion:** [https://stackoverflow.com/questions/63365836/git-is-showing-a-file-as-moved-on-bitbucket-i-want-it-as-a-new-file-for-pull-r](https://stackoverflow.com/questions/63365836/git-is-showing-a-file-as-moved-on-bitbucket-i-want-it-as-a-new-file-for-pull-r)
 
 **What do I need to do outside of ARM?**
 
-1. Checkout to the target branch.
+1. Check out the target branch.
 2. Merge the branch by executing the command shown in the ‘applying merge’ log.
 3. Check the results for the modified files.
 4. If the result matches the ARM file changes, then this is a Git behavior.
@@ -334,7 +334,7 @@ Below are the reasons why ARM rejects your merge request:
 
 * It will be auto-rejected if the proper **merge criteria** are not enabled. The merge criteria must be enabled before you perform the jobs.
   * Navigate to **Settings > Admin settings > Merge Settings** to select the proper merge criteria. Click [Here](https://knowledgebase.autorabit.com/product-guides/arm/arm-administration/user-management/manage-users-account-settings#id-9-merge-settings) for a more detailed explanation.
-* **Workspaces** is wrongly configured:
+* **Workspaces** are configured incorrectly:
   * Search for the workspace id which has the name of the source & target branch and reset that workspace. Once the workspace reset is complete, trigger a new merge.
 * Failed to meet the actual code coverage criteria
   * Please update the merge criteria as needed by disabling code coverage under **Settings > Admin settings > Merge Settings**.

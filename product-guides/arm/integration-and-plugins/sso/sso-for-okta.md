@@ -45,7 +45,7 @@ To add the AutoRABIT application to Okta:
 <figure><img src="../../../../.gitbook/assets/image (3210).png" alt="" width="549"><figcaption></figcaption></figure>
 
 10. Click **Next** to continue.
-11. Under **the Feedback** section, select the option: **I'm an Okta customer adding an internal app** and click the checkbox next to the text **"This is an internal application that we created"**, and click on the **Finish** button.
+11. Under the **Feedback** section, select the option: **I'm an Okta customer adding an internal app** and click the checkbox next to the text **"This is an internal application that we created"**, and click on the **Finish** button.
 
 <figure><img src="../../../../.gitbook/assets/image (3211).png" alt="" width="549"><figcaption></figcaption></figure>
 
@@ -71,20 +71,20 @@ To add the AutoRABIT application to Okta:
 
 <figure><img src="../../../../.gitbook/assets/image (3217).png" alt="" width="563"><figcaption></figcaption></figure>
 
-17. You can also use the Identity Provider metadata URL link and use it to configure SSO with AutoRABIT instead of downloading the metadata XML file. To do so, right-click on the **Identity Provider metadata** and choose the **Copy link address** from the list.
+17. You can also use the Identity Provider metadata URL link to configure SSO with AutoRABIT instead of downloading the metadata XML file. To do so, right-click on the **Identity Provider metadata** and choose the **Copy link address** from the list.
 
 <figure><img src="../../../../.gitbook/assets/image (3218).png" alt="" width="497"><figcaption></figcaption></figure>
 
 <figure><img src="../../../../.gitbook/assets/image (3219).png" alt="" width="563"><figcaption></figcaption></figure>
 
-18. Now, log in into your AutoRABIT account.
+18. Now, log in to your AutoRABIT account.
 19. Hover your mouse over the **Admin** module and select the option: **My Account**
 20. On the **My Account** page, go to the 3rd section: **SSO Configuration**
-21. Browse for the metadata XML file that you have downloaded previously to your local machine and upload them.
+21. Browse for the metadata XML file that you have downloaded previously to your local machine and upload it.
 
 <figure><img src="../../../../.gitbook/assets/image (3220).png" alt="" width="563"><figcaption></figcaption></figure>
 
-22. SML configuration for OKTA is successfully configured in AutoRABIT. Now, the user can log in to AutoRABIT using OKTA. To do so, first sign out from your current AutoRABIT account.
+22. SAML configuration for Okta is now complete in AutoRABIT. Now, the user can log in to AutoRABIT using Okta. To do so, first sign out from your current AutoRABIT account.
 23. On your login screen, click on the **Single Sign On** button.
 
 <figure><img src="../../../../.gitbook/assets/image (3221).png" alt="" width="563"><figcaption></figcaption></figure>

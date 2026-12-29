@@ -6,13 +6,13 @@ After reading this guide, you'll be able to:
 
 * Create a custom Salesforce metadata Quality Profile
 * Add Salesforce metadata types for a Salesforce Org analysis
-* Add Salesforce metadata suffixes/extension for the analysis
+* Add Salesforce metadata suffixes/extensions for the analysis
 
 ### Create a Custom Salesforce Quality Profile <a href="#create-a-custom-salesforce-metadata-rule" id="create-a-custom-salesforce-metadata-rule"></a>
 
 This article explains how to enable the Salesforce Metadata rules in the CodeScan Cloud environment.
 
-1. Login to your **CodeScan** account.
+1. Log in to your **CodeScan** account.
 2.  Click on the **`Quality Profiles`** on your main organization page and then click on **`Create`** button.<br>
 
     <figure><img src="../../../.gitbook/assets/image (1912).png" alt=""><figcaption><p>Create Quality Profiles</p></figcaption></figure>
@@ -48,7 +48,7 @@ If you are using a Git repository or any other method of scanning, please skip t
 <figure><img src="../../../.gitbook/assets/image (3831).png" alt=""><figcaption><p>Download Types</p></figcaption></figure>
 
 3. The default values are _ApexClass, ApexComponent, ApexPage, ApexTrigger, AuraDefinitionBundle,_ and _LightningComponentBundle_.
-4. CodeScan is capable of analyzing all metadata types supported by Metadata API of Salesforce. Refer to the [Salesforce Developer API documentation](https://developer.salesforce.com/docs/metadata-coverage) to find the supported metadata types.
+4. CodeScan is capable of analyzing all metadata types supported by the Salesforce Metadata API. Refer to the [Salesforce Developer API documentation](https://developer.salesforce.com/docs/metadata-coverage) to find the supported metadata types.
 5. Under **`CodeScan Cloud Download Types`**, enter the Salesforce metadata types needed for the analysis, then select the **`Save`** button.
 
 <figure><img src="../../../.gitbook/assets/image (3832).png" alt="" width="563"><figcaption><p>Save</p></figcaption></figure>
@@ -61,9 +61,9 @@ If you are using a Git repository or any other method of scanning, please skip t
 {% hint style="info" %}
 **Point to Note:**
 
-Include your Salesforce metadata types for analysis under the **`Project Settings > General Settings > CodeScan > CodeScan Cloud Download Types`** section for your specific project. Later, add the relevant metadata types' suffixes/extension under the **`Metadata File Suffixes`** section.
+Include your Salesforce metadata types for analysis under the **`Project Settings > General Settings > CodeScan > CodeScan Cloud Download Types`** section for your specific project. Later, add the relevant metadata types' suffixes/extensions under the **`Metadata File Suffixes`** section.
 
-Refer to the [**Salesforce Developer API**](https://developer.salesforce.com/docs/metadata-coverage) documentation to find the supported metadata types and their relevant suffixes/extension.
+Refer to the [**Salesforce Developer API**](https://developer.salesforce.com/docs/metadata-coverage) documentation to find the supported metadata types and their relevant suffixes/extensions.
 {% endhint %}
 
 <figure><img src="../../../.gitbook/assets/image (3834).png" alt=""><figcaption><p>Metadata File Suffixes</p></figcaption></figure>
@@ -74,7 +74,7 @@ Refer to the [**Salesforce Developer API**](https://developer.salesforce.com/doc
     <figure><img src="../../../.gitbook/assets/image (1918).png" alt=""><figcaption><p>Run Manual Analysis</p></figcaption></figure>
 
 {% hint style="info" %}
-**Note:** Make sure the line count will not show up on the line count breakdown as it is not a **language**. However, the issues will show up in the issues list as seen in the above figure.
+**Note:** The line count will not show up on the line count breakdown, as it is not a **language**. However, the issues will show up in the issues list as seen in the above figure.
 {% endhint %}
 
 ### Additional Support <a href="#happy-to-help" id="happy-to-help"></a>

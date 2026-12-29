@@ -146,7 +146,7 @@ Steps to resolve:
 
 1. Delete the newly created main branch in CodeScan.
 2. Rename the master branch to main.
-3. Confirm the baseline analysis is associated with the main.
+3. Confirm the baseline analysis is associated with the main branch.
 
 ***
 

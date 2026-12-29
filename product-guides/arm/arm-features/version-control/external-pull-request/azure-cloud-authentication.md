@@ -1,8 +1,8 @@
 # Azure Cloud Authentication
 
-The recommended way to access your Azure DevOps project is to use personal access tokens (PAT). PAT is like a combination of a user name and a password that are valid for a certain time only and can have restricted access to your Azure DevOps resources.
+The recommended way to access your Azure DevOps project is to use personal access tokens (PAT). PAT is like a combination of a user name and a password that is valid for a certain time only and can have restricted access to your Azure DevOps resources.
 
-To create a personal access token, you have to follow the following steps:
+To create a personal access token, follow these steps:
 
 1. Sign in to your organization in [Azure DevOps](../../../integration-and-plugins/azure-devops.md).
 2. From your home page, open your profile. Go to your **security details**.

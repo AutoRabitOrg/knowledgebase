@@ -31,7 +31,7 @@ As a Salesforce partner on AgentExchange, AutoRABIT is standardizing Salesforce 
 For most customers:&#x20;
 
 * Your existing Salesforce org connections will continue to work normally.&#x20;
-* New Salesforce org connections and refreshed sandboxes created after November 25 will use AutoRABIT's centralized Salesforce authentication service&#x20;
+* New Salesforce org connections and refreshed sandboxes created after November 25 will use AutoRABIT's centralized Salesforce authentication service.&#x20;
 * Your project history and settings will be retained.&#x20;
 * AutoRABIT will provide guidance if any action is needed from your team.&#x20;
 

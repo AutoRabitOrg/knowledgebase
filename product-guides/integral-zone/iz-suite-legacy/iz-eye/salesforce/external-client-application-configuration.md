@@ -39,7 +39,7 @@ Follow the below steps to create an External Client App in Salesforce -
    1. **`Callback Url`** - https://login.salesforce.com
    2. Add **`Manage Users Data via APIs`** and **`Perform Requests at any time (refresh token, offline access)`** scopes
    3. Under **`Flow Enablement`** select **`JWT Bearer Workflow`**
-   4. Generate the certificates using the below commands openssl genrsa -out server.key 2048 openssl req -new -x509 -key server.key -out server.crt -days 365
+   4. Generate the certificates using the commands below: openssl genrsa -out server.key 2048 openssl req -new -x509 -key server.key -out server.crt -days 365
    5. Upload the public key (Eg: server.crt). Make sure the **`server.key`** is kept safe as we will need it while configuring the auth in IZ Suite.
 4. Click on Create
 5. Once the app is created, edit the app and update the following
@@ -79,15 +79,15 @@ Follow the below steps to create an External Client App in Salesforce -
 
 <figure><img src="../../../../../.gitbook/assets/sf_configure_env.png" alt=""><figcaption></figcaption></figure>
 
-7. Follow the same steps to add additional environments or organization
+7. Follow the same steps to add additional environments or organizations
 
 ### Configuring Role for accessing IZ Eye
 
-Once the environment is configured, create / edit a role add required permissions
+Once the environment is configured, create or edit a role and add the required permissions
 
 1. Navigate to main menu **`Organization`** -> **`Roles`** and click on **`Create Role`**
 2. Enter the following details
-   1. Role Name - Name for the role Eg; IZ APAC IZ Eye Admin
+   1. Role Name - Name for the role E.g.: IZ APAC IZ Eye Admin
    2. Permissions - Expand **`IZ Eye Salesforce`** and select the required permissions&#x20;
 
 <figure><img src="../../../../../.gitbook/assets/sf_configure_role.png" alt=""><figcaption></figcaption></figure>

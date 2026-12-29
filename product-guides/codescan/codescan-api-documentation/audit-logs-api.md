@@ -10,8 +10,8 @@ This API returns audit events based on **filter criteria provided in the request
 * User who performed the action (userLogin)
 * Audit category (category)
 * Operation performed (operation)
-* Event timestamp (createdAt)D
-* Trigger source (userTriggered)x\`
+* Event timestamp (createdAt)
+* Trigger source (userTriggered)
 
 Each audit log entry includes:
 

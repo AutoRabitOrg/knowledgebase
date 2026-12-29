@@ -4,7 +4,7 @@
 
 You can monitor deployments in progress, check which deployments are validated successfully/failed, check which deployments are in a queue, and view the results of completed deployments on the **`Deployment History`** screen.
 
-The **Deployment History** screen is best viewed when the zoom setting is set to **80%** on your Chrome/firefox browser.
+The **Deployment History** screen is best viewed when the zoom setting is set to **80%** on your Chrome/Firefox browser.
 
 This page lists all deployments that you have triggered in ARM. Use the **Filter** option to scope down the list of deployments based on the deployment label name, date range, or deployment status.
 
@@ -30,7 +30,7 @@ You’ll need the **`Deployment History`** access permission.
 {% hint style="info" %}
 **Important Notes:**
 
-1. For Salesforce DX custom deployments, multiple deployments can be rendered in one go, and the results are shown separately. Suppose you have invoked several deployment requests, but you have chosen to abort the deployment phase for one of the deployments, in such case the deployment will be aborted, but the other deployment will continue to operate in parallel.
+1. For Salesforce DX custom deployments, multiple deployments can be rendered in one go, and the results are shown separately. Suppose you have invoked several deployment requests, but you have chosen to abort the deployment phase for one of the deployments. In such a case, that deployment will be aborted, but the other deployment will continue to operate in parallel.
 2. Detailed information on which deployment was triggered and canceled will appear in the **Log** report.
 {% endhint %}
 
@@ -38,9 +38,9 @@ You’ll need the **`Deployment History`** access permission.
 7. **`Deployment Status:`** A visual representation of the overall deployment progress. The first chart shows how many components have already been deployed and includes the number of components with errors. After all components have been deployed without errors, Apex tests start executing, if required or enabled. A second chart shows how many Apex tests have run out of the total number of tests and the number of errors returned. In addition, the chart shows the name of the currently running test.
 8. List of Options available under Deployment History screen.
    1. As a User:
-      1.  The user who initiated the deployment can see the history screen and the deployment with details like who the approvers are and the status of the deployment. Also, they could see the list of components part of the deployment with any comments from the approvers. If it is a Salesforce deployment, they would able to view the SCA report as well.
+      1.  The user who initiated the deployment can see the history screen and the deployment with details like who the approvers are and the status of the deployment. Also, they could see the list of components part of the deployment with any comments from the approvers. If it is a Salesforce deployment, they would be able to view the SCA report as well.
 
-          User can also add any comments if required, e.g., "Deployment is waiting for approval."<br>
+          The user can also add any comments if required, e.g., "Deployment is waiting for approval."<br>
 
           <figure><img src="../../../../.gitbook/assets/image (3373).png" alt=""><figcaption><p>Deployment History</p></figcaption></figure>
 
@@ -58,7 +58,7 @@ You’ll need the **`Deployment History`** access permission.
           \- Comment history of Approvers & Users.\
           \- If the user enables SCA (Only available for Salesforce not for Vlocity Deployments)\
           SCA will run before it goes to the Approver. If it fails, the deployment gets automatically rejected.\
-          If SCA passes, the deployment will go for approval. An email will be sent to Approvar.
+          If SCA passes, the deployment will go for approval. An email will be sent to the Approver.
        2.  Once the Approver clicks on Approve → It should get Auto-deployed. Users and approvers should be notified via email.\
            Pending L1 Approval<br>
 
@@ -86,7 +86,7 @@ You’ll need the **`Deployment History`** access permission.
 
        * The approval process for the deployment feature is activated based on a feature flag.
        * This process applies only to custom deployments. For Salesforce deployments, the user and the approver can view the SCA report and access the **Redeploy** option. However, these options are unavailable for Vlocity deployments, as Vlocity does not support them.
-       * Approvers must have access to both the Deployments and CI Jobs modules. To approve any deployment.
+       * Approvers must have access to both the Deployments and CI Jobs modules to approve any deployment.
        * If a deployment is awaiting approval and the Admin deletes the Salesforce Org associated with the approval setup, any pending deployment approvals will be automatically rejected.
        * Additionally, if a deployment remains in a pending approval state for more than three days, it will be automatically rejected.
        * Self-approval won't be possible even if you are an admin.
@@ -97,18 +97,18 @@ You’ll need the **`Deployment History`** access permission.
    * **`Abort:`** To cancel a running or stuck deployment process.
    * **`View Graph:`** View Graph gives the graphical representation of the metadata members included in the deployment package.
    * **`SCA Report:`**&#x53;tatic Code Analysis is usually performed as part of a Code Review and is carried out at the Implementation phase of a Security Development Lifecycle (SDL). Static Analysis tools such as PMD and Checkmarx continuously detect and report on dataflow problems, software defects, language implementation errors, inconsistencies, dangerous usage, coding standard violations, and security vulnerabilities.
-   * **`Test Results:`** View the apex test result that you have configured during the deployment.
+   * **`Test Results:`** View the Apex test result that you have configured during the deployment.
    * **`Deployed Issues:`** Any issues found during deployment can be seen here.
    * **`Quick Deploy:`** With Quick Deploy, the components validated successfully for the target environment within the last **96 hours** can be deployed quickly.
 
 {% hint style="info" %}
 **Important Note:**
 
-1. AutoRABIT stores the Static Code Analysis source content for 90 days. Post 90 days, the report will auto-deleted.
+1. AutoRABIT stores the Static Code Analysis source content for 90 days. After 90 days, the report will be auto-deleted.
 2. For those PMD reports generated before 90 days, those source content files will not be seen in the Static Analysis Report.
 {% endhint %}
 
-**Note:** If the Quick Deploy button is grayed out after successful validation the issue is that there are invalid characters in the metadata file. To fix this issue please follow these steps:
+**Note:** If the Quick Deploy button is grayed out after successful validation, the issue is that there are invalid characters in the metadata file. To fix this issue, please follow these steps:
 
 * **Access Deployment Logs** by navigating to the Deployment History section. Select the specific deployment label where the Quick Deploy button is missing. Review the deployment logs for any errors or warnings related to special characters.
 * **Check Deployment Metadata** to identify the files or metadata containing special characters. The common special characters include: +, &, <, >, ", ', etc. Note the specific characters and their locations in the metadata.
@@ -119,8 +119,8 @@ You’ll need the **`Deployment History`** access permission.
    * **`Components:`** This report displays the components successfully deployed into the target sandbox. Here you can download the deployed/ deployable components in XML format. To do so, click on the **`Download`** button.
    * **`Failed Components:`** This report displays the components that have not been deployed into the target sandbox.
    * **`Deleted Components:`** When pre-destructive or post-destructive changes are selected during deployment initiation, the deleted components are displayed here.
-   * **`Apex Test Success:`** This report displays the apex test components that have successfully passed unit testing.
-   * **`Apex Test Failures:`** This report displays the apex test components that have failed.
+   * **`Apex Test Success:`** This report displays the Apex test components that have successfully passed unit testing.
+   * **`Apex Test Failures:`** This report displays the Apex test components that have failed.
    * **`Code Coverage Warning:`** This report shows the components in which the minimum code coverage has not been achieved (Salesforce recommends 75% of code coverage).
    * **`Deployment Notes:`** Specify the reason for the deployment and what has changed across your Salesforce Org.
    * **`Audit Log`**: The **`Audit Log`** lists the user's changes made during the deployment timestamp (based on the start time and end time of Deployment). Refer to the **`Audit Log`** section.
@@ -229,7 +229,7 @@ Here is the list of changes that Audit Trail tracks-
 * Session settings, like session timeout (excluding Session times out after and Session security level required at login profile settings)
 * Delegated administration groups and the items delegated admins can manage (setup changes made by delegated administrators are also tracked)
 * Lightning Login, enabling or disabling, enrollments, and cancellations
-* How many records a user permanently delete from their recycle bin and from the org recycle bin
+* How many records a user permanently deletes from their recycle bin and from the org recycle bin
 * SAML (Security Assertion Markup Language) configuration settings
 * Salesforce certificates
 * Identity providers, enabling or disabling

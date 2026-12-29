@@ -29,10 +29,10 @@ The following fields must be configured to start a merge when the build succeeds
 | Repository              | Based on the version control type selection, select your repository.                                                                                                                                                                                                |
 | From Branch             | Specify the branch whose builds' sources will be merged.                                                                                                                                                                                                            |
 | To Branch               | The destination branch the sources will be merged to.                                                                                                                                                                                                               |
-| Merge Conflict Strategy | Specify the way to resolve the merge conflict if occurs.                                                                                                                                                                                                            |
+| Merge Conflict Strategy | Specify the way to resolve the merge conflict if it occurs.                                                                                                                                                                                                            |
 | Resolve Type            | Choose merge method, i.e., **dry run** (shows how the merge will execute without making any changes) or **merge** (commits the changes).                                                                                                                            |
 | Merge Type              | Type of merges supported in ARM, i.e., _entire branch, single revision, commit label, release label, alm label_.                                                                                                                                                    |
-| Create GIT Tag          | Create a GIT tag. GIT tags are a simple and effective way to ensure you can keep track of the different versions of your code and the critical quality of Git's version control. GIT Tag operation allows meaningful names to a specific version in the repository. |
+| Create GIT Tag          | Create a GIT tag. GIT tags are a simple and effective way to ensure you can keep track of the different versions of your code and the critical quality of Git's version control. The GIT Tag operation lets you give a meaningful name to a specific version in the repository. |
 
 <figure><img src="../../../../.gitbook/assets/image (1383).png" alt=""><figcaption></figcaption></figure>
 
@@ -40,7 +40,7 @@ Users will be notified via email of the success or failure of the automated merg
 
 **Merge-built revisions only**
 
-A new checkbox called **`Merge built revisions only`** is newly added under the **`Deploy > On Successful Deployment > Run Merge Process`** section. On selection of the above-mentioned checkbox, ARM cherry-picks revisions identified as part of a build cycle to append them to the destination branch per the user's choice.
+The **`Merge built revisions only`** checkbox is available under the **`Deploy > On Successful Deployment > Run Merge Process`** section. When it is selected, ARM cherry-picks revisions identified as part of a build cycle to append them to the destination branch per the user's choice.
 
 | Option                  | Description                                                                                                                              |
 | ----------------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |

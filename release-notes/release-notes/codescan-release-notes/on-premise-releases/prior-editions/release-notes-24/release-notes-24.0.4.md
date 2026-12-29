@@ -10,12 +10,12 @@
 
 This update introduces several new rules and bug fixes for current rules. This includes:
 
-1. Improved the CodeScan parser as it relates to Visual Force. Specifically, the parser had some issues recognizing parts of Aura code (for example, with components (cmp), the parser was unable to recognize divs and spans across multiple lines). With this release, we have corrected these issues and verified that the Visual Force parser for .cmp, vf, xml, and .page files are all parsed properly. Further, CodeScan users can successfully see these issues after analysis.
+1. Improved the CodeScan parser as it relates to Visualforce. Specifically, the parser had some issues recognizing parts of Aura code (for example, with components (cmp), the parser was unable to recognize divs and spans across multiple lines). With this release, we have corrected these issues and verified that the Visualforce parser handles .cmp, vf, xml, and .page files properly. Further, CodeScan users can successfully see these issues after analysis.
 2. Fixed a NullPointerException with the Apex rule “Null Coalescing Operator.”
 3. **Apex Rules:**
 
 * **Duplicate method implementations**: Methods should not share the same implementations. To prevent duplication and confusion, avoid using two methods with identical implementations.
-* **Code length**: Lines should not be too long in APEX. Limiting the length of code lines enhances code clarity and readability by reducing complexity and improving quick understanding.
+* **Code length**: Lines should not be too long in Apex. Limiting the length of code lines enhances code clarity and readability by reducing complexity and improving quick understanding.
 * **System.runAs to test user permissions**: To ensure accurate and realistic testing of user permissions, it is crucial to utilize System.runAs during test execution, ensuring logic is tested in the same context in which it will run.
 * **Relative Salesforce URLs**: Salesforce pages should use relative URLs, as code using absolute URLs for Salesforce pages will break in different environments.
 * **“If ... else if” should have “else” case**: Include a default case using an "else" statement at the end of "if" and "else if" clauses to handle all conditions and provide code clarity.
@@ -48,9 +48,9 @@ This update introduces several new rules and bug fixes for current rules. This i
 * **Set Flows to Auto Layout**: Implementing auto-layout for your flows helps designers modify layouts more quickly, allowing them to iterate on their designs with greater speed. It ensures elements are perfectly aligned and evenly spaced, improving readability in complex Flows.
 * **Potential Overuse of Rollup Summaries**: Ensure compliance with Salesforce's limit of 25 roll-up summary fields per object to prevent potential issues arising from exceeding Salesforce platform limits.
 
-7. Improvement was provided on how to fix for the "**Deserializing JSON is Security Sensitive**" rule.
+7. We improved the guidance on how to fix issues for the "**Deserializing JSON is Security Sensitive**" rule.
 8. We provided a fix on the "**sf:AvoidUsingHardCodedId**" rule not detecting hard-coded IDs as expected.
-9. Wrongly identified violations in specific scenarios were fixed for the "**Comments are Required"** rule.
-10. The rule "**sf:AvoidPublicFields"** was updated to exclude public fields with the **`@InvocableVariable`** annotation.
+9. Wrongly identified violations in specific scenarios were fixed for the "**Comments are Required**" rule.
+10. The rule "**sf:AvoidPublicFields**" was updated to exclude public fields with the **`@InvocableVariable`** annotation.
 11. We provided a fix for the rule's missing root element in "**RuleSet**."
 12. We provided a fix for the **"Consider removing inactive flows"** rule not working correctly.

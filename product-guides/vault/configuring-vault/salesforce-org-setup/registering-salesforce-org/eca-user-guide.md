@@ -43,7 +43,7 @@ This action opens the **Source Org Integration** setup wizard.
 
 ### Configure Environment Details
 
-The **Source Org Integration** wizard begins with **Environment Details**.This step captures the basic configuration required to connect the Salesforce environment.
+The **Source Org Integration** wizard begins with **Environment Details**. This step captures the basic configuration required to connect the Salesforce environment.
 
 ![A screenshot of a computer AI-generated content may be incorrect.](<../../../../../.gitbook/assets/Unknown image (87)>)
 
@@ -53,7 +53,7 @@ Configure the following fields:
   * **Salesforce** – Standard Salesforce organization.
   * **nCino** – nCino environment running on Salesforce.
 * **Salesforce API Version** – Select the API version used for integration.
-* **Org Title** – Enter a recognizable name for the organization.This name helps identify the org within AutoRABIT Vault.
+* **Org Title** – Enter a recognizable name for the organization. This name helps identify the org within AutoRABIT Vault.
 * **User Name** – Enter the Salesforce username used for authentication.
 
 ### Select Salesforce Environment Type
@@ -427,7 +427,7 @@ The first stage of the wizard provides guidance for creating an **External Clien
 
 ![](<../../../../../.gitbook/assets/Unknown image (223)>)
 
-1. These values can be retrieved in Salesforce by navigating to:**Setup → App Manager → External Client App → Manage Consumer Details**.
+1. These values can be retrieved in Salesforce by navigating to: **Setup → App Manager → External Client App → Manage Consumer Details**.
 2. After entering the credentials, proceed to save and re-authenticate the connection.
 
 AutoRABIT Vault uses these credentials to securely establish OAuth authentication with the Salesforce org.

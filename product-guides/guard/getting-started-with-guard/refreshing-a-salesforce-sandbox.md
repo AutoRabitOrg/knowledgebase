@@ -46,7 +46,7 @@ Step 4 — Register the refreshed sandbox
 
 1. Add a new Salesforce org connection with the same display name and purpose as before
 2. Complete OAuth or External Client App authentication against the refreshed sandbox
-3. Enable the same Guard features (Change Monitoring, Permission Explorer, etc.)
+3. Enable the same Guard features (Change Monitoring, Permissions Explorer, etc.)
 
 Step 5 — Recreate configuration
 
@@ -54,7 +54,7 @@ Step 5 — Recreate configuration
 | ------------------------------------ | ------------------------------------------------------------------ |
 | Authorization policies               | Recreate manually, or via Guard CLI `admin baseline-policy create` |
 | Change Monitoring notification rules | Recreate, or apply from template                                   |
-| Permission Explorer queries          | Recreate saved queries                                             |
+| Permissions Explorer queries          | Recreate saved queries                                             |
 
 #### What cannot be transferred today
 

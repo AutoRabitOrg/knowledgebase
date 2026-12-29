@@ -7,7 +7,7 @@
 
 ### Add Endpoints
 
-1.  Search for a **`Endpoint`** and select the same to add it as part of the category <br>
+1.  Search for an **`Endpoint`** and select it to add it as part of the category <br>
 
     <figure><img src="../../../../../.gitbook/assets/add-category-endpoint.png" alt=""><figcaption></figcaption></figure>
 2.  The selected endpoints will be displayed in a table<br>

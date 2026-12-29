@@ -33,11 +33,11 @@ These are the known limitations in **ARM® 22.3**.
 
 ### ALM Known Limitations <a href="#alm-known-limitations" id="alm-known-limitations"></a>
 
-Jira OAuth access type is currently supported for **Cloud versions** only.
+The Jira OAuth access type is currently supported for **Cloud versions** only.
 
 ### Understanding Why Selected Files May Not Appear in the Artifact ZIP
 
-**Plain Language Summary** Think of creating an artifact ZIP like packing a suitcase from your laundry. You pick items from three different laundry days, but when you actually pack, you only grab clothes from your **most recent laundry pile**.If a shirt you wanted was already thrown away before that last laundry day, it won’t make it into your suitcase — even if it was in an earlier pile you selected. That’s how the artifact ZIP works: it only includes files that still exist in the latest revision you checked out.
+**Plain Language Summary** Think of creating an artifact ZIP like packing a suitcase from your laundry. You pick items from three different laundry days, but when you actually pack, you only grab clothes from your **most recent laundry pile**. If a shirt you wanted was already thrown away before that last laundry day, it won’t make it into your suitcase — even if it was in an earlier pile you selected. That’s how the artifact ZIP works: it only includes files that still exist in the latest revision you checked out.
 
 ***
 
@@ -51,14 +51,14 @@ When creating a Release label and generating an artifact ZIP during deployment, 
 
 **Git Revision History**
 
-nginxCopyEditRev1 → Rev2 → Rev3 → Rev4**Changes per Revision:**
+Rev1 → Rev2 → Rev3 → Rev4 **Changes per Revision:**
 
 * **Rev1:** `A.cls` modified
 * **Rev2:** `C.cls` deleted
 * **Rev3:** `C.cls` modified
 * **Rev4:** `D.cls` modified
 
-**Selected Revisions in Release Label:** Rev1, Rev3, Rev4**Expected:** `A.cls`, `C.cls`, and `D.cls` in the artifact ZIP **Actual:** `A.cls` and `D.cls` only (`C.cls` missing)
+**Selected Revisions in Release Label:** Rev1, Rev3, Rev4 **Expected:** `A.cls`, `C.cls`, and `D.cls` in the artifact ZIP **Actual:** `A.cls` and `D.cls` only (`C.cls` missing)
 
 ***
 
@@ -102,9 +102,9 @@ This is not a defect — it’s an inherent behavior of Git checkout during arti
 
 This section summarizes the deployment limits that ARM users should consider:
 
-1. **Unable to remove Field Level Security (FLS) in Profiles while performing destructive changes on fields**- As of now, ARM does not support the deletion of references from Profile on a branch level. But, it is on our roadmap, and the development team is already working on it.
-2. While performing deployment from one sandbox to sandbox, there are certain metadata types such as Email Template, Reports, Dashboards, Documents, etc. for which the selected folder path metadata will not get retrieved in the **Compare Metadata and Deploy** screen.
-3. The **Compare Metadata & Deploy** functionality for **Profile** metadata will not show the correct difference since the source side displayed delta changes while the destination side retrieved the entire profile from the destination org.
+1. **Unable to remove Field Level Security (FLS) in Profiles while performing destructive changes on fields** - As of now, ARM does not support the deletion of references from Profile on a branch level. But, it is on our roadmap, and the development team is already working on it.
+2. When you deploy from one sandbox to another, the selected folder path metadata is not retrieved for certain metadata types, such as Email Template, Reports, Dashboards, and Documents, in the **Compare Metadata and Deploy** screen.
+3. The **Compare Metadata & Deploy** functionality for **Profile** metadata will not show the correct difference since the source side displays delta changes while the destination side retrieves the entire profile from the destination org.
 4. **AccelQ** applies only to the deployment of [Salesforce Org](/broken/pages/9pLgfInGvztETx4cXCc2) and not Vlocity.
 5. Rollback initiated for a successful deployment shows **No Changes** status in the build.
 6. **Pre-destructive changes and deployment changes run in separate threads in ARM, but the status of the deployment changes is only seen:** Pre-destructive changes and deployment will be sent to Salesforce as part of the same request, and Salesforce will treat them as separate actions. To check the status of pre-destructive changes in ARM, click on your **Deployment Label** then go to **Deleted Components** tab.
@@ -114,7 +114,7 @@ This section summarizes the deployment limits that ARM users should consider:
 10. In **Compare Org and Deploy functionality**, a file diff will not be generated between the source and the target for **Bot Version files**.
 11. If a user uses the **SFDX extension** in a **non-SFDX repository** for any metadata type, then it will not be displayed in UI as a **metadata change** and won't be picked up for deployment in **package.XML**, but the file contents will stay in the promotional **ZIP** file.
 12. When dealing with the limitations of integrating Salesforce DX (SFDX) with Vlocity components, several key considerations must be taken into account to ensure effective management and deployment of these components. Below are the **compatibility issues** that must be considered for this feature:
-    * **Metadata Types**: Understand the differences in metadata types between SFDX and Vlocity. SFDX does not natively support Vlocity-specific metadata, which requires using specialized tools like the Vlocity Build Tool.
+    * **Metadata Types**: Understand the differences in metadata types between SFDX and Vlocity. SFDX does not natively support Vlocity-specific metadata, which requires specialized tools like the Vlocity Build Tool.
     * **Deployment Methods**: SFDX deployment methods (e.g., packages, change sets) are not fully compatible with Vlocity DataPacks, necessitating alternative deployment strategies.
     * **Hybrid Approach**:
       * Maintain separate repositories for SFDX and Vlocity components.
@@ -149,16 +149,16 @@ This section summarizes the deployment limits that ARM users should consider:
 
 ### Version Control Known Limitations <a href="#version-control-known-limitations" id="version-control-known-limitations"></a>
 
-This section summarizes the Version control limits that ARM users should consider:
+This section summarizes the version control limits that ARM users should consider:
 
 #### During EZ-Commit <a href="#during-ezcommit" id="during-ezcommit"></a>
 
-1. Create or append revision to **release** and **commit label** are not supported for the vlocity components deployment.
+1. Create or append revision to **release** and **commit label** are not supported for Vlocity component deployment.
 2. The **custom YAML** file being uploaded does not get saved in ARM.
-3. While trying to delete aura components from a Version control branch using the EZ-Commit process in ARM, the Aura components don't get deleted. It still remains available in the version control branch. There is a dependency which prevents deletion of aura components from the version control branch although the components are not available in the Salesforce org.
+3. While trying to delete aura components from a Version control branch using the EZ-Commit process in ARM, the Aura components don't get deleted. They remain available in the version control branch. A dependency prevents deletion of Aura components from the version control branch although the components are not available in the Salesforce org.
 4. While trying to commit via **previously validated commit labels**, you may not find components listed on the **Deleted** tab. This is expected behavior from our application. To view the deleted components, make sure you use the **Auto Draft** functionality during the EZ-commit process.
 5. During an **EZ-Commit**, some of the standard fields like **Account.BillingCountry**, **Account.BillingGeocodeAccuracy**, etc. are not getting fetched from the Salesforce org. This is because there is no proper API to fetch these standard fields from Salesforce.
-6.  SFDX structure methods (e.g., packages, change sets) are not fully compatible with Vlocity DataPacks, necessitating non-SFDX repositories, therefore, what is suggested is as follows:
+6.  SFDX structure methods (e.g., packages, change sets) are not fully compatible with Vlocity DataPacks, so non-SFDX repositories are needed. We suggest the following:
 
     **Hybrid Approach**:
 
@@ -173,27 +173,27 @@ This section summarizes the Version control limits that ARM users should conside
 
 #### During EZ-Merge <a href="#during-ezmerge" id="during-ezmerge"></a>
 
-1. Merge process in ARM remains valid for **7 days**. Make sure you resolve the merge conflicts (if any) for your merge label and commit the changes to another branch within 7 days or else the merge gets expired. Even merge related reports such as [static code analysis ](https://www.autorabit.com/products/codescan/)reports, deployment validation reports, or difference reports generated also gets expired after **7 days**.
+1. Merge process in ARM remains valid for **7 days**. Make sure you resolve the merge conflicts (if any) for your merge label and commit the changes to another branch within 7 days or else the merge expires. Merge-related reports such as [static code analysis ](https://www.autorabit.com/products/codescan/)reports, deployment validation reports, or difference reports also expire after **7 days**.
 2. Merge via single revision, commit Labels and release Labels is not allowed if the version control repository is in **SFDX** structure.
 3. The merge request author is not allowed to approve their own merge request.
 4. **Prevalidate Merge** section will be visible only if the admin has enabled the **Merge Setting** checkbox under the **My Account** section.
-5. Users with the **Merge Review Overridable** role has special permission to either check or uncheck the pre-validate option. However, each time they try to commit to the branch, a notification alert mail gets triggered to the email id as configured in **My Account > Merge Settings** section.
-6. If the **meta-XML** file does not exist in the destination branch and is available in the source branch, then the meta-XML file is copied from the source banch to the destination branch, before committing to the remote repository. The newly added meta-XML file will be added to the files list and will be committed to the remote repository and will also be added to **Validate Deployment** package.
-7. AutoRABIT stores the static code analysis source content for **90 days**, post 90 days, the report will auto-deleted.
-8. For those PMD/lint report which was generated before **ARM 19.2.1** release, those source content file will not be seen in the static analysis report.
+5. Users with the **Merge Review Overridable** role have special permission to either check or uncheck the pre-validate option. However, each time they try to commit to the branch, a notification email is sent to the email ID configured in **My Account > Merge Settings** section.
+6. If the **meta-XML** file does not exist in the destination branch and is available in the source branch, then the meta-XML file is copied from the source branch to the destination branch, before committing to the remote repository. The newly added meta-XML file will be added to the files list and will be committed to the remote repository and will also be added to **Validate Deployment** package.
+7. AutoRABIT stores the static code analysis source content for **90 days**. After 90 days, the report is automatically deleted.
+8. For PMD/lint reports generated before the **ARM 19.2.1** release, the source content files will not be shown in the static analysis report.
 9. For the **Dry Run** merge operation, if a user submits an already merged revision, then the **'Empty Commit Exception'** message gets displayed. See the image below.
 
 <figure><img src="../../../../.gitbook/assets/image (1791).png" alt=""><figcaption></figcaption></figure>
 
-10. Users with the **Merge Review Overridable** role also can approve the commit although he does not qualify to do so. In such a scenario, a notification alert mail gets triggered to the email id(s) as configured in **My Account > Merge Settings** page.
-11. While resolving merge conflict files via Inline Editor, a situation may arise where the files that you are trying to resolve are improperly resolved. This can lead to the malformation of the conflicted files. To resolve those, you need to download the file locally, work on the conflicted files using your merge tool and make necessary changes to it. Then upload the same.
+10. Users with the **Merge Review Overridable** role also can approve the commit although they do not qualify to do so. In such a scenario, a notification email is sent to the email ID(s) configured on the **My Account > Merge Settings** page.
+11. While resolving merge conflict files via Inline Editor, a situation may arise where the files that you are trying to resolve are improperly resolved. This can lead to the malformation of the conflicted files. To resolve those, you need to download the file locally, work on the conflicted files using your merge tool and make necessary changes to it. Then upload the file.
 12. You are allowed to manually edit and correct the code using the Inline Editor only if there are some merge conflicts. When there are no conflicts, editing is not permitted.
 13. During Merge initiation, for version control registered in SFDX structure, **Source Folder** selection will not be available.
 14. For the merge process where the version control is registered in the SFDX structure, the user will not have the option to create a commit label. The **Create Commit Label** checkbox will be in disabled mode.
 
 #### For Release Label <a href="#for-release-label" id="for-release-label"></a>
 
-When trying to get the list of commits labels committed from the merge process for your SFDX repository and choosing your package directory, the commit labels result may differ from the actual one. No outcome can be found in some situations. It is therefore recommended to search for commit labels keeping the **Package Directory** as **ALL** until the root cause of the problem is identified.
+When trying to get the list of commit labels committed from the merge process for your SFDX repository and choosing your package directory, the commit labels result may differ from the actual one. No outcome can be found in some situations. It is therefore recommended to search for commit labels keeping the **Package Directory** as **ALL** until the root cause of the problem is identified.
 
 <figure><img src="../../../../.gitbook/assets/image (1792).png" alt=""><figcaption></figcaption></figure>
 
@@ -201,32 +201,32 @@ When trying to get the list of commits labels committed from the merge process f
 
 #### For Pull Request <a href="#for-pull-request" id="for-pull-request"></a>
 
-Below are the limitations of ARM related to Pull request:
+Below are the limitations of ARM related to pull requests:
 
 1. ARM synchronizes the pull requests to access the latest updates from the repository when clicked. Therefore, to show the latest changes, comments, or any updates, it is recommended to click on the individual pull request.
 2. The **Diff** tab will allow you to view the metadata components that were committed to the new branch. However, the response includes a maximum of **300** files.
-3. The CI job will get triggered only for the newly created pull requests and are in an **open** state.
+3. The CI job will get triggered only for newly created pull requests that are in an **open** state.
 4. When the **Pull Request** checkbox is checked during CI Job, some of the options may get withdrawn automatically. For example- Incremental Build, Trigger Build on Commit, or Map ALM Project. This is because such options are not required when the job is triggered via pull request.
-5. When pull request is validated via CI job, the **Validate Only** option will be in the selected mode. The user won't be able to uncheck it.
-6. To support pull request in ARM, enable the **skip mappings** checkbox under the **Profile** section.
+5. When a pull request is validated via a CI job, the **Validate Only** option will be in the selected mode. The user won't be able to uncheck it.
+6. To support pull requests in ARM, enable the **skip mappings** checkbox under the **Profile** section.
 7. **Pull request** is currently not supported for repositories authenticated via **SSH** protocol. However, it does support **HTTPS-based** connection via username and personal access token.
-8. Github needs access to the GitHub API, which can only be accessed via HTTP(S) Oauth2 and not SSH.
+8. GitHub needs access to the GitHub API, which can only be accessed via HTTP(S) Oauth2 and not SSH.
 
 ### Salesforce DX Known Limitations <a href="#salesforce-dx-known-limitations" id="salesforce-dx-known-limitations"></a>
 
-Below are the limitations of ARM related to salesforce dx:
+Below are the limitations of ARM related to Salesforce DX:
 
 1. [Salesforce DX](https://www.autorabit.com/blog/the-basics-of-salesforce-dx/) functionality is currently applicable only for DX-enabled version control repositories.
 2. Source commit from EZ-Commit process will be done only in DX-format for SFDX enabled repositories.
 3. It is mandatory to select the **SFDX Package Directory** for DX-enabled repositories while carrying out the EZ-Commit operation.
 4. Dependencies will be calculated using **Salesforce Dependency API**.
-5. Adding dependencies are subject to the **API limitations**.
-6. In **SFDX > Modularization**, the data will be extracted only if the **CustomObject** metadata either selected/identified as a dependency.
+5. Adding dependencies is subject to the **API limitations**.
+6. In **SFDX > Modularization**, the data will be extracted only if the **CustomObject** metadata is either selected or identified as a dependency.
 7. A new package version gets generated each time the packages get updated. However, if you would like to install the updated packages to the same Salesforce org, the packages will not get installed. To do so, uninstall the current package from the Salesforce org and install the latest one **(Custom Deployment)**.
-8. For a module or an unlocked package creation request is in progress, make sure for the same repository and branch, another creation request is not submitted.
+8. While a module or an unlocked package creation request is in progress, make sure another creation request is not submitted for the same repository and branch.
 9. The user should not include such metadata members in a package directory of a branch if the same metadata members are already available for another package directory for the same branch.
 10. Profiles will not be included in the **Unlocked Packages**.
-11. Listed below in the table the metadata types which are currently not supported in the DX format:
+11. The table below lists the metadata types that are currently not supported in the DX format:
 
 | AccountRelationshipShareRule | AnalyticSnapshot           | Audience           |
 | ---------------------------- | -------------------------- | ------------------ |
@@ -238,8 +238,8 @@ Below are the limitations of ARM related to salesforce dx:
 
 ### CI Job Known Limitations <a href="#ci-job-known-limitations" id="ci-job-known-limitations"></a>
 
-1. Vlocity components deployment is not supported from one sandbox to another sandbox as of now. However, it does support retrieval of vlocity components from the selected metadata folder path and getting it deployed from a version control branch to the sandbox.
-2. ARM will retrieve the entire data that is available in the **datapacks folder path**. However, there is no provision to select any specific data or components and getting it deployed to the sandbox.
+1. Vlocity components deployment is not supported from one sandbox to another sandbox as of now. However, it does support retrieving Vlocity components from the selected metadata folder path and deploying them from a version control branch to the sandbox.
+2. ARM will retrieve the entire data that is available in the **datapacks folder path**. However, you cannot select specific data or components to deploy to the sandbox.
 
 ```
 * autorabit_alldefault_vlocity_build: Correct folder path
@@ -248,17 +248,17 @@ Below are the limitations of ARM related to salesforce dx:
 ```
 
 3. **For ALM configured CI jobs:** The metadata members which are associated with the revision of a merged label will be included in the build. If the user has enabled the rollback option while configuring their CI jobs, the ALM work items status will get updated once the deployment is successful. However, if the user would like to rollback the same deployment, the ALM work items status remains unchanged.
-4.  The below points highlight the limitation for those CI jobs in which post-deployment activities are configured.
+4.  The points below highlight the limitations for CI jobs in which post-deployment activities are configured.
 
     <figure><img src="../../../../.gitbook/assets/image (1794).png" alt="" width="459"><figcaption></figcaption></figure>
 
     * Currently, workflow sequence is not supported as a post-deployment action for **"Run Skuid Pages"**
-    * While carrying out the post-deployment workflow, make sure no manual effort has interfered.
+    * While carrying out the post-deployment workflow, make sure there is no manual interference.
     * The post-activity remains active till **12 hours**, beyond which the activity gets terminated. No further action will be performed for timed-out tasks.
     * In some scenarios, the post-activity operation can get delayed if **Jenkins jobs** are triggered.
     * While keeping various jobs in sequential order, it is a best practice to keep both Merge and Jenkin Job in the latter part of the sequencing workflow. This prevents human interference if, in case there are any conflicts arise that require your immediate action to resolve them.Until the conflicts are solved, the process remains in the incomplete stage, and till the time the conflicts are not manually resolved, other post activities that are next in the sequential order, will not get triggered.
     * For all post activities that were triggered while configuring the CI Job, their status report can be seen in the **CI Job Result > Post Activities** section. However, in order to view the detailed information of the activities, you need to view their respective History/ Summary page. For example, for a merge process triggered as a post-activity, its detailed information such as merge label name, source and destination branch, merge conflict files (if any) and other information can be seen only on the Merge Summary page.
-    * While the post activities are running for **"Cycle 1"**, and if the **"Cycle 2"** deployment post activities are initiated before the **"Cycle 1"** is complete, in such case **"Cycle 1"** changes will be overridden.
+    * While the post activities are running for **"Cycle 1"**, and if the **"Cycle 2"** deployment post activities are initiated before the **"Cycle 1"** is complete, the **"Cycle 1"** changes will be overridden.
     * With ARM 19.2 release onwards, the users will have another option to choose i.e., **"Process commit revision via hook only"** for Version Control as GIT (Enterprise BITBUCKET v, BITBUCKET, VSGIT, GITLAB, GITHUB) type.
 5.  In case of a failed CI Job deployment, AutoRABIT sends an email notification to the users informing about the revision from which the deployment got failed. But if the number of recipients is more than 50, this notification is not sent.<br>
 
@@ -266,10 +266,10 @@ Below are the limitations of ARM related to salesforce dx:
 
 <figure><img src="../../../../.gitbook/assets/image (1307).png" alt=""><figcaption></figcaption></figure>
 
-6. Code coverage results during the CI job come from any tests you've run from the AutoRABIT application, however, you will be able to view the report only if the code coverage is more than **0%**.
+6. Code coverage results during the CI job come from any tests you've run from the AutoRABIT application. However, you will be able to view the report only if the code coverage is more than **0%**.
 7. For CI Jobs builds that are more than 30 days old, **deployment/ quick deployment/ rollback reports** will not be accessible.
 8. **DX deploy** - We are considering the constructive changes deployment status for updating the ALM status, but not for pre/post destructive deployment.
-9. For Validate deployments and Quick Deployment, we will not update the ALM statues.
+9. For Validate deployments and Quick Deployment, we will not update the ALM statuses.
 10. **Internet Explorer (IE)** is no longer supported as a **Test Browser** to **Run Test Automation Scripts** when creating CI jobs. The IE icon/checkbox has been disabled. The Firefox and the Chrome browser are still supported.
 
 <figure><img src="../../../../.gitbook/assets/image (1796).png" alt="" width="536"><figcaption></figcaption></figure>
@@ -282,9 +282,9 @@ The **Test Results** will not show any test scripts configured to run with the I
 
 ### Vlocity Known Limitations <a href="#vlocity-known-limitations" id="vlocity-known-limitations"></a>
 
-1. **Review Artifacts** option is disabled for vlocity components in the **EZ-Commit** screen.
+1. **Review Artifacts** option is disabled for Vlocity components in the **EZ-Commit** screen.
 2. Vlocity processing time depends on the size of the Salesforce Org metadata.
-3. Vlocity commits remain in an in-progress state for a longer time: This may occur if your org storage limit has been reached. To avoid this, it's better to clean up your unwanted data from your org and re-trigger the vlocity commit once again.
+3. Vlocity commits remain in an in-progress state for a longer time: This may occur if your org storage limit has been reached. To avoid this, clean up unwanted data in your org and re-trigger the Vlocity commit.
 4. AutoRABIT supports the below YAML file structures while uploading the YAML file manually during EZ- Commit operation.
 
 **Structure 1**

@@ -25,7 +25,7 @@ The **Deployment** screen is best viewed when the zoom setting is set to **80%**
 1. **`Post Destructive Changes:`** Deletes unwanted metadata components from the destination org after a successful deployment.
 2. **`Pre Destructive Changes:`** Deletes unwanted metadata components from the destination org before the deployment begins.
 
-**Example:** If an old custom field needs to be removed and a new field is being deployed as a replacement, you may use **Pre-Destructive Changes** to remove the old field before deploying the new metadata.If certain components should only be removed after ensuring the new deployment is successful, you can use **Post-Destructive Changes**, so the deletion occurs only after successful completion of the deployment.
+**Example:** If an old custom field needs to be removed and a new field is being deployed as a replacement, you may use **Pre-Destructive Changes** to remove the old field before deploying the new metadata. If certain components should only be removed after ensuring the new deployment is successful, you can use **Post-Destructive Changes**, so the deletion occurs only after successful completion of the deployment.
 
 ### Deploying Destructive Changes <a href="#deploying-destructive-changes" id="deploying-destructive-changes"></a>
 
@@ -41,7 +41,7 @@ You can also delete some undesired components from your target org by going to *
 
 <figure><img src="../../../../.gitbook/assets/image (1274).png" alt=""><figcaption></figcaption></figure>
 
-Use the **`Clear All`** button to clear all the components you've opted for destructive changes (pre- and post-destructive). The **`Reset`** button resets the entire components selection except for the auto-populated components.&#x20;
+Use the **`Clear All`** button to clear all the components you've opted for destructive changes (pre- and post-destructive). The **`Reset`** button resets the entire component selection except for the auto-populated components.&#x20;
 
 Similar to standard deployments, test level and validation behaviors are also applied to destructive deployments.
 
@@ -51,7 +51,7 @@ Finally, the components assigned for destructive changes will be deleted from th
 
 ### Destructive Changes on a Custom Object <a href="#destructive-changes-on-a-custom-object" id="destructive-changes-on-a-custom-object"></a>
 
-When you select a custom object for the destructive changes, the following files will get deleted from your target org:
+When you select a custom object for the destructive changes, the following files will be deleted from your target org:
 
 * The custom object file will be deleted.
 * The translation file(s) will be deleted.
@@ -62,7 +62,7 @@ When you select a custom object for the destructive changes, the following files
 * The object permissions in profiles and permission sets will be deleted.
 * The field permissions in profiles and permission sets will be deleted.
 
-If you need to delete the files mentioned above from your source org, you need to get them deleted manually.
+If you need to delete the files mentioned above from your source org, you need to delete them manually.
 
 ### Destructive Changes on a Custom Field <a href="#destructive-changes-on-a-custom-field" id="destructive-changes-on-a-custom-field"></a>
 

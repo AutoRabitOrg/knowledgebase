@@ -7,7 +7,7 @@
 
 <figure><img src="../../../../../../.gitbook/assets/image-20250701-114004 (1).png" alt=""><figcaption></figcaption></figure>
 
-2. The **ALM Connections page** will contain configured ALM Connections. (default empty)
+2. The **ALM Connections page** lists your configured ALM Connections. It is empty by default.
 
 <figure><img src="../../../../../../.gitbook/assets/Screenshot 2025-07-01 at 9.01.15 PM.png" alt=""><figcaption></figcaption></figure>
 
@@ -43,11 +43,11 @@
 
 #### 4. Manage ALM Connections
 
-* Use the dropdown of configured connections to select and modify(Edit/ Delete) an existing integration.
+* Use the dropdown of configured connections to select and modify (Edit/Delete) an existing integration.
 
 <figure><img src="../../../../../../.gitbook/assets/Screenshot 2025-07-01 at 9.17.04 PM.png" alt=""><figcaption></figcaption></figure>
 
-* On click to the edit, below screen would be shown with ALM details, Update the required fields as mentioned in above point 3 (Configuring a New ALM Connection)
+* When you click Edit, the screen below shows the ALM details. Update the required fields as described in point 3 above (Configuring a New ALM Connection)
 
 <figure><img src="../../../../../../.gitbook/assets/image-20250702-061944.png" alt=""><figcaption></figcaption></figure>
 
@@ -69,4 +69,4 @@ Select the appropriate ALM URL from the dropdown to proceed with project analysi
 
 * [GitHub](https://knowledgebase.autorabit.com/codescan/docs/add-a-project-to-codescan-from-github)
 * [Atlassian Bitbucket](https://knowledgebase.autorabit.com/codescan/docs/add-a-project-to-codescan-from-bitbucket)
-* [Gitlab](https://knowledgebase.autorabit.com/codescan/docs/add-a-project-to-codescan-from-gitlab)
+* [GitLab](https://knowledgebase.autorabit.com/codescan/docs/add-a-project-to-codescan-from-gitlab)

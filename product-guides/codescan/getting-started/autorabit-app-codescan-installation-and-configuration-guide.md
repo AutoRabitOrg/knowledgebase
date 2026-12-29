@@ -195,7 +195,7 @@ On the AutoRABIT Connector page, open the Policies tab and click “Edit.”
 
 8\. Expand OAuth Policies and enable guest-user credential flow
 
-Expand “OAuth Policies” enable “Enable Code and Credentials Flow for Guest Users,” and then save the changes.
+Expand “OAuth Policies,” enable “Enable Code and Credentials Flow for Guest Users,” and then save the changes.
 
 <figure><img src="../../../.gitbook/assets/image (2830).png" alt=""><figcaption></figcaption></figure>
 

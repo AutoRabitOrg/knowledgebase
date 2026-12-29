@@ -44,7 +44,7 @@ Additionally, ARM provides validation feedback when fewer than two revisions are
 
 #### **4. Create Module**
 
-Enhanced required field validation in the **SFDX → Modularization → Create module** workflow.
+ARM has enhanced required field validation in the **SFDX → Modularization → Create module** workflow.
 
 When users click **Next** or **Save module**, ARM highlights all missing or invalid required fields across both module creation steps and displays inline validation messages.
 
@@ -54,7 +54,7 @@ Additionally, ARM provides validation feedback when no metadata components are s
 
 #### **5. Static Code Analysis**
 
-Enhanced required field validation in the **Reports → Static Code Analysis → New static code analysis** workflow.
+ARM has enhanced required field validation in the **Reports → Static Code Analysis → New static code analysis** workflow.
 
 When users click **Create** without completing the required information, ARM highlights the missing or invalid fields and displays inline validation messages, including fields required for the selected source type.
 
@@ -64,7 +64,7 @@ Tooltips explain why the **Create** button is unavailable during processing.
 
 #### **6. Mail Extensions**
 
-Enhanced required field validation in the **Global Settings → My Account → Mail Extensions** workflow.
+ARM has enhanced required field validation in the **Global Settings → My Account → Mail Extensions** workflow.
 
 When users click **Save** without providing valid extension names, ARM highlights the affected fields and displays inline validation messages beneath each missing or invalid extension name.
 
@@ -78,7 +78,7 @@ The overview, common validation behavior, benefits, and availability sections ca
 
 #### **7. Plugin Configuration**
 
-Enhanced required field validation in the **Global Settings → My Account → Plugins → Configure Plugin** workflow.
+ARM has enhanced required field validation in the **Global Settings → My Account → Plugins → Configure Plugin** workflow.
 
 When users click **Save**, **Upload and Save**, or **Test Connection** without completing the required information, ARM highlights all missing or invalid fields and displays inline validation messages based on the selected plugin's configuration requirements.
 
@@ -88,7 +88,7 @@ Tooltips explain why an action is unavailable during processing, helping users u
 
 #### **8. SCA Validation Criteria**
 
-Enhanced required field validation in the **Global Settings → My Account → Validation Criteria → Static Code Analysis** workflow.
+ARM has enhanced required field validation in the **Global Settings → My Account → Validation Criteria → Static Code Analysis** workflow.
 
 When users click **Save** without completing the required validation criteria, ARM highlights all missing or invalid rule fields, including **Priority, Operator, and Value**, where applicable to the selected SCA tool, and displays inline validation messages.
 
@@ -98,7 +98,7 @@ Tooltips explain why the **Save** button is unavailable during processing.
 
 #### **9. Approval Settings**
 
-Enhanced required field validation in the **Global Settings → My Account** section across the following approval settings:
+ARM has enhanced required field validation in the **Global Settings → My Account** section across the following approval settings:
 
 * **Deployment – Approval Settings:** Validates Salesforce Org, Level 1 approver, and Level 2 approver.
 * **Data Deployment – Approval Settings:** Validates Salesforce Org, Level 1 approver, and Level 2 approver.
@@ -116,7 +116,7 @@ Tooltips explain why the **Save** button is unavailable during processing.
 
 #### **10. ALM Settings**
 
-Enhanced required field validation in the **Global Settings → My Account → ALM Settings** workflow.
+ARM has enhanced required field validation in the **Global Settings → My Account → ALM Settings** workflow.
 
 When users attempt to validate or save their Jira OAuth configuration without completing the required information, ARM highlights missing or invalid **Client ID** and **Client Secret** fields and displays inline validation messages.
 
@@ -126,7 +126,7 @@ A tooltip explains why the **Save** button remains unavailable until the Jira se
 
 #### **11. User Management**
 
-Enhanced required field validation in the **Settings → Manage User** section across the **Create User, Edit User, and Reset Password** workflows.
+ARM has enhanced required field validation in the **Settings → Manage User** section across the **Create User, Edit User, and Reset Password** workflows.
 
 When users submit these forms without completing the required information, ARM highlights all missing or invalid fields and displays inline validation messages.
 
@@ -140,7 +140,7 @@ Additionally, the Reset Password workflow provides clear feedback on password po
 
 #### **12. Role Management**
 
-Enhanced required field validation in the **Settings → Roles → Create/Edit Role** workflow.
+ARM has enhanced required field validation in the **Settings → Roles → Create/Edit Role** workflow.
 
 When users click **Save** without providing a valid role name or selecting the required permissions, ARM highlights the affected fields or sections and displays inline validation messages.
 
@@ -152,7 +152,7 @@ Tooltips explain why the **Save** button is unavailable, where applicable.
 
 #### **13. Repository Registration**
 
-Enhanced required field validation in the **Settings → Repository Manager → Register Repository** workflow.
+ARM has enhanced required field validation in the **Settings → Repository Manager → Register Repository** workflow.
 
 When users click **Save** without completing the required information, ARM highlights all missing or invalid fields and displays inline validation messages based on the selected SCM provider and authentication type.
 
@@ -162,7 +162,7 @@ Tooltips explain why an action is unavailable, helping users resolve configurati
 
 #### **14. Repository Tags**
 
-Enhanced required field validation in the **Settings → Repository Manager → Tags** section across the **Create Tag** and **Register Tag** workflows.
+ARM has enhanced required field validation in the **Settings → Repository Manager → Tags** section across the **Create Tag** and **Register Tag** workflows.
 
 When users click **Create** or **Register** without completing the required information, ARM highlights missing or invalid fields, including branch name, tag name, tag selection, and metadata folder path, where applicable.
 
@@ -174,7 +174,7 @@ Tooltips explain why an action is unavailable, helping users resolve validation 
 
 #### **15. ALM Registration**
 
-Enhanced required field validation in the **Settings → ALM → Register ALM** workflow.
+ARM has enhanced required field validation in the **Settings → ALM → Register ALM** workflow.
 
 When users click **Save** or **Validate and Save** without completing the required information, ARM highlights all missing or invalid fields and displays inline validation messages based on the selected ALM type.
 

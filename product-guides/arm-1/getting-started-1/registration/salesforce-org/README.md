@@ -57,7 +57,7 @@ If you can’t remember your security token and have deleted the email containin
 
 When you create a Salesforce account, Salesforce sends an email message from support@salesforce.com with the subject: _salesforce.com security token confirmation_ to the email address associated with the account. This email message contains the Security Token for the account and is the only place where you can find the Security Token value. When you change the account password, the security token is regenerated (the previous one expires), and a similar email is sent.
 
-To get the security token for your Salesforce account, In the mailbox for the email address associated with the Salesforce account, look for the latest email message received from _support@salesforce.com_ with the subject: _salesforce.com security token confirmation_.
+To get the security token for your Salesforce account, go to the mailbox for the email address associated with the Salesforce account and look for the latest email message received from _support@salesforce.com_ with the subject: _salesforce.com security token confirmation_.
 
 If you cannot find the latest email with the security token, reset the security token:
 
@@ -91,4 +91,4 @@ You can change the **`Environment`** type, the **`Access Type`**, or both.
 
 ### How do I update or change the username in all of the Salesforce Orgs specified in AutoRABIT? <a href="#how-would-i-go-about-updating-or-changing-the-username-in-all-of-the-salesforce-orgs-specified-in-au" id="how-would-i-go-about-updating-or-changing-the-username-in-all-of-the-salesforce-orgs-specified-in-au"></a>
 
-To update the username on all registered orgs, re-authenticate the orgs in **Settings > Salesforce Org** page.
+To update the username on all registered orgs, re-authenticate the orgs on the **Settings > Salesforce Org** page.

@@ -38,7 +38,7 @@ For each deployment, the following information is displayed:
 6. **Date**: The date and time of the deployment
 7. **Owner**: Which user performed the deployment
 8. **Iteration**: The number of revisions for your deployment; for dataset deployments, the iteration number will appear as _"dataset"_
-9. **Destination**: Target [salesforce org](https://knowledgebase.autorabit.com/docs/salesforce-org)
+9. **Destination**: Target [Salesforce org](https://knowledgebase.autorabit.com/docs/salesforce-org)
 10. **Redeploy**: Redeploy will allow you to re-trigger the deployment process again \[Refer to _**"Re-trigger the Deployment"**_ section on this page]
 
 ### Filtering Deployment History <a href="#filtering-deployment-history" id="filtering-deployment-history"></a>
@@ -47,7 +47,7 @@ You can search for items in your history using the search box in the top right o
 
 <figure><img src="../../../../../.gitbook/assets/image (1193).png" alt="" width="476"><figcaption></figcaption></figure>
 
-You can view all deployments (default), or only successful, failed, partially failed, in-progress or timeout deployments, or filter results by deployment label, feature name, the owner who carried out the deployment, or between to/fro dates.
+You can view all deployments (default), or only successful, failed, partially failed, in-progress or timeout deployments, or filter results by deployment label, feature name, the owner who carried out the deployment, or by a from/to date range.
 
 <figure><img src="../../../../../.gitbook/assets/image (1194).png" alt="" width="381"><figcaption></figcaption></figure>
 
@@ -102,13 +102,13 @@ Click on “Success Count” for the pop-up to appear. A download option will be
 
 **Deployment Log**
 
-View individual deployment steps that are carried out under the **Deployment Log** section. Each deployment has a number of "steps", which contain a subset of logs, such logs can be seen here. You can either view compete log information in the user interface or save it to your local machine using ![](https://cdn.document360.io/8711f4e7-c040-4616-aac9-d947f87e4619/Images/Documentation/image-297.png)icon. The file usually gets downloaded in **ZIP** format.&#x20;
+View individual deployment steps that are carried out under the **Deployment Log** section. Each deployment has a number of "steps", each containing a subset of logs that can be viewed here. You can either view the complete log information in the user interface or save it to your local machine using ![](https://cdn.document360.io/8711f4e7-c040-4616-aac9-d947f87e4619/Images/Documentation/image-297.png)icon. The file usually gets downloaded in **ZIP** format.&#x20;
 
 <figure><img src="../../../../../.gitbook/assets/image (1204).png" alt=""><figcaption></figcaption></figure>
 
 ### Re-triggering the Deployment <a href="#retriggering-the-deployment" id="retriggering-the-deployment"></a>
 
-Once you have fixed the deployment error or you like to re-trigger the deployment once again, you can click on the **Re-Deploy** button to quickly restart your deployment.
+Once you have fixed the deployment error or want to re-trigger the deployment, you can click on the **Re-Deploy** button to quickly restart your deployment.
 
 <figure><img src="../../../../../.gitbook/assets/image (1205).png" alt=""><figcaption></figcaption></figure>
 
@@ -116,7 +116,7 @@ Choose the **'Destination Org'** and the deployment criteria you want to set for
 
 <figure><img src="../../../../../.gitbook/assets/image (1206).png" alt="" width="512"><figcaption></figcaption></figure>
 
-Once the deployment is re-triggered, a new iteration gets auto-generated with new deployment log details. If the deployment gets failed due to any metadata or data objects, such a report can be found on this page.&#x20;
+Once the deployment is re-triggered, a new iteration gets auto-generated with new deployment log details. If the deployment fails because of any metadata or data objects, the report can be found on this page.&#x20;
 
 {% hint style="info" %}
 **Important Note**: AutoRABIT recommends fixing the errors generated and redeploying the process once again until the status changes to **Success**.

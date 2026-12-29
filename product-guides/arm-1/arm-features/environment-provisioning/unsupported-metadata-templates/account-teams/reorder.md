@@ -10,9 +10,9 @@ To create this template, follow the steps below:
 6. Select the **Reorder** checkbox available under **Account Teams.**
 7. Click **Add**.
 8. A **Test case name** and **Values** appear automatically on the next screen by default. To add the custom test data, click on **Add** button.
-9. If you want to create a new recorder list for the auto-generated or custom test case, you can do so. Do the following to create a new recorder list:
+9. If you want to create a new reorder list for the auto-generated or custom test case, you can do so. Do the following to create a new reorder list:
    * Click on![](<../../../../../../.gitbook/assets/image (842).png>)icon.
-   * Enter the name of the new recorder in the **Reorder List** field.
+   * Enter the name of the new reorder list in the **Reorder List** field.
    * You can even add multiple reorder lists for the above-generated test case. Click on the **+** symbol and fill in the fields mentioned in the earlier steps.
    * Click **OK**. Once done, click **Save** to save this page.
 10. Click **Save** to save the template.

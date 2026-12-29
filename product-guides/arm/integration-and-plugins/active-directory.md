@@ -15,15 +15,15 @@ Active Directory integration provides log-in to [Automated Release Management (A
 
 5.  Provide the information below to integrate the AD with ARM:
 
-    * **IP Address or FQDN (Fully Qualified Domain Name):** Paste here the IP address copied from the Active Directory server or enter the domain name (FQDN). The FQDN is required if the AD is configured over the SSL type.
-    * **Port:** Enter the port here. By default, Port 389 will be taken. However, if the AD is configured over SSL, enter the port as 636.
+    * **IP Address or FQDN (Fully Qualified Domain Name):** Paste the IP address copied from the Active Directory server or enter the domain name (FQDN). The FQDN is required if the AD is configured over SSL.
+    * **Port:** Enter the port here. By default, port 389 is used. However, if the AD is configured over SSL, enter the port as 636.
     * **Domain Name:** Paste the domain name exactly as configured in the AD server.
-    * **Group name:** Enter the group detail for which you would like to fetch the detail from the AD.
-    * **Host Type**: Select the host type i.e., cloud or on-premises.
+    * **Group name:** Enter the group whose details you would like to fetch from AD.
+    * **Host Type**: Select the host type, i.e., cloud or on-premises.
     * **Select Credential:** Choose the correct credentials from the drop-down field or, to create a new credential, click on the **+** icon.
 
     <figure><img src="../../../.gitbook/assets/image (1700).png" alt="" width="385"><figcaption></figcaption></figure>
-6. Next, click **Test Connection** to check for the connection authentication. Upon successful confirmation, click **OK** to register the AD with AutoRABIT.
+6. Next, click **Test Connection** to check that the connection is authenticated. Upon successful confirmation, click **OK** to register the AD with AutoRABIT.
 
 ### Importing Users from AD to ARM
 

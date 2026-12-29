@@ -1,10 +1,10 @@
 # Delete
 
-**Delete** template automatically deletes the unrequired email address associated to a user profile.
+**Delete** template automatically deletes the unrequired email address associated with a user profile.
 
-To create this template, follow the below steps:
+To create this template, follow the steps below:
 
-1. Login to your AutoRABIT account.
+1. Log in to your AutoRABIT account.
 2. Click on **Env. Pro.** module.
 3. Click on **Create New Template**.
 4. Go to the **Create Unsupported Metadata Template** tab.

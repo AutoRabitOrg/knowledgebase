@@ -3,7 +3,7 @@
 ## Job History
 
 1. On successfully creating a “Job Config”, it will automatically create an entry that runs on the “Job History” page.
-2. Observe the jobs created and ran for the configs created.
+2. Observe the jobs created and run for the configs created.
 3.  Upon clicking any of the job labels, you can see job-related details such as METADATA & DATA.<br>
 
     <figure><img src="../../../../.gitbook/assets/image (2306).png" alt=""><figcaption></figcaption></figure>
@@ -16,7 +16,7 @@
     <figure><img src="../../../../.gitbook/assets/image (2299).png" alt=""><figcaption></figcaption></figure>
 
     <figure><img src="../../../../.gitbook/assets/image (2300).png" alt=""><figcaption></figcaption></figure>
-5.  You'll find insights into the outcomes within the "MetaSuccess" and "MetaFailure" categories. Take a closer look at individual successes within the "SuccessRecords" and setbacks within the "FailedRecords." Simply click on the associated links to access detailed information for each category, enhancing your understanding of both success and failure records.<br>
+5.  You can see the outcomes in the "MetaSuccess" and "MetaFailure" categories. Individual successes are listed in "SuccessRecords" and failures in "FailedRecords." Click the associated links to see detailed information for each category.<br>
 
     <figure><img src="../../../../.gitbook/assets/image (2301).png" alt=""><figcaption></figcaption></figure>
 

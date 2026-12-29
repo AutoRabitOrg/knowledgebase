@@ -31,9 +31,9 @@ Scopes without a policy are skipped. Issues are reported with the file path show
 
 a. **`Name`** - Name of the API prefixed with Resource Group name
 
-b. **`Organization`** - Subscription to which the API belongs to
+b. **`Organization`** - Subscription to which the API belongs
 
-c. **`Environment`** - Resource Group to which the API belongs to<br>
+c. **`Environment`** - Resource Group to which the API belongs<br>
 
 2.  Click on the **`Plus`** icon to view all the versions of the API <br>
 

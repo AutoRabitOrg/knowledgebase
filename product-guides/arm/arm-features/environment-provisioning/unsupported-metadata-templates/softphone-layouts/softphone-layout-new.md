@@ -1,8 +1,8 @@
 # Softphone Layout New
 
-To create this template, follow the below steps:
+To create this template, follow the steps below:
 
-1. Login to your AutoRABIT account.
+1. Log in to your AutoRABIT account.
 2. Click on **Env. Pro.** module.
 3. Click on **Create New Template**.
 4. Go to the **Create Unsupported Metadata Template** tab.
@@ -11,7 +11,7 @@ To create this template, follow the below steps:
 7. Click **Add**.
 8.  On the next screen, you will find a **Test Case Name** appears automatically by default. To add the custom test data, click on **Add** button.
 
-    * Enter the **Softphone Name** and select the Is **Default Layout** checkbox to activate it.
+    * Enter the **Softphone Name** and select the **Is Default Layout** checkbox to activate it.
     * To add Softphone Layout, click on![](<../../../../../../.gitbook/assets/image (842).png>)icon.
     * Enter the Softphone Layout Name and Field Name. Select the **Add or Remove** checkbox to activate it.
     * You can even add multiple softphone layouts for the above-generated test case. Click on the **+** symbol and fill in the fields as mentioned in the steps earlier.

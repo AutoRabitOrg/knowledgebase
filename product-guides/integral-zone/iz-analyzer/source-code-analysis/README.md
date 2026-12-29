@@ -13,7 +13,7 @@ Some of the key benefits are:
 
 ### In Anypoint Studio
 
-Studio plugin helps developers detect and fix quality issues at the time connectors are added to the flows. In case any issues, precise details of issue, recommendation on issue fix, line number will be available to the developer.
+Studio plugin helps developers detect and fix quality issues at the time connectors are added to the flows. If there are any issues, the developer sees the precise details, the line number, and a recommended fix.
 
 ### In Server
 

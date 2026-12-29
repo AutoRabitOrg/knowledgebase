@@ -69,7 +69,7 @@ Synchronization summary information, such as label name, source org, destination
 
     <figure><img src="../../../../.gitbook/assets/image (2666).png" alt="" width="563"><figcaption></figcaption></figure>
 2. **`Delete:`** Click on the ![](<../../../../.gitbook/assets/image (1225).png>) icon to delete a sync process. A confirmation message is displayed asking whether you want to delete the label. This process cannot be undone.
-3. **`Schedule:`** Click the ![](<../../../../.gitbook/assets/image (1226).png>) icon to set up when you want to carry out the org synchronization process. On the scheduled date and time, the org synchronization process runs automatically, and voila, you have a repeating schedule.
+3. **`Schedule:`** Click the ![](<../../../../.gitbook/assets/image (1226).png>) icon to set up when you want to carry out the org synchronization process. On the scheduled date and time, the org synchronization process runs automatically, giving you a repeating schedule.
 4. **`Run:`** Click the ![](<../../../../.gitbook/assets/image (1227).png>) icon to rerun the org synchronization process.
 5. **`Status:`**&#x53;tatus of the synchronization process, i.e., successful or failed.
    *   **Log Report:** Click on the ![](<../../../../.gitbook/assets/image (1228).png>) icon under the **`Status`** column to view the log report for the sync process.<br>

@@ -6,7 +6,7 @@ The dashboard provides a bird’s eye view of all the issues and metrics across 
 2.  **`Summary Statistics`** displays the count of all issues grouped by rule severity and category across all organizations <br>
 
     <figure><img src="../../../../../.gitbook/assets/orgs-dashboard.png" alt=""><figcaption></figcaption></figure>
-3.  Click on any of the issue count and select the organization to drill down to the next level, i.e., to a specific organization or environment or application <br>
+3.  Click on any of the issue counts and select the organization to drill down to the next level, i.e., to a specific organization or environment or application <br>
 
     <figure><img src="../../../../../.gitbook/assets/org-drilldown.png" alt=""><figcaption></figcaption></figure>
 4.  **`Summary Metrics`** displays the aggregated metrics report across all the organizations\

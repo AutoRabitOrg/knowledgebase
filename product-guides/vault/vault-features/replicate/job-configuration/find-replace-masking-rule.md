@@ -16,7 +16,7 @@ The masking rule is configured from the Masking Rules step of Replicate Config. 
 | **Masking Strategy** | Appears for Synthetic Data replacement and controls the type of generated sample value.                               |
 | **Sample Value**     | Displays a generated value based on the selected masking strategy. The generate icon refreshes the sample value.      |
 
-\*\*Note:\*\*When job-level and organization-level masking rules use the same field, the job-level masking rule takes priority.
+**Note:** When job-level and organization-level masking rules use the same field, the job-level masking rule takes priority.
 
 ### Open the Masking Rules step
 

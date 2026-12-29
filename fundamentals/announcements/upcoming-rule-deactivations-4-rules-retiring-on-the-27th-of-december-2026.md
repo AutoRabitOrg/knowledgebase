@@ -28,7 +28,7 @@ Type: `Code Smell`
 As of the ECMAScript 5 specification, octal escape sequences in string literals are deprecated and should not be used. Unicode escape sequences should be used instead.
 
 **Reason for deactivation**\
-This rule has been deprecated due to these types of octal escapes being caught by the Javascript parser before a rule can be fired. Please make sure you have the the `cs-js:exception` rule in your javascript Quality Profile to be made aware of these errors.
+This rule has been deprecated due to these types of octal escapes being caught by the JavaScript parser before a rule can be fired. Please make sure you have the `cs-js:exception` rule in your JavaScript Quality Profile to be made aware of these errors.
 
 {% hint style="success" %}
 **Action:** Remove this rule from your custom Quality Profile and add `cs-js:exception` instead.
@@ -46,7 +46,7 @@ Type: `Code Smell`
 As of the ECMAScript 5 specification, octal escape sequences in string literals are deprecated and should not be used. Unicode escape sequences should be used instead.
 
 **Reason for deactivation**\
-This rule has been deprecated due to these types of octal escapes being caught by the Javascript parser before a rule can be fired. Please make sure you have the the `cs-js:exception` rule in your javascript Quality Profile to be made aware of these errors.
+This rule has been deprecated due to these types of octal escapes being caught by the JavaScript parser before a rule can be fired. Please make sure you have the `cs-js:exception` rule in your JavaScript Quality Profile to be made aware of these errors.
 
 {% hint style="success" %}
 **Action:** Remove this rule from your custom Quality Profile and add `cs-js:exception` instead.
@@ -64,7 +64,7 @@ Type: `Code Smell`
 Invalid or irregular whitespace causes issues with ECMAScript 5 parsers and also makes code harder to debug in a similar nature to mixed tabs and spaces.
 
 **Reason for deactivation**\
-This rule has been deprecated due to these types of white space being caught by the Javascript parser before a rule can be fired. Please make sure you have the the `cs-js:exception` rule in your javascript Quality Profile to be made aware of these errors.
+This rule has been deprecated due to these types of white space being caught by the JavaScript parser before a rule can be fired. Please make sure you have the `cs-js:exception` rule in your JavaScript Quality Profile to be made aware of these errors.
 
 {% hint style="success" %}
 **Action:** Remove this rule from your custom Quality Profile and add `cs-js:exception` instead.
@@ -82,7 +82,7 @@ Type: `Code Smell`
 Invalid or irregular whitespace causes issues with ECMAScript 5 parsers and also makes code harder to debug in a similar nature to mixed tabs and spaces.
 
 **Reason for deactivation**\
-This rule has been deprecated due to these types of white space being caught by the Javascript parser before a rule can be fired. Please make sure you have the the `cs-js:exception` rule in your javascript Quality Profile to be made aware of these errors.
+This rule has been deprecated due to these types of white space being caught by the JavaScript parser before a rule can be fired. Please make sure you have the `cs-js:exception` rule in your JavaScript Quality Profile to be made aware of these errors.
 
 {% hint style="success" %}
 **Action:** Remove this rule from your custom Quality Profile and add `cs-js:exception` instead.

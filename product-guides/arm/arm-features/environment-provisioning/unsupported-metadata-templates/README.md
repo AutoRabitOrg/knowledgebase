@@ -73,7 +73,7 @@
 
 To create a new unsupported metadata template, please follow the below steps:
 
-1. Login to your AutoRABIT account.
+1. Log in to your AutoRABIT account.
 2. Click on **Env. Pro.** module.
 3. Click on **Create New Template**.
 4. Go to the **Create Unsupported Metadata Template** tab.
@@ -84,7 +84,7 @@ To create a new unsupported metadata template, please follow the below steps:
 
 ![](<../../../../../.gitbook/assets/unknown (40).webp>)
 
-9. However, you'll need to add a page layout for the auto-generated or your custom test case name. To do a page layout, do the following,
+9. However, you'll need to add a page layout for the auto-generated or your custom test case name. To add a page layout, do the following:
 
 * Click on![](<../../../../../.gitbook/assets/image (842).png>)icon.
 * Enter the page layout name in the **Page Layout** field.
@@ -113,7 +113,7 @@ Click on the **Log** icon to view the log report on the right side of the page.
 
 <figure><img src="../../../../../.gitbook/assets/image (938).png" alt=""><figcaption></figcaption></figure>
 
-**Result** icon will display the status of the deployment for the template (success or failed), deployed components, deployed components path, and many more.
+The **Result** icon will display the status of the deployment for the template (success or failed), deployed components, deployed components path, and more.
 
 **Re-Run** option allows you to run the template once again.
 

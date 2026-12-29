@@ -21,7 +21,7 @@ The ARM signup and activation process has several steps - some on our end and ot
 
 The ARM login screen allows you to log in to your instance.
 
-1. Go to your web browser to your instance's URL (for example, _https://instance.autorabit.com_).
+1. In your web browser, go to your instance's URL (for example, _https://instance.autorabit.com_).
 2. The ARM login screen appears.
 3. Enter your login credentials (username and password), and then click on **`Login.`**
 4. Contact your org administrator if you do not know your instance's URL or login credentials.
@@ -63,13 +63,13 @@ If you're having trouble logging into your AutoRABIT account, here are some comm
 3. **Check if your account subscription has expired or your account is disabled**: You'll see a message saying your account is disabled when you try to log in.
 4. If you get the following error **“getAttribute: Session already invalidated"**, try clearing your browser cache.
 5. **Restriction of your IP address**: Verify with your network team internally whether there are any issues or restrictions for your IP address from the network side.
-6. If none of the above actions resolve the issue, contact AutoRABIT to raise a [Support Ticket](https://support.autorabit.com/portal/en/home).
+6. If none of the above actions resolve the issue, raise a [Support Ticket](https://support.autorabit.com/portal/en/home).
 
 ### Why did I not receive the email to reset my account password? <a href="#not-receiving-email-to-reset-your-account-password" id="not-receiving-email-to-reset-your-account-password"></a>
 
 If you requested a new password but didn't receive your reset email:
 
-1. Check the **spam** or **junk** email folder in your email linked to your AutoRABIT account.
+1. Check the **spam** or **junk** email folder of the email account linked to your AutoRABIT account.
 2. Try to **reset your password** again.
 
 ### How often do I have to change my password for ARM? <a href="#how-often-do-i-have-to-change-my-password-for-the-arm-application" id="how-often-do-i-have-to-change-my-password-for-the-arm-application"></a>

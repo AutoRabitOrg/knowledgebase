@@ -1,6 +1,6 @@
 # Email Admin Settings
 
-**Email Administration in Salesforce r**epresents an organization’s email administration settings, including email deliverability, security compliance, relay configurations, and system notifications.&#x20;
+**Email Administration in Salesforce** represents an organization’s email administration settings, including email deliverability, security compliance, relay configurations, and system notifications.&#x20;
 
 This governs how outbound emails are handled across your org. These include default behaviors like:&#x20;
 

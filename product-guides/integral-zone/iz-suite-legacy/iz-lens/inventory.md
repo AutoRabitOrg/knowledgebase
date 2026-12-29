@@ -18,7 +18,7 @@ Inventory provides an overview of the application inventory and associated detai
 
 <figure><img src="../../../../.gitbook/assets/inventory_org_stats_dashboard.png" alt=""><figcaption></figcaption></figure>
 
-Each organization will be associated with following stats -
+Each organization will be associated with the following stats -
 
 * **`Runtime Mule Applications`** - Total Mule applications deployed in Anypoint Runtime Manager.
 * **`Exchange API Assets`** - Total RAML / OAS assets deployed to Anypoint Exchange.
@@ -32,7 +32,7 @@ Each organization will be associated with following stats -
 
 More details about the inventory for each organization can be drilled down by clicking on the organization name -
 
-**`Metric Details`** displays the list of collected metrics across applications. Details can be furthered filtered by **`Environments`** or **`Application Types`** or even by **`Deprecated Apps` .**
+**`Metric Details`** displays the list of collected metrics across applications. Details can be further filtered by **`Environments`** or **`Application Types`** or even by **`Deprecated Apps`**.
 
 <figure><img src="../../../../.gitbook/assets/inventory_org_details.png" alt=""><figcaption></figcaption></figure>
 

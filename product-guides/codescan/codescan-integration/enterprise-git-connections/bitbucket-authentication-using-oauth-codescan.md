@@ -1,6 +1,6 @@
 # Bitbucket Authentication using OAuth (CodeScan)
 
-Connecting AutoRABIT (Codescan) to Bitbucket Data Center requires a secure handshake based on the OAuth 2.0 Authorization Framework.
+Connecting AutoRABIT (CodeScan) to Bitbucket Data Center requires a secure handshake based on the OAuth 2.0 Authorization Framework.
 
 **Applies To**
 

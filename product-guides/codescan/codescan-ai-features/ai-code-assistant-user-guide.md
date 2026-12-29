@@ -102,7 +102,7 @@ This approach ensures the AI receives concise, relevant input, improving fix acc
 
 <figure><img src="../../../.gitbook/assets/image (5318).png" alt=""><figcaption></figcaption></figure>
 
-1. Select the issues you want to assign
+1. Select the issues you want to assign.
 2. Click Bulk Change.
 3. In the Change Issues dialog, open the Assign dropdown.
 4. Select AI Code Assistant.
@@ -126,7 +126,7 @@ Once the AI agent generates a fix, a new "Fixed by AI" tab appears in the issue 
 
 #### Fix Statuses
 
-\
+
 After assignment, an issue progresses through these states:
 
 | Status               | Meaning                                                                                                                |

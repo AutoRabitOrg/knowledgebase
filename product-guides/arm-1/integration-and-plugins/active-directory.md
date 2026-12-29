@@ -2,7 +2,7 @@
 
 ### Active Directory: Overview
 
-Active Directory integration provides login to [Automated Release Management (ARM)](https://www.autorabit.com/products/automated-release-management/) using credentials stored in the Server.  The administrator can easily import users from the active directory into the AutoRABIT instance and keep both synchronized through these features.
+Active Directory integration provides login to [Automated Release Management (ARM)](https://www.autorabit.com/products/automated-release-management/) using credentials stored on the server. The administrator can easily import users from Active Directory into the AutoRABIT instance and keep both synchronized through these features.
 
 ### Setting Up Active Directory (AD) in ARM
 
@@ -15,15 +15,15 @@ Active Directory integration provides login to [Automated Release Management (AR
 
 5.  Provide the information below to integrate the AD with ARM:
 
-    * **IP Address or FQDN (Fully Qualified Domain Name):** Paste here the IP address copied from the Active Directory server or enter the domain name (FQDN). The FQDN is required if the AD is configured over the SSL type.
-    * **Port:** Enter the port here. By default, Port 389 will be taken. However, if the AD is configured over SSL, enter the port as 636.
+    * **IP Address or FQDN (Fully Qualified Domain Name):** Paste the IP address copied from the Active Directory server or enter the domain name (FQDN). The FQDN is required if the AD is configured over SSL.
+    * **Port:** Enter the port here. By default, port 389 is used. However, if the AD is configured over SSL, enter the port as 636.
     * **Domain Name:** Paste the domain name exactly as configured in the AD server.
-    * **Group name:** Enter the group detail for which you would like to fetch the detail from the AD.
-    * **Host Type**: Select the host type i.e., cloud or on-premises.
-    * **Select Credential:** Choose the correct credentials from the dropdown field or to create a new credential, click on the **+** icon.
+    * **Group name:** Enter the group whose details you would like to fetch from AD.
+    * **Host Type**: Select the host type, i.e., cloud or on-premises.
+    * **Select Credential:** Choose the correct credentials from the dropdown field. To create a new credential, click the **+** icon.
 
     <figure><img src="../../../.gitbook/assets/image (1700).png" alt="" width="385"><figcaption></figcaption></figure>
-6. Next, click **Test Connection** to check for the connection authentication. Upon successful confirmation, click **OK** to register the AD with AutoRABIT.
+6. Next, click **Test Connection** to check that the connection is authenticated. Upon successful confirmation, click **OK** to register the AD with AutoRABIT.
 
 ### Importing Users from AD to ARM
 

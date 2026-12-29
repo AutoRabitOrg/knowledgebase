@@ -86,7 +86,7 @@ The root causes of these issues were identified, and the following enhancements 
 
 Top of Form
 
-Added condition to check if the method call is matching to the Method name; if not, do not flag as a violationBottom of Form
+Added condition to check if the method call is matching to the Method name; if not, do not flag as a violation
 
 Top of Form
 

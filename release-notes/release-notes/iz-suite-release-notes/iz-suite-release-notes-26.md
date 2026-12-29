@@ -94,7 +94,7 @@
 * **Impact** shows confirmed relationships by default, and adds vulnerabilities, lifecycle risk, and linked Service Health degradation or maintenance.
 * **Set up rules from your policy (AI)**: Paste your change-management policy, and AI drafts the matching rules. Every draft starts paused; gate rules start as watch only. Each draft shows what it would have done on recent changes.
 * **When a change waits for a person**: Choose which gate results and change kinds open an approval request, and mark gate rules as "watch only."
-* **Suggest tickets** propose a ticket for changes recorded without one.
+* **Suggest tickets** proposes a ticket for changes recorded without one.
 * **Repeated pending approvals** are grouped so you can decide them together, or create an auto-accept rule for a repeated pattern.
 * New gate policy templates for Jira SLAs (incident response and resolution, corrective actions, audit actions, support tickets, offboarding data deletion) and test and production configuration parity.
 * Asset control evidence lists the compliance requirements it supports.
@@ -141,7 +141,7 @@
 | IZ Suite server and web      | 26.4.3  | Salesforce, SBOM, Compliance, SIEM export, Export / Import, business processes, AI review fixes                                           |
 | Agent and job executors      | 26.4.3  | Mule project model and DataWeave parser, Salesforce collection, new connections                                                           |
 | IZ Scan CLI and Maven plugin | 26.4.3  | Downloads the scan engine matching the server                                                                                             |
-| IDE Plugins                  | 26.4.3  | published to respective update sites                                                                                                      |
+| IDE Plugins                  | 26.4.3  | Published to their respective update sites                                                                                                      |
 | IZ Suite seeding             | 26.4.3  | Mule (343), Salesforce Org (54), Salesforce Metadata (41), JavaScript (118), PHP (64), Dockerfile (60) and AWS account posture (25) rules |
 
 ***
@@ -246,7 +246,7 @@ A finding can be marked a false positive or an accepted risk, approved by someon
 * **Monitor sign-in:** HTTP monitors support no sign-in, Basic, client secret, OAuth 2.0 client credentials, mutual TLS, bearer token, and API key.
 * **Saved sign-ins:** Credentials are saved once per workspace and picked by name in monitors and storage settings. Secrets are encrypted and never shown again after saving. Saved sign-ins can also hold AWS access keys and Google service accounts for source storage.
 * **Service objectives:** Objectives with a free rolling window (days, months or years), monitors attached from the **Monitors** tab, and overview charts in plain status language: meeting target, below target, no data yet.
-* **Coverage:** One list of monitoring suggestions, filtered by **All**, **Linked,** and **Gaps**.
+* **Coverage:** One list of monitoring suggestions, filtered by **All**, **Linked**, and **Gaps**.
 * **Status page subscriptions:** Visitors can subscribe by email with double opt-in. Administrators see and remove subscribers, and subscribers are notified of status changes and maintenance. Maintenance windows are now checked every minute instead of every hour.
 
 #### Operations, Notifications and Dashboards
@@ -299,5 +299,5 @@ A finding can be marked a false positive or an accepted risk, approved by someon
 | ------------------------------------------ | ------- | --------------------------------------------------- |
 | IZ Suite server and web                    | 26.4.2  | Modern experience and the features above            |
 | Agent and job executors                    | 26.4.2  | Change Assurance, AI reviews and job fixes          |
-| Command-line scanner and Maven plugin      | 26.4.2  | Adds `pullRequestTargetBranch`;                     |
+| Command-line scanner and Maven plugin      | 26.4.2  | Adds `pullRequestTargetBranch`                     |
 | IZ Suite Seed (rules, standards, starters) | 26.4.2  | Adds compliance standards and 16 starter dashboards |

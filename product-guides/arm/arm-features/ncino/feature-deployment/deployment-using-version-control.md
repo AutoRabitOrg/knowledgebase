@@ -19,13 +19,13 @@
 
 <figure><img src="../../../../../.gitbook/assets/image (1165).png" alt=""><figcaption></figcaption></figure>
 
-3. Upon clicking on the "Create Feature Deployment" or selecting the "Feature Deployment," the Source Type screen will appear — choose the Deploy from Version Control option to proceed with deploying the Feature Migration Template and its associated data from Version Control to the destination environment..
+3. Upon clicking on the "Create Feature Deployment" or selecting the "Feature Deployment," the Source Type screen will appear — choose the Deploy from Version Control option to proceed with deploying the Feature Migration Template and its associated data from Version Control to the destination environment.
 4. In the **SOURCE** section, select **Deployment From** as **'Version Control.'**
 5. Select your **version control** type.
 6. Select your **repository** and **branch**.
 7.  Select the deployment type. There are three options to choose from:
 
-    * **Entire Branch:** This option will fetch the feature migration templates configured on your branch. You'll be asked to choose the **template** and **version when selecting** the entire branch option.
+    * **Entire Branch:** This option will fetch the feature migration templates configured on your branch. You'll be asked to choose the **template** and **version** when selecting the entire branch option.
 
     <figure><img src="../../../../../.gitbook/assets/image (1167).png" alt="" width="470"><figcaption></figcaption></figure>
 
@@ -72,7 +72,7 @@ In the **Destination** field: Select the required field from the destination org
 **Important Note (About Applied Mappings):**
 
 1. If there is no Lookup key and the name is set to External ID, AutoRABIT is still supported.
-2. Because the source for this is a CSV extract and not a salesforce org, all fields from the source sandbox will be fetched, regardless of the External ID in the **Source** column, whereas the source for Destination is a salesforce org.
+2. Because the source for this is a CSV extract and not a Salesforce org, all fields from the source sandbox will be fetched, regardless of the External ID in the **Source** column, whereas the source for Destination is a Salesforce org.
 {% endhint %}
 
 #### Applied Filters <a href="#applied-filters" id="applied-filters"></a>
@@ -82,15 +82,15 @@ Such filters will be displayed here if any filter is applied to the objects.
 <figure><img src="../../../../../.gitbook/assets/image (1176).png" alt=""><figcaption></figcaption></figure>
 
 {% hint style="info" %}
-**Important Note**: The dataset is already prepared at the time of the commit, so you can’t edit it at this point. However, if you like to edit the filter, use the feature: [Deployment via Version Control using Salesforce org](deployment-via-version-control-using-salesforce-org.md)
+**Important Note**: The dataset is already prepared at the time of the commit, so you can’t edit it at this point. However, if you would like to edit the filter, use the feature: [Deployment via Version Control using Salesforce org](deployment-via-version-control-using-salesforce-org.md)
 {% endhint %}
 
 Click on **Deploy** to proceed to the next screen. The next screen will display the list of deployment criteria that you can opt for before proceeding with deployment.
 
 #### Deployment Settings <a href="#deployment-settings" id="deployment-settings"></a>
 
-1. **Disable Workflow Rules:** This option will deactivate the workflow rules associated with objects part of the deployment
-2. **Disable Validation Rules:** This option will deactivate the validation rules associated with objects part of the deployment
+1. **Disable Workflow Rules:** This option will deactivate the workflow rules associated with objects that are part of the deployment.
+2. **Disable Validation Rules:** This option will deactivate the validation rules associated with objects that are part of the deployment.
 3. **Insert/update with Null Values:** This will either insert or update record field values with null (if the value is null in source org) in destination org.
 4. **Use UTF-8 file encoding for file read and write operations:** Use UTF-8 as the internal representation of strings. Text is transcoded from the local encoding to UTF-8 when data is written to or read from a file. UTF-8 must be enabled if your data exclusively contains English alphabets. UTF-8 must be disabled if your data contains non-English alphabets. UTF-8 should be enabled by default in accordance with Salesforce.
 

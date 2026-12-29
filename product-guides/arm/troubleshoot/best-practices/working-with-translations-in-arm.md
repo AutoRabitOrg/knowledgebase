@@ -1,12 +1,12 @@
 # Working with Translations in ARM
 
-Translation feature can help you translate almost everything in your organization ranging from Salesforce custom objects, fields, labels, etc. This provides users with different languages to interact with Salesforce.
+The Translation feature can help you translate almost everything in your organization, including Salesforce custom objects, fields, and labels. This lets users interact with Salesforce in different languages.
 
 ### A. Commit and deploy 'Custom Object' translations with ARM <a href="#a-commit-and-deploy-custom-object-translations-with-arm" id="a-commit-and-deploy-custom-object-translations-with-arm"></a>
 
 In order to translate custom objects for a variety of languages, you need to commit the following components.
 
-1. Select the `CustomObject` metadata type and select the specific custom objects that you want to move the translation.
+1. Select the `CustomObject` metadata type and select the specific custom objects whose translations you want to move.
 
 <figure><img src="../../../../.gitbook/assets/image (1779).png" alt=""><figcaption></figcaption></figure>
 
@@ -23,7 +23,7 @@ In order to translate custom objects for a variety of languages, you need to com
 
 To commit and deploy custom field translations with ARM, you need to commit the following components.
 
-1. Select the `CustomField` metadata type and select the specific custom fields that you want to move the translation.
+1. Select the `CustomField` metadata type and select the specific custom fields whose translations you want to move.
 
 <figure><img src="../../../../.gitbook/assets/image (1781).png" alt=""><figcaption></figcaption></figure>
 
@@ -55,11 +55,11 @@ A field set is a group of different fields. For example, a field set that contai
 
 In order to commit and deploy field set translations with ARM, you need to commit the following components.
 
-1. Select the `FieldSet` metadata type and select the specific field set(s) that you want to move the translation.
+1. Select the `FieldSet` metadata type and select the specific field set(s) whose translations you want to move.
 
 <figure><img src="../../../../.gitbook/assets/image (1785).png" alt=""><figcaption></figcaption></figure>
 
-2. Select the metadata type `Translations` and select the language you want the translations to be moved. This deploys the field sets along with the translations for the language selected.
+2. Select the metadata type `Translations` and select the language whose translations you want to move. This deploys the field sets along with the translations for the language selected.
 
 <figure><img src="../../../../.gitbook/assets/image (1786).png" alt=""><figcaption></figcaption></figure>
 
@@ -67,17 +67,17 @@ In order to commit and deploy field set translations with ARM, you need to commi
 
 In order to commit and deploy standard value set translations with [ARM](https://www.autorabit.com/products/automated-release-management/), you need to commit the following components.
 
-1. Select the `StandardValueSet` metadata type and select the specific standard value sets that you want to move the translation.
+1. Select the `StandardValueSet` metadata type and select the specific standard value sets whose translations you want to move.
 2. Select the `StandardValuesetTranslation` metadata type and select the respective metadata members from the list.
-3. Select the metadata type `Translations` and select the language you want the translations to be moved. This deploys the standard value sets along with the translations for the language selected.
+3. Select the metadata type `Translations` and select the language whose translations you want to move. This deploys the standard value sets along with the translations for the language selected.
 
 ### F. Commit and Deploy 'Global Value Set' Translations with ARM <a href="#f-commit-and-deploy-global-value-set-translations-with-arm" id="f-commit-and-deploy-global-value-set-translations-with-arm"></a>
 
 In order to commit and deploy global value set translations with ARM, you need to commit the following components.
 
-1. Select the `GlobalValueSet` metadata type and select the specific global value sets that you want to move the translation.
+1. Select the `GlobalValueSet` metadata type and select the specific global value sets whose translations you want to move.
 2. Select the `GlobalValuesetTranslation` metadata type and select the global value set translations metadata members from the list.
-3. Select the metadata type `Translations` and select the language you want the translations to be moved. This deploys the global value sets along with the translations for the language selected to the Version Control branch.
+3. Select the metadata type `Translations` and select the language whose translations you want to move. This deploys the global value sets along with the translations for the language selected to the Version Control branch.
 
 {% hint style="info" %}
 **NOTE**: The API can’t perform **destructive changes** with the translation value. The API can **add** existing `<translation>` to custom object translation but not **delete** them.

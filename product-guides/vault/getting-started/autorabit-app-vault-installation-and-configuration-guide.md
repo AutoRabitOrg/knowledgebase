@@ -247,7 +247,7 @@ AutoRABIT Vault manages Salesforce org registration from a single Salesforce Org
 
 In AutoRABIT Vault, go to Setup → Salesforce Orgs List, then click “+ Register New Org.” The Add New Org dialog opens, with a dropdown to select an already-authorized Salesforce org, a Salesforce Version selector, and an expandable “Authorize Org with AutoRABIT Connector” section.
 
-<figure><img src="../../../.gitbook/assets/image (3023).png" alt=""><figcaption><p><em>Figure 30. Add New Org dialog in AutoRABIT Vault, with “Authorize Org with AutoRABIT Connector” collapse</em></p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (3023).png" alt=""><figcaption><p><em>Figure 30. Add New Org dialog in AutoRABIT Vault, with “Authorize Org with AutoRABIT Connector” collapsed.</em></p></figcaption></figure>
 
 **2. Select an already-authorized org, if available**
 
@@ -374,7 +374,7 @@ ALTERNATIVE: OBJECT-BY-OBJECT PERMISSIONS If you do not want to grant all View A
 {% endhint %}
 
 {% hint style="info" %}
-**NOTE** : Unlike ARM and Guard, the AutoRABIT Vault permission set does not require the Manage Users permission. AutoRABIT Vault's integration user instead requires an additional permission not needed by the other products: Query All Files, alongside View All Data, Modify All Data, and Customize Application.
+**NOTE:** Unlike ARM and Guard, the AutoRABIT Vault permission set does not require the Manage Users permission. AutoRABIT Vault's integration user instead requires an additional permission not needed by the other products: Query All Files, alongside View All Data, Modify All Data, and Customize Application.
 {% endhint %}
 
 ## 9.  Complete Salesforce Org Registration in AutoRABIT Vault
@@ -403,7 +403,7 @@ CROSS-PRODUCT BEHAVIOR Once the Salesforce org has been configured for one AutoR
 
 ## 10.  Completion Checklist
 
-Before handing the configuration over for use, verify each item below.
+Before you start using the integration, verify each item below.
 
 * AutoRABIT package installation completed successfully in the intended Salesforce org.
 * Required OAuth settings are enabled in Salesforce Setup.

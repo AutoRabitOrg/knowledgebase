@@ -18,7 +18,7 @@ List of all the deprecations defined in the system.
   * **`Sunset`**
 * **`Actions`** Displays the total assets / applications that are deprecated based on the rules configured in Deprecations. Actions include -
   * **`Update Deprecation`** - Update deprecation definition
-  * **`View Deprecated Applications`** - View the list of application marked for deprecation using the defined rule
+  * **`View Deprecated Applications`** - View the list of applications marked for deprecation using the defined rule
   * **`Delete`** - Delete deprecation rule
 
 ### Configure Deprecations

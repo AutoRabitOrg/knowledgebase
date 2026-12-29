@@ -15,7 +15,7 @@ There are 2 ways to resolve the conflicted files:
 
 ### Download Conflicted Files Locally <a href="#download-conflicted-files-locally" id="download-conflicted-files-locally"></a>
 
-ARM has given a provision to the user to download the conflicted files in their local machine, resolve them locally and upload the same.
+ARM lets users download the conflicted files to their local machine, resolve them locally, and upload them again.
 
 To do so,
 
@@ -53,7 +53,7 @@ To do so,
 
 <figure><img src="../../../../../.gitbook/assets/image (1586).png" alt=""><figcaption></figcaption></figure>
 
-9. Now, work on the conflicted files using your merge tool (example- TortoiseSVN, TortoiseGit) and make necessary changes to it.
+9. Now, work on the conflicted files using your merge tool (for example, TortoiseSVN or TortoiseGit) and make the necessary changes to them.
 10. Click on the **Upload** (![](<../../../../../.gitbook/assets/image (1587).png>)) icon and upload the resolved files. Make sure the file uploaded is in **zipped** format.
 11. Finally, click on **Commit** to commit the changes in the destination branch.
 
@@ -73,7 +73,7 @@ The Merge inline editor helps users to resolve more complex merging conflicts di
     * **Use Destination:** This option retains the revisions located in the destination branch
 
     <figure><img src="../../../../../.gitbook/assets/image (1588).png" alt="" width="538"><figcaption></figcaption></figure>
-4. Or, click on a conflicted file to see its related conflict blocks. This tab will display the number of insertions and deletions to each metadata file. The lines highlighted in **GREEN** color indicate those are updated (added/modified) in the source branch and for **RED** color indicates those are updated (added/modified) in the destination branch. The highlighted lines are the modified lines.
+4. Or, click on a conflicted file to see its related conflict blocks. This tab will display the number of insertions and deletions to each metadata file. Lines highlighted in **GREEN** were updated (added/modified) in the source branch, and lines highlighted in **RED** were updated (added/modified) in the destination branch. The highlighted lines are the modified lines.
 
 <figure><img src="../../../../../.gitbook/assets/image (1589).png" alt=""><figcaption></figcaption></figure>
 
@@ -108,7 +108,7 @@ The Merge inline editor helps users to resolve more complex merging conflicts di
 
 ### Profile Duplicates <a href="#profile-duplicates" id="profile-duplicates"></a>
 
-This tab will list all duplicate entries for your profile/permission sets and you want to resolve them before resolving the conflict. For multiple entries, you have a provision to delete the entry that you no longer require (using the **X** icon) or to keep all entries as they are by default.
+This tab will list all duplicate entries for your profile/permission sets that you want to resolve before resolving the conflict. For multiple entries, you have a provision to delete the entry that you no longer require (using the **X** icon) or to keep all entries as they are by default.
 
 <figure><img src="../../../../../.gitbook/assets/image (1593).png" alt=""><figcaption></figcaption></figure>
 
@@ -119,7 +119,7 @@ This tab will list all duplicate entries for your profile/permission sets and yo
 
 <img src="../../../../../.gitbook/assets/image (1594).png" alt="" data-size="original">
 
-2. There can also be a situation where the files are improperly solved while resolving the conflicted files. This can lead to the malformation of the conflicted files. To resolve those, you need to download the file locally, work on the conflicted files using your merge tool, and make necessary changes to it. Then upload the same.
+2. There can also be a situation where the files are improperly solved while resolving the conflicted files. This can lead to the malformation of the conflicted files. To resolve those, you need to download the file locally, work on the conflicted files using your merge tool, and make the necessary changes. Then upload them again.
 {% endhint %}
 
 <figure><img src="../../../../../.gitbook/assets/image (1595).png" alt=""><figcaption></figcaption></figure>

@@ -2,7 +2,7 @@
 
 ### Overview
 
-In an API and micro services world, quality of the deliverable becomes paramount – since a weak link can break the whole chain.
+In an API and microservices world, the quality of the deliverable becomes paramount – since a weak link can break the whole chain.
 
 Now with API Analyzer plugin, APIs can be quality tested in an automated manner. Make sure that only the quality integration without security issues/vulnerability will make it through the quality gate. API Analyzer plugin supports scanning multiple APIs within the same project. Supported versions include:
 
@@ -15,8 +15,8 @@ Now with API Analyzer plugin, APIs can be quality tested in an automated manner.
 
 API projects can be scanned for issues using any of the following approaches:
 
-1. Anypoint Studio plugin - Get the results in real time as when the APIs are being developed.
-2. Sonar Scanner - API projects can be scanned using sonar scanner to view the scan results in web dashboard.
+1. Anypoint Studio plugin - Get the results in real time as the APIs are being developed.
+2. Sonar Scanner - API projects can be scanned using sonar scanner to view the scan results in the web dashboard.
 
 ### Choosing between multiple APIs
 

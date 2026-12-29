@@ -40,7 +40,7 @@ This feature allows users to select a range of commits from the available commit
 
 <figure><img src="../../../../../../.gitbook/assets/image (1117).png" alt=""><figcaption></figcaption></figure>
 
-8. Revisions that are available below the one selected in the ‘From Revision’ field, will remain grayed out for the rest of the selection.
+8. Revisions that are available below the one selected in the ‘From Revision’ field will remain grayed out for the rest of the selection.
 
 <figure><img src="../../../../../../.gitbook/assets/image (1118).png" alt=""><figcaption></figcaption></figure>
 

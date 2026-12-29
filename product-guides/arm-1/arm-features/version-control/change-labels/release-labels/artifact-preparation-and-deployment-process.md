@@ -20,7 +20,7 @@ description: >-
    For each selected revision, ensure the presence of a corresponding revision XML file containing:
    * Commit details
    * List of added, modified, or deleted files\
-     &#xNAN;_&#x49;f any XML file is missing, it is dynamically generated._
+     _&#x49;f any XML file is missing, it is dynamically generated._
 2. **Gather Changed Files**\
    Collect all added, modified, or deleted files from the selected revisions (`B, C, F, G, J`) using the XML files.
 3. **Checkout the Latest Revision**\

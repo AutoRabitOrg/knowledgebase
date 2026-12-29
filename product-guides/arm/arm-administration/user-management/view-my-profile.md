@@ -29,25 +29,25 @@ The **`My Projects`** section will list all the projects that you have created o
 
 #### My Roles <a href="#my-roles" id="my-roles"></a>
 
-The **`My Roles`** displays the list of roles assigned to the user. If you have admin roles and permission, you can perform all the tasks an administrator can perform and access all modules within ARM.
+The **`My Roles`** section displays the list of roles assigned to the user. If you have admin roles and permission, you can perform all the tasks an administrator can perform and access all modules within ARM.
 
-About Skip MappingsIf users maintain an individual version control branch for every release, they must map every branch to Salesforce Org and Version Control branches to keep synchronizing with Salesforce Org. To overcome this daily routine, ARM provides the option to skip the Org Mappings part and directly perform commits.
+**About Skip Mappings:** If users maintain an individual version control branch for every release, they must map every branch to Salesforce Org and Version Control branches to keep synchronizing with Salesforce Org. To avoid this routine, ARM provides the option to skip the Org Mappings part and directly perform commits.
 
 #### My Salesforce Orgs <a href="#my-salesforce-orgs" id="my-salesforce-orgs"></a>
 
-View the **`Salesforce Orgs`** assigned to you, or you have permission to view.
+View the **`Salesforce Orgs`** assigned to you or that you have permission to view.
 
 <figure><img src="../../../../.gitbook/assets/image (2841).png" alt=""><figcaption></figcaption></figure>
 
 #### My Version Control Mappings <a href="#my-version-control-mappings" id="my-version-control-mappings"></a>
 
-View the Version Control Repositories here based on the Salesforce Orgs selected in the **My Salesforce Orgs** section. Map the required repositories by choosing the correct **`Credential`** from the drop-down field. Click **`Test Connection`** to determine whether the connection has been authenticated or not.
+View the Version Control Repositories here based on the Salesforce Orgs selected in the **My Salesforce Orgs** section. Map the required repositories by choosing the correct **`Credential`** from the drop-down field. Click **`Test Connection`** to determine whether the connection has been authenticated.
 
 <figure><img src="../../../../.gitbook/assets/image (2842).png" alt=""><figcaption></figcaption></figure>
 
 #### My ALM Mappings <a href="#my-alm-mappings" id="my-alm-mappings"></a>
 
-Under **`My ALM Mappings`** section, you can map your ALM using your credentials or **`Re-Authenticate`** Jira ALMs configured with OAuth access.
+Under the **`My ALM Mappings`** section, you can map your ALM using your credentials or **`Re-Authenticate`** Jira ALMs configured with OAuth access.
 
 <figure><img src="../../../../.gitbook/assets/image (2843).png" alt=""><figcaption></figcaption></figure>
 
@@ -77,11 +77,11 @@ The next step is to map your profile with the Version Control System and Salesfo
 
 <figure><img src="../../../../.gitbook/assets/image (2849).png" alt=""><figcaption></figcaption></figure>
 
-1. Next, Scroll down to **`My Version Control Mappings`**.
+1. Next, scroll down to **`My Version Control Mappings`**.
 2. Select the **`Repository`** and assign the user.
 
 {% hint style="info" %}
-**Important Note:** If users maintain an individual Version Control branch for every release, then to keep synchronizing with Salesforce Org and the version control branch, they need to map every branch to Salesforce Org. ARM provides a **Skip Mapping** option under **Profile>My Roles** to skip the org mappings part and directly perform commits to overcome this daily routine.
+**Important Note:** If users maintain an individual Version Control branch for every release, then to keep synchronizing with Salesforce Org and the version control branch, they need to map every branch to Salesforce Org. ARM provides a **Skip Mapping** option under **Profile>My Roles** to skip the org mappings and perform commits directly.
 {% endhint %}
 
 <figure><img src="../../../../.gitbook/assets/image (2850).png" alt=""><figcaption></figcaption></figure>

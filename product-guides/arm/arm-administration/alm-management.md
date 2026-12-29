@@ -71,7 +71,7 @@ If the steps above do not work, create a new credential and link it to your ALM 
 9. Use the **`Access Type`** drop-down list to switch between **`Standard`** and **`OAuth`**. Click on **`Re-Authenticate`** if your credentials have expired. This is only applicable to Jira ALMs.
 
 {% hint style="info" %}
-**Limitation:** Jira OAuth access type is currently supported for **Cloud versions** only. This function is on-demand, so if you'd want to make it available for your organization, please contact our experts at [support@autorabit.com](mailto:support@autorabit.com).
+**Limitation:** Jira OAuth access type is currently supported for **Cloud versions** only. This function is on-demand, so if you want to make it available for your organization, please contact our experts at [support@autorabit.com](mailto:support@autorabit.com).
 {% endhint %}
 
 ## For Salesforce as ALM <a href="#registering-an-alm" id="registering-an-alm"></a>
@@ -81,7 +81,7 @@ If the steps above do not work, create a new credential and link it to your ALM 
 3.  Click **Register ALM**.\\
 
     <figure><img src="../../../.gitbook/assets/image (2566).png" alt=""><figcaption></figcaption></figure>
-4. Fill the form:
+4. Fill in the form:
    1. **ALM Name** – friendly label.
    2. **ALM Type** – choose the platform.\
       ![](<../../../.gitbook/assets/image (2567).png>)
@@ -124,7 +124,7 @@ Fill in the required fields to ensure the correct ALM Work Item is updated post-
 * ALM Project: Pick the project or module name (e.g., User Story, Bug).
 * ALM Work item: Select the Work Item ID you wish to update.
 * ALM Work Item Status: Choose the new status you want to set (e.g., To Do, In Progress, Done).
-*   Current Status: Shows the status of the item (e.g., In Testing).\\
+*   Current Status: Shows the status of the item (e.g., In Testing).
 
     <figure><img src="../../../.gitbook/assets/image (2570).png" alt=""><figcaption></figcaption></figure>
 

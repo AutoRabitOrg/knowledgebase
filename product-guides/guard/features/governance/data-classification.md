@@ -22,7 +22,7 @@ AutoRABIT Guard’s Data Classification enhances your organization's ability to 
 * **Field Insights: Know What's Really Happening**\
   For each classified field, Guard provides detailed context on how it matches a specific regulation—going beyond static definitions.\
   \
-  Why It Matters? It's not enough to know a field is sensitive—you need to know how widely it's used and in what contexts. Guard tells you:
+  Why it matters: It's not enough to know a field is sensitive—you need to know how widely it's used and in what contexts. Guard tells you:
   * **Where the field lives**: See where the field appears across your org in Page Layouts, Apex Classes, Flows, Validation Rules, etc.
 
 <figure><img src="../../../../.gitbook/assets/image (1936).png" alt=""><figcaption><p>Field Usage</p></figcaption></figure>
@@ -37,8 +37,8 @@ AutoRABIT Guard’s Data Classification enhances your organization's ability to 
 To use Data Classification in Guard:
 
 1. **Navigate** to the Data Classification module within the Compliance section.
-2. **Salesforce Org**: Select one of your orgs registered in Guard
-3. **Run Data Scans**: Your organization is scanned automatically, but you can also Refresh data manually as needed
+2. **Salesforce Org**: Select one of your orgs registered in Guard.
+3. **Run Data Scans**: Your organization is scanned automatically, but you can also refresh data manually as needed.
 4. **Review and Act**: Use filters to analyze classification results and implement necessary security controls or policy adjustments.
 
 ### Salesforce permissions

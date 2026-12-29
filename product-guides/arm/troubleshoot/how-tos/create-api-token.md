@@ -1,6 +1,6 @@
 # Create API Token
 
-Important Note:This article is for **Org Administrators** in particular. The actions discussed in the article are not available to general users. &#x20;
+Important Note: This article is for **Org Administrators** in particular. The actions discussed in the article are not available to general users. &#x20;
 
 ### Overview <a href="#overview" id="overview"></a>
 
@@ -10,7 +10,7 @@ An API token is a unique identifier of an application requesting access to your 
 
 You must have a unique personal access token to interact with the API. This is used to authenticate yourself in the API.&#x20;
 
-Important Note:The token is the equivalent of the user name and password pair. Once generated, it identifies your account. So it's best to be careful and not disclose it to any untrusted party or application.
+Important Note: The token is the equivalent of the user name and password pair. Once generated, it identifies your account. So it's best to be careful and not disclose it to any untrusted party or application.
 
 To generate your access token, you should:
 

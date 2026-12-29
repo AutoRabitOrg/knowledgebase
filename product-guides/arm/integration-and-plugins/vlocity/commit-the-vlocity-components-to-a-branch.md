@@ -10,7 +10,7 @@ This section deals with exporting of OmniStudio data packs from a Salesforce Org
 
 2. In the **EZ-Commit** screen, select your **Salesforce Org.**
 3. Select the **Salesforce Org Author**.
-4. Under **Commit To** section, select the **Version Control Repository** and the **Branch** where the commits need to be done.
+4. In the **Commit To** section, select the **Version Control Repository** and the **Branch** where the commits need to be done.
 
 <figure><img src="../../../../.gitbook/assets/image (1741).png" alt=""><figcaption></figcaption></figure>
 
@@ -30,17 +30,17 @@ This will bring all the changes which the Author has done in the Salesforce Org 
 
 **2. Select Manually**
 
-This will export OmniStudio components from a Salesforce Org through a YAML manifest describing your project and committing the same to a Version Control System. The primary goal is to enable continuous integration for OmniStudio metadata through source control.
+This will export OmniStudio components from a Salesforce Org through a YAML manifest that describes your project, and commit them to a Version Control System. The primary goal is to enable continuous integration for OmniStudio metadata through source control.
 
 **3. Max Depth**
 
-Max Depth decides the level of dependencies that will be executed while fetching and committing vlocity components. The value of Max Depth that was set while configuring OmniStudio will be used globally
+Max Depth decides the level of dependencies that will be executed while fetching and committing Vlocity components. The value of Max Depth that was set while configuring OmniStudio will be used globally.
 
-However, the user can modify the value based on his requirement.
+However, the user can modify the value based on their requirements.
 
-* When Max Depth Values is set to **-1** means it will execute all-level dependencies of the selected data pack record
-* When Max Depth Values is set to **0** means it will execute only selected data pack records and
-* When Max Depth Values is set to **1** means it will execute only first-level dependencies of the selected data pack record.
+* When Max Depth Values is set to **-1**, it will execute all-level dependencies of the selected data pack record.
+* When Max Depth Values is set to **0**, it will execute only selected data pack records.
+* When Max Depth Values is set to **1**, it will execute only first-level dependencies of the selected data pack record.
 
 **4. Custom YAML File**
 
@@ -64,7 +64,7 @@ Fill in the remaining fields as per your requirements, and proceed to the next s
 
 #### A. For Custom YAML file <a href="#a-for-custom-yaml-file" id="a-for-custom-yaml-file"></a>
 
-**Scenario 1:** If the metadata folder path is not available. For such a case, the OmniStudio components will fetch from the _**\<repoURL>/\<yaml project path>**_ path by default.
+**Scenario 1:** The metadata folder path is not available. In this case, the OmniStudio components will be fetched from the _**\<repoURL>/\<yaml project path>**_ path by default.
 
 **Example:**
 
@@ -80,7 +80,7 @@ Fill in the remaining fields as per your requirements, and proceed to the next s
 
 #### B. For Default YAML file <a href="#b-for-default-yaml-file" id="b-for-default-yaml-file"></a>
 
-**Scenario 1:** The metadata folder path is not available. For such a case, the OmniStudio components will fetch from _**\<repoURL>/autorabit\_alldefault\_OmniStudio\_build**_ path by default.
+**Scenario 1:** The metadata folder path is not available. In this case, the OmniStudio components will be fetched from _**\<repoURL>/autorabit\_alldefault\_OmniStudio\_build**_ path by default.
 
 **Example:**
 

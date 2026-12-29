@@ -23,7 +23,7 @@ The **New EZ-Commit** screen is best viewed when the zoom setting is set to **80
 
 <figure><img src="../../../../../.gitbook/assets/image (4291).png" alt=""><figcaption></figcaption></figure>
 
-_**\*\*\*\*\*The branch creation process in ARM has been enhanced to improve responsiveness by creating the branch instantly using the GitHub API when the user initiates the action. This allows users to access and start working on the branch immediately without any delay. The required registration process is handled asynchronously in the background, ensuring a seamless experience without impacting performance or existing repository integrity.**_
+_**The branch creation process in ARM has been enhanced to improve responsiveness by creating the branch instantly using the GitHub API when the user initiates the action. This allows users to access and start working on the branch immediately without any delay. The required registration process is handled asynchronously in the background, ensuring a seamless experience without impacting performance or existing repository integrity.**_
 
 _**Note: This optimized flow is applicable only when GitHub Pull Request functionality is enabled for the repository; otherwise, the system will fall back to the existing branch creation process.**_
 
@@ -147,7 +147,7 @@ The next screen is displayed based on your commit process selection (prevalidate
 ARM allows performing a validation deployment before actually committing the changes.
 
 1. Under the **`Validation Report`** section, you can:
-   1. **`Generate Diff Report at current Head:`**&#x53;elect this option to auto-generate a code difference report upon commit completion.Important Note:In some scenarios, this option is selected by default. This usually occurs if you set the criteria for the commit process globally, which enables you to generate a Diff Report by default. Your commit criteria are under the **`My Account > Commit Validation - Approval Settings`** section. However, remember that once the criteria is set, the commit is automatically rejected if you deselect the **`Generate Diff Report`** checkbox.
+   1. **`Generate Diff Report at current Head:`**&#x53;elect this option to auto-generate a code difference report upon commit completion. Important Note: In some scenarios, this option is selected by default. This usually occurs if you set the criteria for the commit process globally, which enables you to generate a Diff Report by default. Your commit criteria are under the **`My Account > Commit Validation - Approval Settings`** section. However, remember that once the criteria are set, the commit is automatically rejected if you deselect the **`Generate Diff Report`** checkbox.
    2. **`Run Static Code Analysis:`** You can initiate a [Static Code Analysis tool](https://www.autorabit.com/products/codescan/) to identify potential software quality issues before the code moves to production. Like **`Generate Diff Report at current HEAD`**, this option is auto-selected by default if the criteria are set globally (under the **`My Account > Commit Validation - Approval Settings`** section).
       *   For _ApexPMD_, _Checkmarx_, _CodeScan_, and _SonarQube_: ARM allows you to set the criteria for running the SCA tool, whether to run on all supported metadata types from the full source or to run on the newly added components:
 
@@ -220,8 +220,8 @@ Directly commit to your Version Control System without extra validations. Differ
 3. **`Commit Options For PermissionSets:`**&#x54;his option allows you to choose to commit settings for a permission set operation.
    * **`Commit Access Settings for selected metadata (PermissionSets Only):`** Commits the permissions of the metadata members for permission sets metadata you have worked on or modified.
 4. **`Remove IP Ranges:`** This removes the IP range from your profile/permissionsets when committing them.
-5. **`Remove User Permissions:`** This removes the user permissions from your profile or permissionsets when committing them. By default, it applies to profiles and not permissionsets.Important Point to Note:
-   * The **`Remove User Permissions`** checkbox appears the profile and permissionsets files are selected for commit.
+5. **`Remove User Permissions:`** This removes the user permissions from your profile or permissionsets when committing them. By default, it applies to profiles and not permissionsets. Important Point to Note:
+   * The **`Remove User Permissions`** checkbox appears if the profile and permissionsets files are selected for commit.
    * By default, **`Remove User Permissions`** only applies to profiles, not permissionsets.
    * If you choose the **`Commit Options for PermissionSet`** option, the **`Remove User Permissions`** checkbox will be accessible.
    * If you check the **`Remove User Permissions`** checkbox without selecting the **`Commit Options for PermissionSets`** checkbox, the Remove User Permissions will only apply to profiles, not permissionsets.
@@ -284,7 +284,7 @@ To avoid this, contact your admin to select the **Skip Mappings** checkbox under
 
 ### How can I commit restricted 'Profile User Permissions'? <a href="#how-can-i-commit-restricted-profile-user-permissions" id="how-can-i-commit-restricted-profile-user-permissions"></a>
 
-CommentShare feedback on the editorDue to limitations from Salesforce, **User Permissions** set to **`False`** cannot be retrieved via **Metadata API** call. Hence, those changes are not displayed under the **File Diff** report in **EZ-Commit** for **Profiles**. This is an expected behavior. For more information on the Profile Metadata, click [here](https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_profile.htm?q=profile).CommentShare feedback on the editor<img src="https://cdn.document360.io/8711f4e7-c040-4616-aac9-d947f87e4619/Images/Documentation/image-AFEGV45F.png" alt="" data-size="original">
+Due to limitations from Salesforce, **User Permissions** set to **`False`** cannot be retrieved via **Metadata API** call. Hence, those changes are not displayed under the **File Diff** report in **EZ-Commit** for **Profiles**. This is an expected behavior. For more information on the Profile Metadata, click [here](https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_profile.htm?q=profile).<img src="https://cdn.document360.io/8711f4e7-c040-4616-aac9-d947f87e4619/Images/Documentation/image-AFEGV45F.png" alt="" data-size="original">
 
 ### Why are metadata members added to or removed from the package.xml during a commit, even if they are not part of the commit? <a href="#why-are-metadata-members-added-to-or-removed-from-the-packagexml-during-a-commit-even-if-they-are-no" id="why-are-metadata-members-added-to-or-removed-from-the-packagexml-during-a-commit-even-if-they-are-no"></a>
 

@@ -2,29 +2,29 @@
 
 ### Does IZ Analyzer allow us to write Custom rules?
 
-Yes, custom rules can be created in IZ Analyzer using simple groovy scripts. Rules can be created by using either of the following ways -
+Yes, custom rules can be created in IZ Analyzer using simple groovy scripts. Rules can be created in either of the following ways -
 
 1. [Rules Playground in Studio](../iz-suite-legacy/iz-scan/anypoint-studio/source-code-analysis/anypoint-studio-rules-playground.md) - Rules playground is part of Anypoint Studio plug-in, where custom rules can be evaluated and published to server.
 2. [Rules Template in Server](manage-rules/custom-rules.md) - Custom rules can also be created directly in server using the custom rule template.
 
 ### What are the different installation options?
 
-IZ Analyzer is available in both Cloud and On premise installation options. With similar user experiences, each installation options provides benefits of its own. To view a more comprehensive document on the installations options for IZ Analyzer, please follow the link [On-Premises vs Cloud](on-prem-vs.-cloud.md).
+IZ Analyzer is available as both a Cloud and an On-Premises installation. The user experience is similar, and each option has its own benefits. For a detailed comparison of the installation options for IZ Analyzer, see [On-Premises vs Cloud](on-prem-vs.-cloud.md).
 
 ### Can we get a perpetual license for IZ Analyzer?
 
-Due to the ever evolving nature of the MuleSoft landscape and also the exciting new features we provide every year as part of your user experience of IZ Analyzer, we do not provide a perpetual license option.
+Due to the ever-evolving nature of the MuleSoft landscape and also the exciting new features we provide every year as part of your user experience of IZ Analyzer, we do not provide a perpetual license option.
 
 ### How easy is it to fit IZ Analyzer in our CI/CD?
 
-Its as easy as executing a simple maven command in any of your existing CI/CD pipelines. There are options available to use `sonar-scanner` if maven cannot be used in your pipelines. Follow the below references to know more about integrating IZ Analyzer within your CI/CD pipeline
+It’s as easy as running a simple Maven command in any of your existing CI/CD pipelines. There are options available to use `sonar-scanner` if Maven cannot be used in your pipelines. Use the references below to learn more about integrating IZ Analyzer with your CI/CD pipeline.
 
 1. [mvn](https://docs.integralzone.com/iz-analyzer/1.0.0/source-code-analysis/in-sonarqube-server.html#_using_maven_plugin) - Using maven in your CI/CD pipeline
 2. [sonar-scanner](https://docs.integralzone.com/iz-analyzer/1.0.0/source-code-analysis/in-sonarqube-server.html#_using_sonar_scanner) - Using sonar scanner plugin in your CI/CD pipeline
 
 ### How can a quality gate be setup so that after matching a certain criteria, the build can be failed or progressed accordingly?
 
-Quality Gates can be setup to as per the organization standards and can be integrated with CICD pipelines to check the status. The builds can be failed or progressed based on the Quality Gate status.
+Quality Gates can be set up according to your organization’s standards and can be integrated with CICD pipelines to check the status. The builds can be failed or progressed based on the Quality Gate status.
 
 Here is a reference example to validate Quality Gate status in Jenkins pipeline - [SonarQube Scanner for Jenkins](https://www.jenkins.io/doc/pipeline/steps/sonar/)
 
@@ -41,11 +41,11 @@ IZ Analyzer Studio plug-in is very lightweight and all the scans will be done in
 
 ### Is it a real-time analyzer?
 
-Yes, IZ Analyzer Studio plugin scans the project in real time as the developer starts working on the project. So, developers would get a real-time feedback as and when they start adding new components, connectors, properties, etc. into the project.
+Yes, IZ Analyzer Studio plugin scans the project in real time as the developer starts working on the project. Developers get real-time feedback when they start adding new components, connectors, properties, etc. into the project.
 
 ### How do we feed org-specific standards for RAML and Mule flows?
 
-Custom rules can be created in IZ Analyzer using simple groovy scripts. Rules can be created by using either of the following ways -
+Custom rules can be created in IZ Analyzer using simple groovy scripts. Rules can be created in either of the following ways -
 
 1. [Rules Playground in Studio](https://docs.integralzone.com/iz-analyzer/1.0.0/manage-rules/rules-playground.html) - Rules playground is part of Anypoint Studio plug-in, where custom rules can be evaluated and published to server.
 2. [Rules Template in Server](https://docs.integralzone.com/iz-analyzer/1.0.0/manage-rules/custom-rules.html) - Custom rules can also be created directly in server using the custom rule template.
@@ -69,7 +69,7 @@ For Enterprise inquiries, you can request a trial and also an exclusive free dem
 
 ### Can IZ Analyzer functionality be scripted and/or invoked from command-line or via web APIs?
 
-Yes, IZ Analyzer REST API’s can be utilized to invoke any of the functionality from scripts. List of supported REST APIs can be found [here](https://analyzer.integralzone.com/web_api/api/authentication).
+Yes, IZ Analyzer REST APIs can be used to invoke any of the functionality from scripts. The list of supported REST APIs can be found [here](https://analyzer.integralzone.com/web_api/api/authentication).
 
 ### Are Issues generated based on the rules defined in the IZ Analyzer?
 
@@ -122,8 +122,8 @@ IZ Analyzer is a product designed to optimize your DevOps and increase productiv
 
 ### How frequently does Anypoint studio sync rules from the server? Can we sync the rules manually if required?
 
-Anypoint Studio plugin syncs the rules from server in an interval of 6 hours. Rules ca also be manually/force synced from server using the `Force Sync Rules` option in `On The Fly Results` pane.
+Anypoint Studio plugin syncs the rules from the server every 6 hours. Rules can also be manually/force synced from server using the `Force Sync Rules` option in `On The Fly Results` pane.
 
 ### Can I deactivate a built-in rule if it’s not relevant to my organization?
 
-Yes, built-in rules can be deactivated if it’s not relevant to the organization. Follow the link to know more about deactivating built-in rules:[ De-activate built-in rules](manage-rules/deactivate-rules.md).
+Yes, built-in rules can be deactivated if they are not relevant to your organization. To learn more about deactivating built-in rules, see [De-activate built-in rules](manage-rules/deactivate-rules.md).

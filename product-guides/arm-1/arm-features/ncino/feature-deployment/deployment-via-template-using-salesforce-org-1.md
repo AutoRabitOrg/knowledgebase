@@ -1,6 +1,6 @@
 # Deployment via Template using Salesforce Org
 
-This article describes the process of deploying the nCino data via the Salesforce ORG dataset
+This article describes the process of deploying the nCino data via the Salesforce org dataset.
 
 1. A Feature Deployment can be triggered in the following ways:
    1. Click on the "Create" button to observe the options to select the "Feature Deployment" as an option.
@@ -127,11 +127,11 @@ When ARM captures lookup references in a workflow where an External ID mapping i
 <figure><img src="../../../../../.gitbook/assets/7 - Feature Deployment.png" alt=""><figcaption></figcaption></figure>
 
 12. **Deployment Filters**
-    1. **Disable Workflow Rules:** This option will deactivate the workflow rules associated with objects part of the deployment.
+    1. **Disable Workflow Rules:** This option will deactivate the workflow rules associated with objects that are part of the deployment.
     2. **Use Bulk API (Batch API will be used if the option is not enabled):** You can transfer bulk records all at one time from the source and destination org.
     3. **Use UTF-8 file encoding for file read and write operations:** Use UTF-8 as the internal representation of strings. Text is transcoded from the local encoding to UTF-8 when data is written to or read from a file. UTF-8 must be enabled if your data exclusively contains English alphabets. UTF-8 must be disabled if your data contains non-English alphabets. UTF-8 should be enabled by default in accordance with Salesforce.
     4. **Automap User/Owner Data**: Enabling this ensures that the user data will be compared between the two environments and will be mapped based on the value before the "@" symbol in the email. On finding the matches, the same user name value will be populated into the fields in the destination. If the user data is sent empty, the user value will be populated with the user registered with our application.
-    5. **Disable Validation Rules:** This option will deactivate the validation rules associated with objects part of the deployment.
+    5. **Disable Validation Rules:** This option will deactivate the validation rules associated with objects that are part of the deployment.
     6. **Insert/update with Null Values:** This will either insert or update record field values with null in the destination org (if the value is null in the source org).
     7. **Enable Rollback**: Enabling this ensures that the user can roll back the deployment to the previous state before the deployment is initiated.
 13. **Preview**: All the configurations made during the deployment creation can be observed here, with different deployment options.
@@ -141,6 +141,6 @@ When ARM captures lookup references in a workflow where an External ID mapping i
 13. Based on your destination selection, you will have different deployment buttons to choose from:
     1. **Create Dataset:** Create a dataset from your Salesforce Org.
     2. **Create Dataset Commit & Deploy:** Create a dataset and proceed for both commit and deployment.
-14. Clicking on ether of the deployment options available above, you will be redirected to the "Deployment History" page.
+14. After you click either of the deployment options above, you will be redirected to the "Deployment History" page.
 
 <figure><img src="../../../../../.gitbook/assets/9 - Feature Deployment.png" alt=""><figcaption></figcaption></figure>

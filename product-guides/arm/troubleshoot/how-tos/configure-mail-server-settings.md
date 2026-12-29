@@ -20,7 +20,7 @@ To set up a mail client, it’s necessary to configure the server to take care o
 
 <figure><img src="../../../../.gitbook/assets/image (1764).png" alt="" width="536"><figcaption></figcaption></figure>
 
-Fill in the required details as listed below (mandatory fields are marked with an asterisk (\*) mark.
+Fill in the required details as listed below (mandatory fields are marked with an asterisk (\*)).
 
 1. **`Host Name:`** Your incoming mail server name. _Ex- smtp.office365.com_
 2. **`Port:`** The port number your incoming mail server uses. _Ex- Port 25_
@@ -30,11 +30,11 @@ Fill in the required details as listed below (mandatory fields are marked with a
 6. **`Email From:`** Enter the email addresses you want to receive notifications while configuring the mail server.
 7. Select the **`Email Notifications`** checkbox to receive notification alerts.
 8. **`Custom Email Template:`** ARM has its default email template styles, but you can also create your own. Enable the **`Custom Email Template`** field and add your logo at the top or bottom of the page. You can add footer text too. Once you're happy with your template, save it.
-9. You can use the **`Reset`** button to clear all the data in the **`Mail Settings`** section and again fill in the fields.
+9. You can use the **`Reset`** button to clear all the data in the **`Mail Settings`** section and fill in the fields again.
 
 <figure><img src="../../../../.gitbook/assets/image (1765).png" alt="" width="563"><figcaption></figcaption></figure>
 
-How to reset your Mail preferences?You won't be able to switch back to the default ARM mail preferences once you have configured your email template. If you want to switch back to the default email style, please email us at [support@autorabit.com](mailto:%20support@autorabit.com), and we can do it for you.
+How to reset your Mail preferences? You won't be able to switch back to the default ARM mail preferences once you have configured your email template. If you want to switch back to the default email style, please email us at [support@autorabit.com](mailto:%20support@autorabit.com), and we can do it for you.
 
 #### Send a Test Mail <a href="#send-a-test-mail" id="send-a-test-mail"></a>
 
@@ -44,7 +44,7 @@ Before you use your customized email style, you can preview it once to make sure
 
 #### Restricted Emails <a href="#restricted-emails" id="restricted-emails"></a>
 
-This section helps ensure that ARM-related emails are not sent to deactivated users who are no longer with the organization. Users in this list will not receive ANY emails, including deactivation, forgotten password, reset the password, jobs executed in the application, etc.
+This section helps ensure that ARM-related emails are not sent to deactivated users who are no longer with the organization. Users in this list will not receive ANY emails, including deactivation, forgotten password, password reset, jobs executed in the application, etc.
 
 <figure><img src="../../../../.gitbook/assets/image (1767).png" alt=""><figcaption></figcaption></figure>
 
@@ -52,7 +52,7 @@ The email address of a user who has been deactivated by an admin is immediately 
 
 To remove all users from the **`Restricted Emails`** list, click **`Delete All`**, and then click **`Yes`** to confirm.
 
-NoteIf you are not receiving any emails related to the application, you can contact your admin to check if you've been added to the restricted emails list. After the admin removes you from the list, you will receive any new emails from that point forward.
+Note: If you are not receiving any emails related to the application, you can contact your admin to check if you've been added to the restricted emails list. After the admin removes you from the list, you will receive any new emails from that point forward.
 
 #### Teams/Slack Settings <a href="#teamsslack-settings" id="teamsslack-settings"></a>
 

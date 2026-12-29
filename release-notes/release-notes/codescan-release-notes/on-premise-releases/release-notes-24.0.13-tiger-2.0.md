@@ -20,7 +20,7 @@ Component details are listed in their corresponding sections within this documen
 
 1.  **New CodeScan rule to check for special characters in Page Layout Name (for example: : , ( ) ' " - & )**\
     \
-    This is a new rule that checks for special characters used in a Page Layout name (note: Metadata API name: “Layout”). This rule will enforce naming conventions for Page Layouts, which are in line with Salesforce best practices as well as several of existing customers’ standards. Further, this new rule will help identify components for refactoring of current Page Layouts that are incorrectly named.\
+    This is a new rule that checks for special characters used in a Page Layout name (note: Metadata API name: “Layout”). This rule will enforce naming conventions for Page Layouts, which are in line with Salesforce best practices as well as several existing customers’ standards. Further, this new rule will help identify components for refactoring of current Page Layouts that are incorrectly named.\
     \
     The rule checks layout and layout-meta.xml files for file names that include: - ! @ # $ % ^ & \* ? ' : ; ” + =
 
@@ -82,16 +82,16 @@ Component details are listed in their corresponding sections within this documen
    \
    This issue was addressed by updating the rule to exclude interfaces from its check for the Sharing keyword, ensuring accurate validation and preventing incorrect flags, an effective enhancement to the rule.\
    \
-   Verified the rule:**ClassExplicitSharing** for the following scenarios is working as expected:
+   Verified the rule: **ClassExplicitSharing** for the following scenarios is working as expected:
    * Verified that **NO** violation is thrown when used with/without sharing for classes.
    * Verified that a violation is thrown when **NOT** used with/without sharing for classes.
    * Verified that **NO** violation is thrown for interface class even when NOT used with/without sharing.
    * Verified that a violation is **ONLY** thrown when used with sharing for classes.<br>
-2. **Enhancement to Rule for VF: “"vf:AvoidJavaScriptScriptlets”**\
+2. **Enhancement to Rule for VF: “vf:AvoidJavaScriptScriptlets”**\
    \
    We recognize that using direct \<script> tags in components or pages can pose a security risk by increasing the likelihood of cross-site scripting (XSS) attacks.\
    \
-   Separately, but importantly, you cannot use “includeScript” to embed an Aura Application to a Visualforce page (as the $Lightning global object is not available if put in a separate .js file as a static resource). To address this, Salesforce details how to “create a component on a Page,” advising you to add your top-level component to a page using $Lightning.createComponent(String type, Object attributes, String domLocator, function callback). Note that this function is similar to $A.createComponent(), but it includes an additional parameter, domLocator, which specifies the DOM element where you want the component inserted. Access the full documentation at[https://developer.salesforce.com/docs/atlas.en-us.lightning.meta/lightning/components\_visualforce.htm](https://developer.salesforce.com/docs/atlas.en-us.lightning.meta/lightning/components_visualforce.htm).\
+   Separately, but importantly, you cannot use “includeScript” to embed an Aura Application to a Visualforce page (as the $Lightning global object is not available if put in a separate .js file as a static resource). To address this, Salesforce details how to “create a component on a Page,” advising you to add your top-level component to a page using $Lightning.createComponent(String type, Object attributes, String domLocator, function callback). Note that this function is similar to $A.createComponent(), but it includes an additional parameter, domLocator, which specifies the DOM element where you want the component inserted. Access the full documentation at [https://developer.salesforce.com/docs/atlas.en-us.lightning.meta/lightning/components\_visualforce.htm](https://developer.salesforce.com/docs/atlas.en-us.lightning.meta/lightning/components_visualforce.htm).\
    \
    Considering both of these items together, we recognize that there was limitation on this rule where customers were getting violations flagged as false positives. This enhancement involves implementing Regex to detect the use of Lightning components within a \{{\<script>\}} tag in Visualforce pages. The rule \{{vf:AvoidJavaScriptScriptlets\}} should not trigger a violation if only Lightning components are found. However, if any additional lines of non-Lightning code are detected within the script, a violation will be raised. This ensures the proper use of Lightning components while avoiding insecure or outdated practices in scriptlets.<br>
 3. **Enhancement to ECMA Intrinsic methods** \
@@ -137,7 +137,7 @@ Component details are listed in their corresponding sections within this documen
     ![](<../../../../.gitbook/assets/image (7) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1).png>)<br>
 2. **Fixed issue in rule for VF “vf:AvoidExternalResources”** (in which the rule was checking **ALL** attributes for external resources, producing false positives).\
    \
-   Previously, the rule vf:AvoidExternalResources” was checking **ALL** attributes for external resources, which it should not do. This was resulting in false positives being flagged as violations.\
+   Previously, the rule “vf:AvoidExternalResources” was checking **ALL** attributes for external resources, which it should not do. This was resulting in false positives being flagged as violations.\
    \
    This fix ensures that the check is limited to the **“value”** attribute only, to avoid false positives and ensure the rule functions as intended.\
    \
@@ -145,15 +145,15 @@ Component details are listed in their corresponding sections within this documen
    * \<apex:includeScript value="{!$Resource.example\_js}" loadOnReady="true"/>    //Good: Uses a static resource.<br>
 3. **Fixed issue in rule for APEX “sf: \{{FieldLevelSecurity\}}”** (Permissions should be checked before accessing resource). \
    \
-   Previously, this rule was throwing violations that were false positives.  This was occurring when a SOQL query having an inner query calls the related Object. The Object needs to be checked by using isAccessible() before accessing its data.\
+   Previously, this rule was throwing violations that were false positives.  This was occurring when a SOQL query with an inner query called the related Object. The Object needs to be checked by using isAccessible() before accessing its data.\
    \
-   As per Salesforce documentation, when checking the Access for the inner query object it allows to check by using \_\_c, but while making inner query on related Objects it must be in plural and end with\_\_r.\
+   As per Salesforce documentation, when checking the Access for the inner query object it allows you to check by using \_\_c, but while making inner query on related Objects it must be in plural and end with \_\_r.\
    \
    _&#x54;his fix corrects this issue._  In this enhancement, the Object is checked by using isAccessible() before accessing its data.\
    \
    We also added support for the SYSTEM\_MODE in this rule. A new parameter has been added, allowing users to choose true or false to include or ignore violations related to SYSTEM\_MODE.\
    \
-   We have verified the rule:**FieldLevelSecurity** for the following scenarios:
+   We have verified the rule: **FieldLevelSecurity** for the following scenarios:
    * Rule throws the violation when the object is NOT checked via isAccessible for the methods used in inner query.
    * Rule is NOT throwing a violation if the system mode value is set = “true” (and the object IS NOT checked via isAccessible for methods).
    * Rule is NOT throwing a violation if the system mode value is set = “false” (and the object IS checked via isAccessible for the methods).\

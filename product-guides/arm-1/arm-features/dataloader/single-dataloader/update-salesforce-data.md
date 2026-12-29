@@ -17,7 +17,7 @@ This option is useful in the following scenarios:
 1.  On logging into the ARM application, navigate to Dataloader > Dataloader Basic to initiate the creation of the "Update" job.
 
     <figure><img src="../../../../../.gitbook/assets/dataloader-02-basic-create-new-job-menu.png" alt=""><figcaption></figcaption></figure>
-2.  On the "Login and select object" section of the flow, login to the Orgs and select the required objects.
+2.  On the "Login and select object" section of the flow, log in to the orgs and select the required objects.
 
     <figure><img src="../../../../../.gitbook/assets/Update - 2.png" alt=""><figcaption></figcaption></figure>
 
@@ -36,7 +36,7 @@ This option is useful in the following scenarios:
 6.  After adding the file, proceed to upload it to enable the necessary field mappings.
 
     <figure><img src="../../../../../.gitbook/assets/Update - 8.png" alt=""><figcaption></figcaption></figure>
-7.  On successful file upload a success message will be displayed
+7.  On successful file upload, a success message will be displayed
 
     <figure><img src="../../../../../.gitbook/assets/Update - 9.png" alt=""><figcaption></figcaption></figure>
 8. Click on "AutoMap" option to map the fields from the source against the destination.
@@ -101,12 +101,12 @@ This option is useful in the following scenarios:
 26. Once the job run is completed, the results can be observed under the "Success" & "Failure" of the "Results of Last Run".
 
     <figure><img src="../../../../../.gitbook/assets/Update - 23.png" alt=""><figcaption></figcaption></figure>
-27. Cick on the magnifying glass icon under the respective "Success & Failure" sections to observe the actual "Success & Failure" records.
+27. Click on the magnifying glass icon under the respective "Success & Failure" sections to observe the actual "Success & Failure" records.
 
     <figure><img src="../../../../../.gitbook/assets/Update - 23.png" alt=""><figcaption></figcaption></figure>
 
     <figure><img src="../../../../../.gitbook/assets/Update - 24.png" alt=""><figcaption></figcaption></figure>
-28. Click on the ellipses icon to observe the job optoins.
+28. Click on the ellipses icon to observe the job options.
 
     <figure><img src="../../../../../.gitbook/assets/Update - 25.png" alt=""><figcaption></figcaption></figure>
 29. Click on the "Edit" option to edit the job created

@@ -8,7 +8,7 @@
 ### Add Categories
 
 1. Click on **`Edit Status Page`** action to configure the categories
-2. Search for a **`Category`** and select the same to add it as part of the status page
+2. Search for a **`Category`** and select it to add it as part of the status page
 3.  The selected categories will be displayed in a table\
     &#x20;&#x20;
 

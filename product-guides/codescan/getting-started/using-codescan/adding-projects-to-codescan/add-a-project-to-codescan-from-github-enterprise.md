@@ -54,9 +54,9 @@ If the user attaching the analysis is an organization member and does not have p
 1. On the install screen, GitHub offers a Request option instead of Install.
 2. The user submits the installation request.
 3. GitHub sends an email notification to the Organization Owner(s).
-4. The Organization Owner must approve the request from either email or manually via\
+4. The Organization Owner must approve the request either from the email or manually via\
    GitHub → Organization Settings → GitHub Apps → Pending requests.
-5. After approval, the user should attempt to attach the project again. The authentication completes automatically then and the organization's repositories become available in CodeScan.
+5. After approval, the user should attempt to attach the project again. Authentication then completes automatically, and the organization's repositories become available in CodeScan.
 
 {% hint style="info" %}
 Approval is required only once per organization. Once the CodeScan GitHub App is installed on an organization, subsequent users from that organization will not need any further approval; authentication is seamless for them.
@@ -68,9 +68,9 @@ If a user retries the GitHub authentication flow while their installation reques
 
 <figure><img src="../../../../../.gitbook/assets/image (4877).png" alt="" width="375"><figcaption></figcaption></figure>
 
-This means that your installation request has already been submitted and is waiting for your organization's owner approval. Because you are a member of the organization (not an owner), the request was sent.
+This means that your installation request has already been submitted and is waiting for your organization owner's approval. Because you are a member of the organization (not an owner), the request was sent.
 
-To follow up, you can connect with the owner of your organization and ask them to approve it under **GitHub → Organization Settings → GitHub Apps → Pending requests**. Once approved, return to CodeScan and click **Add Analysis Project** again. You should be able to connect project successfully now.
+To follow up, you can connect with the owner of your organization and ask them to approve it under **GitHub → Organization Settings → GitHub Apps → Pending requests**. Once approved, return to CodeScan and click **Add Analysis Project** again. You should be able to connect the project successfully.
 
 This message appears when:
 
@@ -80,7 +80,7 @@ This message appears when:
 
 ## GitHub Enterprise Server (Self-Hosted) Flow (GHES) <a href="#github-enterprise-server-self-hosted-flow-ghes" id="github-enterprise-server-self-hosted-flow-ghes"></a>
 
-For GitHub Enterprise Server (GHES), a GitHub App should be created on the GHES instance and connected to CodeScan via an ALM Connections.
+For GitHub Enterprise Server (GHES), a GitHub App should be created on the GHES instance and connected to CodeScan via an ALM Connection.
 
 ### Step-by-Step guide <a href="#setup-process" id="setup-process"></a>
 

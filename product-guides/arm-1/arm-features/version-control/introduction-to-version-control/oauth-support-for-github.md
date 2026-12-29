@@ -191,7 +191,7 @@ A confirmation message indicates that the repository has been **successfully reg
 
 ## Note
 
-GitHub supports two integration methods: **OAuth Apps** Or **GitHub Apps**.
+GitHub supports two integration methods: **OAuth Apps** or **GitHub Apps**.
 
 * **GitHub OAuth App**\
   The application accesses GitHub **on behalf of a user**. Permissions are granted using broader scopes such as `repo` or `user`.

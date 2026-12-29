@@ -70,7 +70,7 @@ Guard now goes beyond metadata analysis and can scan field data to identify sens
 
 Sensitive data often resides in free-text or unstructured fields, such as comments or notes. With Deep Data Scanning, Guard can now detect regulated data patterns (such as emails, phone numbers, or other sensitive content) directly within field values.
 
-Note: Deep Data Scanning is disabled by default and can only be enabled when explicitly allowing it.
+Note: Deep Data Scanning is disabled by default and can only be enabled when you explicitly allow it.
 
 Key capabilities include:
 
@@ -177,7 +177,7 @@ What’s changed:
 
 Customer Action Required:
 
-* When adding new Salesforce orgs via External Connected Apps, the following to be provided:
+* When adding new Salesforce orgs via External Connected Apps, the following need to be provided:
 * Client ID
 * Client Secret
 
@@ -291,7 +291,7 @@ Permission Explorer custom queries now support additional filter fields more rel
 
 #### **User Activity Monitoring – Last Password Change Filter**
 
-Filtering User Activity Monitoring by Last Password Change Date now completes successfully
+Filtering User Activity Monitoring by Last Password Change Date now completes successfully.
 
 #### **Guard Expert – Latest Release Notes Response**
 
@@ -327,7 +327,7 @@ Fixed an intermittent issue that caused a “Session Token Expired” error when
 
 #### **Permission Explorer Stuck on Org Switch**
 
-Resolved loading issue when switching orgs with multiple permissions selected. Org switching completes successfully now (where applicable)
+Resolved loading issue when switching orgs with multiple permissions selected. Org switching completes successfully now (where applicable).
 
 #### **Invalid ZIP when no Records found**
 

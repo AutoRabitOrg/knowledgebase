@@ -17,7 +17,7 @@ Follow the below steps to register an App in Entra ID -
 4. Once the app is created, click on **`Add a certificate or secret`** under Client credentials
 5. Click on **`Client secrets`** -> **`New Client Secret`**
 6. Enter name, expiry and click on Add
-7. Copy the generated Client Value which will be displayed only once
+7. Copy the generated client secret value, which is displayed only once
 8. Click on **`API Permissions`** and make sure **`User.Read`** is assigned.
 
 ### Configuring the App in IZ Suite

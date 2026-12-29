@@ -16,14 +16,14 @@ AutoRABIT has introduced a section called ALM labels under the **Manage Labels**
 
 <figure><img src="../../../../../.gitbook/assets/labels-19-alm-label-detail.png" alt=""><figcaption></figcaption></figure>
 
-4. It's always a good idea to break data into multiple pages when dealing with multiple templates records. You can browse 10, 25, 50, or 100 records on a single page, or you can navigate to the previous or next page using the **Previous** and **Next** buttons.
+4. It's always a good idea to break data into multiple pages when dealing with multiple records. You can browse 10, 25, 50, or 100 records on a single page, or you can navigate to the previous or next page using the **Previous** and **Next** buttons.
 5. Under **Associated Commits**, view revisions configured with the selected ALM. The same revision number can be found in the [Commits](../ez-commits/) screen for configured ALM label. You will also be able to view the list of _committed members_ along with the _prevalidation result_. The same goes for the [**Deployment History**](../../deployment/monitor-deployments.md) section as well.
 
 <figure><img src="../../../../../.gitbook/assets/labels-20-alm-associated-commits.png" alt=""><figcaption></figcaption></figure>
 
 ### Filtering ALM Labels <a href="#filtering-alm-labels" id="filtering-alm-labels"></a>
 
-Use the **Filters** filter to find any specific ALM label faster.
+Use the **Filters** option to find any specific ALM label faster.
 
 <figure><img src="../../../../../.gitbook/assets/labels-21-alm-filters-button.png" alt=""><figcaption></figcaption></figure>
 

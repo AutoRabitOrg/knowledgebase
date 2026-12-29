@@ -29,7 +29,7 @@ These templates accelerate common security investigations and reduce manual quer
 
 * Saved Queries:
 
-Any custom queries you’ve created are saved and easily accessible from the Permission Explorer homepage.
+Any custom queries you’ve created are saved and easily accessible from the Permissions Explorer homepage.
 
 * Custom Explorer:
 
@@ -98,7 +98,7 @@ A tree control lets you multi-select object access entries (object type paired w
 
 * Same user criteria builder:
 
-Include frozen users and up to four criteria rows (Profile, Role, Company, Domain) with operators and org-resolved values, matching the permission explorer filter model.
+Include frozen users and up to four criteria rows (Profile, Role, Company, Domain) with operators and org-resolved values, matching the Permissions Explorer filter model.
 
 * Saved queries:
 

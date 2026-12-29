@@ -9,7 +9,7 @@ With the constantly evolving security landscape, we are evolving too. Please not
 * Use System.assertEquals instead of System.assert (sf:UseAssertEqualsInsteadOfAssertEquality, Apex)
 * Use System.assertEquals instead of System.assert (sf:UseAssertEqualsInsteadOfAssert, Apex)
 
-To understand the potential impact on your organisation, we recommend reviewing whether any of the soon-to-be-deactivated rules are currently included in your Quality Profiles.You can do so by navigating to _Quality Profiles_ - rules subject to deactivation will be highlighted in red next to the overall rule count within your profiles. Each deprecated rule also includes a reason for deactivation (for example, replacement with an improved rule).Thank you for your continued partnership. Should you have any questions or require assistance, please contact us at [support@autorabit.com](mailto:support@autorabit.com)&#x20;
+To understand the potential impact on your organisation, we recommend reviewing whether any of the soon-to-be-deactivated rules are currently included in your Quality Profiles. You can do so by navigating to _Quality Profiles_ - rules subject to deactivation will be highlighted in red next to the overall rule count within your profiles. Each deprecated rule also includes a reason for deactivation (for example, replacement with an improved rule). Thank you for your continued partnership. Should you have any questions or require assistance, please contact us at [support@autorabit.com](mailto:support@autorabit.com)&#x20;
 {% endhint %}
 
 ### Market Overview <a href="#market-overview" id="market-overview"></a>
@@ -44,7 +44,7 @@ IT security and regulatory compliance risks in Salesforce development are substa
 
 * Dashboards and reports
 * High-level analysis of code health
-* 100% compatible with Salesforce languages and Metadata-Apex, Visualforce, Lightning Web Components, flows, and process builders
+* 100% compatible with Salesforce languages and metadata: Apex, Visualforce, Lightning Web Components, flows, and process builders
 
 **Increase Feature Delivery Velocity and Productivity**
 

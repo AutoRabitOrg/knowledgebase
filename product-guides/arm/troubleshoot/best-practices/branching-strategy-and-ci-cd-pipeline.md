@@ -46,7 +46,7 @@ The only CI Jobs linked with dev branches would be the Pull Request validation a
 If only one development Sandbox exists, the flow can be simplified: single dev branch + feature branches, with deployment to QA Sandbox directly from dev.
 {% endhint %}
 
-Once the code in dev, is ready to be moved to QA, the branch should be merged into an integration branch.
+Once the code in dev is ready to be moved to QA, the branch should be merged into an integration branch.
 
 {% hint style="info" %}
 It’s a best practice to always use the “Entire Branch” merge in AutoRABIT, as that is the only actual merge operation; all other merge types are custom wrappers built on git cherry-pick commands, which should never be used as a default promotion technique (see more on this in the Hotfix section below).
@@ -54,7 +54,7 @@ It’s a best practice to always use the “Entire Branch” merge in AutoRABIT,
 
 ### Back-Sync <a href="#backsync" id="backsync"></a>
 
-It’s imperative that all dev branches continuously pull the integrated code from integration branch, to get changes introduced from other dev branches. The cadence of these downstream merges depends on the release timelines, but in most cases, it can and should be done as often as new work is being committed.
+It’s imperative that all dev branches continuously pull the integrated code from the integration branch, to get changes introduced from other dev branches. The cadence of these downstream merges depends on the release timelines, but in most cases, it can and should be done as often as new work is being committed.
 
 The integrated code merged down to dev should then be deployed to the linked development Sandbox, either using a CI Job (requires elevated access to modify baseline revision) or Selective Deployment (from a revision range or a single revision).
 
@@ -68,25 +68,25 @@ Once the testing phase is complete and the changes are signed off on, the branch
 
 The last stage of the [CI/CD Pipeline](https://www.autorabit.com/blog/essential-aspects-of-a-salesforce-ci-cd-suite/) is staging and release to Production. The staging phase is important, as all deployments until this point were incremental, meaning that components that will build up the Production deployment package were being deployed independently; in some scenarios, new issues could come up in Production only because of the components being deployed in a single package.
 
-A dedicated stage branch is a good practice, as it allows for easier tracking of code signed-off for release to Production. It also allows for a consistent CI Job configuration across the pipeline (on-commit deployment upon merge to staging, same as with all lower testing environments.
+A dedicated stage branch is a good practice, as it allows for easier tracking of code signed-off for release to Production. It also allows for a consistent CI Job configuration across the pipeline (on-commit deployment upon merge to staging, same as with all lower testing environments).
 
-The code can be promoted to master in parallel with final regression testing in Staging - the sooner the validation against the Production environment happens, the better, as there is always a risk of environment-specific issues happening in Production, which were not observed earlier deployments.
+The code can be promoted to master in parallel with final regression testing in Staging - the sooner the validation against the Production environment happens, the better, as there is always a risk of environment-specific issues happening in Production, which were not observed in earlier deployments.
 
 {% hint style="info" %}
-To catch potential issues even earlier, a continuous validate-only job running from release branch against Staging can be configured, running a full release package validation either on each commit to release, or on schedule.
+To catch potential issues even earlier, a continuous validate-only job running from the release branch against Staging can be configured, running a full release package validation either on each commit to release, or on a schedule.
 {% endhint %}
 
 Both Staging and Production CI Jobs should be configured as non-incremental and on-commit with rollback option enabled; Stage should deploy, while Production only validate, both running Unit Tests (either RunLocalTests or RunTestsBasedOnChanges).
 
 {% hint style="info" %}
-If an issue is found during regression in Staging, the release should be reverted using AutoRABIT Rollback feature, with the entire release process restarted after a fix is introduced to the branch; no incremental fix deployments should happen at that stage.
+If an issue is found during regression in Staging, the release should be reverted using the AutoRABIT Rollback feature, with the entire release process restarted after a fix is introduced to the branch; no incremental fix deployments should happen at that stage.
 {% endhint %}
 
 ### Hotfix <a href="#hotfix" id="hotfix"></a>
 
 A hotfix process, also known as an emergency change request, occurs when there is a critical issue found in Production, which needs to be fixed sooner than the nearest planned release.&#x20;
 
-Such change is exactly the same as other changes (committed to a feature branch, merged into dev branch, and optionally to integration branch), but skips most testing phases.&#x20;
+Such a change is exactly the same as other changes (committed to a feature branch, merged into the dev branch, and optionally into the integration branch), but skips most testing phases.&#x20;
 
 Once hotfix revision is introduced to the dev/integration branch, it can be promoted directly to the stage/master branch for final validation and deployment to Production. This can be achieved either by “Single Revision”, “Commit Label” or “Release Label” merge types in AutoRABIT.&#x20;
 

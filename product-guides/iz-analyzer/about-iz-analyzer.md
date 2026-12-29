@@ -2,7 +2,7 @@
 
 ## Introduction
 
-**IZ Analyzer** covers the basic concept of continuous inspection of code quality to perform automatic reviews with static analysis of code to detect bugs, code smells, and security vulnerabilities. Well integrated with [SonarQube™](https://www.sonarqube.org) offerings like reports on duplicated code, coding standards, unit tests, code coverage, code complexity, comments, bugs, and security vulnerabilities.
+**IZ Analyzer** covers the basic concept of continuous inspection of code quality to perform automatic reviews with static analysis of code to detect bugs, code smells, and security vulnerabilities. It integrates with [SonarQube™](https://www.sonarqube.org) offerings like reports on duplicated code, coding standards, unit tests, code coverage, code complexity, comments, bugs, and security vulnerabilities.
 
 ### Motivation
 
@@ -17,7 +17,7 @@
 
 * Flow below illustrates the overall user journey to achieve continuous inspection via IZ Analyzer:
   * User Installs IZ Analyzer to start with.
-  * Opts one of the installation paths Studio Plugin/Server Plugin
+  * Chooses one of the installation paths: Studio Plugin or Server Plugin
   * Developers code in their Anypoint Studio / WSO2 Integration Studio and use _IZ Analyzer Plugin_ to run local analysis and _Auto Fix_ issues.
   * _Template rule_ is a new **feature** added that enables the user to define their custom rule and respective code.
   * _Anypoint Studio Plugin_ supports scanning and uploading results to the server.

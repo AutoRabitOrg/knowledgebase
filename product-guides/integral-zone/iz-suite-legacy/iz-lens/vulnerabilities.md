@@ -1,6 +1,6 @@
 # Vulnerabilities
 
-Vulnerabilities is the comprehensive list of OSV (Open Source Vulnerabilities) database.
+Vulnerabilities is a comprehensive list from the OSV (Open Source Vulnerabilities) database.
 
 The OSV (Open Source Vulnerabilities) database is an open-source vulnerability database designed to provide precise and actionable security information about vulnerabilities in open-source software. It is maintained by Google and other contributors.
 
@@ -20,11 +20,11 @@ The OSV (Open Source Vulnerabilities) database is an open-source vulnerability d
 Indicates the list of Vulnerabilities seeded from OSV database.
 
 * Navigate to **`IZ Lens`** -> **`Vulnerabilities`**.
-* **`Source`** - Indicates the source from which Vulnerabilities was seeded from
+* **`Source`** - Indicates the source from which the vulnerability was seeded
 * **`Name`** - Name of the Vulnerable library
 * **`OSV ID`** - Link to OSV asset
 * **`Metadata`** - Complete group id and asset id of the library.
-* **`Value`** - Indicated the vulnerable versions
+* **`Value`** - Indicates the vulnerable versions
 
 <figure><img src="../../../../.gitbook/assets/vulnerabilities.png" alt=""><figcaption></figcaption></figure>
 

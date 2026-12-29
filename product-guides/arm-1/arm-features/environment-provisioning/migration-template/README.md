@@ -28,7 +28,7 @@ To create a new migration template, please follow the below steps:
 4. The **Create Migration Template** tab is auto-selected by default; if not, select it.
 5. Give the template a **name** and a **short description**.
 6. Select the checkboxes for the template types for which you want to create a template. You can create multiple templates at the same time.
-7. You must upload the **package manifest XML** file for each template type that you have selected. Failure to insert the correct XML file will result in the migration template being created unsuccessfully.
+7. You must upload the **package manifest XML** file for each template type that you have selected. If you do not upload the correct XML file, the migration template will not be created successfully.
 8. Click **Save**.
 9. You can find your recently created template on the **Environment Provisioning History** page.
 10. The next step is to run the template on your destination Salesforce org.
@@ -67,13 +67,13 @@ The following information will be displayed for each template created on the **E
 
 1. **Template Name:** Name of the template along with the template created date/time.
 2. **Template Type:** Template type, i.e., migration template or an unsupported metadata template.
-3. **Last Modified By:** User detail who last modified this template.
+3. **Last Modified By:** The user who last modified this template.
 4. **Salesforce Org:** Destination org where the template was run.
 5. **Last Run:** The date/time stamp the template was last run.
 6. **Status:** Template status, i.e., successful, Failed and Partially Successful.
 7. **Run:** Run the template.
 8. **Delete:** Delete the template.
 9. **Edit:** Edit the template fields.
-10. **Share:** Click on the share button; if you want to share the template with others, users in the org will be able to access it..
-11. **Revoke**: Click on the revoke button; if you don't want to share the template with others, users in the org will not be able to access it.
+10. **Share:** To share the template with others, click the share button. Users in the org will then be able to access it.
+11. **Revoke**: To stop sharing the template with others, click the revoke button. Users in the org will then not be able to access it.
 12. **View History:** Detailed info on the template, such as the last modified date/time of the template, log details, etc.

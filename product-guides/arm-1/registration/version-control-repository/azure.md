@@ -75,7 +75,7 @@ This section guides you through creating your personal access token directly on 
 5. Click Create.
 6. Copy the token to your clipboard. You cannot see the token again after navigating off the page for security reasons.
 7. Use the copied token as a password for creating/updating the credential in ARM.
-8. Once updated, please use the same credential to authenticate the Azure.
+8. Once updated, please use the same credential to authenticate with Azure.
 
 {% hint style="info" %}
 Important Note: Treat your tokens like passwords and keep them secret. When working with the API, use tokens as environment variables instead of hardcoding them into your programs.

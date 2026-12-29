@@ -1,6 +1,6 @@
 # EnableAccountTeams
 
-**EnableAccountTeams** automates enabling of Account Teams in Salesforce and at the same time allows you to add personalized page layouts for each member in the Account Team.
+**EnableAccountTeams** automates the enabling of Account Teams in Salesforce and at the same time allows you to add personalized page layouts for each member in the Account Team.
 
 To create this template, follow the steps below:
 
@@ -11,8 +11,8 @@ To create this template, follow the steps below:
 5. Give the template a **name** and a **short description** of it.
 6. Select the **EnableAccountTeams** checkbox available under **Account Teams.**
 7. Click **Add**.
-8. On the next screen, you will find a **Test Case Name** appears automatically by default. To add the custom test data, click on **Add** button.
-9. However, you'll need to add a page layout for the auto-generated or your custom test case name. To do a page layout, do the following:
+8. On the next screen, a **Test Case Name** appears automatically by default. To add the custom test data, click on **Add** button.
+9. However, you'll need to add a page layout for the auto-generated or your custom test case name. To add a page layout, do the following:
    * Click on![](<../../../../../../.gitbook/assets/image (842).png>)icon.
    * Enter the page layout name in the **Page Layout** field.
    * Activate the page layout by selecting the **Active** checkbox.

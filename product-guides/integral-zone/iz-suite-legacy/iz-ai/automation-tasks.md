@@ -45,12 +45,12 @@ The following section describes the steps to create AI-driven automated tasks fo
 ### Including the Task in MCP Server
 
 * Navigate to **IZ Insights** and choose **Task Settings** from the action menu corresponding to the automation task.
-* Select the appropriate option to either include or exclude the task in MCP Server and **`Submit`**
+* Select the appropriate option to either include or exclude the task in MCP Server and click **`Submit`**
 
 ### Enabling Manual Intervention
 
 * Navigate to **IZ Insights** and choose **Task Settings** from the action menu corresponding to the automation task.
-* Select the appropriate option to either enable or disable manual intervention and **`Submit`**
+* Select the appropriate option to either enable or disable manual intervention and click **`Submit`**
 
 ### See Also
 

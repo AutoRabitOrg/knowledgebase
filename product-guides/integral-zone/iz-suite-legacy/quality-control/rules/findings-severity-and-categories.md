@@ -30,7 +30,7 @@ Severity isn't worked out per scan. A rule always reports at the same severity, 
 
 Built-in severities are our defaults, but your organisation's risk policy can differ:
 
-1. **Change the severity:** Set your own severity or category on the rule based on the organization requirements.
+1. **Change the severity:** Set your own severity or category on the rule based on your organisation's requirements.
 2. **Turn a rule off:** Deactivate it in your quality profile (**Quality Profiles → activate / deactivate rules**).
 
 ### Acting on severity in the pipeline

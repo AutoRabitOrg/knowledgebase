@@ -12,7 +12,7 @@
 
     <br>
 
-    d.Click **`Ok`** to generate the token. **Copy the token and save it securely, as the token will not be displayed again.**
+    d. Click **`Ok`** to generate the token. **Copy the token and save it securely, as the token will not be displayed again.**
 
 <figure><img src="../../../../../.gitbook/assets/iz-token-generated.png" alt="" width="542"><figcaption></figcaption></figure>
 

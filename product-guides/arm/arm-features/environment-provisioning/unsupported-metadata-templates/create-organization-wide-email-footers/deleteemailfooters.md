@@ -2,7 +2,7 @@
 
 **DeleteEmailFooters** template deletes the footer emails sent from Salesforce.com.
 
-To create this template, follow the below steps:
+To create this template, follow the steps below:
 
 1. Login to your [AutoRABIT](https://www.autorabit.com/) account.
 2. Click on **Env. Pro.** module.

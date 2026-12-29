@@ -259,7 +259,7 @@ Reduced risk of unexpected automation states following a restore.
 
 Improved reliability of recovery operations involving Salesforce automation.
 
-**Customer Benefit**: Greater confidence in restoring Salesforce data with less need for manual verification of state of Flows and Workflow Rules after recovery.
+**Customer Benefit**: Greater confidence in restoring Salesforce data with less need for manual verification of the state of Flows and Workflow Rules after recovery.
 
 #### Corrected Column Alignment in File Upload Diagnostic Reports
 
@@ -560,7 +560,7 @@ AutoRABIT Vault now includes Salesforce data anomaly detection and recovery capa
 
 #### Context-Aware Synthetic Data Masking
 
-AutoRABIT Vault now supports synthetic data masking. Masked values are generated based on the original data type, such as names, email addresses, and phone numbers, that are realistic while helping protect sensitive information.
+AutoRABIT Vault now supports synthetic data masking. Realistic masked values are generated based on the original data type, such as names, email addresses, and phone numbers, while helping protect sensitive information.
 
 <figure><img src="../../../.gitbook/assets/Synthetic Data Gen.png" alt=""><figcaption></figcaption></figure>
 
@@ -586,7 +586,7 @@ AWS SDK is upgraded to address known vulnerabilities and long-term maintainabili
 
 #### Column Adjustment and View Customization
 
-Supported AutoRABIT AutoRABIT Vault views now allow columns to be resized and selected based on preference. This improves readability and helps focus on the most relevant information in table-based views.
+Supported AutoRABIT Vault views now allow columns to be resized and selected based on preference. This improves readability and helps you focus on the most relevant information in table-based views.
 
 #### Full Backup Execution Reliability for Sandbox Orgs
 
@@ -599,7 +599,7 @@ An issue where full backup jobs for sandbox orgs could remain stuck for an exten
 **Release date:** 24 June 2026
 
 **Sandbox Backup — Incorrect Failure Status on Partial Component Errors**\
-Addressed an issue in the AutoRABIT Vault Sandbox Backup module where a backup job was reported as **Failed** even when the majority of components were successfully backed up. The failure was triggered by specific error types in individual components, causing the entire job status to reflect as a complete failure rather than a partial success. This fix improves the accuracy and clarity of backup job status reporting.
+Addressed an issue in the AutoRABIT Vault Sandbox Backup module where a backup job was reported as **Failed** even when the majority of components were successfully backed up. The failure was triggered by specific error types in individual components, causing the entire job to appear as a complete failure rather than a partial success. This fix improves the accuracy and clarity of backup job status reporting.
 
 **Backup Module: Toggle State Retention on the Data Tab**
 
@@ -615,7 +615,7 @@ Fixed an issue in the Backup module where changing the ON/OFF toggle on the **Da
 
 Fixed a validation issue where the Backup Configuration retention field was restricted to a maximum of 9 years. Users can now configure retention values up to 99 years, enabling proper long-term retention policies.
 
-AutoRABIT **Vault Replicate Job Schedule Issue**
+**AutoRABIT Vault Replicate Job Schedule Issue**
 
 Fixed an issue where scheduled Replication Jobs were not triggering at their configured times. Customers who configured a Replication Job with a daily schedule and specific interval observed that the job would not trigger as expected.
 
@@ -629,17 +629,17 @@ Fixed an issue where scheduled Replication Jobs were not triggering at their con
 
 AutoRABIT Vault Admins can now export the complete list of users along with key access and activity details. This enables faster user access reviews, simplifies compliance and audit reporting, and reduces dependency on support for user access reports.
 
-**AutoRABIT** **Vault Logging Out Immediately After Login**
+**AutoRABIT Vault Logging Out Immediately After Login**
 
 Fixed an issue where AutoRABIT Vault was logging users out immediately after a successful login, preventing access to the application entirely.
 
 **Email Messages & Campaign Members Failing During Replication**
 
-Resolved replication failures for Email Messages and Campaign Members. Email Messages and Campaign Members are failing with errors, even though the associated Leads and Contacts were successfully created in the target org. Cross-reference ID resolution during replication has been corrected.
+Resolved replication failures for Email Messages and Campaign Members. Email Messages and Campaign Members were failing with errors, even though the associated Leads and Contacts were successfully created in the target org. Cross-reference ID resolution during replication has been corrected.
 
 **Corrupted Log Files for Failed Records**
 
-Fixed an issue where downloading failed records log files resulted in corrupted files that could not be opened in Excel or CSV viewers. The root cause was a file format mismatch; now the log files will be downloaded in a format that opens correctly without manual renaming or extraction.
+Fixed an issue where downloading failed records log files resulted in corrupted files that could not be opened in Excel or CSV viewers. The root cause was a file format mismatch; log files are now downloaded in a format that opens correctly without manual renaming or extraction.
 
 **Search & Compare Job History Table Data Misalignment**
 
@@ -655,7 +655,7 @@ Fixed a bug where saved schema settings were lost after editing and saving a Rep
 
 **Release date:** 20 May 2026
 
-**Restore Summary Not Visible in** AutoRABIT **Vault Job**
+**Restore Summary Not Visible in AutoRABIT Vault Job**
 
 Fixed an issue where the Restore Summary was not visible in the AutoRABIT Vault job.
 
@@ -713,7 +713,7 @@ Corrected the navigation flow after deleting a configuration from the Archive se
 
 **Release date:** 22 April 2026
 
-**Configurable** **Session Timeout**\
+**Configurable Session Timeout**\
 Administrators can now define session timeout duration from **Settings → General**. The configured value is centrally enforced for all users during authenticated API sessions.
 
 * Applies to all users within the customer environment
@@ -827,7 +827,7 @@ Fixed an issue where data type mismatches between source data and schema caused 
 
 **Errors when exporting >100K records**
 
-* Resolved authentication issues that caused errors when exporting large datasets
+* Resolved authentication issues that caused errors when exporting large datasets.
 
 ***
 
@@ -861,7 +861,7 @@ Adjusted snapshot ordering on the compare screen, so the latest snapshot records
 Corrected the email template triggered for backup downloads so its content now accurately reflects the download action rather than showing backup summary text.
 
 **Search & Compare | Improved Failure Messaging**\
-Improved failure messaging by displaying a clearer message “Job failed. Please review the job logs for more details”, within the job details view, guiding users to review job logs for more information when a job fails.
+Improved failure messaging by displaying a clearer message, “Job failed. Please review the job logs for more details”, within the job details view, guiding users to review job logs for more information when a job fails.
 
 **Case Sensitivity toggle in Search & Compare**\
 Added a case sensitivity toggle in Search & Compare, allowing users to choose whether text comparisons are case‑sensitive or case‑insensitive.
@@ -887,11 +887,11 @@ Fixed an issue where updates to the selected object in Search & Compare configur
 **Provided Retry option for Live Data Masking**\
 Introduced a Retry option for Live Data Masking jobs, allowing users to quickly rerun failed masking operations without recreating the configuration.
 
-**Unable to access/login to** AutoRABIT **Vault**\
+**Unable to access/log in to AutoRABIT Vault**\
 Fixed a login issue that prevented some users from accessing AutoRABIT Vault, improving authentication stability and reducing access errors.
 
 **Restore seems stuck**\
-Resolved an issue where certain restore jobs are not retaining the partial selection of the records. After the fix is rolled-out the partial selection of the records is being retained.
+Resolved an issue where certain restore jobs were not retaining the partial selection of records. With this fix, the partial selection of records is retained.
 
 **Unable to replicate files larger than 10MB**\
 Fixed an issue that prevented replication of files larger than 10 MB, ensuring large files are now handled correctly during replication.

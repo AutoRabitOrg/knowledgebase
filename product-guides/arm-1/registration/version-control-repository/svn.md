@@ -2,7 +2,7 @@
 
 ### Registering SVN repository in ARM <a href="#registering-svn-repository-in-arm" id="registering-svn-repository-in-arm"></a>
 
-This section guides you to register the SVN repository in ARM.
+This section explains how to register an SVN repository in ARM.
 
 1. Log in to your ARM account.
 2.  Hover your mouse over the **`Admin`** module and select the option: **`VC Repos`**.<br>
@@ -18,4 +18,4 @@ This section guides you to register the SVN repository in ARM.
     <figure><img src="https://cdn.document360.io/8711f4e7-c040-4616-aac9-d947f87e4619/Images/Documentation/image-1667469718163.png" alt="" width="375"><figcaption></figcaption></figure>
 9. Finally, click **`Save`** to complete the SVN repository registration process and to close the **`Register Repository`** screen.
 
-Point to Remember:Select the **`Enable nCino`** checkbox to register the SVN repository with nCino objects included. To quickly identify nCino registered Version Control Repositories among all other repositories, nCino logos are marked in front of the Repository Label.
+**Point to Remember:** Select the **`Enable nCino`** checkbox to register the SVN repository with nCino objects included. To quickly identify nCino registered Version Control Repositories among all other repositories, nCino logos are marked in front of the Repository Label.

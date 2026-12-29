@@ -34,7 +34,7 @@ Listed below are some commonly used terms you may encounter in the AutoRABIT doc
 * **Continuous Integration (CI):** The practice of merging all developers' working copies to a shared mainline several times a day.
 * **CRM Analytics:** A Salesforce-native product that provides advanced analytics capabilities powered by artificial intelligence (AI) and machine learning.
 *  **Custom Fields:** Information stored for custom objects, such as unique data or information about an organization.
-* **Custom Objects:** Salesforce Custom objects are those which the user creates. We can create any number of custom objects. For example, student info, college, etc.
+* **Custom Objects:** Custom objects are those that the user creates. You can create any number of custom objects, such as student info or college.
 
 ## D
 
@@ -57,7 +57,7 @@ Listed below are some commonly used terms you may encounter in the AutoRABIT doc
 
 ## G
 
-* **Governor Limits:** These run-time limits in Salesforce are enforced by the apex runtime engine to write scalable and efficient code.
+* **Governor Limits:** These run-time limits in Salesforce are enforced by the Apex runtime engine to write scalable and efficient code.
 
 ## I
 
@@ -99,14 +99,14 @@ Listed below are some commonly used terms you may encounter in the AutoRABIT doc
 
 ## Q
 
-* **Quality Gates:** A set of threshold measures set on your project like code coverage, technical debt, security violations etc.
+* **Quality Gates:** A set of threshold measures set on your project like code coverage, technical debt, and security violations.
 * **Quality Profiles:** A set of rules and settings that can be applied to a project or a set of projects.
 
 ## R
 
 * **Record Types:** Record types help to implement business processes like defining picklist values for standard and custom picklists.
 * **Relationship Analysis:** A feature that allows you to see how different pieces of metadata are related to each other.
-* **Release Management:** AutoRABIT's feature that helps manage, schedule and control software delivery process.
+* **Release Management:** AutoRABIT's feature that helps manage, schedule, and control the software delivery process.
 * **Restore:** The process of bringing back a previous version of metadata from a backup.
 * **Risk Policy:** A statement that codifies the level of risk an organization is prepared to accept.
 * **Rollback:** A previous state to revert your metadata to.
@@ -122,10 +122,10 @@ Listed below are some commonly used terms you may encounter in the AutoRABIT doc
 * **Scratch Org:** A temporary, disposable deployment environment of Salesforce source code and metadata that can be created to build, test, and iterate faster and with more control and flexibility.
 * **Search:** A feature that allows you to search through your Salesforce metadata for specific items.
 * **Security as Code:** The integration of security in the application development process, treating security protocols as part of the code base.
-* **Security Automation:** The automatic handling of software security assessments tasks.
+* **Security Automation:** The automatic handling of software security assessment tasks.
 * **Security Orchestration Automation and Response (SOAR):** A solution that allows organizations to collect data about security threats and respond to low-level security events without human assistance.
 *  **Standard Fields:** Information stored for custom objects, including created by, modified by, currency, name, owner, and division. These are the standard fields in Salesforce.
-*  **Standard Objects:** Standard Objects are those which Salesforce creates, which . We can use these standard objects automatically. For example, accounts, contacts, chatter, leads, etc.
+*  **Standard Objects:** Standard objects are those that Salesforce creates. You can use these standard objects automatically. Examples include accounts, contacts, Chatter, and leads.
 * **Static Code Analysis:** The analysis of computer software performed without actually executing the code.
 * **Synchronization:** The process of ensuring that the same version is used across environments.
 
@@ -145,11 +145,11 @@ Listed below are some commonly used terms you may encounter in the AutoRABIT doc
 
 ## W
 
-*  **Workflow:** Workflow is an automated process, a point-and-click that doesn't need coding. You can use Workflow rules when you want to take action (email, task, field update, or outbound message) for the same object or from Child to parent object. You cannot perform DML operations on workflow. Workflows work only after some actions.
+*  **Workflow:** Workflow is an automated, point-and-click process that doesn't need coding. You can use Workflow rules when you want to take action (email, task, field update, or outbound message) for the same object or from child to parent object. You cannot perform DML operations on workflow. Workflows work only after some actions.
 
 ## Z
 
-* **Zero Trust:** A security concept centered on the belief that organizations should not automatically trust anything inside or outside its perimeters and instead must verify anything and everything trying to connect to its systems before granting access.
+* **Zero Trust:** A security concept centered on the belief that organizations should not automatically trust anything inside or outside their perimeters and instead must verify anything and everything trying to connect to its systems before granting access.
 
 
 

@@ -6,7 +6,7 @@
 
 ### Overview <a href="#overview" id="overview"></a>
 
-Backup your Salesforce metadata to version control and trigger a deployment to a Salesforce org based on a '**Start Date**'. This job can be further customized to run functional test cases from the ARM TAF library or from [version control](https://www.autorabit.com/blog/8-benefits-of-version-control-in-salesforce-development/).
+Back up your Salesforce metadata to version control and trigger a deployment to a Salesforce org based on a '**Start Date**'. This job can be further customized to run functional test cases from the ARM TAF library or from [version control](https://www.autorabit.com/blog/8-benefits-of-version-control-in-salesforce-development/).
 
 ### Procedure <a href="#procedure" id="procedure"></a>
 
@@ -22,7 +22,7 @@ Backup your Salesforce metadata to version control and trigger a deployment to a
 1. On the next screen, give the job a descriptive name in the **Job Name** field.
 2. Add a brief **description** of the current CI job.
 3. To group your CI job for easier identification, choose the group from the dropdown. You can create a new group using the **"+"** symbol and assign your current and further CI jobs to such a group.
-4. Here, the user interface is separated into different sections, we will cover each one of them separately.
+4. Here, the user interface is separated into different sections; we will cover each one separately.
 
 #### Build <a href="#build" id="build"></a>
 
@@ -31,7 +31,7 @@ Under the **Build** section, fill in the below details:
 1. Select the source **Salesforce org**.
 2.  Select the **Package type** to retrieve and bundle the changes from a source sandbox.
 
-    * **Unpackaged Mode:** This fetches the metadata members in your org that have been modified from the last ARM cycle. On selection, specify a date in the Start Date field from which changes in Salesforce Org will fetch. If a date is not specified, then the project creation date will become the start date and changes will get fetched.
+    * **Unpackaged Mode:** This fetches the metadata members in your org that have been modified from the last ARM cycle. On selection, specify a date in the Start Date field from which changes in the Salesforce Org will be fetched. If a date is not specified, then the project creation date will become the start date and changes will be fetched from that date.
     * **Unmanaged packages:** These provide developers with basic building blocks for an application as application templates. The user can edit the components after installing this package in a Salesforce Org.
     * **Managed packages:** Salesforce partners use these packages to distribute and sell applications to their users. These packages get created from a Developer Edition organization.
 
@@ -47,7 +47,7 @@ Under the **Build** section, fill in the below details:
 3. **Incremental Build:** Incremental builds are important for managing continuous builds for continuous delivery. Incremental Builds substantially decrease build times by avoiding the execution of previous metadata that is not needed. This will fetch all the metadata changes beyond the selected Baseline Revision till the successfully deployed revision to the destination org. On the next CI Job run, the previous Baseline Revision automatically gets changed to the successfully deployed revision. Hence, there will be a substantial increase in build time performance for large-project incremental builds when a change to a single file or a small number of files is performed.
 4. **Include Picklist modifications:** Whenever a picklist value gets altered or deleted, SF will not update the picklist's last altered date. Whether the picklist value gets altered or not, it will pull all the picklist fields into the source org. This option is available only if the source is a Salesforce Org.
 5. **Prepare Destructive Changes:** Pre-destructive changes option will allow the users to delete unwanted fields or metadata components from their destination Salesforce org before the deployments begin.
-6. **Generate Code Coverage Report:** This option generates a code overage report. This has info about the apex tests run, the classes covered, and the assertions that have failed.
+6. **Generate Code Coverage Report:** This option generates a code coverage report. This has info about the Apex tests run, the classes covered, and the assertions that have failed.
 7. **Run Static Analysis Report:** This will identify potential software quality issues before code moves to production.
 
 <figure><img src="../../../../../.gitbook/assets/image (2634).png" alt=""><figcaption></figcaption></figure>
@@ -82,9 +82,9 @@ For more information on running **Static Code Analysis in CI Jobs**, refer [HERE
 Auto Commit option allows you to automatically commit the required changes from your Salesforce Org to the required Version Control System.
 
 1. Choose the Version Control type (GIT, TFS, or SVN).
-2. Select your version control repository, branch, and your credential. For the repository, registered in the SFDX structure, you need to select your package directory. For more information related to the package directory, refer to the article: [SDFX metadata format](../../../../arm/arm-features/salesforce-dx/salesforce-dx-metadata-format.md)
+2. Select your version control repository, branch, and your credential. For a repository registered in the SFDX structure, you need to select your package directory. For more information related to the package directory, refer to the article: [SFDX metadata format](../../../../arm/arm-features/salesforce-dx/salesforce-dx-metadata-format.md)
 3. **Additional option**:
-   * **Check out and commit the changes with user's credentials:** If your commits are being linked to different users, however, you wish to commit the whole changes with the selected user above, select this option
+   * **Check out and commit the changes with user's credentials:** If your commits are being linked to different users, however, you wish to commit the whole changes with the selected user above, select this option.
    * **Check-out with the user credentials and commit the changes with actual modified user credentials:** This option fetches all the changes from the Salesforce org and commits the changes with the actually modified user credential.
    * **Configuration for recordTypes picklistValues:** Here you can choose the configuration for the recordTypes picklistValues i.e., either replace or replace all or append. ([Learn More](https://knowledgebase.autorabit.com/product-guides/arm/troubleshoot/how-tos/configure-record-types-picklist-values))
 
@@ -118,7 +118,7 @@ Specify the **Apex test level** you would like to run for the CI job.
 {% hint style="info" %}
 **Important Notes:**
 
-1. Only CI Jobs have the **"Do you want us to update the test classes"** checkbox enabled. This feature is yet to be implemented in other modules yet.
+1. Only CI Jobs have the **"Do you want us to update the test classes"** checkbox enabled. This feature is yet to be implemented in other modules.
 2. Please make sure to execute all apex tests before configuring this option. This allows you to configure the mapping between the main class and the test class.
 3. If you have cleared the last run history in your destination org, again you are required to execute run all tests. If not done, the dependent test execution will fail.
 4. If you have refreshed your sandbox, then again you are required to execute run all tests. If not done, the dependent test execution will fail.
@@ -130,13 +130,13 @@ Specify the **Apex test level** you would like to run for the CI job.
 <figure><img src="../../../../../.gitbook/assets/image (2640).png" alt=""><figcaption></figcaption></figure>
 
 1. **Validate Only:** With ARM, you can set up validation-only CI jobs between your Salesforce Orgs or Version Control, so you can catch any problematic changes early and make sure that when the time comes to deploy, you’ll be able to release successfully. All success and error messages are displayed on the CI Job Result page.
-   * **Prevent Deployment:** With AR 20.1 release onward, ARM will make sure that you do not trigger a build deployment for the validation-only CI jobs. Therefore, the **Deploy** option will either be in disabled mode or in some cases, will not be seen to the user whenever trying to trigger a new build for the validation-only CI jobs.
+   * **Prevent Deployment:** From the ARM 20.1 release onward, ARM will make sure that you do not trigger a build deployment for the validation-only CI jobs. Therefore, the **Deploy** option will either be in disabled mode or in some cases, will not be visible to the user whenever trying to trigger a new build for the validation-only CI jobs.
 
 {% hint style="info" %}
 **Important Note:** Build triggers do not execute **Test Cases** if the **Validate Only** check box is selected.
 {% endhint %}
 
-2. **Rollback:** Keep a copy of the changes before deployment and can revert the changes later.
+2. **Rollback:** Keep a copy of the changes before deployment so you can revert the changes later.
 3. **Ignore Missing Visibility Settings, If Package Contains Profiles Or PermissionSets:** With this option, differences in visibility settings between the source and destination orgs will not cause the deployment to fail. ARM will compare the source and destination orgs and keep only the profile/permission sets settings that are common between both orgs.
 
 {% hint style="info" %}
@@ -146,9 +146,9 @@ Specify the **Apex test level** you would like to run for the CI job.
 4. **Ignore Installed (Managed) components:** This option will exclude any **Managed packages** that the user may have installed.
 5. **Ignore all manually created components:** All manually added components in the installed (managed) package will also get excluded.
 6. **Ignore warnings:** These allow the metadata members to get deployed even though errors/warnings are encountered during deployment.
-7. **Do not include 'Skip members' during Deployment:** This option will get displayed only if the user has configured certain metadata types for their Salesforce Org which gets skipped whenever deployment happens for the same Salesforce Org. The user can configure such metadata members in the [**Salesforce Org Management**](../../../../arm/registration/salesforce-org/salesforce-org-management.md) page in our application.
-8. **Run Destructive Changes:** Here you can specify whether to run pre or post-destructive changes while carrying out the deployment process.
-9. **Apply Search and Substitute Rules:** If you have created the SEARCH and SUBSTITUTE rules to define custom find and substitute rules that ARM applies whenever you commit and deploy files from one Sandbox to another Sandbox, one Sandbox to Version Control or vice-versa, such rule can be found here.
+7. **Do not include 'Skip members' during Deployment:** This option will get displayed only if the user has configured certain metadata types for their Salesforce Org that are skipped whenever deployment happens for the same Salesforce Org. The user can configure such metadata members in the [**Salesforce Org Management**](../../../../arm/registration/salesforce-org/salesforce-org-management.md) page in our application.
+8. **Run Destructive Changes:** Here you can specify whether to run pre- or post-destructive changes while carrying out the deployment process.
+9. **Apply Search and Substitute Rules:** If you have created the SEARCH and SUBSTITUTE rules to define custom find and substitute rules that ARM applies whenever you commit and deploy files from one Sandbox to another Sandbox, one Sandbox to Version Control or vice-versa, those rules can be found here.
 10. **On successful Deployment**
 
 <figure><img src="../../../../../.gitbook/assets/image (2641).png" alt=""><figcaption></figcaption></figure>
@@ -161,7 +161,7 @@ Specify the **Apex test level** you would like to run for the CI job.
 * **Trigger Jenkins Job:** Triggers Jenkins jobs on successful deployment.
 * **Configure Parallel Processor:** This is covered in a separate topic, do check out the link [HERE](../../../../arm/arm-features/automation-and-ci/parallel-processor.md)
 * **Set Sequence For Post Activities- On Success:** This option creates a sequencing workflow that runs a particular action after the CI Job is successfully executed. For example, you can create a workflow to run a merge process or a dataloader job once your CI job is deployed. However, in order to create a workflow sequence, a minimum of two (2) activities need to be selected.
-* To have a better understanding of the post-activity sequence, let's take the below scenario: User **'XYZ'** would like to trigger one of the CI Job through ARM and parallelly would like to carry other post activities such as running an Environment Provisioning Template, dataloader job and triggering another CI Job as well. Therefore, **XYZ** user navigate to the **Deploy > On Successful Deployment** section and select the necessary post activities checkbox as shown below. The above-selected post-deployment activities will run in parallel with the initial CI job once it is successfully deployed.
+* To have a better understanding of the post-activity sequence, let's take the below scenario: User **'XYZ'** would like to trigger one of the CI Jobs through ARM and, in parallel, would like to carry out other post activities such as running an Environment Provisioning Template, dataloader job and triggering another CI Job as well. Therefore, **XYZ** user navigates to the **Deploy > On Successful Deployment** section and selects the necessary post activities checkboxes as shown below. The above-selected post-deployment activities will run in parallel with the initial CI job once it is successfully deployed.
 
 <figure><img src="../../../../../.gitbook/assets/image (2642).png" alt=""><figcaption></figcaption></figure>
 
@@ -171,7 +171,7 @@ Specify the **Apex test level** you would like to run for the CI job.
     2. Second, CI Job and
     3. Environment Provisioning template at last.
 
-    Therefore, a workflow sequence is required to run the activities based on his requirement. This can be achieved using **Set Sequence For Post Activities- On Success** option. So, **XYZ** will select Dataloader as a first activity, so this will be the initial task that will get carried out. If the Dataloader operation is successfully performed, the next task will be to trigger another CI Job process. Therefore, **XYZ** will select the CI Job checkbox as the next activity. However, if the Dataloader task failed due to any reason, the post activities stop there itself and no further actions will be carried out.
+    Therefore, a workflow sequence is required to run the activities based on their requirements. This can be achieved using **Set Sequence For Post Activities- On Success** option. So, **XYZ** will select Dataloader as a first activity, so this will be the initial task that will get carried out. If the Dataloader operation is successfully performed, the next task will be to trigger another CI Job process. Therefore, **XYZ** will select the CI Job checkbox as the next activity. However, if the Dataloader task failed due to any reason, the post activities stop there itself and no further actions will be carried out.
 
     Click to assign the sequence for the remaining activities. In the new auto-populated screen, select the CI Job option as the second activity. So, if the CI Job operation is successfully executed, the third and final task will be to run the Environment Provisioning template. Select the Environment Provisioning checkbox for the next activity. Using the above steps, the user can easily set the sequential order in which the post-deployment activities will get executed.
 
@@ -209,9 +209,9 @@ There are different ways to fetch the test cases:
 
 1.  **TAF Labels:** The test labels that are present in the ARM TAF module get displayed. Select the test cases as per your requirement.
 
-    * **Stop Deployment if Test cases fail to compile:** This prevents the deployment to proceed if any errors/warnings occur during running the test cases.
+    * **Stop Deployment if Test cases fail to compile:** This prevents the deployment from proceeding if any errors/warnings occur during running the test cases.
     * **Run Test even when the Deployment fails:** Till now, the user was able to run the test module (Selenium, Provar, or AccelQ) only if the deploy stage is successful. This leads to failure of the deployment of the test cases fail in the 'test' stage. In the recent release, the user will be able to proceed with the test even if the deployment gets failed.
-    * **Test Browsers:** Cross-browser compatibility testing needs to be performed to ensure if the rendering of data is correct across multiple browsers. Select the browser in which you would like to run the test cases.
+    * **Test Browsers:** Cross-browser compatibility testing needs to be performed to ensure that the rendering of data is correct across multiple browsers. Select the browser in which you would like to run the test cases.
 
     <figure><img src="../../../../../.gitbook/assets/image (1303).png" alt="" width="379"><figcaption></figcaption></figure>
 2. **Version Control:** The test cases committed to a branch in version control are displayed.
@@ -225,7 +225,7 @@ There are different ways to fetch the test cases:
        **Additional options**
 
        1. **Run Test even when the Deployment fails:** Till now, the user was able to run the test module (Selenium, Provar, or AccelQ) only if the deploy stage is successful. This leads to failure of the deployment of the test cases fail in the 'test' stage. In the recent release, the user will be able to proceed with the test even if the deployment gets failed.
-       2. **Test Browsers:** Cross-browser compatibility testing needs to be performed to ensure if the rendering of data is correct across multiple browsers. Select the browser in which you would like to run the test cases.
+       2. **Test Browsers:** Cross-browser compatibility testing needs to be performed to ensure that the rendering of data is correct across multiple browsers. Select the browser in which you would like to run the test cases.
 
 <figure><img src="../../../../../.gitbook/assets/image (2646).png" alt=""><figcaption></figcaption></figure>
 
@@ -241,9 +241,9 @@ There are different ways to fetch the test cases:
 
     **Additional options:**
 
-    1. **Stop Deployment if Test cases fail to compile:** This prevents the deployment to proceed if any errors/warnings occur during running the test cases.
+    1. **Stop Deployment if Test cases fail to compile:** This prevents the deployment from proceeding if any errors/warnings occur during running the test cases.
     2. **Run Test even when the Deployment fails:** Till now, the user was able to run the test module (Selenium, Provar, or AccelQ) only if the deploy stage is successful. This leads to failure of the deployment of the test cases fail in the 'test' stage. With the 19.3 release, the user will be able to proceed with the test even if the deployment gets failed.
-    3. **Test Browsers:** Cross-browser compatibility testing needs to be performed to ensure if the rendering of data is correct across multiple browsers. Select the browser in which you would like to run the test cases.
+    3. **Test Browsers:** Cross-browser compatibility testing needs to be performed to ensure that the rendering of data is correct across multiple browsers. Select the browser in which you would like to run the test cases.
 
 <figure><img src="../../../../../.gitbook/assets/image (2648).png" alt=""><figcaption></figcaption></figure>
 
@@ -253,13 +253,13 @@ The Callout URL lets you call another service from the ARM application via an HT
 
 #### **Notifications** <a href="#callout-url" id="callout-url"></a>
 
-Send email notifications to selected users email on the success or failure of a build.
+Send email notifications to selected users by email on the success or failure of a build.
 
 <figure><img src="../../../../../.gitbook/assets/image (3713).png" alt=""><figcaption></figcaption></figure>
 
 #### **Schedule** <a href="#schedule" id="schedule"></a>
 
-Allows you to schedule the process at which it must run.
+Allows you to schedule when the process must run.
 
 1. **Daily:** The process will run every day at the scheduled time or time interval set.
 2. **Weekly:** The process will run weekly on the scheduled day and time.
@@ -282,4 +282,4 @@ For more information on **Credential Usage** for different types of CI jobs, ref
 
 ### What Next? <a href="#what-next" id="what-next"></a>
 
-Once you filled in all the details for your CI job, you will be redirected to the [CI Job Results](/broken/pages/empQ5i682Aq3NuuUalqa) page where you can trigger a build for your CI job.
+Once you fill in all the details for your CI job, you will be redirected to the [CI Job Results](/broken/pages/empQ5i682Aq3NuuUalqa) page where you can trigger a build for your CI job.

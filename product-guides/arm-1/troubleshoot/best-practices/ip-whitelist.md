@@ -2,7 +2,7 @@
 
 ### When and Why would you need to Whitelist the AutoRABIT IP Address? <a href="#when-and-why-would-you-need-to-whitelist-the-autorabit-ip-address" id="when-and-why-would-you-need-to-whitelist-the-autorabit-ip-address"></a>
 
-IP whitelisting adheres to the Zero Trust model's principle of '**deny all and permit some**.' So by default, all unknown entities are denied access to network resources. Because the Customer network by default blocks all traffic, AutoRABIT is unable to access the services on GIT in order to proceed with Salesforce release management.
+IP whitelisting adheres to the Zero Trust model's principle of '**deny all and permit some**.' By default, all unknown entities are denied access to network resources. Because the customer network blocks all traffic by default, AutoRABIT cannot access the services on GIT to proceed with Salesforce release management.
 
 Application whitelists help in the protection of your system against malware, spam, ransomware, and other threats. Only approved apps can run thanks to application whitelists. Anything that is not whitelisted is deemed unsafe and is blocked.
 

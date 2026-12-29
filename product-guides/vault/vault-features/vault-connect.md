@@ -79,7 +79,7 @@ This document provides complete information about the new feature AutoRABIT Vaul
     * Include/exclude the fields as required from the list of Fields available. Click on the **File** icon from the **Fields** column.
 
     <figure><img src="../../../.gitbook/assets/image (4050).png" alt="" width="563"><figcaption></figcaption></figure>
-15. The following pop-up will be displayed, where the user can exclude the fields as required and click on **Apply** field.
+15. The following pop-up will be displayed, where the user can exclude the fields as required and click **Apply**.
 
 <figure><img src="../../../.gitbook/assets/image (4051).png" alt="" width="545"><figcaption></figcaption></figure>
 
@@ -318,7 +318,7 @@ This feature enables the user to sync the latest metadata changes on Salesforce 
 
     <figure><img src="../../../.gitbook/assets/image (238).png" alt=""><figcaption></figcaption></figure>
 4. Click on the “**Sync with Salesforce**” button to initiate the sync procedure
-   * Please observe the information icon for informational purposes.
+   * See the information icon for more information.
 5.  On initiating “**Sync with Salesforce,**” the user will go to the “Sync history” page.<br>
 
     <figure><img src="../../../.gitbook/assets/image (240).png" alt=""><figcaption></figcaption></figure>
@@ -363,7 +363,7 @@ This feature enables the user to sync the latest metadata changes on Salesforce 
 20. Clicking on the latest job will provide the list of objects from the job.<br>
 
     <figure><img src="../../../.gitbook/assets/image (252).png" alt=""><figcaption></figcaption></figure>
-21. Hovering over the list of fields under the References column, the list of fields selected under the references will be displayed to the user.<br>
+21. Hover over the list of fields under the References column to see the fields selected under the references.<br>
 
     <figure><img src="../../../.gitbook/assets/image (253).png" alt=""><figcaption></figcaption></figure>
 22. After performing the “**Sync With Salesforce**”, the user has to go to the “External Objects” and select the required object.<br>
@@ -466,7 +466,7 @@ Salesforce Connect OData 4.0 license subscription.
 
 1. Salesforce OData 4.0 adapter has a limitation on the number of callouts per hour. This will be addressed with the support for the Salesforce OData 4.01 adapter in subsequent versions of the capability.
 2. All the limitations of Salesforce external objects are applicable as mentioned in this article: [Help and Training Community](https://help.salesforce.com/s/articleView?language=en_US\&id=sf.platform_connect_general_limits.htm\&type=5)
-3. The solution only supports customers configured with AWS S3 as a storage option in AutoRABITVault.
+3. The solution only supports customers configured with AWS S3 as a storage option in AutoRABIT Vault.
 4. There is a max limit of 5GB of archived data per customer supported for connecting to Salesforce external data source as part of the beta program. This can be extended to a higher limit by raising a request with [support@autorabit.com](mailto:support@autorabit.com).
 5. Fields of type XmlObjectWrapper are not supported.
 6.  Fields of the object that have soapType as double, values will be truncated according to the precision and scale, as defined in the metadata of the object’s field.

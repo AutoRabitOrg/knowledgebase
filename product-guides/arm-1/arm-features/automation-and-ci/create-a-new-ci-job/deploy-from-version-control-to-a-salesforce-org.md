@@ -22,7 +22,7 @@ Use ARM CI intelligence to extract and package from a Version Control branch to 
 1. On the next screen, give the job a descriptive name in the **Job Name** field.
 2. Add a brief **description** of the current CI job.
 3. To group your CI job for easier identification, choose the group from the dropdown. You can create a new group using the **"+"** symbol and assign your current and further CI jobs to such a group.
-4. Here, the user interface is separated into different sections, we will cover each one of them separately.
+4. Here, the user interface is separated into different sections; we will cover each one separately.
 
 ### Build <a href="#build" id="build"></a>
 
@@ -59,7 +59,7 @@ Use ARM CI intelligence to extract and package from a Version Control branch to 
 {% hint style="info" %}
 **Important Notes:**
 
-1. Prepare Destructive Changes, Run Static Analysis Report, Profile Packaging Options, and Exclude Metadata types option will be disabled whenever **'vlocity build'** checkbox is selected.
+1. Prepare Destructive Changes, Run Static Analysis Report, Profile Packaging Options, and Exclude Metadata types options will be disabled whenever the **'vlocity build'** checkbox is selected.
 2. You can now trigger rollback deployment for **'vlocity build'** i.e., you can keep a copy of the changes before deployment and can revert the changes later. To do so, select the **Rollback** checkbox under the **Deploy** section.
 {% endhint %}
 
@@ -71,11 +71,11 @@ Use ARM CI intelligence to extract and package from a Version Control branch to 
 
 **Let’s take the following scenario:**
 
-Two developers (**Developer A** and **Developer B**) both working on the same code base.
+Two developers (**Developer A** and **Developer B**) are both working on the same code base.
 
 * **Developer A** has committed some changes to its local repository at 10 a.m. but did not push the changes to the remote repository.
 * **Developer B** has also performed some changes in the code, but he pushed the changes into the remote repository by 10:05 a.m.\
-  So, when ARM builds get triggered by webhook, **Developer B** changes will be packaged and deployed and the codes get updated with the latest revision. However, **Developer A** changes are ahead of **Developer B**, ARM will show no modifications for the build since the **Developer B** changes are in the **HEAD** position. To overcome this scenario, ARM has come up with an option to **"Process commit revision via hook only."** This will prepare the build from the revision of **Developer A** to the HEAD revision of the branch; therefore, no commits are skipped through the ARM cycle.
+  So, when ARM builds get triggered by webhook, **Developer B** changes will be packaged and deployed and the code gets updated with the latest revision. However, because **Developer A** changes are ahead of **Developer B** changes, ARM will show no modifications for the build since the **Developer B** changes are in the **HEAD** position. To overcome this scenario, ARM has come up with an option to **"Process commit revision via hook only."** This will prepare the build from the revision of **Developer A** to the HEAD revision of the branch; therefore, no commits are skipped through the ARM cycle.
 
 <figure><img src="../../../../../.gitbook/assets/image (4452).png" alt=""><figcaption></figcaption></figure>
 
@@ -99,7 +99,7 @@ In addition, the endpoint URL of your repo webhook will be displayed, and you ca
 **For CodeScan and SonarQube:** Set the criteria for running the CodeScan or SonarQube tool, whether to run on the supported metadata types from the full source or to run on the newly added components. Also, you can set the priority, which means if the priority set is not achieved, the current build is unstable. This helps us in reporting the code quality of the developer team.
 
 * **Run on all supported Metadata types:** Analysis is performed on all the metadata types that are supported. For example, if the build includes 2 classes and 2 triggers, then the analysis will run on all the supported components that are retrieved for these 2 classes and 2 triggers in the build.
-* **Run on Newly added supported Metadata types:** Analysis is performed only on those components that are received during build retrieval. For example, if there are added as well as modified components in the build, then the analysis runs on the newly added components, not on the modified components
+* **Run on Newly added supported Metadata types:** Analysis is performed only on those components that are received during build retrieval. For example, if there are added as well as modified components in the build, then the analysis runs on the newly added components, not on the modified components.
 * **Run on all supported Metadata types from the Full source:** Analysis is performed on the entire branch, including all supported metadata types, regardless of any build changes.
 
 <figure><img src="../../../../../.gitbook/assets/image (1289).png" alt="" width="368"><figcaption></figcaption></figure>
@@ -156,7 +156,7 @@ Specify the **Apex test level** you would like to run for the CI job.
 <figure><img src="../../../../../.gitbook/assets/image (4456).png" alt=""><figcaption></figcaption></figure>
 
 1. **Validate Only:** With ARM, you can set up validation-only CI jobs between your Salesforce Orgs or Version Control, so you can catch any problematic changes early and make sure that when the time comes to deploy, you’ll be able to release successfully. All success and error messages are displayed on the CI Job Result page.
-   * **Prevent Deployment:** With AR 20.1 release onward, ARM will make sure that you do not trigger a build deployment for the validation-only CI jobs. Therefore, the **Deploy** option will either be in disabled mode or in some cases, will not be seen to the user whenever trying to trigger a new build for the validation-only CI jobs.
+   * **Prevent Deployment:** From the ARM 20.1 release onward, ARM will make sure that you do not trigger a build deployment for the validation-only CI jobs. Therefore, the **Deploy** option will either be in disabled mode or in some cases, will not be visible to the user whenever trying to trigger a new build for the validation-only CI jobs.
 
 {% hint style="info" %}
 **Important Note:** Build triggers do not execute **Test Cases** if the **Validate Only** checkbox is selected.
@@ -172,9 +172,9 @@ Specify the **Apex test level** you would like to run for the CI job.
 4. **Ignore Installed (Managed) components:** This option will exclude any **Managed packages** that the user may have installed.
    * **Ignore all manually created components:** All manually added components in the installed (managed) package will also be excluded.
 5. **Ignore warnings:** These allow the metadata members to be deployed even though errors/warnings are encountered during deployment.
-6. **Do not include 'Skip members' during Deployment:** This option will be displayed only if the user has configured certain metadata types for their Salesforce Org which gets skipped whenever deployment happens for the same Salesforce Org. The user can configure such metadata members in the [Salesforce Org Management](../../../../arm/registration/salesforce-org/salesforce-org-management.md) page in our application.
+6. **Do not include 'Skip members' during Deployment:** This option will be displayed only if the user has configured certain metadata types for their Salesforce Org that are skipped whenever deployment happens for the same Salesforce Org. The user can configure such metadata members in the [Salesforce Org Management](../../../../arm/registration/salesforce-org/salesforce-org-management.md) page in our application.
 7. **Run Destructive Changes:** Here you can specify whether to run pre- or post-destructive changes while carrying out the deployment process.
-8. **Apply Search and Substitute Rules:** If you have created the Search and Substitute rules to define custom find and substitute rules that ARM applies whenever you commit and deploy files from one Sandbox to another Sandbox, one Sandbox to Version Control or vice-versa, such rule can be found here.
+8. **Apply Search and Substitute Rules:** If you have created the Search and Substitute rules to define custom find and substitute rules that ARM applies whenever you commit and deploy files from one Sandbox to another Sandbox, one Sandbox to Version Control or vice-versa, those rules can be found here.
 9. **On successful Deployment**
 
 <figure><img src="../../../../../.gitbook/assets/image (4457).png" alt=""><figcaption></figcaption></figure>
@@ -190,9 +190,9 @@ Specify the **Apex test level** you would like to run for the CI job.
 <figure><img src="../../../../../.gitbook/assets/image (4458).png" alt=""><figcaption></figcaption></figure>
 
 * **Trigger Jenkins Job:** Triggers Jenkins jobs on successful deployment.
-* **Configure Parallel Processor:** This is covered in a separate topic; check out the link [here ](../../../../arm/arm-features/automation-and-ci/parallel-processor.md).
+* **Configure Parallel Processor:** This is covered in a separate topic; check out the link [here](../../../../arm/arm-features/automation-and-ci/parallel-processor.md).
 * **Set Sequence For Post Activities - On Success:** This option creates a sequencing workflow that runs a particular action after the CI Job is successfully executed. For example, you can create a workflow to run a merge process or a DataLoader job once your CI job is deployed. However, in order to create a workflow sequence, a minimum of two (2) activities need to be selected.\
-  To have a better understanding of the post-activity sequence, let's take the following scenario: User **'XYZ'** would like to trigger one of the CI Jobs through ARM and parallelly would like to carry other post activities such as running an Environment Provisioning Template, DataLoader job, and triggering another CI Job as well. Therefore, **XYZ** user navigates to the **Deploy > On Successful Deployment** section and selects the necessary post activities checkbox as shown below. The above-selected post-deployment activities will run in parallel with the initial CI job once it is successfully deployed.
+  To have a better understanding of the post-activity sequence, let's take the following scenario: User **'XYZ'** would like to trigger one of the CI Jobs through ARM and, in parallel, would like to carry out other post activities such as running an Environment Provisioning Template, DataLoader job, and triggering another CI Job as well. Therefore, **XYZ** user navigates to the **Deploy > On Successful Deployment** section and selects the necessary post activities checkboxes as shown below. The above-selected post-deployment activities will run in parallel with the initial CI job once it is successfully deployed.
 
 <figure><img src="../../../../../.gitbook/assets/image (4430).png" alt=""><figcaption></figcaption></figure>
 
@@ -266,7 +266,7 @@ There are different ways to fetch the test cases:
 
     1. **Stop Deployment if Test cases fail to compile:** This prevents the deployment from proceeding if any errors/warnings occur during running the test cases.
     2. **Run Test even when the Deployment fails:** Till now, the user was able to run the test module (Selenium, Provar, or AccelQ) only if the deploy stage was successful. This led to failure of the deployment of the test cases to fail in the 'test' stage. With the 19.3 release, the user will be able to proceed with the test even if the deployment fails.
-    3. **Test Browsers:** Cross-browser compatibility testing needs to be performed to ensure if the rendering of data is correct across multiple browsers. Select the browser in which you would like to run the test cases.
+    3. **Test Browsers:** Cross-browser compatibility testing needs to be performed to ensure that the rendering of data is correct across multiple browsers. Select the browser in which you would like to run the test cases.
 
 <figure><img src="../../../../../.gitbook/assets/image (4435).png" alt=""><figcaption></figcaption></figure>
 
@@ -284,11 +284,11 @@ Also, for Version Control as **GIT**, you will have an additional checkbox to ch
 
 Upon selection, the respective developer/check-in users for whom the deployment does not happen will be notified about the failed deployment operation. However, if the number of Check-In users is more than 50, then the notification is not sent.
 
-**For example,** let's say **Developer A** and **Developer B** have committed some changes to a particular branch, but due to some reason, **Developer B** commits wrong data for which the deployment fails. In such case, **Developer B** will be notified about the failed deployment operation. A sample email notification for deployment failing is shared below. This will also have information for the revision history for which the deployment failed. If the revision lists are more than 20, the report in CSV format will be attached to your mail, which will have the complete list of failed revision lists.
+**For example,** let's say **Developer A** and **Developer B** have committed some changes to a particular branch, but due to some reason, **Developer B** commits wrong data for which the deployment fails. In such a case, **Developer B** will be notified about the failed deployment operation. A sample email notification for a failed deployment is shown below. This will also have information for the revision history for which the deployment failed. If the revision lists are more than 20, the report in CSV format will be attached to your mail, which will have the complete list of failed revision lists.
 
 ### Schedule <a href="#schedule" id="schedule"></a>
 
-Allows you to schedule the process at which it must run.
+Allows you to schedule when the process must run.
 
 1. **Daily:** The process will run every day at the scheduled time or time interval set.
 2. **Weekly:** The process will run weekly on the scheduled day and time.

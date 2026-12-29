@@ -37,12 +37,12 @@ Authorize Guard to connect with your Salesforce org. Once complete, the connecti
 
 That’s it! Guard will automatically:
 
-· Scan your org for vulnerabilities
+* Scan your org for vulnerabilities
 
-· Classify data in your custom fields
+* Classify data in your custom fields
 
-· Check your security settings
+* Check your security settings
 
 _**You’re now ready to start using Guard!**_
 
-Additionally, we recommend connecting with an Integration User License. Details on how to do this can be found here: [Integration User License](integration-user-license.md)
+Additionally, we recommend connecting with an Integration User License. Details on how to do this are in [Integration User License](integration-user-license.md).

@@ -48,7 +48,7 @@ Resolved an issue with file downloads caused by file name mismatches, ensuring f
 
 **Optimized Update Flow for Attachments and Content Versions**
 
-Improved the update process for **Attachment** and **ContentVersion** records by skipping unnecessary binary data reprocessing when only metadata fields are updated. This optimization reduces data transfer, improves performance, and speeds up update operations
+Improved the update process for **Attachment** and **ContentVersion** records by skipping unnecessary binary data reprocessing when only metadata fields are updated. This optimization reduces data transfer, improves performance, and speeds up update operations.
 
 ***
 
@@ -122,7 +122,7 @@ Secrets are no longer stored in application configs and can now be centrally con
 
 #### Salesforce API Upgrade for Upcoming Platform Releases
 
-AutoRABIT Vault has been upgraded to use the latest Salesforce API versions (v63,v64 & v65) to stay aligned with upcoming Spring ’25, Summer ’25, and Winter ’26 releases. All core integrations are now updated to ensure compatibility, leverage new platform capabilities, and avoid feature disruptions.
+AutoRABIT Vault has been upgraded to use the latest Salesforce API versions (v63, v64, and v65) to stay aligned with upcoming Spring ’25, Summer ’25, and Winter ’26 releases. All core integrations are now updated to ensure compatibility, leverage new platform capabilities, and avoid feature disruptions.
 
 #### Salesforce SOAP Login Deprecation Notice
 
@@ -184,7 +184,7 @@ Resolved an issue where list view restoration could fail. The restore process no
 
 #### Automated Encryption and Security Keys Rotation
 
-Introduced automation to handle Key-rotation activities, ensuring smoother key transitions and uninterrupted system operations. This enhancement strengthens security, reduces downtime, and minimizes the risk of errors.
+Introduced automation to handle key-rotation activities, ensuring smoother key transitions and uninterrupted system operations. This enhancement strengthens security, reduces downtime, and minimizes the risk of errors.
 
 #### Platform Upgrades
 
@@ -202,7 +202,7 @@ A fix has been implemented to ensure that certain metadata types are processed c
 
 #### Accurate Alerts Information
 
-Additional information has been added to ensure that email alerts include relevant information that helps users with easier understanding of the source of alert.
+Additional information has been added to ensure that email alerts include relevant information that helps users more easily understand the source of the alert.
 
 ***
 

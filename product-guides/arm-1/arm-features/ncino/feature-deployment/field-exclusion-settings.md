@@ -33,7 +33,7 @@ In the Excluded fields column, opening Exclude fields displays the Field Exclusi
 
 The panel opens in All Fields view and indicates the number of fields currently excluded for the selected object. Excluded fields are selected in the list. Audit fields such as CreatedDate, CreatedById, LastModifiedDate, LastModifiedById, SystemModstamp, LastViewedDate, and LastReferencedDate are excluded by default.
 
-\*\*Note:\*\*Audit fields are excluded by default to maintain data integrity and comply with organizational policies. These excluded fields may appear in downloaded results, but those are not considered for deployment.
+**Note:** Audit fields are excluded by default to maintain data integrity and comply with organizational policies. These excluded fields may appear in downloaded results, but those are not considered for deployment.
 
 ## Filter the field list
 

@@ -157,14 +157,14 @@ Make sure you are entering the JIRA API token in the **Password** field while re
 Follow the steps below to generate a new API token for JIRA:
 
 1. Go to the link: [https://id.atlassian.com/manage/api-tokens](https://id.atlassian.com/manage/api-tokens)**.**&#x20;
-2. Click on **Create API Token** and provide the label name and click on **Create**.
-3. Once the token is created, you will be able to see the **Your new API token** popup. Click on the **Copy to Clipboard**.
+2. Click on **Create API Token** and provide the label name, then click **Create**.
+3. Once the token is created, you will be able to see the **Your new API token** popup. Click **Copy to Clipboard**.
 4. Use the copied token as a password for creating/updating the credential in AutoRABIT.
-5. Once updated please use the same credential to authenticate the JIRA.
+5. Once updated, use the same credential to authenticate JIRA.
 
 ### How can I add a repository to AutoRABIT if one already exists? <a href="#how-can-i-add-a-repository-to-autorabit-if-one-already-exists" id="how-can-i-add-a-repository-to-autorabit-if-one-already-exists"></a>
 
-Follow the below steps to register the repository:
+Follow the steps below to register the repository:
 
 * Log in to your repository and click on **Clone**. It will give you an _https_ and an _ssh_ link.
 * To register the repository, copy the https link and paste it into ARM.

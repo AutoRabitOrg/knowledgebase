@@ -14,7 +14,7 @@ This is a Microsoft Azure DevOps platform change. Organization-scoped PATs conti
 
 Microsoft is retiring Global Personal Access Tokens (PATs) in Azure DevOps Services. A Global PAT is a token whose access scope is set to **All accessible organizations**.&#x20;
 
-**On** **December 1, 2026, existing Global PATs will stop working**. Organization-scoped PATs are not affected and can continue to be used with AutoRABIT.&#x20;
+**On December 1, 2026, existing Global PATs will stop working**. Organization-scoped PATs are not affected and can continue to be used with AutoRABIT.&#x20;
 
 This change is part of Microsoft’s Azure DevOps authentication updates. No AutoRABIT product upgrade is required to move from a Global PAT to an organization-scoped PAT.&#x20;
 

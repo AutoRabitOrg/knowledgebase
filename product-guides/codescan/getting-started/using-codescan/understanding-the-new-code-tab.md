@@ -22,7 +22,7 @@ SonarQube™ can be set to show the issues that have arisen within a certain num
 
 By using the _**previous\_version**_ setting, the New Code will be tracked from the previous version set with the _**sonar.projectVersion**_ parameter or from the Activity page.
 
-For example, a scan is run on a project with the _**sonar.projectVersion**_ _**1.0**_ . After time, the project’s _**sonar.projectVersion**_ is set to _**1.1**_. The New Code Period set to _**previous\_version**_ would display all issues that have arisen since _**sonar.projectVersion**_ _**1.0**_.
+For example, a scan is run on a project with the _**sonar.projectVersion**_ _**1.0**_ . Over time, the project’s _**sonar.projectVersion**_ is set to _**1.1**_. The New Code Period set to _**previous\_version**_ would display all issues that have arisen since _**sonar.projectVersion**_ _**1.0**_.
 
 #### Reference Branch <a href="#reference-branch" id="reference-branch"></a>
 

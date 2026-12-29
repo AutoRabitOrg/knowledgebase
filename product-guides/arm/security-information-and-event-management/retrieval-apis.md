@@ -17,7 +17,7 @@
 
 ### Obtaining Your Access Token <a href="#obtaining-your-access-token" id="obtaining-your-access-token"></a>
 
-To interact with API, you need to have a unique, personal access token. This will be used to authenticate yourself within the API. Please contact the AutoRABIT Team to update the following properties in the **config** file once the API token gets generated:
+To interact with the API, you need to have a unique, personal access token. This will be used to authenticate yourself within the API. Please contact the AutoRABIT Team to update the following properties in the **config** file once the API token gets generated:
 
 `/home/ubuntu/.rabit/auditlogs/auditConfig.json`
 

@@ -4,7 +4,7 @@
 Each Agent is capable of running/handling multiple job types. For example - Scanning Anypoint Runtime Applications, Performing health checks for configured endpoints
 {% endhint %}
 
-The status of each **`Job Type`** supported by the Agent can administered by following the below steps -
+The status of each **`Job Type`** supported by the Agent can be administered by following the steps below -
 
 1. Navigate to **`Global Settings`** -> **`Agents`**&#x20;
 2. Expand the details by clicking on the **`Plus`** icon&#x20;

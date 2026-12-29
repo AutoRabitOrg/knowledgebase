@@ -47,7 +47,7 @@ The pull request names keys are set by the following parameters:
 * **sonar.pullrequest.branch**: The name of the branch.
 * **sonar.pullrequest.base**: The destination branch of the PR. This also determines where the comparison is made in the CodeScan project.
 
-By managing the conditionals in your script that determines what triggered the build and defining the branch type, name, and target using [Bitbucket pipeline's built in variables](https://support.atlassian.com/bitbucket-cloud/docs/variables-and-secrets/), you can create a project that gives you visibility on your new code while allowing you to plan your refactoring effort.
+By managing the conditionals in your script that determine what triggered the build and defining the branch type, name, and target using [Bitbucket pipeline's built in variables](https://support.atlassian.com/bitbucket-cloud/docs/variables-and-secrets/), you can create a project that gives you visibility on your new code while allowing you to plan your refactoring effort.
 
 By default, the CodeScan SFDX plugin will fail if the Quality Gate fails. If you would prefer that the build passes despite the quality gate, use the **--nofail** tag when calling **sfdx codescan:run**.
 

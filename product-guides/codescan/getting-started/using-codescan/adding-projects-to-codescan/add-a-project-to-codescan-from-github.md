@@ -10,7 +10,7 @@ For users moving from OAuth to Apps, you can remove the CodeScan OAuth App manua
 Be careful as any projects still connected with OAuth will be disconnected if you delete the OAuth App without reconnecting your GitHub projects.
 {% endhint %}
 
-This document guides you how to add a **GitHub** project to your CodeScan cloud account and run the analysis.
+This document explains how to add a **GitHub** project to your CodeScan cloud account and run the analysis.
 
 1. Log in to your **CodeScan** account.
 2. On the top right corner, click on the **'+'** icon and select **Analyze new project**.
@@ -57,10 +57,10 @@ This document guides you how to add a **GitHub** project to your CodeScan cloud 
 Now that the webhooks have been created, every time there is a push to the tracked branch or a pull request made/updated against the tracked branch, an analysis will be triggered in CodeScan.
 
 {% hint style="info" %}
-**Known limitation from GitHub**: When an analysis is triggered, CodeScan requests a token to GitHub, which has a limitation of 10 tokens per hour per user per application. For more information, refer to [Token Expiration and Revocation](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/token-expiration-and-revocation#token-revoked-due-to-excess-of-tokens-for-an-oauth-app-with-the-same-scope) on GitHub Docs.
+**Known limitation from GitHub**: When an analysis is triggered, CodeScan requests a token from GitHub, which has a limitation of 10 tokens per hour per user per application. For more information, refer to [Token Expiration and Revocation](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/token-expiration-and-revocation#token-revoked-due-to-excess-of-tokens-for-an-oauth-app-with-the-same-scope) on GitHub Docs.
 {% endhint %}
 
 {% hint style="warning" %}
 **Error: Expected — Waiting for status to be reported**\
-This is a GitHub issue. To prevent recursive workflow, users are not able to trigger a subsequent workflow, leading it to The Eternal Pending State. If this occurs, you will need to reattach the project. For additional information, refer to the following article on this issue: [GitHub Actions: Bypassing Expected — Waiting for status to be reported](https://manumagalhaes.medium.com/github-actions-bypassing-expected-waiting-for-status-to-be-reported-4712032ef129)
+This is a GitHub issue. To prevent recursive workflow, users are not able to trigger a subsequent workflow, leaving it in a permanent pending state. If this occurs, you will need to reattach the project. For additional information, refer to the following article on this issue: [GitHub Actions: Bypassing Expected — Waiting for status to be reported](https://manumagalhaes.medium.com/github-actions-bypassing-expected-waiting-for-status-to-be-reported-4712032ef129)
 {% endhint %}

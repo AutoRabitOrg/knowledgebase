@@ -414,7 +414,7 @@ With the correct org selected, click “Add Org.”
 
 ## 10.      Completion Checklist
 
-Before handing the configuration over for use, verify each item below.
+Before you start using the integration, verify each item below.
 
 ☐  AutoRABIT package installation completed successfully in the intended Salesforce org.
 

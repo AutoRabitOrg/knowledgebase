@@ -9,7 +9,7 @@ hidden: true
 
 ⁉️ Not sure what Agentic Code Analysis is? → Start [here](https://knowledgebase.autorabit.com/product-guides/guard/ai-interfaces/agentic-code-analysis-user-guide#id-1.-what-is-agentic-code-analysis)
 
-💻 Just want to know how to get setup? → Start [here](https://knowledgebase.autorabit.com/product-guides/guard/ai-interfaces/agentic-code-analysis-user-guide#id-2.-api-keys)
+💻 Just want to know how to get set up? → Start [here](https://knowledgebase.autorabit.com/product-guides/guard/ai-interfaces/agentic-code-analysis-user-guide#id-2.-api-keys)
 
 💡 Already set up for your scans and want to learn about additional capabilities? → See what you can do with [your results](https://knowledgebase.autorabit.com/product-guides/guard/ai-interfaces/agentic-code-analysis-user-guide#id-7.-viewing-results), and learn about [additional commands](https://knowledgebase.autorabit.com/product-guides/guard/ai-interfaces/agentic-code-analysis-user-guide#id-9.-command-reference).
 {% endhint %}
@@ -118,14 +118,14 @@ Each repository has an **Actions** menu that lets you manage that specific repos
 | --------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | Edit            | Edit the repository's registration details and scan settings (name, CLI timeout, visibility, tests analysis, exclusions, severities, access token, etc).                                                           |
 | Re-Authenticate | Update or refresh the access token used to authenticate.                                                                                                                                                           |
-| Rules           | View and customise the ruleset applied to this repository (edit or toggle Standard rules and create Custom Rules (see [Customise your Ruleset](agentic-code-analysis-user-guide.md#id-4.-customise-your-ruleset)). |
+| Rules           | View and customise the ruleset applied to this repository (edit or toggle Standard rules and create Custom Rules; see [Customise your Ruleset](agentic-code-analysis-user-guide.md#id-4.-customise-your-ruleset)). |
 | Analyse Rules   | Run AI-powered noisy rule detection.                                                                                                                                                                               |
 | Scan Branch     | Trigger a scan of a branch for this repository.                                                                                                                                                                    |
 | Delete          | Remove the repository.                                                                                                                                                                                             |
 
 ### Customise your Ruleset <a href="#id-4.-customise-your-ruleset" id="id-4.-customise-your-ruleset"></a>
 
-By default, Agentic Code Analysis uses a carefully created ruleset of best-practice security checks on your Salesforce code. But of course, we appreciate that every organisation has it’s own unique requirements, so the rule set is fully customisable.
+By default, Agentic Code Analysis uses a carefully created ruleset of best-practice security checks on your Salesforce code. But of course, we appreciate that every organisation has its own unique requirements, so the rule set is fully customisable.
 
 Each rule from the Standard ruleset can be edited within AutoRABIT Guard or disabled. Within **Agentic Code Analysis** → **Repositories** → **Actions** → **Rules,** select a rule you would like to edit to open the editing pop-up. Click **Save Changes** to apply your edits.
 
@@ -137,9 +137,9 @@ In addition, you can create new Custom Rules either by uploading a pdf file or t
 
 <figure><img src="../../../.gitbook/assets/image (4891).png" alt="" width="375"><figcaption></figcaption></figure>
 
-2. For the best results, be as specific as possible. For example, “Block any code that looks suspicious” is too generic, and the agent will not be able to suggest an improvement. But instead a good prompt could be “Block Apex code that uses dynamic SOQL without validation”.
+2. For the best results, be as specific as possible. For example, “Block any code that looks suspicious” is too generic, and the agent will not be able to suggest an improvement. A better prompt could be “Block Apex code that uses dynamic SOQL without validation”.
 3. After successful validation, the properties of the rule (Name, Type, Severity, Category and Framework) will be populated automatically. Please review these and edit if necessary - AI can make mistakes.
-4.  **Generate from File.** Upload a PDF of your security policies or related documentation to bulk upload a set of rules.
+4.  **Generate from File.** Upload a PDF of your security policies or related documentation to bulk-upload a set of rules.
 
     1. An AI agent will analyse the file and extract rules - depending on the size of the file this might take a few minutes.
 
@@ -153,7 +153,7 @@ Once you are happy with your rule set, you are ready to run a scan from the CLI.
 
 ### Analyse Rules (Noisy rules detection) <a href="#id-5.-download-and-install-the-cli" id="id-5.-download-and-install-the-cli"></a>
 
-Over time, some rules generate a high volume of low-value findings for a given codebase, stylistic or convention-based rules that a team is unlikely to act on. **Analyse Rules** uses AI to inspect the rules enabled for a repository against a branch's code and suggest which ones are likely noise, so you can disable them for that repository.
+Over time, some rules generate a high volume of low-value findings for a given codebase: stylistic or convention-based rules that a team is unlikely to act on. **Analyse Rules** uses AI to inspect the rules enabled for a repository against a branch's code and suggest which ones are likely noise, so you can disable them for that repository.
 
 To run it, go to **Agentic Code Analysis** → **Repositories**, open the **Actions** menu for the repository, and select **Analyse Rules:**
 
@@ -183,7 +183,7 @@ If a repository doesn't have test analysis enabled, scans still run normally, an
 
 ### Download and install the CLI <a href="#id-5.-download-and-install-the-cli" id="id-5.-download-and-install-the-cli"></a>
 
-Agentic scans are currently only supported from the CLI interface. Agentic Code Analysis uses the Guard CLI distributed as a Salesforce CLI plugin (`sf guard …`). This requires a bit of technical setup - so if you don’t have these installed already, you need Node.js, the global Salesforce CLI, and the plugin bundle from your Guard instance.
+Agentic scans are currently only supported from the CLI interface. Agentic Code Analysis uses the Guard CLI distributed as a Salesforce CLI plugin (`sf guard …`). This requires some technical setup. If you don’t have them already, you need Node.js, the global Salesforce CLI, and the plugin bundle from your Guard instance.
 
 #### Prerequisites <a href="#prerequisites" id="prerequisites"></a>
 
@@ -195,7 +195,7 @@ Agentic scans are currently only supported from the CLI interface. Agentic Code 
 
 #### Installation: Salesforce CLI plugin <a href="#installation-salesforce-cli-plugin" id="installation-salesforce-cli-plugin"></a>
 
-In this option Guard runs as a Salesforce plugin. This is the recommended option for most users.
+In this option, Guard runs as a Salesforce plugin. This is the recommended option for most users.
 
 1. In your terminal, run `npm install -g @salesforce/cli`. This installs the Salesforce CLI globally.
 2. Insert your API Key (YOUR\_GUARD\_API\_KEY) and Guard URL (YOUR\_GUARD\_URL e.g. [https://na1.autorabit.com](https://na1.autorabit.com/)) into the following command
@@ -212,7 +212,7 @@ Once you’ve completed steps 1-5, you’re ready to use Agentic Code Analysis o
 The ruleset applied to the scan will reflect the currently enabled rules on your Rules page within Guard (both Standard and Custom).
 {% endhint %}
 
-Here we outline suggested commands to run your first code review. Please speak to your Technical team to refine the command. A full list of commands is available here.
+Here we outline suggested commands to run your first code review. Please speak to your technical team to refine the command. A full list of commands is available here.
 
 The Guard CLI is invoked as `sf guard review`. Replace the placeholders in the following command with your Guard instance URL (e.g. `https://na1.autorabit.com`) and the workspace path to review (e.g. `$BITBUCKET_CLONE_DIR`):
 

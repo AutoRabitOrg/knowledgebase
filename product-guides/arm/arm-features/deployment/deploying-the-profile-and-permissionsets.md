@@ -39,7 +39,7 @@ The **Deployment** screen is best viewed when the zoom setting is set to **80%**
 
 <figure><img src="../../../../.gitbook/assets/image (1258).png" alt="" width="563"><figcaption></figcaption></figure>
 
-8. About Object Permissions in Profiles, Editing standard objects on standard profiles is not supported by Salesforce. Hence, these changes won't show up in your destination environment.
+8. About Object Permissions in Profiles, editing standard objects on standard profiles is not supported by Salesforce. Hence, these changes won't show up in your destination environment.
 
 <figure><img src="../../../../.gitbook/assets/image (1259).png" alt=""><figcaption></figcaption></figure>
 

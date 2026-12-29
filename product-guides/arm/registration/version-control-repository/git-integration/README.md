@@ -23,7 +23,7 @@ Before registering Git with ARM, you must check off some of the boxes on the pre
 
 ### Store your GIT credential in ARM <a href="#store-your-git-credential-in-arm" id="store-your-git-credential-in-arm"></a>
 
-This is an initial step in storing your user's credentials (usually a username, password, or token) in ARM. GitHub no longer supports basic authentication using a username and password. You must now authenticate to GitHub personal access token. For more information, see the [blog](https://developer.github.com/changes/2019-11-05-deprecated-passwords-and-authorizations-api/) post.
+This is an initial step in storing your user's credentials (usually a username, password, or token) in ARM. GitHub no longer supports basic authentication using a username and password. You must now authenticate to GitHub with a personal access token. For more information, see the [blog](https://developer.github.com/changes/2019-11-05-deprecated-passwords-and-authorizations-api/) post.
 
 1. Log in to your ARM account.
 2. Hover your mouse over the **`Admin`** module and click on the **`Credentials`** tab.
@@ -54,9 +54,9 @@ To set up a GIT repository, ensure an account is created and configured at [GIT]
 5. Select the **AWS CodeCommit Repository** checkbox. ARM fetches data from the repository if the GIT gets hosted on **AWS (Amazon Web Services)**.
 6. Enter the name of the repository to display it locally.
 7. Paste the **`Repository URL`** that Git provides you.
-8. Choose the correct user's **`Credentials`** from the list. To create new credentials, click on the **`+`**&#x69;con.Note:Click **Test Connection** to check if the connection has been authenticated or not. A success message is displayed after the authentication is completed.
+8. Choose the correct user's **`Credentials`** from the list. To create new credentials, click on the **`+`**&#x69;con. Note: Click **Test Connection** to check if the connection has been authenticated or not. A success message is displayed after the authentication is completed.
 9. The **`Default Branch`** selection will be in disabled mode by default. Click the icon to fetch and list all the available branches on your remote repository.
-10. Select one of the default branches from the list.Note:Ensure the default branch is available in your remote repository with some files committed to it. If no file is available, create a README.txt file and add it to the repository.
+10. Select one of the default branches from the list. Note: Ensure the default branch is available in your remote repository with some files committed to it. If no file is available, create a README.txt file and add it to the repository.
 11. Once the registration is done, you can find the newly added repository on **`VC Repo's`** home page.
 
 Points to Remember:
@@ -67,7 +67,7 @@ Points to Remember:
 
 ### Troubleshooting <a href="#troubleshooting" id="troubleshooting"></a>
 
-While registering GIT with ARM, GIT fails to connect, resulting in _Authenticate Failure_**.** This is because GitHub no longer supports basic username and password authentication. You must now authenticate to GitHub personal access token, depending on what you need to do with the token. For more information, see the [blog](https://developer.github.com/changes/2019-11-05-deprecated-passwords-and-authorizations-api/) post.
+While registering GIT with ARM, GIT fails to connect, resulting in _Authenticate Failure_. This is because GitHub no longer supports basic username and password authentication. You must now authenticate to GitHub with a personal access token, depending on what you need to do with the token. For more information, see the [blog](https://developer.github.com/changes/2019-11-05-deprecated-passwords-and-authorizations-api/) post.
 
 #### Creating a Personal Access Token <a href="#creating-a-personal-access-token" id="creating-a-personal-access-token"></a>
 
@@ -99,4 +99,4 @@ This section guides you through creating your personal access token directly on 
 
     <figure><img src="https://cdn.document360.io/8711f4e7-c040-4616-aac9-d947f87e4619/Images/Documentation/image-1677577004671.png" alt=""><figcaption></figcaption></figure>
 10. Use the copied token as a password for creating/updating the credential in ARM.
-11. Once updated, please use the same credential to authenticate the GIT.Important Note:Treat your tokens like passwords and keep them secret. When working with the API, use tokens as environment variables instead of hardcoding them into your programs.
+11. Once updated, please use the same credential to authenticate with GIT. **Important Note:** Treat your tokens like passwords and keep them secret. When working with the API, use tokens as environment variables instead of hardcoding them into your programs.

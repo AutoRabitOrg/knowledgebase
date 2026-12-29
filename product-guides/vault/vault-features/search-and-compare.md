@@ -198,7 +198,7 @@ Search results are presented in a structured comparison view, allowing users to 
 
 AutoRABIT Vault displays the list of backups and archives identified based on the selected date range and the executed Search & Compare operation. From the resulting list, select the required backup to view its associated records. Individual records can then be selected and restored as needed.
 
-1.  As soon as the run is initiated, a new job will be start running, with an option to terminate the job run.
+1.  As soon as the run is initiated, a new job starts running, with an option to terminate the job run.
 
     <figure><img src="../../../.gitbook/assets/23.1.png" alt=""><figcaption></figcaption></figure>
 
@@ -239,7 +239,7 @@ AutoRABIT Vault displays the list of backups and archives identified based on th
       5. **Created Date & Time**
    3. Select the required backup entry to proceed.
 4. Select Records for Restore
-   1. Clicking the backup would open the **Selected Object** dialog.
+   1. Clicking the backup opens the **Selected Object** dialog.
    2.  Use the available options to:
 
        1. Filter records using **Columns**, **Operator**, and **Search Text**
@@ -283,7 +283,7 @@ AutoRABIT Vault displays the list of backups and archives identified based on th
 
        <figure><img src="../../../.gitbook/assets/29 (2).png" alt=""><figcaption></figcaption></figure>
    2. Click **OK** to continue.
-8. Access Restore Page: Click “OK” will redirects the navigation to the “Restore” module.
+8. Access Restore Page: Clicking “OK” redirects you to the “Restore” module.
 9.  Observe the restore page for job details
 
     <figure><img src="../../../.gitbook/assets/30 (2).png" alt=""><figcaption></figcaption></figure>
@@ -333,18 +333,18 @@ AutoRABIT Vault displays the list of backups and archives identified based on th
 
 1. Review the confirmation message indicating that the comparison has started successfully.
 2. Click **OK**.
-3. Clicking OK will redirect the navigation to the “Compare” screen.
+3. Clicking OK redirects you to the “Compare” screen.
 
 #### Compare History Page
 
-1.  The recently triggered job would be running on the top of the list.
+1.  The most recently triggered job is shown running at the top of the list.
 
     <figure><img src="../../../.gitbook/assets/36.png" alt=""><figcaption></figcaption></figure>
 
 #### Compare Result View
 
 1. Review the selected object and snapshot details displayed at the top.
-2.  Use filters such as **All**, **No Changes**, **Modifications**, or **Deletions to navigate across the changes identified in the application**.
+2.  Use filters such as **All**, **No Changes**, **Modifications**, or **Deletions** to navigate across the changes identified in the application.
 
     <figure><img src="../../../.gitbook/assets/37.png" alt=""><figcaption></figcaption></figure>
 3.  Click the **View Records** icon to view field-level differences.
@@ -433,7 +433,7 @@ AutoRABIT Vault displays the list of backups and archives identified based on th
 
 #### Search and Compare Config
 
-1.  Click the “pencil icon” to edit the already created job
+1.  Click the “pencil icon” to edit the existing job.
 
     <figure><img src="../../../.gitbook/assets/52.png" alt=""><figcaption></figcaption></figure>
 

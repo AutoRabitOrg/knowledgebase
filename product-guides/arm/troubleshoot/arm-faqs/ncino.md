@@ -49,16 +49,16 @@ This error is encountered if you do not have the "AutoRABITOAuth2" installed in 
 
 _**a. How exactly does ARM go about retrieving datasets?**_
 
-Preparing object sets (from child to parent) that reflect relationships between the chosen objects is the first step in the dataset retrieval process. Next, pull the data of the object on which the filter is applied (entry object). After then, ARM begins processing sets object by object, starting with the object sets that contain the entry object.
+Preparing object sets (from child to parent) that reflect relationships between the chosen objects is the first step in the dataset retrieval process. Next, pull the data of the object on which the filter is applied (entry object). ARM then begins processing sets object by object, starting with the object sets that contain the entry object.
 
 _**b. Why is the nForce\_Route\_c object auto-selected on the Record Configuration screen?**_
 
-For the standard templates, ARM has a default **entry object** defined by the nCino team. So when trying to create a template from a standard tile, ARM auto-select that default object and indicate **"E"** to denote it as an entry object. If you are trying to create a new one via the **New +** icon, the first object will be auto-selected. This is the reason why the **nForce\_Route\_c** object is auto-selected in the below screen.\
+For the standard templates, ARM has a default **entry object** defined by the nCino team. So when trying to create a template from a standard tile, ARM auto-selects that default object and displays **"E"** to denote it as an entry object. If you are trying to create a new one via the **New +** icon, the first object will be auto-selected. This is the reason why the **nForce\_Route\_c** object is auto-selected in the screen below.\
 ![](https://support.autorabit.com/api/v1/threads/241415000087954193/inlineImages/edbsn4b39aa565c2906852fbda870302a7600edea2b5e0e6ef9f0c8f341b1b50df84826707526dcc30592fcc8043ff25e0a91b6795283b9b386867eae31919393d32bb35fc4e4c62e54dc5113f6f01a2572b4?et=18466073fc6\&ha=66aed21f10d32604e94b3effa7f3db7567fe1e80ecf6e6fb3f90e91a61142000\&f=1.png)
 
 _**c. To pull all required data from parent and child objects, why apply a filter on the child object?**_
 
-In this current scenario, when Route and Route Group are selected, as per our process, we don prepare object sets first, and below are the object sets prepared. Group object is automatically picked since Route Group has a Master-detail relationship with Group.
+In this current scenario, when Route and Route Group are selected, as per our process, we prepare the object sets first, and below are the object sets prepared. Group object is automatically picked since Route Group has a Master-detail relationship with Group.
 
 _Object Set 1: nFORCE\_\_Route\_Group\_\_c, nFORCE\_\_Route\_\_c_
 
@@ -82,13 +82,13 @@ In the second case, if Route Group has any other Route via the _nFORCE\_\_Parent
 
 So, in the case of custom configuration, the best practice is to apply a filter on the child object.\
 \
-**Exceptional Scenario:** Now, I would like to highlight here one more exceptional case where you need to have a look at considering the entry object when the below objects are part of your customized scenario.\
+**Exceptional Scenario:** There is one more exceptional case where you need to consider the entry object: when the objects below are part of your customized scenario.\
 \
 No matter whether it is parent relation or child relation, as per the nCino design, data for the objects on the right side have to be pulled only based on objects on the left side. So when your scenario includes any of the below object pairs, the filter has to be applied on left-side objects.
 
 ### How to send custom label translations from one nCino environment to another
 
-To select the language translations and for you to view them in the list, they need to be enabled under your source salesforce org first. Follow the below steps to perform the translation deployments:
+To select the language translations and for you to view them in the list, they need to be enabled in your source Salesforce org first. Follow the steps below to perform the translation deployments:
 
 * Under source Salesforce org, go to **Setup > Translation Workbench > Translation Language Settings** and enable the appropriate language.
 * Once enabled, go to ARM and try to retrieve the components under **Translations**. You will observe the languages populated.
@@ -177,7 +177,7 @@ Change the grid view to a graph view by clicking the Switch to Graph View button
 
 <figure><img src="../../../../.gitbook/assets/image (108).png" alt=""><figcaption></figcaption></figure>
 
-Extract a single record by providing unique external ID field value.
+Extract a single record by providing a unique external ID field value.
 
 <figure><img src="../../../../.gitbook/assets/image (109).png" alt=""><figcaption></figcaption></figure>
 
@@ -185,8 +185,8 @@ Extract multiple records by applying SOQL in the query editor.
 
 <figure><img src="../../../../.gitbook/assets/image (110).png" alt=""><figcaption></figcaption></figure>
 
-Validate the query and apply filter condition to get required records.\
-Once filters applied, we need to map the external id fields between source and destination\
+Validate the query and apply the filter condition to get the required records.\
+Once the filters are applied, map the external ID fields between source and destination\
 based on the type of the object that are defined in above section.
 
 * TYPE 1: Map Lookup Key field as external id field mapping in both Source and  \
@@ -194,7 +194,7 @@ based on the type of the object that are defined in above section.
 * TYPE 2A: Map Lookup Key field as external id field mapping in both Source and  \
   Destination.
 * Type 2B: No mapping is required.
-* TYPE 3: Map the external if field which customer is maintaining on both Source and  \
+* TYPE 3: Map the external ID field that the customer is maintaining on both Source and  \
   Destination.
 * TYPE 4: No mapping is required.
 
@@ -207,7 +207,7 @@ mappings.
 
 9. Dependency objects selection:&#x20;
 
-* Select the checkbox under Skip Records for those Ancestor objects which you do not want to migrate data. Selecting this checkbox will only omit data migrating, but relational object fetching happens as usual.
+* Select the checkbox under Skip Records for the ancestor objects whose data you do not want to migrate. Selecting this checkbox only omits data migration; relational object fetching happens as usual.
 
 <figure><img src="../../../../.gitbook/assets/image (112).png" alt=""><figcaption></figcaption></figure>
 
@@ -215,17 +215,17 @@ mappings.
 
 <figure><img src="../../../../.gitbook/assets/image (113).png" alt=""><figcaption></figcaption></figure>
 
-10. Once done with mappings, then save the job with required job configuration and job details.
+10. Once you are done with the mappings, save the job with the required job configuration and job details.
 
 <figure><img src="../../../../.gitbook/assets/image (114).png" alt=""><figcaption></figcaption></figure>
 
 Note: Enable Automatically apply master object filter on other dependency objects\
 checkbox.
 
-This option avoids picking of additional records due to self-references and multiple\
+This option avoids picking up additional records due to self-references and multiple\
 references. All objects in the hierarchy are calculated based on the Master Object filter.
 
-11. Save the job and run it. Later verify the job results from main window.
+11. Save the job and run it. Then verify the job results from the main window.
 
 <figure><img src="../../../../.gitbook/assets/image (115).png" alt=""><figcaption></figcaption></figure>
 

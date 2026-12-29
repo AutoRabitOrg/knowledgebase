@@ -45,7 +45,7 @@ To run a static code tool on your Salesforce Org or Version Control Branch, foll
     <figure><img src="../../../../.gitbook/assets/image (2827).png" alt=""><figcaption></figcaption></figure>
 
 {% hint style="info" %}
-**Note:** Before running the **Static Code Analysis** tool, you must enable them under the **Settings > Admin settings > Plugins** section.
+**Note:** Before running the **Static Code Analysis** tool, you must enable it under the **Settings > Admin settings > Plugins** section.
 {% endhint %}
 
 6. The list of respective **Metadata Types** is displayed for the selected SCA tool. By default, all are selected. You can unselect certain metadata types as per your requirements.\
@@ -76,7 +76,7 @@ To run a static code tool on your Salesforce Org or Version Control Branch, foll
    ![](<../../../../.gitbook/assets/image (2830).png>)
 2. Choose the desired report frequency (daily, weekly, monthly, etc.).
 3. Specify the exact times for reports to run.
-4. Please add/remove an email If you want to send/not send the notification.
+4. Please add/remove an email if you want to send/not send the notification.
 5.  Click on **Update** to save and confirm the changes made to the schedule.<br>
 
     <figure><img src="../../../../.gitbook/assets/image (2831).png" alt=""><figcaption></figcaption></figure>

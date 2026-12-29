@@ -16,7 +16,7 @@ User invitations to join the CodeScan organization are sent out by the org admin
 
 <figure><img src="../../../../../.gitbook/assets/Invite User.png" alt="" width="355"><figcaption></figcaption></figure>
 
-5. Invited user will get an automated email from CodeScan. The user must click on the **`link`** to accept the invitation (see "accepting invitations" section for details).
+5. The invited user will get an automated email from CodeScan. The user must click on the **`link`** to accept the invitation (see "accepting invitations" section for details).
 6.  Once the user is added to your organization, you can **edit** their permissions through the **`Groups`**, **`Permissions`**, and **`Permission Templates`** under the **`Administration`** menu.<br>
 
     <figure><img src="../../../../../.gitbook/assets/image (3764).png" alt=""><figcaption><p>Administration Menu</p></figcaption></figure>

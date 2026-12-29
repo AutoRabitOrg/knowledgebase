@@ -22,7 +22,7 @@ Before configuring SSO in OKTA, you must enable SSO in CodeScan.
 3.  Click on **`Create Connection`**.<br>
 
     <figure><img src="../../../../.gitbook/assets/image (2118).png" alt=""><figcaption></figcaption></figure>
-4. In the **`Connection name`** field, enter the identity provider name as you want to appear (use only Latin characters without spaces and any special characters).\
+4. In the **`Connection name`** field, enter the identity provider name as you want it to appear (use only Latin characters without spaces and any special characters).\
    **Example-** `OKTA-SAML`
 5. Enter a valid domain name of the organization in the **`Corporate domain`** field that can be authenticated in the Identity Provider. _**This property cannot be updated after SAML Connection creation.**_\
    **Example**- _In case of `abc@autorabit.com`, the **corporate domain** will be `autorabit.com`_.
@@ -30,8 +30,8 @@ Before configuring SSO in OKTA, you must enable SSO in CodeScan.
 
     Point to Note:
 
-    * Enforcing SSO affects both login and signup. Existing _Auth0_ users won't be able to login.
-    * Signup with email domain same as corporate domain won't be allowed.
+    * Enforcing SSO affects both login and signup. Existing _Auth0_ users won't be able to log in.
+    * Signup with an email domain the same as the corporate domain won't be allowed.
     * If the **`Enforce SSO`** is enabled prematurely, it will prevent all **users in their organisation** from accessing CodeScan. Consider enforcing SSO only after admins have logged in to CodeScan using SSO.
 7.  Keep the **`SAML Connection status`** checkbox as **`Enabled`** and click on **`Create`** button.<br>
 
@@ -95,7 +95,7 @@ _&#x43;onnection Id_: OKTA-SAML
 
 <figure><img src="../../../../.gitbook/assets/image (268).png" alt="" width="563"><figcaption></figcaption></figure>
 
-12. Navigate your mouse to the **`Assignment`** tab, and click **`Assign > Assign to People`**.
+12. Go to the **`Assignment`** tab, and click **`Assign > Assign to People`**.
 
 <figure><img src="../../../../.gitbook/assets/image (269).png" alt="" width="546"><figcaption></figcaption></figure>
 
@@ -118,7 +118,7 @@ Once the application is created, you will need to enter the identity provider da
 
 <figure><img src="../../../../.gitbook/assets/image (273).png" alt="" width="563"><figcaption></figcaption></figure>
 
-3. Open the downloaded certificate in Notepad. You will need to copy the content of the certificate into the **`X509 Signing Certificate`** field of CodeScan SAML connection \[_**Step 7.c** below_].
+3. Open the downloaded certificate in Notepad. You will need to copy the content of the certificate into the **`X509 Signing Certificate`** field of the CodeScan SAML connection \[_**Step 7.c** below_].
 4. Click on the **`Actions > View IdP metadata`**.
 
 <figure><img src="../../../../.gitbook/assets/image (274).png" alt="" width="563"><figcaption></figcaption></figure>
@@ -134,18 +134,18 @@ Once the application is created, you will need to enter the identity provider da
 
     <figure><img src="../../../../.gitbook/assets/image (276).png" alt=""><figcaption></figcaption></figure>
 
-    *   Copy the content of the downloaded certificate \[_refer to **Step 2** above to download the certificate_] into the **`X509 Signing Certificate`** field of Codescan SAML connection.<br>
+    *   Copy the content of the downloaded certificate \[_refer to **Step 2** above to download the certificate_] into the **`X509 Signing Certificate`** field of the CodeScan SAML connection.<br>
 
         <figure><img src="../../../../.gitbook/assets/image (2122).png" alt=""><figcaption></figcaption></figure>
 8. Make sure the "Include user as Member to current Organization" checkbox is enabled under Groups synchronization.
 9. Click **`Update`** on the CodeScan page.
-10. The next step is to confirm your corporate domain to get the SSO working. You can confirm domain by raising a request via [Codescan Support](https://mailto:support@autorabit.com/).
+10. The next step is to confirm your corporate domain to get the SSO working. You can confirm your domain by raising a request via [CodeScan Support](https://mailto:support@autorabit.com/).
 
 ### Step 4: Testing the Single Sign-On Configuration <a href="#step-4-testing-the-single-signon-configuration" id="step-4-testing-the-single-signon-configuration"></a>
 
 1. Log out of the CodeScan Console, and then log back in using the **`Log in with SAML2`** option.\
    ![](<../../../../.gitbook/assets/image (2126).png>)
 2. Enter the corporate domain name you have configured when enabling SSO inside CodeScan in the **`Your Company email`** field. **For example**- _`autorabit.com`_
-3. You should successfully redirect to the CodeScan **`Organization`** page after authentication.
+3. You should be redirected to the CodeScan **`Organization`** page after authentication.
 
 Here is a sample document from OKTA on how to set up network zones that restrict access to apps registered in OKTA: [https://help.okta.com/oie/en-us/content/topics/security/network/network-zones.htm](https://help.okta.com/oie/en-us/content/topics/security/network/network-zones.htm).

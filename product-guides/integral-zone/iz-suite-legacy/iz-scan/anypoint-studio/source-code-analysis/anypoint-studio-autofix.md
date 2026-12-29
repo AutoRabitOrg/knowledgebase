@@ -5,7 +5,7 @@ Autofix is a feature where static code analysis issues can be fixed automaticall
 {% hint style="warning" %}
 Make sure you have:
 
-* Installed the latest version of [IZ Scan - Anypoint Studio Studio Plugin](../installation/install-iz-analyzer-studio.md)
+* Installed the latest version of [IZ Scan - Anypoint Studio Plugin](../installation/install-iz-analyzer-studio.md)
 * Configured the plugin with the appropriate connection type, Service URL, and Access Token.
 * Valid license with Auto Fix module enabled
 {% endhint %}

@@ -134,11 +134,11 @@ A new option has been added to synchronize schema metadata directly within the F
 
 **Handling User Data**
 
-A fix was rolled out to make sure the user data such as jobs are handled properly once the user account is deleted from the Super Admin.
+A fix was rolled out to make sure that user data, such as jobs, is handled properly once the user account is deleted from the Super Admin.
 
 **Handling Object Relations**
 
-A fix is provided to make sure the circular relations of objects in the buckets with multiple objects will be handled properly.
+A fix was provided to make sure that circular relations of objects in buckets with multiple objects are handled properly.
 
 ***
 

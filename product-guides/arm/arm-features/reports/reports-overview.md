@@ -2,7 +2,7 @@
 
 ARM allows its users to view all the deployment, merge, and dataloader-related information that is carried out in the [Salesforce Org](/broken/pages/9pLgfInGvztETx4cXCc2) in the form of reports. This information improves productivity, accountability, and insight into your business data by generating reports.
 
-Also, users have the option to produce reports either weekly, monthly, yearly, or between specific dates.
+Also, users have the option to produce weekly, monthly, or yearly reports, or reports between specific dates.
 
 ### Viewing Audit Reports <a href="#viewing-audit-reports" id="viewing-audit-reports"></a>
 

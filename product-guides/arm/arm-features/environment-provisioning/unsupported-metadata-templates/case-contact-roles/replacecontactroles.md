@@ -2,16 +2,16 @@
 
 **ReplaceContactRoles** template allows replacement of existing picklist value with the new picklist value and automatically deletes a value to the picklist.
 
-To create this template, follow the below steps:
+To create this template, follow the steps below:
 
-1. Login to your AutoRABIT account.
+1. Log in to your AutoRABIT account.
 2. Click on **Env. Pro.** module.
 3. Click on **Create New Template**.
 4. Go to the **Create** [**Unsupported Metadata Template**](../) tab.
 5. Give the template a **name** and a **short description** of it.
 6. Select the **ReplaceContactRoles** checkbox available under [**Case Contact Roles**](./)**.**
 7. Click **Add**.
-8.  On the next screen, you will find a **Test case name** appear automatically by default. To add the custom test data, click on **Add** button. You will have the following options to check:
+8.  On the next screen, a **Test case name** appears automatically by default. To add the custom test data, click on **Add** button. You will have the following options to check:
 
     * Click on![](<../../../../../../.gitbook/assets/image (842).png>)icon.
     * **Exact Value**: Enter the existing picklist value to be fetched
@@ -21,7 +21,7 @@ To create this template, follow the below steps:
     * Click **OK**. Once you are finished, click on **Save** to save this page.
 
     <figure><img src="../../../../../../.gitbook/assets/image (968).png" alt=""><figcaption></figcaption></figure>
-9. Next, Click **Save** to save the template.
+9. Next, click **Save** to save the template.
 10. Once the template is successfully created, you'll be redirected to the [**Environment Provisioning**](../../) **History** screen.
 11. Click on the **Run** button to run the current template on your destination org.
 12. Select your **destination org** from the dropdown and enter the **email address(es)** to receive an email notification whenever the template is run.

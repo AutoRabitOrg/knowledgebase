@@ -1,9 +1,9 @@
 # Add a Project to CodeScan from Git
 
-This document guides how to add a git project to your CodeScan cloud account and run the analysis.\
+This document explains how to add a Git project to your CodeScan cloud account and run the analysis.\
 This method can be used to add a project from any git-based SCM; however, if you use a cloud version of GitHub, Bitbucket, or GitLab, we suggest you use the specific integration for your repository.
 
-1. Login to your **CodeScan** account.
+1. Log in to your **CodeScan** account.
 2. Once you log into your CodeScan account, click on the (**+**) icon in the top right corner and select **Analyze new project**.
 
 <figure><img src="../../../../../.gitbook/assets/AnalyzeProzect 5.9.png" alt=""><figcaption></figcaption></figure>
@@ -12,7 +12,7 @@ This method can be used to add a project from any git-based SCM; however, if you
 
 <figure><img src="../../../../../.gitbook/assets/ProjectSetup 7.7.png" alt="" width="563"><figcaption></figcaption></figure>
 
-4. In the next screen, click on **Add Analysis Project** option.
+4. In the next screen, click on the **Add Analysis Project** option.
 
 <figure><img src="../../../../../.gitbook/assets/AnalyzeProzect 5.9.png" alt=""><figcaption></figcaption></figure>
 

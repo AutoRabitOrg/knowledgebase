@@ -14,7 +14,7 @@ With this enhancement, a maximum of **2 Branch Baseline operations can run concu
 
 #### 1. Concurrent Baseline Execution Limit
 
-* Each customer(Org) can run up to **2 Branch Baseline operations simultaneously**.
+* Each customer (Org) can run up to **2 Branch Baseline operations simultaneously**.
 * When two baselines are already running, additional requests are automatically placed in a queue.
 * Queued requests start automatically when an execution slot becomes available.
 

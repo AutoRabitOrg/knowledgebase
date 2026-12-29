@@ -1,6 +1,6 @@
 # Single Sign-On (SSO) FAQs
 
-A selection of frequently asked questions about Single Sign On.
+A selection of frequently asked questions about Single Sign-On.
 
 ### What is SSO? <a href="#what-is-sso" id="what-is-sso"></a>
 
@@ -19,7 +19,7 @@ CodeScan can integrate with any Identity Provider that supports SAML 2.0. In the
 
 When SSO is enabled, attempting to log in via Auth0 results in the user account being **locked out**. When a user begins using an SSO login, they should refrain from using Auth0. Any attempt to log in using Auth0 would create a new account. Since CodeScan has a constraint requiring a unique email, the user would be unable to log in because there would be two users in the application with the same email address.
 
-**Resolution steps:** Remove the user from the CodeScan platform and add them back. It necessitates engineering support from CodeScan.
+**Resolution steps:** Remove the user from the CodeScan platform and add them back. This requires engineering support from CodeScan.
 
 ### Is it possible to merge SSO with Auth0? <a href="#is-it-possible-to-merge-sso-with-auth0" id="is-it-possible-to-merge-sso-with-auth0"></a>
 

@@ -22,11 +22,11 @@ The following section outlines the steps to generate code using IZ AI.
 ### Code Generation using Chat Bot
 
 * Navigate to **`Code With AI`** -> **`AI Operations`**. All the tasks available in **`Automation Tasks`** will be available as part of the Chat Bot
-* Enter the required prompt to perform appropriate actions. A an example is described below -
+* Enter the required prompt to perform appropriate actions. An example is described below -
   * Prompt **`All Tasks`** -&#x20;
   * Choose the required task from the list of available **`Automation Tasks`**. Appropriate questions will be prompted based on the task selected. Platform where the generated code should be stored.&#x20;
   * Choose the organization&#x20;
-  * Enter the prompt for the AI to generated the code&#x20;
+  * Enter the prompt for the AI to generate the code&#x20;
 
 ### See Also
 

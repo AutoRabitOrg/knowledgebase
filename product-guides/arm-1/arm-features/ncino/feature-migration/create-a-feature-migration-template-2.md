@@ -2,7 +2,7 @@
 
 ### Overview <a href="#overview" id="overview"></a>
 
-This details the step-by-step process to create a standard/community nCino migration template.
+This page details the step-by-step process to create a standard/community nCino migration template.
 
 ### Step-By-Step Guide <a href="#procedure" id="procedure"></a>
 
@@ -19,7 +19,7 @@ This details the step-by-step process to create a standard/community nCino migra
 <figure><img src="../../../../../.gitbook/assets/image (3292).png" alt=""><figcaption></figcaption></figure>
 
 5. Once the selection is made, the creation of the “Feature Migration Template” will be initiated by landing on the "Feature" page.
-6. You'll be taken to the record-based configuration section, where you will find three tabs that need completed to proceed:
+6. You'll be taken to the record-based configuration section, where you will find three tabs that must be completed to proceed:
    * Metadata Configuration
    * Record Configuration and
    * Preview and Save
@@ -44,7 +44,7 @@ Under the **Salesforce Org** **Details** section, do the following:
 
     <figure><img src="../../../../../.gitbook/assets/New UI - Ability To Sync The Metadata - 1.png" alt=""><figcaption></figcaption></figure>
 7. **Content Version**
-   1. Now processing the Content Version "Files" for Salesforce LIghtening is supported.
+   1. Now processing the Content Version "Files" for Salesforce Lightning is supported.
    2.  Search for the object "Files" in the object list
 
        <figure><img src="../../../../../.gitbook/assets/1 (6).png" alt=""><figcaption></figcaption></figure>
@@ -82,7 +82,7 @@ Under the **Salesforce Org** **Details** section, do the following:
 
 <div align="right"><figure><img src="../../../../../.gitbook/assets/image (3298).png" alt=""><figcaption></figcaption></figure></div>
 
-3. Based on the relationship between the objects, the AutoRABIT application will segregate the object sets, and applying a filter to each bucket is mandatory. By default, AutoRABIT will denote an object in a bucket as an entry point, which can be applied as a filter. This is not mandatory, but as a best practice, AutoRABIT recommends applying filters to the entry point object rather than any other object.
+3. Based on the relationship between the objects, the AutoRABIT application will segregate the object sets, and applying a filter to each bucket is mandatory. By default, AutoRABIT will denote an object in a bucket as an entry point, to which a filter can be applied. This is not mandatory, but as a best practice, AutoRABIT recommends applying filters to the entry point object rather than any other object.
 
 **Applying the Filters**
 

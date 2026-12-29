@@ -37,7 +37,7 @@ Before configuring SSO in ADFS, you must enable SSO in CodeScan.
 7.  Keep the **SAML Connection status** checkbox as **Enabled** and click on the **Create** button.<br>
 
     <figure><img src="../../../../.gitbook/assets/image (41).png" alt=""><figcaption></figcaption></figure>
-8.  You can see the **Metadata URL** generated for your SSO configuration. Copy the **Metadata URL** in a new browser tab to download the XML file on your local device.<br>
+8.  You can see the **Metadata URL** generated for your SSO configuration. Copy the **Metadata URL** into a new browser tab to download the XML file on your local device.<br>
 
     <figure><img src="../../../../.gitbook/assets/image (4838).png" alt=""><figcaption></figcaption></figure>
 
@@ -72,8 +72,8 @@ To set up the ADFS connection with CodeScan using a Relying Party Trust (RPT), f
 
 9.  On the **Configure URL** screen:
 
-    * Select the checkbox labeled: **Enable support for the SAML 2.0 WebSSO protocol** .
-    * In the **Relying party SAML 2.0 SSO service URL** , enter the _service URL_ in the below format: _**{instance\_url}/\_codescan/saml2/metadata/{connection\_id}**_\
+    * Select the checkbox labeled: **Enable support for the SAML 2.0 WebSSO protocol**.
+    * In the **Relying party SAML 2.0 SSO service URL**, enter the _service URL_ in the below format: _**{instance\_url}/\_codescan/saml2/metadata/{connection\_id}**_\
       **For example:** If your **instance URL** is _**https://app.codescan.io**_ and the **connection\_id** is _**CodeScan**_, your service URL would be _**https://app.codescan.io/\_codescan/saml2/metadata/CodeScan**_
 
     <figure><img src="../../../../.gitbook/assets/image (307).png" alt="" width="563"><figcaption></figcaption></figure>
@@ -89,7 +89,7 @@ Your connection\_id will be available in the **Metadata URL** generated inside C
 {% endhint %}
 
 10. Click **Next**.
-11. On the next screen, add a **Relying party trust identifier** . This should be the name of your SAML connection in CodeScan. In this case, it is _**CodeScan.**_
+11. On the next screen, add a **Relying party trust identifier**. This should be the name of your SAML connection in CodeScan. In this case, it is _**CodeScan.**_
 12. Click **Add**.
 
 <figure><img src="../../../../.gitbook/assets/image (308).png" alt="" width="563"><figcaption></figcaption></figure>
@@ -131,7 +131,7 @@ Once the Relying Party Trust exists, you can create the claim rules and update t
 <figure><img src="../../../../.gitbook/assets/image (314).png" alt=""><figcaption></figcaption></figure>
 
 6. Click **Finish** to save the new rule and then **OK** again to finish creating rules.
-7. Under **ADFS Management Console** , navigate to **Service > Endpoints** and find the metadata URL. Copy and paste the URL to open the XML file on your browser. Keep the tab open; you will need certain information from here to add to the CodeScan application.
+7. Under **ADFS Management Console**, navigate to **Service > Endpoints** and find the metadata URL. Copy and paste the URL to open the XML file on your browser. Keep the tab open; you will need certain information from here to add to the CodeScan application.
 
 <figure><img src="../../../../.gitbook/assets/image (315).png" alt=""><figcaption></figcaption></figure>
 
@@ -179,4 +179,4 @@ Now that your ADFS SSO implementation is set up, you must follow a few more step
 
 1. Log out of the **CodeScan Console**, and then log back in using the **Log in with SAML2** option.
 2. Enter the corporate domain name you have configured when enabling SSO inside CodeScan in the **Your Company email** field. _**For example - autorabit.com**_
-3. You should now successfully redirect to the CodeScan **Organization** page after authentication.
+3. You should now be redirected to the CodeScan **Organization** page after authentication.

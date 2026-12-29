@@ -15,9 +15,9 @@ Supported Version: ApexPMD upgraded to the latest 7.25.0 version.
 
 3. Go to the **Plugins** section.
 4. Click on the **ApexPMD** checkbox under **Static Code Analysis**.
-5. If you do have separate Apex PMD rules that you would like to carry out in AutoRABIT, you can upload the same. Click **Browse** to search for the file in your local machine. Usually, the file is in **XML** format. Once done, click **Upload**.
+5. If you have your own Apex PMD rules that you would like to use in AutoRABIT, you can upload them. Click **Browse** to search for the file on your local machine. Usually, the file is in **XML** format. Once done, click **Upload**.
 6. If the user has not uploaded any rules file, AutoRABIT will use the default Apex PMD rules file. However, you can update some of the fields in it.
-7. Download the default rule set in your local machine using the link as shown below.
+7. Download the default rule set to your local machine using the link shown below.
 
 <figure><img src="../../../.gitbook/assets/image (4459).png" alt=""><figcaption></figcaption></figure>
 

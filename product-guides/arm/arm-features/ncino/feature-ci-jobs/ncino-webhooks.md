@@ -77,7 +77,7 @@ Note:
 {% hint style="info" %}
 ## **Update the Modified Date Before Committing Data Changes**
 
-**Note:** If any changes are made directly on VC , ensure that the corresponding `<versionName>.json` file is also updated with the latest modified date. This is necessary to ensure that all changes are properly identified and included during AutoRABIT deployments.
+**Note:** If any changes are made directly on VC, ensure that the corresponding `<versionName>.json` file is also updated with the latest modified date. This is necessary to ensure that all changes are properly identified and included during AutoRABIT deployments.
 {% endhint %}
 
 ## Understand the Folder Structure:

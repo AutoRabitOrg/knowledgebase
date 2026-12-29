@@ -73,7 +73,7 @@ The following rules were updated for release 23.1:
 
 What's New:
 
-CodeScan Self-Hosted version **23.1.3** _(now compatible with **SonarQube™ version 10**_).
+CodeScan Self-Hosted version **23.1.3** _(now compatible with **SonarQube™ version 10**)_.
 
 ***
 
@@ -83,9 +83,9 @@ CodeScan Self-Hosted version **23.1.3** _(now compatible with **SonarQube™ ver
 
 This is a maintenance release. The following items were fixed and/or added:
 
-* Starting from version **23.1.2**, CodeScan supports integration to GIT with **SSH Keys** and supports **ssh://** protocol. Connecting to GIT repository using the Secure Shell Protocol (SSH) provides a secure channel over an unsecured network. [(Learn More](https://knowledgebase.autorabit.com/codescan/docs/add-a-project-to-codescan-from-git))
-* **Salesforce Spring '23 (API version 57.0) Support:** To keep our product up to current with the most recent Salesforce upgrades, CodeScan supports the most recent **API 57.0** version in this release.
-* This release also includes insecure dependent libraries upgrade and other significant security improvements.
+* Starting from version **23.1.2**, CodeScan supports integration to Git with **SSH Keys** and supports **ssh://** protocol. Connecting to a Git repository using the Secure Shell Protocol (SSH) provides a secure channel over an unsecured network. ([Learn More](https://knowledgebase.autorabit.com/codescan/docs/add-a-project-to-codescan-from-git))
+* **Salesforce Spring '23 (API version 57.0) Support:** To keep our product current with the most recent Salesforce upgrades, CodeScan supports the most recent **API 57.0** version in this release.
+* This release also includes upgrades to insecure dependent libraries and other significant security improvements.
 
 ***
 
@@ -94,4 +94,4 @@ This is a maintenance release. The following items were fixed and/or added:
 **(CodeScan v23.1.1)**
 
 * CodeScan self-hosted has been upgraded from _**22.8**_ to _**23.1.1**_ version.
-* This release includes Apex-pmd dependency upgrade and significant security improvements. Updating is strongly recommended.
+* This release includes an Apex-pmd dependency upgrade and significant security improvements. Updating is strongly recommended.

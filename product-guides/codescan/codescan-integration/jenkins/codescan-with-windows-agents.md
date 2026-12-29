@@ -30,7 +30,7 @@ You will need:
    * Your _**credential\_name**_ should be the name of the credential you created.
    * _**my\_project**_ should be the project key you would like to assign to your project.
    * _**my\_organization**_ should be your Organization Key ([learn how to find this here](https://knowledgebase.autorabit.com/codescan/docs/finding-your-organization-keys)).
-     * The _**--server=yourserveraddress**_ flag is required for self hosted instances.
+     * The _**--server=yourserveraddress**_ flag is required for self-hosted instances.
 
 {% code overflow="wrap" %}
 ```
@@ -55,5 +55,5 @@ echo y|sfdx plugins:install sfdx-codescan-plugin
 ```
 {% endcode %}
 
-4. Run the **pipeline**. If everything is set up correctly and your Quality Gate passes, you will be able to see you pipeline pass.
+4. Run the **pipeline**. If everything is set up correctly and your Quality Gate passes, you will be able to see your pipeline pass.
 5. If your Quality Gate fails, you will see the error in the CodeScan stage of the build.

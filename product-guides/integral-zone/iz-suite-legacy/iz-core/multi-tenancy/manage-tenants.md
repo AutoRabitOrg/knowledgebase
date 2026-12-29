@@ -136,7 +136,7 @@ Deleting an organization is permanent. All of the organization's data (environme
 ### Delete Tenant <a href="#delete-tenant" id="delete-tenant"></a>
 
 1. Click **`Delete Tenant`** in the row's action menu.
-2. Confirm **`Delete Tenant <slug>`**.'
+2. Confirm **`Delete Tenant <slug>`**.
 
 Deleting a tenant permanently removes all of its data: users, roles, tokens, organizations, applications, scans, schedules, settings, license and audit records. The tenant's license key becomes available for another tenant. The platform tenant cannot be deleted.
 

@@ -15,11 +15,11 @@ To create this template, follow the steps below:
 
     * Click on![](<../../../../../../.gitbook/assets/image (842).png>)icon.
     * **Remove Row:** Choose the Team Name for which the member needs to be deleted or removed. Enter the desired Team name in the Remove Row field.
-    * You can even add multiple member row page for the above-generated test case name. Click on the **+** symbol and fill in the fields as mentioned in the steps earlier.
+    * You can even add multiple member rows for the above-generated test case name. Click on the **+** symbol and fill in the fields as mentioned in the steps earlier.
     * Click **OK**. Once you are finished, click **Save** to save this page.
 
     <figure><img src="../../../../../../.gitbook/assets/image (894).png" alt=""><figcaption></figcaption></figure>
-9. Next, Click **Save** to save the template.
+9. Next, click **Save** to save the template.
 10. Once the template is successfully created, you'll be redirected to the **Environment Provisioning History** screen.
 11. Click on the **Run** button to run the current template on your destination org.
 12. Select your **destination org** from the dropdown and enter the **email address(es)** to receive an email notification whenever the template is run.

@@ -2,7 +2,7 @@
 
 ## Archival Process
 
-The archival process manages historical data by archiving older records while retaining essential recent data. Multiple archival jobs are available, and their configurations can be adjusted under Global Settings with key named **`Archival Policies`**. Users can modify these settings based on their requirements.
+The archival process manages historical data by archiving older records while retaining essential recent data. Multiple archival jobs are available, and their configurations can be adjusted under Global Settings with the key named **`Archival Policies`**. Users can modify these settings based on their requirements.
 
 ## Archival Policies
 
@@ -14,11 +14,11 @@ The archival process manages historical data by archiving older records while re
 | Retention Type        | Description                                                                     |
 | --------------------- | ------------------------------------------------------------------------------- |
 | numberOfDaysToRetain  | Number of days the scan history will be retained unless exempted from archival. |
-| numberOfScansToRetain | Number of previous scans to retained unless exempted from archival.             |
+| numberOfScansToRetain | Number of previous scans to be retained unless exempted from archival.             |
 
 1. **`Archival Rule`**: Scan history will be maintained for 7 days. Any scans older than 7 days will be archived, except for the latest scan.
 2. **`Exemptions`**: Users can mark specific scans as exempt from the archival process to retain them beyond the default period.
-3. To exclude a scan from archival, Navigate to the required application’s actions -> **`View Previous Scans`** and exclude / include the required scan from archival
+3. To exclude a scan from archival, navigate to the required application’s actions -> **`View Previous Scans`** and exclude / include the required scan from archival
 
 <figure><img src="../../../../.gitbook/assets/exclude_scan_archival.png" alt=""><figcaption></figcaption></figure>
 

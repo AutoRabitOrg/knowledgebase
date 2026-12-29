@@ -6,7 +6,7 @@ This article deals with the procedure for recovering the metadata/data to your r
 
 ### Procedure <a href="#procedure" id="procedure"></a>
 
-1. Login to your AutoRABIT Vault account.
+1. Log in to your AutoRABIT Vault account.
 2. Click **Restore** from the AutoRABIT Vault dashboard page and click on **Restore Now**.
 
 <figure><img src="../../../.gitbook/assets/image (3982).png" alt=""><figcaption></figcaption></figure>
@@ -15,7 +15,7 @@ This article deals with the procedure for recovering the metadata/data to your r
 
 <figure><img src="../../../.gitbook/assets/image (3983).png" alt=""><figcaption></figcaption></figure>
 
-4. Next, select the restore source as **nCino Features** and its configuration from the drop-down. Click **Get Details and** the nCino configured list will get displayed.
+4. Next, select the restore source as **nCino Features** and its configuration from the drop-down. Click **Get Details**, and the nCino configured list will get displayed.
 
 <figure><img src="../../../.gitbook/assets/image (3984).png" alt=""><figcaption></figcaption></figure>
 

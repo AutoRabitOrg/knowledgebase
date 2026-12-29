@@ -47,7 +47,7 @@ After deploying a job, modifying the deployment type during subsequent edits may
 
 #### Applied Mappings <a href="#applied-mappings" id="applied-mappings"></a>
 
-In this section, you can use an external ID in place of a related record's Salesforce record ID to relate or associate records to each other as you process an Upsert operation. For example, if **Object B** has a lookup field to another **Object A** you can use the values contained in a field that's marked as an External ID on **Object A** to relate the two (**Object B** to **Object A** records).
+In this section, you can use an external ID in place of a related record's Salesforce record ID to relate or associate records to each other as you process an Upsert operation. For example, if **Object B** has a lookup field to another **Object A**, you can use the values contained in a field that's marked as an External ID on **Object A** to relate the two (**Object B** to **Object A** records).
 
 In the **Source** field: Select your own source field whose values will get populated in the destination External Id field.
 
@@ -58,7 +58,7 @@ In the **Destination** field: Select the required field from the destination org
 {% hint style="info" %}
 **Important Note (About Applied Mappings)**:
 
-1. Since the source for Deployment via **Template** or **Version Control** is a CSV file rather than a Salesforce Org, all fields, regardless of the External ID supported, will be fetched and displayed in the **Source** column. However, the relevant fields will be shown under the Destination column since the target org is a salesforce org.
+1. Since the source for Deployment via **Template** or **Version Control** is a CSV file rather than a Salesforce Org, all fields, regardless of the External ID supported, will be fetched and displayed in the **Source** column. However, the relevant fields will be shown under the Destination column since the target org is a Salesforce org.
 2. AutoRABIT External ID fields are not supported for the **Upsert** operation.
 {% endhint %}
 
@@ -81,9 +81,9 @@ For deploying to the destination org, you will find the list of deployment crite
 
 **Deployment Filters**
 
-1. **Disable Workflow Rules:** This option will deactivate the workflow rules associated with objects part of the deployment
-2. **Disable Validation Rules:** This option will deactivate the validation rules associated with objects part of the deployment
-3. **Insert/update with Null Values:** This will either insert or update record field values with null (if the value is null in Source Org) in Destination Org
+1. **Disable Workflow Rules:** This option will deactivate the workflow rules associated with objects that are part of the deployment.
+2. **Disable Validation Rules:** This option will deactivate the validation rules associated with objects that are part of the deployment.
+3. **Insert/update with Null Values:** This will either insert or update record field values with null (if the value is null in Source Org) in Destination Org.
 4. **Use UTF-8 file encoding for file read and write operations:** Use UTF-8 as the internal representation of strings. Text is transcoded from the local encoding to UTF-8 when data is written to or read from a file. UTF-8 must be enabled if your data exclusively contains English alphabets. UTF-8 must be disabled if your data contains non-English alphabets. UTF-8 should be enabled by default in accordance with Salesforce.
 
 <figure><img src="../../../../../.gitbook/assets/4 (9).png" alt=""><figcaption></figcaption></figure>

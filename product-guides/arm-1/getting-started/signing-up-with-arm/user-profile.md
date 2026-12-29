@@ -26,7 +26,7 @@ The **`My Projects`** section will list all the projects that you have created o
 
 ### My Roles <a href="#my-roles" id="my-roles"></a>
 
-The **`My Roles`** displays the list of roles assigned to the user. If you have admin roles and permission, you can perform all the tasks an administrator can perform and access all modules within ARM.
+The **`My Roles`** section displays the list of roles assigned to the user. If you have admin roles and permission, you can perform all the tasks an administrator can perform and access all modules within ARM.
 
 ### About Skip Mappings
 
@@ -46,7 +46,7 @@ NOTE:
 1. Then, the sub-users can view the mapped Salesforce Orgs in the EZ Commit screen once the user is added.
 {% endhint %}
 
-View the **`Salesforce Orgs`** assigned to you, or you have permission to view.\
+View the **`Salesforce Orgs`** that are assigned to you or that you have permission to view.\
 <br>
 
 <figure><img src="../../../../.gitbook/assets/image (2042).png" alt=""><figcaption></figcaption></figure>
@@ -62,7 +62,7 @@ You can view the list of all repositories configured under each version control 
 
 ### My ALM Mappings <a href="#my-alm-mappings" id="my-alm-mappings"></a>
 
-Under **`My ALM Mappings`** section, you can map your ALM using your credentials or **`Re-Authenticate`** Jira ALMs configured with OAuth access.\
+Under the **`My ALM Mappings`** section, you can map your ALM using your credentials or **`Re-Authenticate`** Jira ALMs configured with OAuth access.\
 <br>
 
 <figure><img src="../../../../.gitbook/assets/image (2046).png" alt=""><figcaption></figcaption></figure>

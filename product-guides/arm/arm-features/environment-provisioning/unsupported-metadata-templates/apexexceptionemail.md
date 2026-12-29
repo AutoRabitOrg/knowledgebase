@@ -2,9 +2,9 @@
 
 **ApexExceptionEmail** template sets the email addresses that will receive notifications when the Apex code encounters unhandled exceptions. Emails can be sent to the Salesforce org’s users and external email addresses. Additionally, delete the Salesforce user who no longer exists.
 
-To create this template, follow the below steps:
+To create this template, follow the steps below:
 
-1. Login to your AutoRABIT account.
+1. Log in to your AutoRABIT account.
 2. Click on **Env. Pro.** module.
 3. Click on **Create New Template**.
 4. Go to the **Create Unsupported Metadata Template** tab.
@@ -23,7 +23,7 @@ To create this template, follow the below steps:
     <figure><img src="../../../../../.gitbook/assets/image (961).png" alt=""><figcaption></figcaption></figure>
 
     <figure><img src="../../../../../.gitbook/assets/image (962).png" alt=""><figcaption></figcaption></figure>
-10. Next, Click **Save** to save the template.
+10. Next, click **Save** to save the template.
 11. Once the template is successfully created, you'll be redirected to the **Environment Provisioning History** screen.
 12. Click the **Run** button to run the template on your destination org.
 13. Select your **destination org** from the dropdown and enter the **email address(es)** to receive an email notification whenever the template is run.

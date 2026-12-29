@@ -9,7 +9,7 @@ To create this template, follow the steps below:
 5. Give the template a **name** and a **short description** of it.
 6. Select the **PublicCalendarandResourcesSharingEdit** checkbox available under **Public Calendars and Resources Sharing.**
 7. Click **Add**.
-8. On the next screen, you'll see a **Test Case Name** appears by default. Click the **Add** button to add the custom test data. Fill in the required information in the fields below, then click the **Save** button.
+8. On the next screen, you'll see that a **Test Case Name** appears by default. Click the **Add** button to add the custom test data. Fill in the required information in the fields below, then click the **Save** button.
 
 <figure><img src="../../../../../../.gitbook/assets/image (900).png" alt=""><figcaption></figcaption></figure>
 

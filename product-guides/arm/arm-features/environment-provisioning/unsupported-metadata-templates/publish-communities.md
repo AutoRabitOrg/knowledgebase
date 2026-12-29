@@ -1,18 +1,18 @@
 # Publish Communities
 
-To create this template, follow the below steps:
+To create this template, follow the steps below:
 
-1. Login to your AutoRABIT account.
+1. Log in to your AutoRABIT account.
 2. Click on **Env. Pro.** module.
 3. Click on **Create New Template**.
 4. Go to the **Create** [**Unsupported Metadata Template**](./) tab.
 5. Give the template a **name** and a **short description** of it.
 6. Select the **Publish Communities** checkbo&#x78;**.**
 7. Click **Add**.
-8. On the next screen, you will find a **Test Case Name** appears automatically by default. To add the custom test data, click on **Add** button.
+8. On the next screen, a **Test Case Name** appears automatically by default. To add the custom test data, click on **Add** button.
 9. However, you'll need to add a site name for the auto-generated or your custom test case name. To add the site name, do the following:
    * Click on![](<../../../../../.gitbook/assets/image (842).png>)icon.
-   * Enter the name of site in the **Site Name** field.
+   * Enter the name of the site in the **Site Name** field.
    * You can even add multiple sites for the above-generated test case name. Click on the **+** symbol and fill in the fields as mentioned in the steps earlier.
    * Click **OK**. Once you are finished, click **Save** to save this page.
 10. Click **Save** to save the template.

@@ -35,10 +35,10 @@ Before configuring SSO in Entra ID, you must enable SSO in CodeScan.
 
     Point to Note:
 
-    * Enforcing SSO affects both login and signup. Existing _Auth0_ users won't be able to login.
-    * Signup with email domain same as corporate domain won't be allowed.
+    * Enforcing SSO affects both login and signup. Existing _Auth0_ users won't be able to log in.
+    * Signup with an email domain the same as the corporate domain won't be allowed.
     * If the **`Enforce SSO`** checkbox is enabled prematurely, it will prohibit all **users in their organization** from accessing CodeScan. Consider enforcing SSO only after admins have logged in to CodeScan using SSO.
-7. Keep the **`SAML Connection status`** checkbox as **`Enabled`** and click on **`Create`** button.
+7. Keep the **`SAML Connection status`** checkbox as **`Enabled`** and click on the **`Create`** button.
 8. You will be able to see the **`Metadata URL`** generated for your SSO configuration. Keep the current page open while you continue to add the CodeScan app to Entra ID.
 
 ### Step 2: Configuring Azure Portal with Entra ID <a href="#step-2-configuring-azure" id="step-2-configuring-azure"></a>
@@ -96,12 +96,12 @@ Your _connection\_id_ will be available in the **`Metadata URL`** generated insi
 
 <figure><img src="../../../../.gitbook/assets/image (295).png" alt="" width="563"><figcaption></figcaption></figure>
 
-16. Close the dialog box and navigate to **`Users and groups`** section. Click on **`+ Add user/group`** button to assign users and groups to app-roles for the CodeScan application.
+16. Close the dialog box and navigate to the **`Users and groups`** section. Click on the **`+ Add user/group`** button to assign users and groups to app-roles for the CodeScan application.
 17. Click on **`Single sign-on`** to navigate back to the **`Set up Single Sign-On with SAML`** page.
 18. In the **`SAML Certificate`** section, find **`Certificate (Base64)`** and select **`Download`** to download the certificate and save it on your computer.
 
 {% hint style="info" %}
-Point to Note: Open the above downloaded certificate into your **Notepad++**, you will need to copy and paste the certificate into the CodeScan application while carrying out SAML configuration.
+Point to Note: Open the downloaded certificate in **Notepad++**. You will need to copy and paste the certificate into the CodeScan application while carrying out SAML configuration.
 {% endhint %}
 
 19. In the **`SAML Certificate`** section, find **`Federation Metadata XML`** and select **`Download`** to download the certificate and save it on your computer.
@@ -111,7 +111,7 @@ Point to Note: Open the above downloaded certificate into your **Notepad++**, yo
 Now that your Azure SSO implementation is set up, you’ll need to follow just a few more steps to configure SSO in your CodeScan account.
 
 1. In **CodeScan**, on the **`SAML`** page, go to **`Actions`** and click on **`Edit`**.
-2. Open the **`Federation Metadata XML`** certificate that you have earlier downloaded from Azure in a new tab of your browser.
+2. Open the **`Federation Metadata XML`** certificate that you downloaded earlier from Azure in a new tab of your browser.
 3.  In the **`Edit SAML Connection`** dialog box on CodeScan, enter the following values:
 
     * **`Provider Entity Id`**: Copy the **entityID** value from the _Federation Metadata XML certificate_ and paste it into **`Provider Entity Id`** inside CodeScan.
@@ -122,7 +122,7 @@ Now that your Azure SSO implementation is set up, you’ll need to follow just a
 
     <figure><img src="../../../../.gitbook/assets/image (298).png" alt=""><figcaption></figcaption></figure>
 
-    *   Open the **Certificate (Base64)** that you have downloaded from Azure in your Notepad++, copy the entire content and paste into the **`X509 Signing Certificate`** field of the CodeScan SAML connection.<br>
+    *   Open the **Certificate (Base64)** that you have downloaded from Azure in your Notepad++, copy the entire content, and paste it into the **`X509 Signing Certificate`** field of the CodeScan SAML connection.<br>
 
         <figure><img src="../../../../.gitbook/assets/image (4839).png" alt=""><figcaption></figcaption></figure>
 4. Click **`Update`** on the CodeScan page.
@@ -136,8 +136,8 @@ Now that your Azure SSO implementation is set up, you’ll need to follow just a
 
 1. Log out of the CodeScan Console, and then log back in using the **`Log in with SAML2`** option.
 2. Enter the corporate domain name you have configured when enabling SSO inside CodeScan in the **`Your Company email`** field. **For example:** _autorabit.com_
-3. You should successfully redirect to the CodeScan **`Organization`** page after authentication.
+3. You should be redirected to the CodeScan **`Organization`** page after authentication.
 
 
 
-Here is a sample document from Microsoft Entra SSO on how to setup network zones that restrict access to apps registered in Microsoft Entra: [https://learn.microsoft.com/en-us/entra/identity/conditional-access/concept-assignment-network](https://learn.microsoft.com/en-us/entra/identity/conditional-access/concept-assignment-network).
+Here is a sample document from Microsoft Entra SSO on how to set up network zones that restrict access to apps registered in Microsoft Entra: [https://learn.microsoft.com/en-us/entra/identity/conditional-access/concept-assignment-network](https://learn.microsoft.com/en-us/entra/identity/conditional-access/concept-assignment-network).

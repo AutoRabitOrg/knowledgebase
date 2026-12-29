@@ -167,7 +167,7 @@ We’ve added a “Reauthenticate” button to simplify reconnecting Salesforce 
 
 #### **Display Risk Level of Changes in Change Monitoring**
 
-**Module:** Change Monitoring Risk levels (Low, Medium, High) are now visually displayed for each change.
+**Module:** Change Monitoring. Risk levels (Low, Medium, High) are now visually displayed for each change.
 
 **Impact:** Greater visibility into risky activities and faster prioritization of security review.
 
@@ -181,7 +181,7 @@ Change Monitoring now records granular details when user permissions change on P
 
 Introduced an alternative table view for displaying risks, complete with sorting and filtering by name or properties.
 
-**Impact:** Simplifies navigation and analysis, especially for large number of orgs.
+**Impact:** Simplifies navigation and analysis, especially for a large number of orgs.
 
 #### **Separated Status and Severity in Risk Assessment**
 
@@ -273,7 +273,7 @@ Fixed an issue where the Delete Org confirmation modal displayed unrelated notif
 ### Additional fixes
 
 * Salesforce Org Registration OAuth Error: Fixed an issue preventing new Salesforce Orgs from being registered due to OAuth flow failures.
-* Password Reset Flow: Password policy error messages now clearly display complete requirements
+* Password Reset Flow: Password policy error messages now clearly display complete requirements.
 * Permission Explorer – User Metadata: “User Created By” displays details properly
 * Permission Explorer – Custom Objects: Object access results are displayed correctly for custom objects.
 * Access Controls – User Dropdown Limit: Fixed limitation where only 2,000 users were displayed in the “Define Allowed Users” dropdown; now supports all users in large Salesforce Orgs.

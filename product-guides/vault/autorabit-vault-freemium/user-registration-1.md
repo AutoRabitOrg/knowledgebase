@@ -109,7 +109,7 @@ The activation email includes an access details section. The section provides th
 
 ### Free Trial Limits
 
-The following free trial limits are communicated in the activation email. These limits are listed once here to avoid repeating the same details across the guide.
+The following free trial limits are communicated in the activation email.
 
 | **Limit**                         | **Allowed value** |
 | --------------------------------- | ----------------- |

@@ -7,7 +7,7 @@ IZ Analyzer license details and developer keys usage are available at [https://l
 Provides a centralized view of all IDE developer keys associated with a subscription. It is intended for administrators to check developer key usage independently.
 
 1. Maintain an inventory of issued IDE developer keys
-2. Identify keys that are fully utilized, underutilized
+2. Identify keys that are fully utilized or underutilized
 
 <figure><img src="../../../.gitbook/assets/developer-tokens.png" alt=""><figcaption></figcaption></figure>
 

@@ -73,7 +73,7 @@ The form has the same fields as **Create setting**. For a system setting, **Key*
 
 ## Settings for AI Spending and Reviews
 
-These settings are supplied with IZ Suite. Search for them by name and change their value with Edit setting.
+These settings are supplied with IZ Suite. Search for them by name and change their value with **Edit setting**.
 
 | Setting                            | Description                                                                                                                                |
 | ---------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |

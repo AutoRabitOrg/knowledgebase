@@ -12,7 +12,7 @@ You can configure the storage environment under the **Settings > Backup Environm
 
 1. Log in to your **AutoRABIT Vault** account.
 2. Go to the **Settings** module and click on the **Backup Environment** tab.
-3.  Every time a new user is registered with AutoRABIT Vault. While setting up the account, during the initial configuration of the storage, the following checks will be done to make sure everything on the storage end is set up and in place. This ensures that the AutoRABIT Vault application will be utilized by the user seamlessly.
+3.  Every time a new user is registered with AutoRABIT Vault, the following checks are done during the initial storage configuration to make sure everything on the storage end is set up and in place. This ensures that the AutoRABIT Vault application will be utilized by the user seamlessly.
 
     <figure><img src="../../../../.gitbook/assets/Screenshot 2026-08-14 at 2.46.40 PM.png" alt=""><figcaption></figcaption></figure>
 4. Under **Storage Environment**, select the **Storage Type** from the drop-down. As of now, AutoRABIT Vault supports the following storage types:

@@ -14,7 +14,7 @@ First, we'll need to add your CodeScan token as a variable we can access in our 
 
 1. Open your **project** and navigate to **`Settings > CI/CD`** then expand the **`Variables`** section.
 2. Add your token with the name **`CODESCAN_TOKEN`** and check the masked variable box. To learn how to generate a token, see [HERE](https://knowledgebase.autorabit.com/codescan/docs/generate-a-security-token).
-3. You'll be now be able to access this variable by using **$CODESCAN\_TOKEN** in your **.YML file**.
+3. You'll now be able to access this variable by using **$CODESCAN\_TOKEN** in your **.YML file**.
 4. Add the following into your **.YML file**:
 
 <pre data-overflow="wrap" data-full-width="true"><code><strong>image: salesforce/salesforcedx:latest-full

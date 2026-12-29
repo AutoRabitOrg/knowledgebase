@@ -2,11 +2,11 @@
 
 ## IZ Suite Installation Requirements
 
-This document outlines the hardware and software requirements required for installing the **`IZ Suite`** application. Below are the recommended requirements. However, specific sizing may vary based on different factors.
+This document outlines the hardware and software required for installing the **`IZ Suite`** application. Below are the recommended requirements. However, specific sizing may vary based on different factors.
 
 ### Hardware Requirements
 
-| Software         | Requirement |
+| Hardware         | Requirement |
 | ---------------- | ----------- |
 | **`RAM`**        | 4GB of RAM  |
 | **`Processor`**  | 2 cores     |
@@ -20,7 +20,7 @@ This document outlines the hardware and software requirements required for insta
 | **`Database`** | PostgreSQL version 12.x or greater |
 
 {% hint style="warning" %}
-* On Linux-based machines, it is recommended for high-load systems to ensure that ulimit settings are properly configured (e.g., 65535 or unlimited) based on the number of applications running on the instance.
+* On Linux-based machines with a high load, we recommend that you configure the ulimit settings (e.g., 65535 or unlimited) based on the number of applications running on the instance.
 * Some versions lack backward compatibility, but users can contact Integral Zone support for assistance with migration as needed.
 {% endhint %}
 

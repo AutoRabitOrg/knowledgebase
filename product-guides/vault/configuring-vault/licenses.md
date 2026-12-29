@@ -1,6 +1,6 @@
 # Licenses
 
-The **License and Subscription Tracking** feature in AutoRABIT Vault serves as a centralized reference point for managing and monitoring all license and subscription details within the application. By consolidating this information into a single location, AutoRABIT Vault ensures that administrators and stakeholders have clear visibility into usage, entitlements, and subscription timelines. This feature streamlines oversight, reduces the risk of missed renewals, and provides an efficient way to stay compliant with organizational and contractual requirements.
+The **License and Subscription Tracking** feature in AutoRABIT Vault is the central place to manage and monitor all license and subscription details in the application. With this information in one location, administrators and stakeholders have clear visibility into usage, entitlements, and subscription timelines. This feature streamlines oversight, reduces the risk of missed renewals, and provides an efficient way to stay compliant with organizational and contractual requirements.
 
 ### Step-By-Step Guide
 

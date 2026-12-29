@@ -40,7 +40,7 @@ Enhanced rollback functionality to ensure that inserted records are deleted and 
 
 #### Multi-bucket – Duplicate Objects
 
-Resolved an issue where duplicate objects were displayed when working with multiple buckets..
+Resolved an issue where duplicate objects were displayed when working with multiple buckets.
 
 #### Single DataLoader – Attachments Processing
 
@@ -52,7 +52,7 @@ Addressed duplication issues when using the same branch with the VC Revision Ran
 
 #### Multi-bucket Support
 
-Introduced support for multi-bucket functionality in templates, enabling better CI/CD data migration deployments and commits..
+Introduced support for multi-bucket functionality in templates, enabling better CI/CD data migration deployments and commits.
 
 ***
 
@@ -187,7 +187,7 @@ An issue affecting the reliability of Data Loader Pro job execution has been res
 
 #### DataLoader Pro – Clone Issue
 
-An issue that is occurring during the clone operation is rectified
+An issue that occurred during the clone operation has been rectified.
 
 #### DataLoader Pro – Clone Operation Fix
 

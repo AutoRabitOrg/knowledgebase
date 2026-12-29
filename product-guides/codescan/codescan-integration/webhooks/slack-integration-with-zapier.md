@@ -11,10 +11,10 @@ Zapier is a service that allows you to easily manage webhooks between apps. With
 
 <figure><img src="../../../../.gitbook/assets/image (4146).png" alt="" width="503"><figcaption></figcaption></figure>
 
-3. You will be provided with a Custom **Webhook URL**, copy this URL.
-4. Now login into CodeScan Cloud and go to **Administration > Webhooks** menu at either the Organization or Project level (see note above).
+3. You will be provided with a Custom **Webhook URL**. Copy this URL.
+4. Now log in to CodeScan Cloud and go to the **Administration > Webhooks** menu at either the Organization or Project level (see note above).
 5. Create a **new webhook** using the custom URL and give it a name you will remember.
-6. Now **run** a **scan** to trigger the webhook. This will allow you to find the the webhook in Zapier and customize the output as we'll see soon.
+6. Now **run** a **scan** to trigger the webhook. This will allow you to find the webhook in Zapier and customize the output as we'll see soon.
 7. Next, search for **Slack** and select it. Choose the **Action Event** that you want.
 
 <figure><img src="../../../../.gitbook/assets/image (4145).png" alt="" width="506"><figcaption></figcaption></figure>

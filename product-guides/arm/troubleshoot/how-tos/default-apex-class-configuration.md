@@ -6,7 +6,7 @@
 
 ### Configure Default Apex Test Class for your Salesforce Org <a href="#configure-default-apex-text-class-for-your-salesforce-org" id="configure-default-apex-text-class-for-your-salesforce-org"></a>
 
-To configure the default **Apex Test Class** for your Salesforce org, follow the below steps:
+To configure the default **Apex Test Class** for your Salesforce org, follow the steps below:
 
 1. Log in to your ARM account.
 2. Hover your mouse over the Settings tab and click on the option: **`Salesforce Org`**.
@@ -17,11 +17,11 @@ To configure the default **Apex Test Class** for your Salesforce org, follow the
 
 <figure><img src="../../../../.gitbook/assets/image (4790).png" alt=""><figcaption></figcaption></figure>
 
-**`a. Fetch Current Set:`** This option fetches Apex and Test classes dependency. From the list fetched, select the required Apex Test Class that you would like to configure and run into the Destination Org
+**`a. Fetch Current Set:`** This option fetches Apex and test class dependencies. From the list fetched, select the required Apex Test Class that you would like to configure and run in the Destination Org.
 
 <figure><img src="../../../../.gitbook/assets/image (4790).png" alt=""><figcaption></figcaption></figure>
 
-**`b. Auto-populate:`** This option will run all local tests and get the complete dependency map
+**`b. Auto-populate:`** This option will run all local tests and get the complete dependency map.
 
 <figure><img src="../../../../.gitbook/assets/image (4792).png" alt=""><figcaption></figcaption></figure>
 
@@ -67,7 +67,7 @@ Once you have added an Apex test class or classes, you can perform various actio
 <figure><img src="../../../../.gitbook/assets/image (4173).png" alt=""><figcaption></figcaption></figure>
 
 {% hint style="info" %}
-**Important Note:** For each code coverage operation executed for your Salesforce org, AutoRABIT will either update or append the Apex Test Class mapping dynamically. Therefore, to view the added or modified Apex Test classes once the code coverage operation is performed, the user must ensure to refresh its Salesforce org from the [**`Salesforce Org Management`**](../../registration/salesforce-org/salesforce-org-management.md) section.
+**Important Note:** For each code coverage operation executed for your Salesforce org, AutoRABIT will either update or append the Apex Test Class mapping dynamically. Therefore, to view the added or modified Apex Test classes once the code coverage operation is performed, the user must refresh the Salesforce org from the [**`Salesforce Org Management`**](../../registration/salesforce-org/salesforce-org-management.md) section.
 {% endhint %}
 
 ## Bulk Management of Apex Test Mappings (New UI)

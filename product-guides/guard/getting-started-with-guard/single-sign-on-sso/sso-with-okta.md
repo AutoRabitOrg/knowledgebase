@@ -16,7 +16,7 @@ You need:
 1. Sign in to the Okta Admin Console.
 2. Go to Applications → Applications → Create App Integration.
 3. Choose SAML 2.0 → Next.
-4. Enter an app name (such as `Guard` )→ Next.
+4. Enter an app name (such as `Guard`) → Next.
 
 ### Step 2: Enter the Guard SAML values
 

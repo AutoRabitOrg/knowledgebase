@@ -51,7 +51,7 @@ About nCino Package Enabled: Selecting the **Enable nCino package** previously r
 
 <figure><img src="../../../../.gitbook/assets/image (724).png" alt=""><figcaption></figcaption></figure>
 
-4.  Attached is the sample email that will be notified to the user whenever the code coverage is run.
+4.  Attached is the sample email that will be sent to the user whenever the code coverage is run.
 
     * Code Coverage with a success rate of more than 75%
 
@@ -99,13 +99,13 @@ In this section, you can add certain metadata members from your Salesforce org t
 
 <figure><img src="../../../../.gitbook/assets/image (731).png" alt=""><figcaption></figcaption></figure>
 
-Suppose you want to skip **Analytics Cloud Integration User**, **Analytics Cloud Security User**, and **Authenticated Website** metadata members for the **`Profile`** metadata type. In such a case, select the **`Type`** as **`Profile`** under and click the **`Fetch Members`** button.
+Suppose you want to skip **Analytics Cloud Integration User**, **Analytics Cloud Security User**, and **Authenticated Website** metadata members for the **`Profile`** metadata type. In such a case, select the **`Type`** as **`Profile`** and click the **`Fetch Members`** button.
 
 Select the metadata members from the list. These members will be skipped each time the deployment is performed on the above Salesforce org. Click **`OK`**.
 
 <figure><img src="../../../../.gitbook/assets/image (732).png" alt="" width="563"><figcaption></figcaption></figure>
 
-Similarly, you can add different metadata members for various metadata types. Additionally, if you remember certain members you like to add manually, you can enter the **`Enter members manually`** field and click **`Add`**.
+Similarly, you can add different metadata members for various metadata types. Additionally, if there are certain members you would like to add manually, you can enter them in the **`Enter members manually`** field and click **`Add`**.
 
 The Salesforce Org- Skip Members section shows a summary of the selected metadata members. Click on **`Save Members`** to save the steps configured.
 
@@ -125,7 +125,7 @@ The list of users allowed to work with your Salesforce Org is available in this 
 
 ### How do I update or change the username in all of the Salesforce Orgs specified in AutoRABIT? <a href="#how-would-i-go-about-updating-or-changing-the-username-in-all-of-the-salesforce-orgs-specified-in-au" id="how-would-i-go-about-updating-or-changing-the-username-in-all-of-the-salesforce-orgs-specified-in-au"></a>
 
-To update the username on all registered orgs, re-authenticate the orgs in **Admin > SF Org Management** page.
+To update the username on all registered orgs, re-authenticate the orgs on the **Admin > SF Org Management** page.
 
 ### How does AutoRABIT handle Salesforce Org Mapping?
 

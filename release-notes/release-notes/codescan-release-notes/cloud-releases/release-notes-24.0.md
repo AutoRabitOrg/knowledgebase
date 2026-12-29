@@ -107,7 +107,7 @@ If both rules are active, check the violations that were reported and disable on
     \
     _&#x4E;OTE: We addressed a similar issue related to SOQL queries in a previous release. That update has been extended in this release to also include SOSL queries._\
     \
-    As per Salesforce documentation, when checking the Access for the inner query object, it allows to check by using \_\_c, but while making inner query on related Objects, it must be in plural and end with \_\_r.\
+    As per Salesforce documentation, when checking the Access for the inner query object, it allows you to check by using \_\_c, but while making inner query on related Objects, it must be in plural and end with \_\_r.\
     \
     _&#x54;his fix corrects this issue._ In this enhancement, the Object is checked by using isAccessible() before accessing its data.\
     \
@@ -166,13 +166,13 @@ There are no new features associated with this release.
 
 ### Enhancements
 
-1. **Enhancement to Rule for VF: “"vf:AvoidJavaScriptScriptlets”**\
+1. **Enhancement to Rule for VF: “vf:AvoidJavaScriptScriptlets”**\
    \
    We recognize that using direct \<script> tags in components or pages can pose a security risk by increasing the likelihood of cross-site scripting (XSS) attacks.\
    \
-   Separately, but importantly, you cannot use “includeScript” to embed an Aura Application to a Visualforce page (as the $Lightning global object is not available if put in a separate .js file as a static resource). To address this, Salesforce details how to “create a component on a Page,” advising you to add your top-level component to a page using $Lightning.createComponent(String type, Object attributes, String domLocator, function callback). Note that this function is similar to $A.createComponent(), but it includes an additional parameter, domLocator, which specifies the DOM element where you want the component inserted. Access the full documentation at[https://developer.salesforce.com/docs/atlas.en-us.lightning.meta/lightning/components\_visualforce.htm](https://developer.salesforce.com/docs/atlas.en-us.lightning.meta/lightning/components_visualforce.htm).\
+   Separately, but importantly, you cannot use “includeScript” to embed an Aura Application to a Visualforce page (as the $Lightning global object is not available if put in a separate .js file as a static resource). To address this, Salesforce details how to “create a component on a Page,” advising you to add your top-level component to a page using $Lightning.createComponent(String type, Object attributes, String domLocator, function callback). Note that this function is similar to $A.createComponent(), but it includes an additional parameter, domLocator, which specifies the DOM element where you want the component inserted. Access the full documentation at [https://developer.salesforce.com/docs/atlas.en-us.lightning.meta/lightning/components\_visualforce.htm](https://developer.salesforce.com/docs/atlas.en-us.lightning.meta/lightning/components_visualforce.htm).\
    \
-   Considering both of these items together, we recognize that there was limitation on this rule where customers were getting violations flagged as false positives. This enhancement involves implementing Regex to detect the use of Lightning components within a \{{\<script>\}} tag in Visualforce pages. The rule \{{vf:AvoidJavaScriptScriptlets\}} should not trigger a violation if only Lightning components are found. However, if any additional lines of non-Lightning code are detected within the script, a violation will be raised. This ensures the proper use of Lightning components while avoiding insecure or outdated practices in scriptlets.
+   Considering both of these items together, we recognize that there was a limitation on this rule where customers were getting violations flagged as false positives. This enhancement involves implementing Regex to detect the use of Lightning components within a \{{\<script>\}} tag in Visualforce pages. The rule \{{vf:AvoidJavaScriptScriptlets\}} should not trigger a violation if only Lightning components are found. However, if any additional lines of non-Lightning code are detected within the script, a violation will be raised. This ensures the proper use of Lightning components while avoiding insecure or outdated practices in scriptlets.
 
 ### New rules
 
@@ -192,8 +192,8 @@ There are no new rules associated with this release.
     Verified the functionality of reference branch for the following scenarios:
 
     * Verified the new code of a branch where user is able to see the issues exactly when compared with the reference branch.
-    * Verified that the quality gate failed status if the new branch has any new code compared to the reference branch.
-    * Verified that the quality gate passed status if the new branch has no new code compared to the reference branch.
+    * Verified that the quality gate shows a failed status if the new branch has any new code compared to the reference branch.
+    * Verified that the quality gate shows a passed status if the new branch has no new code compared to the reference branch.
     * Verified that we can change the reference branch in the UI and run the analysis locally, with or without specifying the reference branch in the command. (If we didn’t specify the reference branch, it should take master as RB.)
     * Verified that renaming of the reference branch and using the new name for analysis are working correctly.
     * Verified that when a branch is deleted in the UI and then used as a reference branch in the SFDX command, a 404 error is returned.
@@ -434,22 +434,22 @@ This CodeScan rule was found to have two issues:
 
 The root causes of these issues were identified, and the following enhancements were added:
 
-Top of Form
+
 
 * Added condition to check if the method call matches the Method name; if not, do not flag as a violation
 
-Bottom of Form
 
-Top of Form
 
-* When checking the nested method call, if method name matches, only then it will throw violation.
-* Bottom of Form
 
-Top of Form
+
+* When checking the nested method call, if method name matches, only then will it throw a violation.
+
+
+
 
 * Avoid false positives when a recursive call happens without matching the method name
 
-Bottom of Form
+
 
 **3. Fixed issue when attaching a GIT project for a second time after initially canceling the request**
 
@@ -465,7 +465,7 @@ Detail: When users would follow this navigation, they would encounter an error:
 
 RESULT: Page is grayed out until the page is refreshed.
 
-The root cause of the issue was identified and fixed. Verification the issue is now resolved included:
+The root cause of the issue was identified and fixed. Verification that the issue is now resolved included:
 
 1. Creating an empty project and subsequently attaching a Git analysis to the project
 2. Deleting the project analysis and attaching a new Git analysis
@@ -605,8 +605,8 @@ This update includes several New Features within CodeScan’s Visual Studio Code
    CodeScan’s FLS rule did not detect DML methods called when syntax is insert (record), update (record), etc. Instead, FLS was only detecting when “insert record;” syntax was used. We made a parser update within CodeScan and an enhancement to the rule was applied, which corrected the syntax detection.<br>
 4. **Enhancement to Rule: "Cyclomatic Complexity"**\
    **Summary**: Several enhancements were applied to the rule cyclomatic complexity, including adding the decision points '?', '&&', '||', and 'catch'.<br>
-5. **Added dashboard Url to Job status API**\
-   **Summary**: On the Project Analysis page, we have added dashboard Url to Job status API on success/failure of analysis:
+5. **Added dashboard URL to Job status API**\
+   **Summary**: On the Project Analysis page, we have added the dashboard URL to Job status API on success/failure of analysis:
 
 <figure><img src="../../../../.gitbook/assets/image (4443).png" alt=""><figcaption></figcaption></figure>
 
@@ -633,7 +633,7 @@ This update includes several New Features within CodeScan’s Visual Studio Code
 <figure><img src="../../../../.gitbook/assets/image (4447).png" alt=""><figcaption></figcaption></figure>
 
 3. **Improved IDE Usage Tracking**\
-   Previously, the IDE tracking page was tracking every use of a token by a user and displaying it on this page. The updated functionality is: 1 entry per user, where the tracking page gets updated / refreshed when a user token is used within VS Code. <mark style="background-color:yellow;">NOTE: Only VS Code updates on the page.</mark> Additionally, instead of login ID, we now display the name of the user and the email under a single column called ‘User’. Also, we changed the title to IDE Usage instead of “IDE Usages” \* Finally, we removed the token information, as it is not needed. 
+   Previously, the IDE tracking page was tracking every use of a token by a user and displaying it on this page. The updated functionality is: 1 entry per user, where the tracking page gets updated / refreshed when a user token is used within VS Code. <mark style="background-color:yellow;">NOTE: Only VS Code updates on the page.</mark> Additionally, instead of login ID, we now display the name of the user and the email under a single column called ‘User’. Also, we changed the title to IDE Usage instead of “IDE Usages”. Finally, we removed the token information, as it is not needed. 
 4. **Fixed CodeScan IntelliJ Plugin error**\
    Previously, the CodeScan IntelliJ Plugin was throwing an error during binding updates when connected to SonarQube 10. The issue was caused by self-hosted connections being incorrectly detected as cloud connections, resulting in an error popup. This issue occurred when connecting to self-hosted SQ 10.x versions in both 2023 and 2024-based IntelliJ versions. The issue error message (popup) resulted from an API call failure. This issue has now been remedied with this fix.
 5. **Generated SARIF now associated with the branch being scanned**\
@@ -757,7 +757,7 @@ New CodeScan Issue Filter: Quickly sort and filter issues by type and severity f
 
 <figure><img src="../../../../.gitbook/assets/image (4677).png" alt=""><figcaption></figcaption></figure>
 
-The released plugin can be updated directly from VSCode and also can be found in this link: [https://marketplace.visualstudio.com/items?itemName=codescansf.codescan-vscode](https://marketplace.visualstudio.com/items?itemName=codescansf.codescan-vscode)
+The released plugin can be updated directly from VS Code and can also be found at this link: [https://marketplace.visualstudio.com/items?itemName=codescansf.codescan-vscode](https://marketplace.visualstudio.com/items?itemName=codescansf.codescan-vscode)
 
 ***
 
@@ -833,7 +833,7 @@ The released plugin can be updated directly from VSCode and also can be found in
    \
    **Category**: New APEX rule in CodeScan\
    \
-   **Purpose**: The annotation “@isTest(isParallel=true/false)” can be set in Apex test classes to indicate whether the particular test can be executed parallelly or sequentially (performance enhancement).\
+   **Purpose**: The annotation “@isTest(isParallel=true/false)” can be set in Apex test classes to indicate whether the particular test can be executed in parallel or sequentially (performance enhancement).\
    \
    **Detail**: When writing Apex unit tests, ensure that the @IsTest(IsParallel) annotation is set, whether true or false. This keeps the option of running tests in parallel visible through development to optimize test execution times. However, it should only be enabled in scenarios where it adds value without introducing risks or conflicts.\
    \
@@ -847,7 +847,7 @@ The released plugin can be updated directly from VSCode and also can be found in
 
 1. **Updated the rule “Avoid duplicate conditions in "if"/"else if" and "switch" statements to eliminate dead code."**\
    \
-   **Detail**: In the Initial implementation, the "if/else-if" statements and the nested "if/else-if" statements present within them were not allowed to have duplicate conditions. Now only the related "if/else-if" statements are checked for duplicate conditions, without considering the nested "if/else-if" statements present within them.\
+   **Detail**: In the initial implementation, the "if/else-if" statements and the nested "if/else-if" statements present within them were not allowed to have duplicate conditions. Now only the related "if/else-if" statements are checked for duplicate conditions, without considering the nested "if/else-if" statements present within them.\
    \
    **Value**: The same conditions can cause duplication and lead to dead code in statements such as "if"/"else if" and "switch." This issue often occurs due to a copy/paste error. In the best-case scenario, it results in dead code that serves no purpose, but in the worst-case scenario, it introduces bugs that may propagate as the code is maintained, potentially leading to unexpected behavior.
 
@@ -895,7 +895,7 @@ Any suffix with .\[dot] present will be treated as a correct suffix and not be m
 
 ### Fixes
 
-* Improved the CodeScan parser as it relates to Visual Force. Specifically, the parser had some issues recognizing parts of Aura code (for example, with components (cmp), the parser was unable to recognize divs and spans across multiple lines). With this release, we have corrected these issues and verified that the Visual Force parser for .cmp, vf, xml, and .page files are all parsed properly. Further, CodeScan users can successfully see these issues after analysis.
+* Improved the CodeScan parser as it relates to Visualforce. Specifically, the parser had some issues recognizing parts of Aura code (for example, with components (cmp), the parser was unable to recognize divs and spans across multiple lines). With this release, we have corrected these issues and verified that the Visualforce parser for .cmp, vf, xml, and .page files are all parsed properly. Further, CodeScan users can successfully see these issues after analysis.
 * Fixed a NullPointerException with the Apex rule “Null Coalescing Operator.”
 * Fixed an issue with New Code settings. Customers who were changing new code settings while selecting the reference branch as “main” were receiving a notification that the settings had been saved. However, the change was not reflected/applied properly to the CodeScan engine. This issue is now resolved.
 
@@ -948,7 +948,7 @@ This update introduces several new rules and bug fixes for current rules. This i
 1. **Apex Rules:**
 
 * **Duplicate method implementations**: Methods should not share the same implementations. To prevent duplication and confusion, avoid using two methods with identical implementations.
-* **Code length**: Lines should not be too long in APEX. Limiting the length of code lines enhances code clarity and readability by reducing complexity and improving quick understanding.
+* **Code length**: Lines should not be too long in Apex. Limiting the length of code lines enhances code clarity and readability by reducing complexity and improving quick understanding.
 * **System.runAs to test user permissions**: To ensure accurate and realistic testing of user permissions, it is crucial to utilize System.runAs during test execution, ensuring logic is tested in the same context in which it will run.
 * **Relative Salesforce URLs**: Salesforce pages should use relative URLs, as code using absolute URLs for Salesforce pages will break in different environments.
 * **“If ... else if” should have “else” case**: Include a default case using an "else" statement at the end of "if" and "else if" clauses to handle all conditions and provide code clarity.

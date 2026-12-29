@@ -26,7 +26,7 @@ Organization reports can be scheduled to be generated and optionally emailed to 
 
 ### Download Scheduled Reports
 
-Generated reports can be download -
+Generated reports can be downloaded:
 
 1. From Job Schedules
    1. Click on the **`View Job Executions`** action item to view the reports generated.
@@ -44,7 +44,7 @@ Generated reports can be download -
 * Navigate to **`Organizations`** -> **`My Organizations`**
 * Click on `Report Downloads` action item.
 * Click on `Schedule Report` action item to schedule the report generation for the organization.
-*   `Download Report` action item will be enable once the report is generated<br>
+*   `Download Report` action item will be enabled once the report is generated<br>
 
     <figure><img src="../../../../.gitbook/assets/ind-org-reports.png" alt=""><figcaption></figcaption></figure>
 

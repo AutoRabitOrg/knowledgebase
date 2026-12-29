@@ -1,6 +1,6 @@
 # Raise a Service Request
 
-CodeScan enables you to create and manage support requests, also known as support tickets. [AutoRABIT Support Portal](https://support.autorabit.com/portal/en/home) allows you to create and manage your requests.
+CodeScan enables you to create and manage support requests, also known as support tickets. The [AutoRABIT Support Portal](https://support.autorabit.com/portal/en/home) allows you to create and manage your requests.
 
 If you're already logged in to CodeScan and want to submit a support ticket, follow these steps:
 

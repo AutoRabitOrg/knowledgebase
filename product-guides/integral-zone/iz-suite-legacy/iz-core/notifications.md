@@ -19,7 +19,7 @@ Notifications related to Organization
 
 | Event                                     | Description                                                                                |
 | ----------------------------------------- | ------------------------------------------------------------------------------------------ |
-| IZ Eye - On Org On Board                  | Event which will be triggered when a new Organization or Business Group is on boarded.     |
+| IZ Eye - On Org On Board                  | Event which will be triggered when a new Organization or Business Group is onboarded.     |
 | IZ Eye / Scan - On Mule App Scan          | Event which will be triggered when a Mule application is scanned.                          |
 | IZ Eye / Scan - On Mule Quality Gate Fail | Event which will be triggered when Quality Gate of a Mule application being scanned fails. |
 | IZ Eye / Scan - On API App Scan           | Event which will be triggered when an API application is scanned.                          |
@@ -31,7 +31,7 @@ Notifications related to Application
 
 | Event                                     | Description                                                                                |
 | ----------------------------------------- | ------------------------------------------------------------------------------------------ |
-| IZ Eye - On Org On Board                  | Event which will be triggered when a new Organization or Business Group is on- boarded.    |
+| IZ Eye - On Org On Board                  | Event which will be triggered when a new Organization or Business Group is onboarded.    |
 | IZ Eye / Scan - On Mule App Scan          | Event which will be triggered when a Mule application is scanned.                          |
 | IZ Eye / Scan - On Mule Quality Gate Fail | Event which will be triggered when Quality Gate of a Mule application being scanned fails. |
 | IZ Eye / Scan - On API App Scan           | Event which will be triggered when an API application is scanned.                          |

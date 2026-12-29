@@ -1,10 +1,10 @@
 # Replace
 
-**Replace** template replace an existing value in a picklist with a new value.
+**Replace** template replaces an existing value in a picklist with a new value.
 
-To create this template, follow the below steps:
+To create this template, follow the steps below:
 
-1. Login to your AutoRABIT account.
+1. Log in to your AutoRABIT account.
 2. Click on **Env. Pro.** module.
 3. Click on **Create New Template**.
 4. Go to the **Create** [**Unsupported Metadata Template**](https://knowledgebase.autorabit.com/docs/unsupported-metadata-templates) tab.
@@ -12,7 +12,7 @@ To create this template, follow the below steps:
 6. Select the **Replace** checkbox available under **Account Teams.**
 7. Click **Add**.
 8. On the next screen, a **Test Case Name** appears automatically by default. To add the custom test data, click on **Add** button.
-9. However, You'll need to add values to the auto-generated or custom test cases. To add the new values which you want to replace, follow these steps:
+9. However, you'll need to add values to the auto-generated or custom test cases. To add the new values which you want to replace, follow these steps:
    * Click on![](<../../../../../../.gitbook/assets/image (842).png>)icon.
    * **Value Changing From:** Enter the existing picklist value to be fetched.
    * **Value Changing To:** Enter the new picklist value to be changed.

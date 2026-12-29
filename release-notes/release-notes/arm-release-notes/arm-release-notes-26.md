@@ -404,7 +404,7 @@ Scheduled Deployments are now available by default to all ARM customers without 
 
 Users can schedule deployments for a future date, time, and time zone from the **Review & Deploy** screen and edit or cancel scheduled deployments from **Deployment History** before execution.
 
-Existing L1/L2 approval workflows, user permissions, and scheduled deployments remain unaffected. The **Deploy Now**functionality continues to work as before.
+Existing L1/L2 approval workflows, user permissions, and scheduled deployments remain unaffected. The **Deploy Now** functionality continues to work as before.
 
 {% embed url="https://knowledgebase.autorabit.com/product-guides/arm-1/arm-features/deployment/schedule-a-deployment" %}
 
@@ -418,7 +418,7 @@ Validation messages disappear as users provide valid inputs, and tooltips explai
 
 ### Mail Extensions – Required Field Validation (New UI) <a href="#mail-extensions-required-field-validation-new-ui" id="mail-extensions-required-field-validation-new-ui"></a>
 
-Enhanced required-field validation in the **Global Settings → My Account → Mail Extensions** workflow. Clicking **Save**now displays inline validation messages for all missing or invalid extension names and automatically scrolls to the first invalid field.
+Enhanced required-field validation in the **Global Settings → My Account → Mail Extensions** workflow. Clicking **Save** now displays inline validation messages for all missing or invalid extension names and automatically scrolls to the first invalid field.
 
 Validation messages disappear as users provide valid inputs, and tooltips explain why the **Add Extension** or **Save** button is disabled. Additionally, the underlying code has been refactored to improve maintainability without affecting existing Mail Extensions functionality.
 
@@ -430,7 +430,7 @@ Fixed an issue where the **Developer Productivity Dashboard** displayed dates ou
 
 ### CodeScan/SonarQube Configuration Validation Fix - New UI <a href="#codescan-sonarqube-configuration-validation-fix-new-ui" id="codescan-sonarqube-configuration-validation-fix-new-ui"></a>
 
-Fixed validation and Save button enablement issues in the **My Account → CodeScan/SonarQube Configuration**section.
+Fixed validation and Save button enablement issues in the **My Account → CodeScan/SonarQube Configuration** section.
 
 The **Baseline Branch** is now correctly validated as a mandatory field, and users can save the configuration by providing only the Scan Project and Baseline Branch. Salesforce Org and Repository remain optional and no longer prevent users from saving the configuration when left empty.
 
@@ -927,7 +927,7 @@ Validation messages disappear as fields are completed, providing a **smoother an
 
 #### Optimized Branch Baseline Processing with Queue Management
 
-Enhanced **Branch Baseline processing** by introducing a queue mechanism that limits the number of concurrent baseline operations(Two), preventing excessive server resource consumption and improving overall application stability.
+Enhanced **Branch Baseline processing** by introducing a queue mechanism that limits the number of concurrent baseline operations (two), preventing excessive server resource consumption and improving overall application stability.
 
 When the concurrent processing limit is reached, additional baseline requests are automatically **queued and processed as capacity becomes available**. Users can view and cancel queued requests, with support available in both **Classic and New UI**.
 
@@ -1221,7 +1221,7 @@ The Package Directory field is now optional, consistent with the Old UI, allowin
 
 #### Fixed Pull Request Creation After Successful SCA Refresh in EZ-Merge
 
-Resolved an issue where EZ-Merge failed to create a Pull Request after a previously failed Static Code Analysis (SCA)check passed upon refresh.
+Resolved an issue where EZ-Merge failed to create a Pull Request after a previously failed Static Code Analysis (SCA) check passed upon refresh.
 
 ARM now automatically initiates Pull Request creation when the refreshed SCA quality gate passes and the Create a Pull Request on Merged Changes option is enabled.
 
@@ -1271,7 +1271,7 @@ This fix prevents unnecessary duplicate executions and improves the reliability 
 
 Resolved an issue in the New UI where the Audit Log CSV download icon was missing under Deployment History > Audit Log, preventing users from downloading audit logs.
 
-ARM now displays the download icon and allows users to export audit logs in CSV format, following the same file naming convention and including the relevant audit data as the classic UI.
+ARM now displays the download icon and allows users to export audit logs in CSV format, following the same file naming convention and including the relevant audit data as the Classic UI.
 
 ***
 
@@ -1634,11 +1634,11 @@ With this fix, the Email Notification field is restored and displayed as **manda
 
 Resolved an issue where editing a Test Environment job repeatedly requested Salesforce organization and object data, leaving the page stuck in a loading state. Job initialization now runs only once and prevents duplicate requests. Users can open and edit Test Environment jobs normally. Automatic Timeout Status for Stalled Jobs
 
-Jobs that remain in progress for more than 24 hours are now automatically marked as **Timeout** when the status scheduler runs. This prevents outdated job statuses from remaining active indefinitely. The update applies across DataLoader Jobs, and Feature Management operations.
+Jobs that remain in progress for more than 24 hours are now automatically marked as **Timeout** when the status scheduler runs. This prevents outdated job statuses from remaining active indefinitely. The update applies across DataLoader Jobs and Feature Management operations.
 
 #### Correct Job Statuses Following Instance Restarts
 
-Jobs interrupted by an instance restart no longer remain indefinitely in an **In Progress** state. Interrupted jobs are now marked as **Aborted** or **Failed**, preventing stale records from blocking later processing. The correction covers DataLoader Jobs, and Feature Management activities.
+Jobs interrupted by an instance restart no longer remain indefinitely in an **In Progress** state. Interrupted jobs are now marked as **Aborted** or **Failed**, preventing stale records from blocking later processing. The correction covers DataLoader Jobs and Feature Management activities.
 
 #### Automatic Recovery of Stalled nCino and DataLoader Jobs
 
@@ -1883,7 +1883,7 @@ Options such as disabling workflows and validation rules and processing null val
 
 #### Create Pull Request for Merged Changes in ez-Merge – New Enhancement (New UI)
 
-Introduced the **Create Pull Request On Merged Changes** option in ez-Merge. When enabled, ARM applies the merged changes to a temporary branch, validates them, and creates a pull request targeting the selected destination branch instead of committing the changes directly.
+Introduced the **Create Pull Request On Merged Changes** option in EZ-Merge. When enabled, ARM applies the merged changes to a temporary branch, validates them, and creates a pull request targeting the selected destination branch instead of committing the changes directly.
 
 The option is available only when **Pre-validation Merge** is configured and supports all pull-request-enabled repositories. Pull request details and the URL are available in the new **Pull Request Creation** process log.
 
@@ -2013,7 +2013,7 @@ Fixed an issue in the Classic UI where **ALM Work Item** details were not correc
 
 #### Summary Side Panel Alignment Fix
 
-The Summary side pop-up in Dataloader Pro and DL Config now displays content with proper left alignment. This reduces unused blank space, improves readability, and helps prevent long values from appearing clipped at the right edge.
+The Summary side pop-up in DataLoader Pro and DL Config now displays content with proper left alignment. This reduces unused blank space, improves readability, and helps prevent long values from appearing clipped at the right edge.
 
 ***
 
@@ -2081,7 +2081,7 @@ Introduced an enhancement that automatically removes references to **deactivated
 
 #### External ID Mapping Persistence
 
-Addressed a DataLoader issue reported through Support Case, where saved custom **External ID** field mappings reverted after a browser refresh. The mapping now persists as expected, helping users retain intended source-to-destination field relationships across sessions.
+Addressed a DataLoader issue reported through a support case, where saved custom **External ID** field mappings reverted after a browser refresh. The mapping now persists as expected, helping users retain intended source-to-destination field relationships across sessions.
 
 ***
 
@@ -2121,7 +2121,7 @@ Fixed an issue where the **Baseline Revision** selection dialog retained the pre
 
 #### DataLoader Pro Job Visibility for Subusers (DevHub Orgs)
 
-Fixed an issue where Dataloader Pro jobs created by a subuser were not visible to the same subuser who created them. Jobs now correctly appear for both the creator (subuser) and admin users, ensuring consistent ownership-based visibility.
+Fixed an issue where DataLoader Pro jobs created by a subuser were not visible to the same subuser who created them. Jobs now correctly appear for both the creator (subuser) and admin users, ensuring consistent ownership-based visibility.
 
 ***
 
@@ -2473,7 +2473,7 @@ Fixed an issue in the New UI where an incorrect destructive-change confirmation 
 
 #### Dataloader Post-Activity Status Handling Fix
 
-Fixed an issue in CI Jobs where Dataloader post-activity processing could continue logging repeated status checks even after the Dataloader job had completed. Status handling has been improved to correctly recognize completion states and stop further polling, ensuring post-activity logs accurately reflect the final execution status.
+Fixed an issue in CI Jobs where DataLoader post-activity processing could continue logging repeated status checks even after the DataLoader job had completed. Status handling has been improved to correctly recognize completion states and stop further polling, ensuring post-activity logs accurately reflect the final execution status.
 
 **Impacted Area:**
 
@@ -3529,10 +3529,10 @@ CI Jobs
 **Release date:** 22 March 2026
 
 **Flexible Result File Downloads**\
-Users can now download Dataloader Pro job results in their preferred file format, making it easier to consume and share output data. This enhancement allows teams to align exports with their reporting standards or downstream tools without needing manual conversions after download.
+Users can now download DataLoader Pro job results in their preferred file format, making it easier to consume and share output data. This enhancement allows teams to align exports with their reporting standards or downstream tools without needing manual conversions after download.
 
 **Default Columns in Dataloader UI**\
-Default column configurations have been introduced and corrected across Dataloader Basic and Pro screens. Previously, no default view options were applied, forcing users to manually adjust columns each time they accessed a screen. With this fix, users now see a sensible default column set, improving usability and reducing setup time for common workflows.
+Default column configurations have been introduced and corrected across DataLoader Basic and Pro screens. Previously, no default view options were applied, forcing users to manually adjust columns each time they accessed a screen. With this fix, users now see a sensible default column set, improving usability and reducing setup time for common workflows.
 
 **Correct Status for Aborted DL Pro Jobs**\
 Aborted DL Pro jobs from the old UI now show an accurate status instead of incorrectly appearing as “Failed” in both the old and new interfaces. This fix improves the reliability of job status reporting, enabling teams to distinguish between genuine failures and intentional aborts, and to analyze actual failure trends more accurately.
@@ -3649,7 +3649,7 @@ EZ-Merge with CheckmarxOne SCA Validation
 
 #### #203270 – CI Job Validate Only Execution Fix
 
-Fixed an issue in **CI Jobs** where a queued job triggered with the **Validate Only** option executed as a **regular deployment**instead of validation. The issue occurred when multiple jobs were triggered and one entered the queue. The logic has been corrected to ensure queued jobs retain the **Validate Only** configuration and execute accordingly.
+Fixed an issue in **CI Jobs** where a queued job triggered with the **Validate Only** option executed as a **regular deployment** instead of validation. The issue occurred when multiple jobs were triggered and one entered the queue. The logic has been corrected to ensure queued jobs retain the **Validate Only** configuration and execute accordingly.
 
 **Impacted Areas**\
 CI Jobs with Deployment (Validate Only and Real Deployment) option
@@ -3852,7 +3852,7 @@ CI Jobs – Test Mapping Configuration (New UI)
 
 **Functional Impact Areas (QA)**\
 CI/CD – Run Tests Based on Changes\
-Test Mapping Management (New UI Only)\*\*
+Test Mapping Management (New UI Only)
 
 #### Rollback Log – Org Name Display Fix
 
@@ -3911,7 +3911,7 @@ The request handling has been updated to use the correct ID parameter, ensuring 
 EZ-Merge – ALM Integration
 
 **Functional Impact Areas (QA)**\
-EZ-Merge – ALM Work Items (New UI)\*\*
+EZ-Merge – ALM Work Items (New UI)
 
 #### Pagination Count & Record Display Fix
 
@@ -3958,7 +3958,7 @@ Fixed an issue where the selected Smart Commit pattern and enabled Webhook setti
 
 The issue was caused by null values overwriting existing records in the database during update operations. The update logic has been modified to prevent null fields from overriding saved configurations, ensuring selections are retained correctly.
 
-**Impacted Areas:** ALM Configuration Updation
+**Impacted Areas:** ALM Configuration Update
 
 #### Default Branch Not Updated After Deletion via Sync Branches
 
@@ -3969,7 +3969,7 @@ When the default branch was removed, the system failed to promote the last-used 
 The implementation introduces a streamlined default-branch update flow (without unnecessary workspace creation) and consolidates common logic to avoid duplication.
 
 **Impacted Areas:**\
-Branch Management (Sync Branches), Branch Creation, Registration, Deletion, and Updation
+Branch Management (Sync Branches), Branch Creation, Registration, Deletion, and Update
 
 #### Default Branch Not Reflected in UI After Sync (New UI)
 
@@ -4044,7 +4044,7 @@ Fixed a UI issue where increasing workspace storage from the **Super Admin** acc
 
 The calculation logic for available storage has been corrected in the Super Admin → Workspace Management UI to ensure accurate storage metrics are shown.
 
-**Impacted Areas :** Super Admin → Workspace Management
+**Impacted Areas:** Super Admin → Workspace Management
 
 **Support Case: #177966**
 

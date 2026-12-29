@@ -6,7 +6,7 @@ Squashing lets you tidy up the commit history of a branch when accepting a merge
 
 ### When to Squash? <a href="#when-to-squash" id="when-to-squash"></a>
 
-For instance, you may have worked on a project and generated plenty of commits for your reference. At some point, you will surely want to commit and consequently merge your work to the master branch. This is one instance when you need to squash all the commits into one so that all the previous as well the current commits are merged into one.
+For instance, you may have worked on a project and generated plenty of commits for your reference. At some point, you will surely want to commit and consequently merge your work to the master branch. This is one instance when you need to squash all the commits into one so that all the previous as well as the current commits are merged into one.
 
 ### What happens when you squash commits? <a href="#what-happens-when-you-squash-commits" id="what-happens-when-you-squash-commits"></a>
 
@@ -43,7 +43,7 @@ Date:   Sun Feb 6 14:34:35 2022 +0530
     4th commit
 ```
 
-Here we want to squash the fifth, sixth, and seventh commit and create a new commit on top of commit 64710 (lets name it as target).
+Here we want to squash the fifth, sixth, and seventh commits and create a new commit on top of commit 64710 (let's call it the target).
 
 **After Squash:**
 

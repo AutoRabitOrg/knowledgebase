@@ -2,7 +2,7 @@
 
 ## About Data Archive <a href="#about-data-archive" id="about-data-archive"></a>
 
-Data archives can be thought of as a data repository for infrequently accessed, but still readily available data. In [AutoRABIT Vault](https://www.autorabit.com/products/vault-data-backup-recovery/), data archive is all about moving the unwanted data components from your Salesforce Org and freeing up the space for new data. This data is safely stored for future use. In a nutshell, AutoRABIT Vault makes archiving [Salesforce data](https://www.autorabit.com/blog/how-to-backup-salesforce-data/) and backup simple, productive, and intuitive.
+Data archives can be thought of as a data repository for infrequently accessed, but still readily available data. In [AutoRABIT Vault](https://www.autorabit.com/products/vault-data-backup-recovery/), data archive is all about moving the unwanted data components from your Salesforce Org and freeing up the space for new data. This data is safely stored for future use. AutoRABIT Vault makes archiving [Salesforce data](https://www.autorabit.com/blog/how-to-backup-salesforce-data/) and backup simple, productive, and intuitive.
 
 ## Why Is Archival Important? <a href="#why-is-the-archival-important" id="why-is-the-archival-important"></a>
 
@@ -14,7 +14,7 @@ Data archives can be thought of as a data repository for infrequently accessed, 
 
 ### **Overview**
 
-This article explains how to understand an archival job’s **"Ready to Archive"** status and guides enabling notifications before deleting records in Salesforce. Ensuring these settings are correctly configured is essential to avoid accidental data loss and track your archival jobs' status.
+This article explains how to understand an archival job’s **"Ready to Archive"** status and how to enable notifications before records are deleted in Salesforce. Ensuring these settings are correctly configured is essential to avoid accidental data loss and track your archival jobs' status.
 
 ### **Understanding the "Ready to Archive" Status**
 

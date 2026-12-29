@@ -2,11 +2,11 @@
 
 ### What is Git? <a href="#what-is-git" id="what-is-git"></a>
 
-**Git** is the world's most popular version control system. Version control allows you to maintain a history of changes to text files (such as a codebase) over time, tracking what changes were made, by whom, at what time, and for what purpose. Projects in Git are organized into repositories: a collection of files and changes to those files over time. Git is a distributed version control system, meaning that the main repository can be cloned (for example to a developer's laptop) and changes from multiple developers can be merged and pushed to a shared central repository.
+**Git** is the world's most popular version control system. Version control allows you to maintain a history of changes to text files (such as a codebase) over time, tracking what changes were made, by whom, at what time, and for what purpose. Projects in Git are organized into repositories: a collection of files and changes to those files over time. Git is a distributed version control system, meaning that the main repository can be cloned (for example, to a developer's laptop) and changes from multiple developers can be merged and pushed to a shared central repository.
 
 ### What is a Git host? <a href="#what-is-a-git-host" id="what-is-a-git-host"></a>
 
-A Git host is a service provider who hosts Git repositories. Git hosts may be on the cloud or in corporate, on-premises infrastructure. A Git host provides a central place for teams to synchronize their changes, provides a central backup of the Git repository, and provides other services such as APIs, a user interface, and the ability to create merge requests (aka pull requests). There are many Git hosts. The most popular ones are:
+A Git host is a service provider that hosts Git repositories. Git hosts may be on the cloud or in corporate, on-premises infrastructure. A Git host provides a central place for teams to synchronize their changes, provides a central backup of the Git repository, and provides other services such as APIs, a user interface, and the ability to create merge requests (aka pull requests). There are many Git hosts. The most popular ones are:
 
 * GitHub
 * Bitbucket
@@ -27,7 +27,7 @@ Before registering Git with ARM, there are some prerequisites.
 
 ### Store your Git credential in ARM <a href="#store-your-git-credential-in-arm" id="store-your-git-credential-in-arm"></a>
 
-This is an initial step in storing your user's credentials (usually a username, password, or token) in ARM. Some Git hosts like GitHub no longer support basic authentication using a username and password. You must now authenticate using an **API token**, such as an **OAuth** access token, GitHub App installation access token, or personal access token.
+This is an initial step in storing your user credentials (usually a username, password, or token) in ARM. Some Git hosts like GitHub no longer support basic authentication using a username and password. You must now authenticate using an **API token**, such as an **OAuth** access token, GitHub App installation access token, or personal access token.
 
 1. Log in to your ARM account.
 2. Hover your mouse over the **`Settings`** module and click on the **`Credentials`** tab.
@@ -67,15 +67,15 @@ To set up a Git repository, follow the steps below:
     <figure><img src="../../../../../../.gitbook/assets/vcrepo-03-register-repository.png" alt=""><figcaption></figcaption></figure>
 5. Enter the name of the repository to display it locally.
 6. Paste the **`Repository URL`** from your Git host.
-7. Choose the correct user's **`Credentials`** from the list. To create new credentials, click on the \*\*`+`\*\*icon.
+7. Choose the correct user's **`Credentials`** from the list. To create new credentials, click the **`+`** icon.
 
 {% hint style="info" %}
 **Note:** Click **Test Connection** to check if the connection has been authenticated or not. A success message is displayed after the authentication is completed.
 {% endhint %}
 
 9. The **`Default Branch`** selection will be in disabled mode by default. Click the icon to fetch and list all the available branches on your remote repository.
-10. Select one of the default branches from the list. Note:Ensure the default branch is available in your remote repository with some files committed to it. If no file is available, create a README.txt file and add it to the repository.
-11. Once the registration is done, you can find the newly added repository on **`Repositories`** home page.
+10. Select one of the default branches from the list. Note: Ensure the default branch is available in your remote repository with some files committed to it. If no file is available, create a README.txt file and add it to the repository.
+11. Once the registration is done, you can find the newly added repository on the **`Repositories`** home page.
 12. The Sync button on the Branches tab allows you to view branches that are no longer available in your version control repositories but are still visible in the ARM application, and you can delete them from the ARM application as well.\
     <br>
 
@@ -128,4 +128,4 @@ This section guides you through creating your personal access token directly on 
 
     ![Click the Copy icon to copy the token to your clipboard](<../../../../../../.gitbook/assets/unknown (20).webp>)
 10. Use the copied token as a password for creating/updating the credential in ARM.
-11. Once updated, please use the same credential to authenticate the GIT.Important Note:Treat your tokens like passwords and keep them secret. When working with the API, use tokens as environment variables instead of hardcoding them into your programs.
+11. Once updated, please use the same credential to authenticate with GIT. **Important Note:** Treat your tokens like passwords and keep them secret. When working with the API, use tokens as environment variables instead of hardcoding them into your programs.

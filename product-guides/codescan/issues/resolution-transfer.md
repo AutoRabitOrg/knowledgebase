@@ -67,4 +67,4 @@ You can stop a run at any point. Issues that had already moved stay moved.
 
 The CSV report has one row per issue: its resolution type, whether the transfer succeeded, and the reason if it did not. Reports are kept for 90 days after the run. Download any report you need for longer. After 90 days only the run summary remains.
 
-If something in a report is unclear, kindly contact Support support@autorabit.com with the project names, the branches and the time of the run.
+If something in a report is unclear, contact Support at support@autorabit.com with the project names, the branches and the time of the run.

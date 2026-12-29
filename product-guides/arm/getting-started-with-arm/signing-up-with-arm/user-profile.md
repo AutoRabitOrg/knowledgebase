@@ -25,7 +25,7 @@ The **`My Projects`** section will list all the projects that you have created o
 
 ### My Roles <a href="#my-roles" id="my-roles"></a>
 
-The **`My Roles`** displays the list of roles assigned to the user. If you have admin roles and permission, you can perform all the tasks an administrator can perform and access all modules within ARM.
+The **`My Roles`** section displays the list of roles assigned to the user. If you have admin roles and permission, you can perform all the tasks an administrator can perform and access all modules within ARM.
 
 ### About Skip Mappings
 
@@ -44,19 +44,19 @@ NOTE:
 2. Then, the sub-users can view the mapped Salesforce Orgs in the EZ Commit screen once the user is added.
 {% endhint %}
 
-View the **`Salesforce Orgs`** assigned to you, or you have permission to view.
+View the **`Salesforce Orgs`** assigned to you or that you have permission to view.
 
 <figure><img src="../../../../.gitbook/assets/image (227).png" alt=""><figcaption></figcaption></figure>
 
 ### My Version Control Mappings <a href="#my-version-control-mappings" id="my-version-control-mappings"></a>
 
-View the Version Control Repositories here based on the Salesforce Orgs selected in the **My Salesforce Orgs** section. Map the required repositories by choosing the correct **`Credential`** from the drop-down field. Click **`Test Connection`** to determine whether the connection has been authenticated or not.
+View the Version Control Repositories here based on the Salesforce Orgs selected in the **My Salesforce Orgs** section. Map the required repositories by choosing the correct **`Credential`** from the drop-down field. Click **`Test Connection`** to determine whether the connection has been authenticated.
 
 <figure><img src="../../../../.gitbook/assets/image (228).png" alt=""><figcaption></figcaption></figure>
 
 ### My ALM Mappings <a href="#my-alm-mappings" id="my-alm-mappings"></a>
 
-Under **`My ALM Mappings`** section, you can map your ALM using your credentials or **`Re-Authenticate`** Jira ALMs configured with OAuth access.
+Under the **`My ALM Mappings`** section, you can map your ALM using your credentials or **`Re-Authenticate`** Jira ALMs configured with OAuth access.
 
 <figure><img src="../../../../.gitbook/assets/image (229).png" alt=""><figcaption></figcaption></figure>
 
@@ -87,7 +87,7 @@ The next step is to map your profile with the Version Control system you will be
 
 <figure><img src="../../../../.gitbook/assets/image (234).png" alt=""><figcaption></figcaption></figure>
 
-4. Next, Scroll down to **`My Version Control Mappings`**.
+4. Next, scroll down to **`My Version Control Mappings`**.
 5. Select the **`Repository`** and assign the user.
 
 <figure><img src="../../../../.gitbook/assets/image (235).png" alt=""><figcaption></figcaption></figure>

@@ -22,15 +22,15 @@ The retrieved data is then deployed to the destination environment based on the 
 
 3. On the next screen, give the process a **name** and a brief **description**.
 4. In the **SOURCE** section, select **Deployment From** as **Template using Salesforce Org**.
-5. Select the template **Feature Type** i.e, Standard or Community Template.
-6. Select your **Template** and its **Version** of it.
+5. Select the template **Feature Type** i.e., Standard or Community Template.
+6. Select your **Template** and its **Version**.
 7. Select your **Source Salesforce Org**.
 8. The object configuration section will render the selected objects and apply filters and mappings based on your template selection.
 
 <figure><img src="../../../../../.gitbook/assets/image (1155).png" alt=""><figcaption></figcaption></figure>
 
-9. Choose your **Destination Environment**. It can be your target salesforce org or commit to your version control branch.
-10. To deploy into a salesforce org, select the **Deploy To** checkbox and choose your **Destination Org**. To commit to a branch, select the **Commit To** box, enter your **Repository/Branch** details, and **comment** (if any).
+9. Choose your **Destination Environment**. It can be your target Salesforce org or commit to your version control branch.
+10. To deploy into a Salesforce org, select the **Deploy To** checkbox and choose your **Destination Org**. To commit to a branch, select the **Commit To** box, enter your **Repository/Branch** details, and **comment** (if any).
 
 <figure><img src="../../../../../.gitbook/assets/image (1156).png" alt=""><figcaption></figcaption></figure>
 
@@ -58,7 +58,7 @@ In this section, you can use an external ID in place of a related record's Sales
 {% hint style="info" %}
 **Important Note:** (About Applied Mappings):
 
-1. Since the source for Deployment via **Template** or **Version Control** is a CSV file rather than a Salesforce Org, all fields, regardless of the External ID supported, will be fetched and displayed in the **Source** column. However, the relevant fields will be shown under the Destination column since the target org is a salesforce org.
+1. Since the source for Deployment via **Template** or **Version Control** is a CSV file rather than a Salesforce Org, all fields, regardless of the External ID supported, will be fetched and displayed in the **Source** column. However, the relevant fields will be shown under the Destination column since the target org is a Salesforce org.
 2. AutoRABIT External ID fields are not supported for the **Upsert** operation.
 {% endhint %}
 
@@ -93,9 +93,9 @@ For deploying to the destination org, you will find the list of deployment crite
 
 **Deployment Filters**
 
-1. **Disable Workflow Rules:** This option will deactivate the workflow rules associated with objects part of the deployment
-2. **Disable Validation Rules:** This option will deactivate the validation rules associated with objects part of the deployment
-3. **Insert/update with Null Values:** This will either insert or update record field values with null in the destination org (if the value is null in the source org)
+1. **Disable Workflow Rules:** This option will deactivate the workflow rules associated with objects that are part of the deployment.
+2. **Disable Validation Rules:** This option will deactivate the validation rules associated with objects that are part of the deployment.
+3. **Insert/update with Null Values:** This will either insert or update record field values with null in the destination org (if the value is null in the source org).
 4.  **Use UTF-8 file encoding for file read and write operations:** Use UTF-8 as the internal representation of strings. Text is transcoded from the local encoding to UTF-8 when data is written to or read from a file. UTF-8 must be enabled if your data exclusively contains English alphabets. UTF-8 must be disabled if your data contains non-English alphabets. UTF-8 should be enabled by default in accordance with Salesforce.
 
     <figure><img src="../../../../../.gitbook/assets/Feature Deployment - Via Temp Using SF ORG.png" alt=""><figcaption></figcaption></figure>

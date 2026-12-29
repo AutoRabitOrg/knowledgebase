@@ -2,7 +2,7 @@
 
 A metric profile comprises a set of rules that are employed to calculate/gather the metrics of an application. To view the list of available Metric Profiles -
 
-1.  Navigate to **`Metric Profiles`** and select the language specific profile. Eg: Mule Metric Profiles, API Metric Profiles\
+1.  Navigate to **`Metric Profiles`** and select the language-specific profile. E.g.: Mule Metric Profiles, API Metric Profiles\
     &#x20;
 
     <figure><img src="../../../../../.gitbook/assets/metric-profile.png" alt=""><figcaption></figcaption></figure>

@@ -20,7 +20,7 @@ Confirm the target Salesforce environment and the user accounts that will be use
 * Use a Salesforce account with sufficient access to install the package and update Setup settings.
 * Identify the Salesforce user that will act as the AutoRABIT integration user.
 * Decide which authentication flow you will use for the inbound connection (Client Credentials, Authorization Code and Credentials, or JWT Bearer) — this determines whether the integration user needs the AutoRABIT Setup User permission set or just their existing Profile added to Selected Profiles.
-* Confirm that the customer has a valid Guard license enabled.
+* Confirm that your organization has a valid Guard license enabled.
 
 {% hint style="warning" %}
 **Environment choice:** The AppExchange flow is different for Production/Developer organizations and Sandboxes. Follow only the path that matches the org you are configuring.
@@ -275,7 +275,7 @@ From Setup, open “External Client App Manager”. The External Client App (ECA
 Use this flow only when you specifically need a non-interactive, application-level connection. Read the security note below before enabling it.
 
 {% hint style="info" %}
-**Where do the client ID and client secret come from?:** These values are entered in the Outbound Connection, completed in Section 6 above. Refer to Section 6 if you still need to obtain and enter them before continuing here.
+**Where do the client ID and client secret come from?** These values are entered in the Outbound Connection, completed in Section 6 above. Refer to Section 6 if you still need to obtain and enter them before continuing here.
 {% endhint %}
 
 #### 1. Enable the flow on the External Client App
@@ -327,7 +327,7 @@ Check “I understand that Client Credentials uses application-level credentials
 This is the flow most orgs already use, and matches the default behavior of the AutoRABIT Connector. Before you can turn this flow on in System Connections, the AutoRABIT External Client App (ECA) must have Guest User access enabled. Complete the ECA setup steps below first, then continue to the System Connections steps that follow.
 
 {% hint style="info" %}
-**Where do the client ID and client secret come from?:** These values are entered in the Outbound Connection, completed in Section 6 above. Refer to Section 6 if you still need to obtain and enter them before continuing here.
+**Where do the client ID and client secret come from?** These values are entered in the Outbound Connection, completed in Section 6 above. Refer to Section 6 if you still need to obtain and enter them before continuing here.
 {% endhint %}
 
 #### 1. Open the AutoRABIT External Client App
@@ -377,7 +377,7 @@ After you click Allow, Salesforce returns you to System Connections and Inbound 
 JWT Bearer Flow authorizes AutoRABIT to act as a specific Salesforce user without an interactive sign-in. Before you can turn this flow on in System Connections, the AutoRABIT External Client App (ECA) itself must be configured to permit it. Complete the ECA setup steps below first, then continue to the System Connections steps that follow.
 
 {% hint style="info" %}
-**Where do the client ID and client secret come from?:** These values are entered in the Outbound Connection, completed in Section 6 above. Refer to Section 6 if you still need to obtain and enter them before continuing here.
+**Where do the client ID and client secret come from?** These values are entered in the Outbound Connection, completed in Section 6 above. Refer to Section 6 if you still need to obtain and enter them before continuing here.
 {% endhint %}
 
 {% hint style="warning" %}
@@ -470,7 +470,7 @@ Return to the AutoRABIT Connector app and open Configuration → System Connecti
 
 #### 10. Choose the Salesforce user
 
-In the Username field, search for and select the SAME Salesforce user whose Profile you added to Selected Profiles in step 6.
+In the Username field, search for and select the same Salesforce user whose Profile you added to Selected Profiles in step 6.
 
 <figure><img src="../../../.gitbook/assets/autorabit-connector-searching-selecting-integration-user-under-jwt-d75e36.jpg" alt="Searching for and selecting the integration user under JWT Bearer Flow — the same user (“TEST Team”) whose profile was added to Selected Profiles."><figcaption><p><em>Figure 57. Searching for and selecting the integration user under JWT Bearer Flow — the same user (“TEST Team”) whose profile was added to Selected Profiles.</em></p></figcaption></figure>
 
@@ -670,7 +670,7 @@ With the correct org selected, click “Add Org”.
 
 ## 10. Completion Checklist
 
-Before handing the configuration over for use, verify each item below.
+Before you start using the integration, verify each item below.
 
 - [ ] AutoRABIT package installation completed successfully in the intended Salesforce org.
 - [ ] Required OAuth settings are enabled in Salesforce Setup.

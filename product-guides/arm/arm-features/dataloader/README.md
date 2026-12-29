@@ -33,7 +33,7 @@ ARM **DataLoader** allows you to configure your data loading operations in conve
 * History of dataloading operations: The results are retained for future reference.
 * Supports owner ID transfer
 * Supports user lookup transfer
-* Supports chatter data migration
+* Supports Chatter data migration
 * Preserves the parent-child relationship
 
 ### Salesforce/ARM DataLoader Comparison Matrix <a href="#salesforcearm-dataloader-comparison-matrix" id="salesforcearm-dataloader-comparison-matrix"></a>
@@ -52,4 +52,4 @@ ARM **DataLoader** allows you to configure your data loading operations in conve
 | Ease of admin                   | Supports results download                                      | User-friendly results data, downloadable in CSV format                                  | User-friendly Object and results data, downloadable in CSV format                                                                                                              |
 | Grouping of jobs                | Does not support job grouping                                  | The user can group sets of DataLoader jobs                                              | The user can group sets of DataLoader jobs                                                                                                                                     |
 | Masking rules                   | Limited masking rules                                          | Multiple masking rules                                                                  | Multiple masking rules                                                                                                                                                         |
-| Data migration                  | Slower data migration                                          | Much faster data migration using ARM external ID, which also helps eliminate duplicates | Much faster data migration using ARM external ID, which also helps eliminate duplicate                                                                                         |
+| Data migration                  | Slower data migration                                          | Much faster data migration using ARM external ID, which also helps eliminate duplicates | Much faster data migration using ARM external ID, which also helps eliminate duplicates                                                                                         |

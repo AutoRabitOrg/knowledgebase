@@ -80,7 +80,7 @@ NOTE: All CodeScan versions 24.0.8 and prior are compatible with the SonarQube v
 
 </details>
 
-At [SonarSource.com](https://www.sonarsource.com/), find the latest compatible version with the CodeScan version you are using.
+At [SonarSource.com](https://www.sonarsource.com/), find the latest version that is compatible with the CodeScan version you are using.
 
 ## CodeScan Downloads & Compatibility Chart
 
@@ -157,7 +157,7 @@ The default System Admin credentials are _**admin/admin**_:
 <figure><img src="../../../.gitbook/assets/image (449).png" alt=""><figcaption></figcaption></figure>
 
 3. Click **Save**.
-4. You have successfully completed the **CodeScan self-hosted integration**. See the instructions below on how to integrate this to ARM.
+4. You have successfully completed the **CodeScan self-hosted integration**. See the instructions below on how to integrate this with ARM.
 
 ## CodeScan Self-Hosted + ARM Integration <a href="#codescan-onpremise-arm-integration" id="codescan-onpremise-arm-integration"></a>
 
@@ -250,7 +250,7 @@ For more instructions on setting up the **SonarQube™ ant plugin**, see [https:
 5.  Set **salesforce.username**, **salesforce.password** and **salesforce.url** to your Salesforce **username/password**. Your Salesforce token must also be appended to the end of your **salesforce.password** parameter.\
     **For example:** `salesforce.password=passwordtoken`.<br>
 
-    > Setting your _Salesforce username_, _password_, and _URL_ is unnecessary if you want to analyze static content. Please use a system administrator user profile for this otherwise you may experience strange errors when downloading the code or executing tests.
+    > Setting your _Salesforce username_, _password_, and _URL_ is unnecessary if you want to analyze static content. Please use a system administrator user profile for this; otherwise, you may experience strange errors when downloading the code or executing tests.
 6. Open a command prompt and navigate into _**`/runner/my-project`**_
 7.  Run the following command:
 

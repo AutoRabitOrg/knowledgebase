@@ -108,7 +108,7 @@ Browsers Supported:
 
 Developers must select the appropriate baseline branch to compare against. If they don't, a new branch will be created, which causes problems.
 
-Admins can configure the default baseline branches for CodeScan and SonarQube SCA plugins in the **`Admin settings`** section. This resolves the confusion developers previously faced when selecting baseline branches for SCA and. It also helps Admins control the default baseline branches.\
+Admins can configure the default baseline branches for CodeScan and SonarQube SCA plugins in the **`Admin settings`** section. This resolves the confusion developers previously faced when selecting baseline branches for SCA. It also helps Admins control the default baseline branches.\
 <br>
 
 ![](../../../../../.gitbook/assets/admin-settings-09-codescan-sonarqube-config.png)
@@ -202,10 +202,10 @@ Select the **`User criteria based Review Process`** checkbox to enable the merge
 
 * **`Enable file comparison reports:`** When selected, this generates a code difference report on completion of the merge operation.
 * **`Should pass validation criteria for Static Code Analysis:`** Select this checkbox to run one or more SCA tools to identify potential software quality issues before the code moves to production.
-* **`Should pass mock Deployment:`** This allows the users to perform a validation deployment before committing the changes. If the deployment is successful, the commit is executed. This option only permits the merge operation to proceed if the deployment is successfully validated. Here, you need to specify the code coverage percentage, beyond which allows proceeding for validation deployment, or else the deployment fails.What is a Code Coverage Report?The code coverage report details the apex tests run, the classes covered, and the failed assertions. It also provides a percentage of the code covered by the test execution.
+* **`Should pass mock Deployment:`** This allows the users to perform a validation deployment before committing the changes. If the deployment is successful, the commit is executed. This option only permits the merge operation to proceed if the deployment is successfully validated. Here, you need to specify the code coverage percentage, beyond which allows proceeding for validation deployment, or else the deployment fails. What is a Code Coverage Report? The code coverage report details the apex tests run, the classes covered, and the failed assertions. It also provides a percentage of the code covered by the test execution.
 * **`Disable Merge Self Approval:`** This option allows the Admin to prevent users who have committed to a merge request from approving it.
 * **`Auto commit on Approval:`** This option allows developers to work on their feature branches, and after review (approval), it gets automatically committed to the trunk. View the commit revision information when you click the Revisions link.
-* **`Enable Merge Approver:`** Enables the pprover to perform enforced code review by requiring specified people to approve a merge request before it can be unblocked for merging. Please set the number of necessary approvers before open merge requests can be merged under the **`Approval Levels`** drop-down box. The minimum approval level can be 1.
+* **`Enable Merge Approver:`** Enables the approver to perform enforced code review by requiring specified people to approve a merge request before it can be unblocked for merging. Please set the number of necessary approvers before open merge requests can be merged under the **`Approval Levels`** drop-down box. The minimum approval level can be 1.
 * **`Auto approve on merge validation success:`** If all the criteria selected under **`Enable criteria based Review Process`** are successfully validated, selecting this checkbox will automatically approve the merge. The merge will appear to have been approved by ARM. If the user has selected multiple approver levels, both levels will automatically be approved upon successful validation.
 * **`Notify All Criteria Overwrites To:`** The email address(es) specified here will receive an overwrite email notification every time the user tries to overwrite the evaluation criteria set in the **`Merge Settings`** section and tries to merge the files to a branch.
 
@@ -274,7 +274,7 @@ A permission set is a collection of settings and permissions that give users acc
 
 **Create a Profile or Permission Set permissions**
 
-Create permission sets to grant access among logical groupings of users, regardless of their primary job function. For example, if you have an Inventory custom object in your org. Many users need **Read** access to this object, and fewer users need **Edit** access. You can create a permission set that grants **Read** access and assign it to the appropriate users. You can then create another permission set that gives **Edit** access to the Inventory object and assign it to the other group of users.
+Create permission sets to grant access among logical groupings of users, regardless of their primary job function. For example, suppose you have an Inventory custom object in your org. Many users need **Read** access to this object, and fewer users need **Edit** access. You can create a permission set that grants **Read** access and assign it to the appropriate users. You can then create another permission set that gives **Edit** access to the Inventory object and assign it to the other group of users.
 
 1. Click the **`New`** button.
 2. Select the **`Salesforce Org`**.
@@ -318,11 +318,11 @@ Vlocity Version Supported: v1.17.1
    * **`Auto Update Settings:`** This option ensures you have the latest Data Pack settings before each export and deployment. This check is quick, and we recommend that you allow it.
    * **`Separate Matrix Versions:`** Add the ability to export matrix versions separately.
    * **`Local Compilation:`** To perform a local compilation of **`FlexCard`** and **`OmniScript`** metadata types, select this checkbox and enter the **`Access Key`** of Vlocity's private NPM repository to load the OmniStudio LWC compiler and deploy the compiled objects.\
-     NoteIf you do not have the NPM repository Access Key, you can request one from your Vlocity customer representative at [_https://repo.vlocity.com/repository/vlocity-public/_](https://repo.vlocity.com/repository/vlocity-public/), by filing a support case with the subject **Request for Access Key to Vlocity's Private NPM Repository**.
-   * **`MaxDepth:`** MaxDepth decides the level of dependencies that will be executed while fetching and committing vlocity components. By default, MaxDepth is set to **`-1`**.
-     1. When MaxDepth Values is set to **`-1`** means, it will execute all-level dependencies of selected data pack record
-     2. When MaxDepth Values is set to **`0`** means, it will execute only selected data pack record and
-     3. When MaxDepth Values is set to **`1`** means, it will execute only first-level dependencies of the selected data pack record.
+     Note: If you do not have the NPM repository Access Key, you can request one from your Vlocity customer representative at [_https://repo.vlocity.com/repository/vlocity-public/_](https://repo.vlocity.com/repository/vlocity-public/), by filing a support case with the subject **Request for Access Key to Vlocity's Private NPM Repository**.
+   * **`MaxDepth:`** MaxDepth decides the level of dependencies that will be executed while fetching and committing Vlocity components. By default, MaxDepth is set to **`-1`**.
+     1. When the MaxDepth value is set to **`-1`**, it will execute all-level dependencies of the selected data pack record.
+     2. When the MaxDepth value is set to **`0`**, it will execute only the selected data pack record.
+     3. When the MaxDepth value is set to **`1`**, it will execute only first-level dependencies of the selected data pack record.
    *   **`Data Pack Types:`** This gives you an option to choose your specific Vlocity components that will be committed to your destination org/branch.<br>
 
        <figure><img src="../../../../../.gitbook/assets/admin-settings-14-vlocity.png" alt=""><figcaption></figcaption></figure>

@@ -162,7 +162,7 @@ Close Job Details to return to Replicate History. The row action icons provide a
 
 Select Info for the required entry. The Replicate Info window opens with the Info tab, displaying the replication label and the configuration options used for the execution.
 
-<figure><img src="../../../../.gitbook/assets/image (5478).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/vault-replicate-history-info.png" alt=""><figcaption></figcaption></figure>
 {% endstep %}
 
 {% step %}

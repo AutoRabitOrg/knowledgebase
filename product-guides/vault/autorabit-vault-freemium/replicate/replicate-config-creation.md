@@ -169,7 +169,7 @@ After saving, the **Replicate Config** page displays the configuration in the li
 
 _Saved Replicate Config list_
 
-<figure><img src="../../../../.gitbook/assets/image (5444).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/vault-replicate-config-info.png" alt=""><figcaption></figcaption></figure>
 
 _Replicate Config information_
 
@@ -193,7 +193,7 @@ _Replicate Config details_
 
 _Additional configuration details_
 
-<figure><img src="../../../../.gitbook/assets/image (5450).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/vault-replicate-config-info-close.png" alt=""><figcaption></figcaption></figure>
 
 _Delete Replicate Config confirmation_
 

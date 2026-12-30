@@ -167,7 +167,7 @@ _Info action in the Restore Jobs table_
 
 Restore Info displays the backup labels and restore settings, including validation rules, workflows, triggers, flows, Bulk API mode, failed-record handling, duplicate-record handling, blank-value handling, and email notifications.
 
-<figure><img src="../../../.gitbook/assets/image (5521).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/vault-restore-info.png" alt=""><figcaption></figcaption></figure>
 
 _Restore Info details_
 

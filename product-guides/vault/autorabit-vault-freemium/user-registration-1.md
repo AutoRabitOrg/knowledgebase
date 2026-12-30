@@ -51,11 +51,11 @@ Registration form and regional selection
 
 Registration form and regional selection
 
-<figure><img src="../../../.gitbook/assets/4 (26).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/vault-registration-region.png" alt=""><figcaption></figcaption></figure>
 
 Registration form and regional selection
 
-<figure><img src="../../../.gitbook/assets/5 (26).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/vault-registration-sign-up.png" alt=""><figcaption></figcaption></figure>
 
 ## Reviewing and Accepting the Agreement
 
@@ -83,7 +83,7 @@ AutoRABIT Vault sends a verification email after the registration request is sub
 
 Verification email containing the login OTP
 
-![](<../../../.gitbook/assets/Unknown image (564)>)
+![](<../../../.gitbook/assets/vault-registration-otp-email.png>)
 
 OTP verification screen
 
@@ -127,7 +127,7 @@ AutoRABIT Vault usage and trial limits can be monitored from the AutoRABIT Vault
 
 Activation email showing access details
 
-![](<../../../.gitbook/assets/Unknown image (566)>)
+![](<../../../.gitbook/assets/vault-registration-welcome-email.png>)
 
 Activation email showing free trial limits
 

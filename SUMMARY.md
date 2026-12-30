@@ -1346,6 +1346,7 @@
       * [Copy of Archiving Your Salesforce Data](product-guides/vault/vault-features/archive/archiving-your-salesforce-data-1.md)
       * [Parent-Child Record Archival](product-guides/vault/vault-features/archive/parent-child-record-archival.md)
       * [Retry Failed Records](product-guides/vault/vault-features/archive/retry-failed-records.md)
+      * [Archiving Records with Unsupported Child Objects](product-guides/vault/vault-features/archive/archiving-records-with-unsupported-child-objects.md)
     * [Backup](product-guides/vault/vault-features/backup/README.md)
       * [Start the Backup](product-guides/vault/vault-features/backup/start-the-backup.md)
       * [Schedule a Backup](product-guides/vault/vault-features/backup/schedule-a-vault-backup.md)

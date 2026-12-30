@@ -108,4 +108,4 @@ Run the following command to generate a new SSH key pair:
 
 
 
-**You're All Set!** Once your SSH connection is validated, your repository will be securely linked to AutoRABIT, allowing you to perform CI/CD operations seamlessly. If you need further assistance, please contact the AutoRABIT Support Team ([support@autorabbit.com](mailto:support@autorabbit.com)).&#x20;
+**You're All Set!** Once your SSH connection is validated, your repository will be securely linked to AutoRABIT, allowing you to perform CI/CD operations seamlessly. If you need further assistance, please contact the AutoRABIT Support Team ([support@autorabit.com](mailto:support@autorabit.com)).&#x20;

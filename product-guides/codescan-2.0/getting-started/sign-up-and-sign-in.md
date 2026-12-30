@@ -1,4 +1,6 @@
 ---
+hidden: true
+noIndex: true
 description: >-
   How to create a CodeScan account and sign in to the web app, the CLI and VS
   Code.
@@ -8,30 +10,12 @@ description: >-
 
 This article explains how to create a CodeScan account and sign in to the web app, the CodeScan CLI and the VS Code extension.
 
-{% hint style="danger" %}
-**\[TO CONFIRM before publishing]** The sign-up flow is not yet documented. Confirm:
-
-* Where customers sign up (trial landing pages, or an invitation from AutoRABIT)
-* The fields on the sign-up form, and the terms customers accept
-* Whether multi-factor authentication or single sign-on is available
-* How an administrator invites other users and assigns roles
-{% endhint %}
-
-### Signing Up
-
-1. Go to <mark style="color:red;">**\[TO CONFIRM: sign-up URL]**</mark>.
-2. <mark style="color:red;">**\[TO CONFIRM: sign-up steps]**</mark>
-
-<mark style="color:red;">**\[SCREENSHOT: sign-up form]**</mark>
-
 ### Signing In to the Web App
 
 1. Go to your CodeScan URL, `https://<your-codescan-url>`.
-2. Enter your CodeScan username and password. <mark style="color:red;">**\[TO CONFIRM: exact field labels and button name]**</mark>
+2. Enter your CodeScan username and password.
 
 ### Inviting Users
-
-<mark style="color:red;">**\[TO CONFIRM: how an administrator adds users and assigns roles]**</mark>
 
 For what each role can do, see Users, Roles and Permissions.
 

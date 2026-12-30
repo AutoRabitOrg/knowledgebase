@@ -1,4 +1,6 @@
 ---
+hidden: true
+noIndex: true
 description: >-
   How CodeScan checks third-party packages, supply-chain risks and container
   base images.

@@ -1,4 +1,6 @@
 ---
+hidden: true
+noIndex: true
 description: >-
   How to create a CodeScan account and sign in to the web app, the CLI and VS
   Code.

@@ -30,9 +30,9 @@ layout:
 {% step %}
 ### Pre-req: get your Callback URL (redirect URI)
 
-For AutoRABIT’s CodeScan ECA setup, you need **the callback URL**
+For AutoRABIT’s CodeScan ECA setup, you need **the callback URL**.
 
-Callback URL is depending on the instance:
+The callback URL depends on the instance:
 
 ```
 {$instancename}/_codescan/oauth2/authorize
@@ -48,7 +48,7 @@ https://perf.codescan.io/_codescan/oauth2/authorize
 {% step %}
 ### Create the External Client App (ECA) in your Salesforce Org
 
-1. Login into Salesforce
+1. Log in to Salesforce
 
 <figure><img src="../../../.gitbook/assets/image (95).png" alt=""><figcaption></figcaption></figure>
 
@@ -74,7 +74,7 @@ https://perf.codescan.io/_codescan/oauth2/authorize
 ### &#x20;Enable OAuth + set callback URL + scopes <a href="#arm-3-enableoauthsetcallbackurlscopes" id="arm-3-enableoauthsetcallbackurlscopes"></a>
 
 1. Click **Enable OAuth** (or expand **API (Enable OAuth Settings)** and check **Enable OAuth**).
-2.  Set \*_Callback URL_
+2.  Set **Callback URL**
 
     The URL you collected in step 1.
 3. Choose **OAuth Scopes**:
@@ -98,7 +98,7 @@ https://perf.codescan.io/_codescan/oauth2/authorize
 {% step %}
 ### Security toggles (common defaults) <a href="#arm-5-securitytoggles-commondefaults" id="arm-5-securitytoggles-commondefaults"></a>
 
-In the **Security** section the next options should be enabled:
+In the **Security** section, the following options should be enabled:
 
 * **Require secret for Web Server Flow**
 * **Require secret for Refresh Token Flow**
@@ -119,11 +119,11 @@ In the **Security** section the next options should be enabled:
 
 <figure><img src="../../../.gitbook/assets/d27e1bed-b3fa-4eaf-8853-49349a61c8d1.png" alt=""><figcaption></figcaption></figure>
 
-When you click the button for Consumer Key and Secret a code will be sent to the registered email for the user creating the configuration
+When you click the button for Consumer Key and Secret, a code will be sent to the registered email for the user creating the configuration.
 
 <figure><img src="../../../.gitbook/assets/5117773e-24dc-490e-bd4a-bfb39742eb18.png" alt=""><figcaption></figcaption></figure>
 
-After getting the code and verify in Salesforce the Consumer Key (CliendID) and Consumer Secret (Client Secret) will be displayed.
+After you get the code and verify it in Salesforce, the Consumer Key (Client ID) and Consumer Secret (Client Secret) will be displayed.
 
 **IMPORTANT: STORE THIS VALUE IN A SAFE PLACE WHERE IT CAN BE EASILY USED FOR FUTURE REFERENCE.**
 
@@ -151,9 +151,9 @@ Also, the internal direction is to be clear that **one ECA per customer org** ca
 
 ***
 
-After the configuration in salesforce is complete, and you have obtained the ClientID and Client Secret, we can go to CodeScan to create the connection
+After the configuration in Salesforce is complete, and you have obtained the Client ID and Client Secret, go to CodeScan to create the connection.
 
-In Project analysis click on Add Analysis Project
+In Project analysis, click Add Analysis Project.
 
 <figure><img src="../../../.gitbook/assets/8957f101-9fc8-4e97-8b57-0df899e97f44.png" alt=""><figcaption></figcaption></figure>
 
@@ -161,27 +161,27 @@ If no previous connections are found or the required org is not present in the C
 
 <figure><img src="../../../.gitbook/assets/bda30074-12d4-4207-b244-81e5beb7b0e5.png" alt=""><figcaption></figcaption></figure>
 
-If that is the case, go in the Salesforce Connections page, click on the existing connection or click on the Create connection button
+If that is the case, go to the Salesforce Connections page and click the existing connection or the Create connection button.
 
 <figure><img src="../../../.gitbook/assets/06389ed9-efbc-4028-b2c3-61cd21a68a90.png" alt=""><figcaption></figcaption></figure>
 
-Create the connections filling the required information obtained from Salesforce.
+Create the connection by filling in the required information obtained from Salesforce.
 
 <figure><img src="../../../.gitbook/assets/c3d24865-2b45-4520-ba63-6931425cb9d1.png" alt=""><figcaption></figcaption></figure>
 
-Once the connection is created, go back into adding a new Analysis page and click again in Add Analysis Project and select the desired connection.
+Once the connection is created, go back to the page for adding a new analysis, click Add Analysis Project again, and select the desired connection.
 
 <figure><img src="../../../.gitbook/assets/f31bb32c-70bb-4b6a-a9d9-4dd046495c2d.png" alt=""><figcaption></figcaption></figure>
 
-Once the Confirm button is clicked a salesforce login is shown to login with the user we intend to use for the analysis.
+Once the Confirm button is clicked, a Salesforce login page is shown to log in with the user we intend to use for the analysis.
 
 <figure><img src="../../../.gitbook/assets/2ee0edd6-fd45-4ca0-9114-356995ca5351.png" alt=""><figcaption></figcaption></figure>
 
-A message from Salesforce will show to require granted permissions for the user to use the scopes defined in the ECA, Click Allow
+Salesforce will display a message asking you to grant the user permission to use the scopes defined in the ECA. Click Allow.
 
 <figure><img src="../../../.gitbook/assets/e6cc1945-e43c-4c68-802b-873dacaa0b2f.png" alt=""><figcaption></figcaption></figure>
 
-Then, you will be returned to configure the new Analysis, fill up the form.
+Then, you will be returned to configure the new analysis. Fill in the form.
 
 <figure><img src="../../../.gitbook/assets/6cc352f8-dea6-402b-ada4-d941b15ac8a8.png" alt=""><figcaption></figcaption></figure>
 

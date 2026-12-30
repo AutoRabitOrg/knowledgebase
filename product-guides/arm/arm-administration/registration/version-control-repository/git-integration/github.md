@@ -1,6 +1,6 @@
 GitHub is a popular Git host. General instructions on connecting GitHub to ARM can be found in the section on [connecting to a version control repository](./README.md)
 
-To connect securely from GitHub to ARM you may need a personal access token.
+To connect securely from GitHub to ARM, you may need a personal access token.
 
 #### Creating a Personal Access Token <a href="#creating-a-personal-access-token" id="creating-a-personal-access-token"></a>
 
@@ -40,7 +40,7 @@ This section guides you through creating your personal access token directly on 
 <figure><img src="../../../../../../.gitbook/assets/image (661).png" alt="" width="563"><figcaption></figcaption></figure>
 
 10. Use the copied token as a password for creating/updating the credential in ARM.
-11. Once updated, please use the same credential to authenticate the Git.
+11. Once updated, please use the same credential to authenticate Git.
 
 {% hint style="info" %}
 **Important Note:** Treat your tokens like passwords and keep them secret. When working with the API, use tokens as environment variables instead of hardcoding them into your programs.

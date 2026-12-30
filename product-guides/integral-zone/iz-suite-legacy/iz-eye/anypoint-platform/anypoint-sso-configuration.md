@@ -8,7 +8,7 @@ Follow the below steps to create a Connected App in Anypoint Platform -
 
 1. Navigate to **Access Management** -> **Connected Apps** -> **Create App**
 2. Enter the basic details -
-   1. **Name** - Name of the Connect App
+   1. **Name** - Name of the Connected App
    2. **Type** - App acts on behalf of a user
    3. **Grant types** - Authorization Code
    4. **Website URL** - URL of IZ Suite instance
@@ -16,7 +16,7 @@ Follow the below steps to create a Connected App in Anypoint Platform -
    6. **Who can use this application?** - Members of this organization only
    7. **Scopes** - Click on add scopes, search for Profile and select **OpenId Profile** and click Add Scopes
 3. Click on Save
-4. Copy the Client ID and Secret which be used to configure the SSO in IZ Suite
+4. Copy the Client ID and Secret, which will be used to configure SSO in IZ Suite
 
 ### Configuring the App in IZ Suite
 

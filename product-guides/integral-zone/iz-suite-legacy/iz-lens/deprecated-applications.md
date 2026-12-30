@@ -9,7 +9,7 @@ List of all the deprecated applications in the system.
 * Navigate to **`IZ Lens`** -> **`Deprecated Applications`**.
 * **`Deprecation Rule`** - Name of the deprecation rule which caused the deprecation.
 * **`Name`** - Name of the deprecated application
-* **`Organization`** - Organization to which the application belongs to
+* **`Organization`** - Organization to which the application belongs
 * **`Status`** - Status of the application deprecation
 * **`Action`** - Actions include -
   * **`Edit Deprecation`** - Can be used to update the status and add notes related to the deprecation

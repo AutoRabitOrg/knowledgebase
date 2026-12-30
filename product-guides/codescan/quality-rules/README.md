@@ -23,7 +23,7 @@ Please note that not all rules available on CodeScan Cloud are available in the 
 * Limit number of Custom Profiles with Modify All Data Permission (sfmeta:CustomProfilesPermission)
 * Limit number of Page Layouts per object (sfmeta:ExcessivePageLayout)
 * Limit number of Custom Fields per object (sfmeta:LimitCustomFields)
-* Limit number of System Administrators(sfmeta:CheckSystemAdministrator)
+* Limit number of System Administrators (sfmeta:CheckSystemAdministrator)
 
 
 
@@ -40,14 +40,14 @@ By default, you will see all the available rules installed on your CodeScan inst
 2. **Type:** bug, vulnerability, code smell, or security hotspot rules.
 3. **Tag:** it is possible to add tags to rules in order to classify them and to help discover them more easily.
 4. **Repository:** the engine/analyzer that contributes rules to CodeScan.
-5. **Default Severity:** Filter Quality Rules based on the severity of the rule
+5. **Default Severity:** Filter Quality Rules based on the severity of the rule.
 6. **Status:** rules can have 3 different statuses:
    * **Beta:** The rule has been recently implemented, and we haven't gotten enough feedback from users yet, so there may be false positives or false negatives.
    * **Deprecated:** The rule should no longer be used because a similar, but more powerful and accurate rule exists.
    * **Ready:** The rule is ready to be used in production.
 7. **Available since:** the date when a rule was first added on CodeScan. This is useful to list all the new rules since the last upgrade of a plugin, for instance.
 8. **Template:** display the rules created from a template.
-9. **Quality profile:** inclusion in or exclusion from a specific profile
+9. **Quality profile:** inclusion in or exclusion from a specific profile.
 
 ### Viewing Quality Rules details <a href="#viewing-quality-rules-details" id="viewing-quality-rules-details"></a>
 
@@ -62,7 +62,7 @@ To make changes to the Quality Rules, users must be granted the _**Administer Qu
 
 ### Create Custom Rules <a href="#create-custom-rules" id="create-custom-rules"></a>
 
-Custom rules are considered like any other rule, except that you can edit or delete them. You can define your own custom rules in CodeScan using Rule templates.\
+Custom rules are treated like any other rule, except that you can edit or delete them. You can define your own custom rules in CodeScan using Rule templates.\
 To find templates, select the **Show Templates Only** option from the **Template** dropdown menu.<br>
 
 <figure><img src="../../../.gitbook/assets/image (1919).png" alt="" width="375"><figcaption><p>Show Templates Only</p></figcaption></figure>
@@ -83,6 +83,6 @@ To create a custom rule from a template, select **Create** next to the **Custom 
 
 Unlike other rules, you can edit or delete custom rules. When a custom rule is deleted, it is not removed from the CodeScan Cloud instance. Instead, its status is set to "REMOVED", allowing relevant issues to continue to be displayed properly.
 
-Click on the custom rules to view its details. Under the **Parameter** section, you have the option to edit the custom rule information or delete them.<br>
+Click on the custom rule to view its details. Under the **Parameter** section, you have the option to edit the custom rule information or delete the rule.<br>
 
 <figure><img src="../../../.gitbook/assets/image (1921).png" alt=""><figcaption><p>Custom Test Rule</p></figcaption></figure>

@@ -350,7 +350,7 @@ AI Custom Rules is currently available as a Pilot feature. To learn more or requ
 * Requires an active AI Custom Rules license add-on and an AI credits allocation in the organization's subscription.
 * A Root Admin feature flag controls availability across all organizations (disabled by default).
 * An organization-level toggle must also be enabled for the feature to be accessible.
-* AI credits consumed by custom rule generation are tracked per invocation
+* AI credits consumed by custom rule generation are tracked per invocation.
 
 ### Application Enhancements
 
@@ -433,7 +433,7 @@ Stopped the "Exceeded License" notification emails from being generated on non-p
 Updated the engine that powers JavaScript and TypeScript analysis to version 13.6. No action is needed on your end.
 
 {% hint style="info" %}
-Please note that you may notice changes in the issues reported for **JS/TS code** — new issues might be detected, and some of the previously flagged ones no longer appear, as rules accuracy has improved.
+Please note that you may notice changes in the issues reported for **JS/TS code** — new issues might be detected, and some of the previously flagged ones no longer appear, as rule accuracy has improved.
 
 Apex, Visualforce, and metadata analysis are unaffected.
 {% endhint %}
@@ -510,7 +510,7 @@ Added a new Salesforce Metadata rule to flag Visualforce pages whose `<apex:page
 
 Enhanced the Coupling Between Objects rule to display the calculated coupling count in the issue message and identify the code locations contributing to that count.
 
-Behavior
+**Behavior**
 
 * The issue message now includes the actual calculated coupling count/score when the rule is violated.
 * Contributing code locations are highlighted as secondary issue locations in the CodeScan issue view.
@@ -669,7 +669,7 @@ CodeScan expands the existing MuleSoft add-on with two analyzers: AutoRABIT Mule
 
 1. Enable the CodeScan MuleSoft add-on for the organization, if it is not already enabled. In the project, select the AutoRABIT Mule quality profile.
 2. Under Project Settings > General Settings > Mule, add .xml and .properties to AutoRABIT Mule File Suffixes (sonar.armule.file.suffixes).
-3. At the same time, set the legacy Mule file suffix setting (sonar.mule.file.suffixes) to .txml. Do not leave it blank an empty value falls back to .xml and can cause a double-measure clash.
+3. At the same time, set the legacy Mule file suffix setting (sonar.mule.file.suffixes) to .txml. Do not leave it blank: an empty value falls back to .xml and can cause a double-measure clash.
 4. Ensure that mule-artifact.json (Mule 4) or mule-project.xml (Mule 3) is present at the scan base directory, and run the analysis.
 
 <figure><img src="../../../../.gitbook/assets/image (5505).png" alt=""><figcaption><p align="center"><em>Project Settings > General Settings > Mule: AutoRABIT Mule File Suffixes showing .properties and .xml.</em></p></figcaption></figure>
@@ -773,7 +773,7 @@ The Flow Naming rule now more closely follows the SFXD Flow Naming Conventions, 
 * The domain/object segment starts with an uppercase letter. Descriptions can use any letter case.
 * Improved trigger-context validation prevents incorrectly structured names; record-triggered names do not require an additional TRG prefix.
 
-Valid naming examples
+**Valid naming examples**
 
 * Account\_SCR\_CreateContact (Screen flow)
 * Opportunity\_EVT\_NotifyOwner (Event flow)
@@ -941,7 +941,7 @@ Updated the project-level Quality Profiles page to show the actual profile name 
 
 Updated the assignee dropdown to display the AI Code Assistant option only for organizations with an active AI Code Assistant license.
 
-Outcome
+**Outcome**
 
 * Prevents confusion for users whose organization does not have an AI Code Assistant license.
 * Ensures the UI accurately reflects available functionality per subscription.
@@ -1651,7 +1651,7 @@ We have verified that the tag "salesforce-project-only" has been added to all 13
 
 1. **New CodeScan Metadata Rule: “Communities With Guest Access”**
 
-{Rule ID: sfmeta:CommunityGuestUserAccess"}
+{Rule ID: sfmeta:CommunityGuestUserAccess}
 
 **Description**
 
@@ -1806,7 +1806,7 @@ NOTE: This is a project-level rule.
 <img src="../../../../.gitbook/assets/unknown (153).png" alt="" height="314" width="624">
 
 * To take away guest users access to the site's APIs, disable “Allow guest users to access public APIs” in Salesforce> Setup > all Sites > Workspaces > Administration > Preferences (Also verify Builder > Settings > Public access is disabled)
-* For custom sensitive/PII field-level access, configure “Filed Name” in the rule parameters. ( Field name and Field label can be different, get field name from sf org)
+* For custom sensitive/PII field-level access, configure “Filed Name” in the rule parameters. (Field name and Field label can be different, get field name from sf org)
 
 All verification use cases passed successfully, the rule is working as expected, and no issues were reported during verification.
 
@@ -1838,7 +1838,7 @@ We have verified that the rule sf:UnusedFormalParameter no longer raises false p
 
 **Details**: When users access the second page of a CodeScan Project report, there was a grammatical error in the error message: "There is no any issues in the project analysis yet."
 
-We have updated error message to now display: “There are currently no issues in the project analysis.”
+We have updated the error message to now display: “There are currently no issues in the project analysis.”
 
 We have verified that the error messages have been properly updated to “There are currently no issues in the project analysis.” in the project reports. All reports are working as expected.
 
@@ -1982,7 +1982,7 @@ Improves CI pipeline performance and ensures analysis results remain relevant to
 CodeScan 26.0.13 is comprised of the following 6 components:
 
 * 0 New Features
-* 1 Application Enhancements
+* 1 Application Enhancement
 * 1 New Rule
 * 2 Rule Enhancements
 * 0 Rule Deprecations
@@ -2101,7 +2101,7 @@ Improved handling of Apex data-flow analysis scenarios that could previously res
 
 * _LocaleInOldApiRule Stability_
 
-Improved handling of chained method invocations such as DateTime.now().format()to prevent internal rule execution errors while analyzing valid Apex code.
+Improved handling of chained method invocations such as DateTime.now().format() to prevent internal rule execution errors while analyzing valid Apex code.
 
 * _Defensive Null Handling Across Rule Execution_
 
@@ -2164,7 +2164,7 @@ and other organization-specific fields that may contain regulated personal infor
 
 **Outcome**
 
-* Improves understanding of the rules' purpose and scope.
+* Improves understanding of the rule's purpose and scope.
 * Provides clearer guidance for identifying and protecting sensitive data.
 * Helps organizations extend detection coverage to custom fields.
 * Supports privacy, security, and compliance initiatives through improved rule documentation.
@@ -2477,7 +2477,7 @@ Outcome
 {% hint style="info" %}
 **GitHub App Permission Update**
 
-**As** part of this release, we have updated the permissions required by the CodeScan GitHub App. GitHub will send a permission update request to any account or organization that has the CodeScan GitHub App installed.
+As part of this release, we have updated the permissions required by the CodeScan GitHub App. GitHub will send a permission update request to any account or organization that has the CodeScan GitHub App installed.
 
 \
 The account or organization Owner should review and approve this request in GitHub:\
@@ -2538,7 +2538,7 @@ Fixed an issue where users with valid scan permissions could receive unauthorize
 
 CodeScan 26.0.11 is comprised of the following 10 components:
 
-* 1 Application Enhancements
+* 1 Application Enhancement
 * 1 New Rule
 * 8 Fixes
 
@@ -2881,7 +2881,7 @@ When users attempted to run an analysis on certain projects, the scan would not 
 
 **Outcome**
 
-Users with valid project scan access can now successfully start and complete analysis jobs without encountering "No scan access for project" error. The fix improves reliability and accuracy of permission validation during scan execution.
+Users with valid project scan access can now successfully start and complete analysis jobs without encountering the "No scan access for project" error. The fix improves reliability and accuracy of permission validation during scan execution.
 
 ***
 
@@ -2993,7 +2993,7 @@ Project Settings → General Settings → CodeScan → CodeScan Lang → Cross-f
 
 **a. Manual Expiry Date for Exception Issues**
 
-Enhanced Exception issue handling by allowing users to manually set an expiry date when marking issue an Exception.
+Enhanced Exception issue handling by allowing users to manually set an expiry date when marking an issue as an Exception.
 
 **Behavior**
 
@@ -3266,16 +3266,16 @@ Now CodeScan fetches repositories by:
 
 Verified the Bitbucket project analysis. Users are able to see the repos as expected, and the Project analysis and PR analysis are working as expected.
 
-2. **Enhanced Parsering for Methods Named “void”**
+2. **Enhanced Parsing for Methods Named “void”**
 
-Earlier, CodeScan parser wouldn’t process Apex methods named **void**.
+Previously, the CodeScan parser wouldn’t process Apex methods named **void**.
 
 **This enhancement:**
 
 * Ensures accurate parsing of valid Apex code
 * Improves analysis reliability
 
-The parser enhancement to support Apex methods named void has been thoroughly validated by QA across multiple scenarios on Preview instance.
+The parser enhancement to support Apex methods named void has been thoroughly validated by QA across multiple scenarios on the Preview instance.
 
 **Positive Validation Scenarios:**
 
@@ -3415,7 +3415,7 @@ This confirms that the rule now correctly recognizes USER\_MODE across different
 
 #### New GitLeaks Rules in CodeScan
 
-CodeScan has implanted new logic within the Rules Engine that can detect GitLeaks vulnerabilities. GitLeaks is a tool for detecting secrets like passwords, API keys, and tokens. We have extended this logic to cover Salesforce specific languages and components.
+CodeScan has implemented new logic within the Rules Engine that can detect GitLeaks vulnerabilities. GitLeaks is a tool for detecting secrets like passwords, API keys, and tokens. We have extended this logic to cover Salesforce-specific languages and components.
 
 The following rules are introduced:
 
@@ -3430,7 +3430,7 @@ The following rules are introduced:
    **Description:** This rule runs GitLeaks on Visualforce source files to detect hardcoded secrets such as API keys, passwords, OAuth tokens, and private keys. All standard and custom GitLeaks rules are applied, and detected issues are surfaced in CodeScan.
 4. **Rule Name:** GitLeaks Secret Detection in Javascript\
    **Rule ID:** cs-js:javascript-gitLeaks-secrets\
-   **Description:** This rule runs GitLeaks on Javascript files to detect hardcoded secrets such as API keys, passwords, OAuth tokens, and private keys. All standard and custom GitLeaks rules are applied, and detected issues are surfaced in CodeScan.
+   **Description:** This rule runs GitLeaks on JavaScript files to detect hardcoded secrets such as API keys, passwords, OAuth tokens, and private keys. All standard and custom GitLeaks rules are applied, and detected issues are surfaced in CodeScan.
 
 **Summary**\
 These rules run GitLeaks on Salesforce source files to detect hardcoded secrets such as API keys, passwords, OAuth tokens, and private keys. All standard and custom GitLeaks rules are applied, and detected issues are surfaced in CodeScan.
@@ -3497,7 +3497,7 @@ Please note these important TECHNICAL details:
 
 1\. GitHub Apps Authentication Flow Change:
 
-After implementing the GitHub Apps feature, the flow of authorization has changed for the user. For the first-time user, they will be navigated to the GitHub apps installation page, where they need to Authorize and Install the app. Then, the user will be navigated to the CodeScan GitHub Integration pop-up to run the analysis.
+After implementing the GitHub Apps feature, the flow of authorization has changed for the user. First-time users will be navigated to the GitHub Apps installation page, where they need to Authorize and Install the app. Then, the user will be navigated to the CodeScan GitHub Integration pop-up to run the analysis.
 
 2\. GitHub Apps - Token Refresh:
 
@@ -3531,10 +3531,10 @@ Validated this new feature via the following scenarios and have verified that al
 1.  Exception status is available in the status list in issues page.<br>
 
     <figure><img src="../../../../.gitbook/assets/image (4819).png" alt=""><figcaption></figcaption></figure>
-2.  Issues status changed to Exception (through single assign and bulk assign).<br>
+2.  Issue status changed to Exception (through single assign and bulk assign).<br>
 
     <figure><img src="../../../../.gitbook/assets/image (4820).png" alt=""><figcaption></figcaption></figure>
-3.  Issues status changed from Exception to Open (Rollback) (through single assign and bulk assign).<br>
+3.  Issue status changed from Exception to Open (Rollback) (through single assign and bulk assign).<br>
 
     <figure><img src="../../../../.gitbook/assets/image (4821).png" alt=""><figcaption></figcaption></figure>
 4.  Able to view the Exception status in CSV Issues export (in list and downloaded CSV).<br>
@@ -3549,9 +3549,9 @@ Validated this new feature via the following scenarios and have verified that al
 
     <figure><img src="../../../../.gitbook/assets/image (4825).png" alt=""><figcaption></figcaption></figure>
 
-    Comments in the activity section for Exception are able to deleted by the user (after these issues are moved into exception).<br>
+    Comments in the activity section for Exception can be deleted by the user (after these issues are moved into exception).<br>
 
-    Also, user already assigned to issues will remain assigned, even when moved to exception (if issue assigned before moving or while moving the issues to exception).
+    Also, users already assigned to issues will remain assigned, even when the issues are moved to exception (if they were assigned before or while moving the issues to exception).
 
 **3. New Email Notifications alert admins when (Pre & Post) Project Analysis Errors occur**
 
@@ -3593,7 +3593,7 @@ Please note these important TECHNICAL details:
 
 1\. We have included the ability for users to Enable / Disable Subscription for Analysis Failure Notifications so that users can manage whether they need to receive failure alerts based on chosen preferences.
 
-The system will leverage the **existing subscription-specific UI,** i.e., _**Profile> My Account>Notifications> Overall Notifications,**_ to allow users to opt in or opt out of analysis failure notifications.
+The system will leverage the **existing subscription-specific UI,** i.e., _**Profile > My Account > Notifications > Overall Notifications,**_ to allow users to opt in or opt out of analysis failure notifications.
 
 <figure><img src="../../../../.gitbook/assets/image (4830).png" alt=""><figcaption></figcaption></figure>
 
@@ -3614,7 +3614,7 @@ then notifications will be **more relevant at an individual level**, reducing al
 * The **“Project analysis execution failures”** checkbox is available under **Overall Notifications** for all users.
 * Users can **enable or disable** the checkbox to manage their personal subscription.
 * The checkbox state **reflects the user’s current saved preference** on page load.
-* Any change to the checkbox is **persisted immediatel**y via the notification subscription APIs.
+* Any change to the checkbox is **persisted immediately** via the notification subscription APIs.
 * Subscription changes take effect **without page refresh**.
 * Only users with the checkbox **enabled receive email notifications** when a project analysis execution failure occurs.
 * Users with the checkbox **disabled do not receive** analysis execution failure notifications.
@@ -3637,7 +3637,7 @@ When an intermittent project analysis failure is detected, the system will **tri
 
 **Benefit**
 
-Subscribed users are notified immediately when intermittent analysis failures occur; teams can quickly **identify and address failures faster**, reducing downtime, re-runs, and uncertainty around analysis results.
+Subscribed users are notified immediately when intermittent analysis failures occur; teams can **identify and address failures faster**, reducing downtime, re-runs, and uncertainty around analysis results.
 
 **Value / Purpose**
 
@@ -3767,7 +3767,7 @@ Component details are listed in their corresponding sections within this documen
 
 **Description**
 
-Currently, the Audit Logging API is available only for internal use by AutoRABIT. This new feature enables our customers to access audit logs via a secure, user-facing API (which is restricted to organization-level administrators with _Administer System_ permissions.
+Currently, the Audit Logging API is available only for internal use by AutoRABIT. This new feature enables our customers to access audit logs via a secure, user-facing API (which is restricted to organization-level administrators with _Administer System_ permissions).
 
 The API will allow these authorized org admins to view system and user activity events related to their organization, ensuring appropriate access controls and data isolation.
 
@@ -3833,7 +3833,7 @@ Additional details regarding the Cursor IDE usage data:
   * Last X days
 * Can be exported as CSV for reporting and analysis
 
-Verified the Cursor IDE Usage on CodeScan in the page 'IDE USAGE' of the Adminstration and confirmed users are able to see the added Cursor symbol through the API call in the UI of the application. We also verified that existing behavior for VS Code and Intellij is working as expected.
+Verified the Cursor IDE Usage on CodeScan in the page 'IDE USAGE' of the Administration and confirmed users are able to see the added Cursor symbol through the API call in the UI of the application. We also verified that existing behavior for VS Code and IntelliJ is working as expected.
 
 <figure><img src="../../../../.gitbook/assets/image (46).png" alt=""><figcaption></figcaption></figure>
 
@@ -3841,7 +3841,7 @@ Verified the Cursor IDE Usage on CodeScan in the page 'IDE USAGE' of the Adminst
 
 **Description**
 
-When exporting Security Hotspots, if the user chooses a list of filters that do not match any security hotspots, the current message displayed was: **"Security Hotspots not found."**
+When exporting Security Hotspots, if the user chooses a list of filters that do not match any security hotspots, the message displayed was: **"Security Hotspots not found."**
 
 We have updated the message to provide greater clarity: **"No Security Hotspots have been found with the current filters."**
 
@@ -3862,7 +3862,7 @@ All the above scenarios are working as expected.
 Currently, while adding an ECA in Salesforce Org, the application does not provide a dynamically generated Callback URL for External Client App (ECA) configuration.
 
 * Users are required to manually construct and enter the Callback URL in Salesforce during ECA setup. The system does not display the exact instance-specific Callback URL within the application, nor does it provide a copy-to-clipboard option.
-* Users will assume the Call back URL as https://**\{{hostname\}}**.codescan.io, but the actual Callback URL that needs to be given while creating the ECA could be different.
+* Users will assume the Callback URL as https://**\{{hostname\}}**.codescan.io, but the actual Callback URL that needs to be given while creating the ECA could be different.
 
 This manual process increases the risk of:
 
@@ -3926,7 +3926,7 @@ Component details are listed in their corresponding sections within this documen
 
 **Description**
 
-Enhanced the Issues CSV export to include a separate column called “**Status Marked By**” that shows the user name of the person who marked the current status of an issue, so that audit/user can clearly understand who last set or changed the issue’s status when reviewing exported data.
+Enhanced the Issues CSV export to include a separate column called “**Status Marked By**” that shows the user name of the person who marked the current status of an issue, so that auditors and users can clearly understand who last set or changed the issue’s status when reviewing exported data.
 
 **Hypothesis**
 
@@ -3951,7 +3951,7 @@ Verified the following scenarios and confirmed that all are working as expected.
 
 **Description**
 
-Enhanced the Security Hotspot CSV export to include a separate column called “**Status Marked By**” that shows the user name of the person who marked the current status of an hotspot, so that audit/user can clearly understand who last set or changed the hotspot’s status when reviewing exported data.
+Enhanced the Security Hotspot CSV export to include a separate column called “**Status Marked By**” that shows the user name of the person who marked the current status of a hotspot, so that auditors and users can clearly understand who last set or changed the hotspot’s status when reviewing exported data.
 
 **Hypothesis**
 
@@ -4011,14 +4011,14 @@ Currently, CSV reports do not clearly distinguish closed issue statuses, such as
 
 **Hypothesis:**
 
-If CSV reports include detailed closed statuses (Closed, Removed ), users will gain better visibility into issue resolution outcomes, enabling more accurate reporting, compliance tracking, and stakeholder communication. This will reduce manual effort in categorizing closed issues after export.
+If CSV reports include detailed closed statuses (Closed, Removed), users will gain better visibility into issue resolution outcomes, enabling more accurate reporting, compliance tracking, and stakeholder communication. This will reduce manual effort in categorizing closed issues after export.
 
 **Value / Purpose:**
 
 * Improves reporting accuracy and transparency.
 * Supports audit and compliance requirements with clear issue disposition tracking.
 
-The enhancement for including closed issue statuses in CSV reports has been validated successfully
+The enhancement for including closed issue statuses in CSV reports has been validated successfully.
 
 1. **Status: FIXED**
    * When an issue status is manually changed to **FIXED** in the Issues view, the exported CSV report correctly displays the status as **FIXED** in the **Status** column.
@@ -4097,7 +4097,7 @@ The rule sf:LocaleInOldApi was validated for the following methods:
 
 We remediated these issues with this fix, greatly improving the value of the data flow logic in tracing the vulnerability from sink to source.
 
-Verified the following scenarios and confirmed that the are all working as expected.
+Verified the following scenarios and confirmed that they are all working as expected.
 
 * Verified error duplications are thrown - resolved (earlier)
 * Verified whether a parameter is sanitized using escapeSingleQuotes but still flagged or not - after sanitized, no issue was thrown.
@@ -4115,12 +4115,12 @@ Verified the following scenarios and confirmed that the are all working as expec
 
 <figure><img src="../../../../.gitbook/assets/image (60).png" alt=""><figcaption></figcaption></figure>
 
-* Verified when a variable is assigned inside a loop before being used in the query. - If loop has non sanitized parameters then issue is thrown
+* Verified when a variable is assigned inside a loop before being used in the query. If the loop has non-sanitized parameters, then an issue is thrown.
 * Verified when a user input flows through multiple helper methods before reaching the query. - trace throws error up to 5 params.
 
 <figure><img src="../../../../.gitbook/assets/image (61).png" alt=""><figcaption></figcaption></figure>
 
-**2. Added a new parameter to the rule “Test Class Names Should Include Test”**{Rule ID: sf:TestClassNaming}
+**2. Added a new parameter to the rule “Test Class Names Should Include Test”** {Rule ID: sf:TestClassNaming}
 
 **Description**
 
@@ -4152,7 +4152,7 @@ Validated the fix for the Sf:testclassnaming rule by verifying the following sce
 * Able to see the configurable parameter allowedPatterns (comma-separated regex list) to support custom naming conventions.
 * Default behavior remains unchanged.
 * Validation ensures parameter cannot be empty.
-* Particular Reg expressions given in the allowed parameters skips the violations Accordingly.
+* Particular regular expressions given in the allowed parameters skip the violations accordingly.
 
 <figure><img src="../../../../.gitbook/assets/image (62).png" alt=""><figcaption></figcaption></figure>
 
@@ -4249,15 +4249,15 @@ There are no Rule Deprecations in this release.
 
 **Description**
 
-We identified an issue in CodeScan where the Data Flow Trace for a SOQL injection rule where the trace repeatedly shows the same assignment instead of a clean, non-duplicated trace.
+We identified an issue in CodeScan with the Data Flow Trace for a SOQL injection rule, where the trace repeatedly shows the same assignment instead of a clean, non-duplicated trace.
 
 <figure><img src="../../../../.gitbook/assets/image (101).png" alt=""><figcaption></figcaption></figure>
 
-We determined the root cause of the issue and updated the rule logic accordingly. With this fix, this issue is now fully remediated.Top of Form
+We determined the root cause of the issue and updated the rule logic accordingly. With this fix, this issue is now fully remediated.
 
 Verified the following scenarios and report that the rule is now working as expected.
 
-* Verified for duplicated traces : verified along with test instance\
+* Verified for duplicated traces: verified along with test instance\
   in preview: no duplicated traces
 
 <figure><img src="../../../../.gitbook/assets/image (102).png" alt=""><figcaption></figcaption></figure>
@@ -4475,7 +4475,7 @@ Best practices recommend organizing all Salesforce records into properly structu
 * Role-based access controls
 * Regular audits and cleanup processes
 
-Move metadata from unfiled public folders to dedicated folders with restricted access aligns to business requirements and the principle of least privilege.
+Moving metadata from unfiled public folders to dedicated folders with restricted access aligns with business requirements and the principle of least privilege.
 
 **Type**: Vulnerability
 
@@ -4507,7 +4507,7 @@ We have determined the root cause, and have concluded that there is an edge case
 
 For further reference, please see Salesforce Developers - Accesslevel Class [Salesforce Developers](https://developer.salesforce.com/docs/atlas.en-us.apexref.meta/apexref/apex_class_System_AccessLevel.htm)
 
-This scenario wasn’t currently handled by the rule logic but has been addressed with a logic update.
+This scenario wasn’t handled by the rule logic but has been addressed with a logic update.
 
 The issue has now been fully remediated with this release.
 
@@ -4541,7 +4541,7 @@ Component details are listed in their corresponding sections within this documen
 
 **1. Data Flow Analysis**
 
-In our CodeScan 25.1.17 release (Jan 04, 2026), we announced that CodeScan had implanted new logic in some of our rules that detect vulnerabilities. This advanced logic provides precise visibility into where unsafe data originates and how it propagates, helping developers fix vulnerabilities at their source rather than applying superficial patches at the output stage.
+In our CodeScan 25.1.17 release (Jan 04, 2026), we announced that CodeScan had implemented new logic in some of our rules that detect vulnerabilities. This advanced logic provides precise visibility into where unsafe data originates and how it propagates, helping developers fix vulnerabilities at their source rather than applying superficial patches at the output stage.
 
 In that first release, we added this advanced “source to sink” logic in 3 rules:
 
@@ -4567,7 +4567,7 @@ We updated the CVSS filter to a slider (for the values), allowing users to selec
 
 Default should be 0 - 10 (sliders at each end of the scale)
 
-We verified the CVVS UI enhancement and have validated that users are able to see the updated Slider in the UI.
+We verified the CVSS UI enhancement and have validated that users are able to see the updated Slider in the UI.
 
 * CVSS filter is displayed as a slider.
 * Default range is 0–10.
@@ -4582,7 +4582,7 @@ No functional or UI issues were encountered or reported during testing.
 
 **Description**
 
-On the IDE Usage page, a “Export CSV” feature has been added. Based on the date filter, the connection list will be downloadable as CSV.
+On the IDE Usage page, an “Export CSV” feature has been added. Based on the date filter, the connection list will be downloadable as CSV.
 
 Testing was done with 18,000 records to validate performance standards.
 
@@ -4593,7 +4593,7 @@ Testing was done with 18,000 records to validate performance standards.
 
 <figure><img src="../../../../.gitbook/assets/image (4731).png" alt=""><figcaption></figcaption></figure>
 
-**3. Added Enhanced our logic for Queries in JavaScript to only contain fields that are used**
+**3. Enhanced our logic for Queries in JavaScript to only contain fields that are used**
 
 **Description**
 
@@ -4735,7 +4735,7 @@ NOW, a new configurable parameter has been added:
 **Parameter Name: EnableForAbstractAndVirtual**\
 **Default Value**: false
 
-This parameter allows to control whether the rule should enforce explicit sharing on abstract and virtual outer classes\
+This parameter allows users to control whether the rule should enforce explicit sharing on abstract and virtual outer classes\
 \
 \
 Current Behavior (After Fix):
@@ -4850,7 +4850,7 @@ Verified the enhancement of the rule **sfmeta:DmlInFlowLoop** via the following 
 
 **Description**
 
-Rule is enhanced to flag DML operations inside Salesforce Flows as violations across all flow types. However, some flow types (e.g., Scheduled Flows, Record-Triggered Flows configured for specific contexts) may legitimately require DML operations and should not be treated as violations.\
+The rule is enhanced to flag DML operations inside Salesforce Flows as violations across all flow types. However, some flow types (e.g., Scheduled Flows, Record-Triggered Flows configured for specific contexts) may legitimately require DML operations and should not be treated as violations.\
 To provide flexibility and prevent unnecessary noise, we have introduced a series of configurable parameters that allow admins to **enable or disable specific Flow Types** for which DML-in-Flow should **not** generate a violation.
 
 This configuration is part of rule settings, which allows users to choose which flow types are exempt (e.g., Screen Flow, Record-Triggered Flow, Subflow, Scheduled Flow).
@@ -4927,10 +4927,10 @@ Verified the new, configurable **Ignore parameters** for the **sfmeta:DmlInFlowL
 
 ### Summary
 
-CodeScan 26.0.1. is comprised of the following 4 components:
+CodeScan 26.0.1 is comprised of the following 4 components:
 
 * 1 New Feature
-* 1 Application Enhancements
+* 1 Application Enhancement
 * 2 Fixes
 
 Component details are listed in their corresponding sections within this document.
@@ -4945,7 +4945,7 @@ Since Cursor is built on top of VS Code, this integration can leverage existing 
 
 **Feature Description**
 
-For developers who are using Cursor as their primary IDE, they can now run CodeScan
+Developers who use Cursor as their primary IDE can now run CodeScan in it.
 
 What Problem Are We Solving?
 
@@ -5003,7 +5003,7 @@ Member Comment Export
 
 ### Fixes
 
-**1. Fixed three issue with CodeScan User Licenses**
+**1. Fixed three issues with CodeScan User Licenses**
 
 Several customers reported that they were not able to activate all their team members, even though they had proper licensing. It appears that CodeScan was consuming 1 license spot.
 
@@ -5013,7 +5013,7 @@ Upon detailed research, we identified 3 issues that needed to be fixed:
 2. Member count query was not taking into account inactive users.
 3. When AutoRABIT SRO creates a new org, the root admin user used to create the org was being automatically added to that organization as a member. Thus, the root user was taking up a standard user slot in customer’s license limit (unless explicitly removed).
 
-We have addressed all of these issue in this release.
+We have addressed all of these issues in this release.
 
 We have verified all the fixes related to user license counting and orphan member cleanup via the following scenarios
 
@@ -5030,7 +5030,7 @@ We have verified all the fixes related to user license counting and orphan membe
       1. Organization → Members page
       2. Administration → Billing page
 3. Orphan (Hanging) organization\_members Entries Cleanup
-   1. Identified orphan entries in organization\_members table (no corresponding users users\_table entry).
+   1. Identified orphan entries in organization\_members table (no corresponding users\_table entry).
    2. Executed dev-provided cleanup SQL query.
    3. Confirmed Orphan entries were successfully deleted.
 

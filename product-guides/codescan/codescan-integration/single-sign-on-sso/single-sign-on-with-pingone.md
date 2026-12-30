@@ -25,7 +25,7 @@ Before configuring SSO in PingOne, you must enable SSO in CodeScan.
 3.  Click on **`Create Connection`**.<br>
 
     <figure><img src="../../../../.gitbook/assets/image (2118).png" alt=""><figcaption><p>Create Connection</p></figcaption></figure>
-4. In the **`Connection name`** field, enter the _identity provider_ name as you want to appear (use only Latin characters without spaces and any special characters).\
+4. In the **`Connection name`** field, enter the _identity provider_ name as you want it to appear (use only Latin characters without spaces and any special characters).\
    **Example-** `PingOne-SAML`
 5. Enter a valid domain name of the organization in the **`Corporate domain`** field that can be authenticated in the Identity Provider. _**This property cannot be updated after SAML Connection creation.**_\
    **Example**- _In case of `abc@autorabit.com`, the **corporate domain** will be `autorabit.com`_.
@@ -34,10 +34,10 @@ Before configuring SSO in PingOne, you must enable SSO in CodeScan.
 {% hint style="info" %}
 **Point to Note:**
 
-1. Enforcing SSO affects both login and signup. Existing _Auth0_ users won't be able to login.
-2. Signup with email domain same as corporate domain won't be allowed.
+1. Enforcing SSO affects both login and signup. Existing _Auth0_ users won't be able to log in.
+2. Signup with an email domain the same as the corporate domain won't be allowed.
 3. If the **`Enforce SSO`** is enabled prematurely, it will prevent all **users in their organisation** from accessing CodeScan. Consider enforcing SSO only after admins have logged in to CodeScan using SSO.
-4. Keep the **`SAML Connection status`** checkbox as **`Enabled`** and click on **`Create`** button.
+4. Keep the **`SAML Connection status`** checkbox as **`Enabled`** and click on the **`Create`** button.
 
 <img src="../../../../.gitbook/assets/image (329).png" alt="" data-size="original">
 
@@ -56,7 +56,7 @@ Set up the PingOne application to provide necessary configuration information fo
 
 <figure><img src="../../../../.gitbook/assets/image (332).png" alt="" width="232"><figcaption></figcaption></figure>
 
-4. Click on the![](<../../../../.gitbook/assets/image (333).png>)icon besides **`Applications`** to add a new app.
+4. Click on the ![](<../../../../.gitbook/assets/image (333).png>) icon beside **`Applications`** to add a new app.
 5.  In the **`Add Application`** section,
 
     * Enter **`CodeScan`** for the application name and give a short description.
@@ -99,22 +99,22 @@ Once the application is created, you will need to enter the identity provider da
 3. In **PingOne**, go to the **`Configuration`** tab.
 4.  Copy the following values:
 
-    * **`Issuer ID`**: Copy **Issuer ID** value and paste it into **`Provider Entity Id`** inside Codescan.
-    * **`Single Signon Service`**: Copy **Single Signon Service** value and paste it into **`Sign In URL`** inside Codescan.
+    * **`Issuer ID`**: Copy **Issuer ID** value and paste it into **`Provider Entity Id`** inside CodeScan.
+    * **`Single Signon Service`**: Copy **Single Signon Service** value and paste it into **`Sign In URL`** inside CodeScan.
 
     <figure><img src="../../../../.gitbook/assets/image (340).png" alt="" width="563"><figcaption></figcaption></figure>
 5. Click on the **`Edit`** icon in the top-right corner.
 
 <figure><img src="../../../../.gitbook/assets/image (341).png" alt="" width="563"><figcaption></figcaption></figure>
 
-6. Click on **`Download Signing Certificate`** in **X509 PEM (.crt)** format and copy the content of the file (certificate) into the **`X509 Signing Certificate`** field of Codescan SAML connection.
+6. Click on **`Download Signing Certificate`** in **X509 PEM (.crt)** format and copy the content of the file (certificate) into the **`X509 Signing Certificate`** field of the CodeScan SAML connection.
 
 <figure><img src="../../../../.gitbook/assets/image (342).png" alt="" width="501"><figcaption></figcaption></figure>
 
 <figure><img src="../../../../.gitbook/assets/image (343).png" alt="" width="337"><figcaption></figcaption></figure>
 
 7. Click **`Update`** on the CodeScan page.
-8. The next step is to confirm your corporate domain to get the SSO working. You can confirm domain via raising a request to [Codescan Support](https://mailto:support@autorabit.com/).
+8. The next step is to confirm your corporate domain to get the SSO working. You can confirm your domain by raising a request to [CodeScan Support](https://mailto:support@autorabit.com/).
 
 ### Step 4: Adding Attribute Mappings in PingOne <a href="#step-4-optional-adding-attribute-mappings-in-pingone" id="step-4-optional-adding-attribute-mappings-in-pingone"></a>
 
@@ -137,4 +137,4 @@ It’s necessary to sync attributes of IDP users with properties of CodeScan use
 1. Log out of the CodeScan Console, and then log back in using the **`Log in with SAML2`** option.\
    ![](<../../../../.gitbook/assets/image (2126).png>)
 2. Enter the domain name of your organization in the **`Your Company email`** field. **For example**- _autorabit.com_.
-3. You should successfully redirect to the CodeScan **`Organization`** page after authentication.
+3. You should be redirected to the CodeScan **`Organization`** page after authentication.

@@ -10,7 +10,7 @@ Continuous integration allows for extremely fast and flexible development and re
 
 For a robust quality assurance process, use a continuous integration system, such as AutoRABIT, to run test deployments for each addition of customization to the source control repository. You can perform these deployments in a dedicated sandbox for continuous integrations. Apex tests are executed as part of each deployment.
 
-You can use a continuous integration system to automate deployments. For example, using AutoRABIT to automate deployments to the user acceptance testing (UAT) sandbox.
+You can use a continuous integration system to automate deployments. For example, you can use AutoRABIT to automate deployments to the user acceptance testing (UAT) sandbox.
 
 ## Frequently Asked Questions
 

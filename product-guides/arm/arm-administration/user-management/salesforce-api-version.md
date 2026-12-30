@@ -98,7 +98,7 @@ Below is a list of the Metadata types supported, which were added as part of **A
 
 The newly supported metadata types are available on the Salesforce website, link: [https://developer.salesforce.com/docs/atlas.en-us.pages.meta/pages/pages\_intro\_whats\_new.htm](https://developer.salesforce.com/docs/atlas.en-us.pages.meta/pages/pages_intro_whats_new.htm)
 
-Troubleshooting:Below is the list of the metadata types in the _API 55.0 version_ that are not picked up during deployment or CI job operation:
+Troubleshooting: Below is the list of the metadata types in the _API 55.0 version_ that are not picked up during deployment or CI job operation:
 
 * ARMAssessmentQuestion
 * AssessmentQuestionSet
@@ -114,7 +114,7 @@ Troubleshooting:Below is the list of the metadata types in the _API 55.0 version
 
 **API 53.0 Supported Metadata Types**
 
-Please refer [here](https://help.salesforce.com/s/articleView?id=release-notes.rn_api_objects.htm\&type=5\&release=234) to find the list of supported Salesforce objects supported on Salesforce API 53.0 version.
+Please refer [here](https://help.salesforce.com/s/articleView?id=release-notes.rn_api_objects.htm\&type=5\&release=234) to find the list of Salesforce objects supported on Salesforce API 53.0 version.
 
 **API 52.0 newly Supported Metadata Types**
 
@@ -122,7 +122,7 @@ Please refer [here](https://help.salesforce.com/s/articleView?id=release-notes.r
 
 **API 51.0 newly Supported Metadata Types**
 
-| S. No | Metadata Type                 | File Sufix                     | Folder Name                    |
+| S. No | Metadata Type                 | File Suffix                     | Folder Name                    |
 | ----- | ----------------------------- | ------------------------------ | ------------------------------ |
 | 1     | BatchCalcJobDefinition        | .batchCalcJobDefinition        | batchCalcJobDefinitions        |
 | 2     | BatchProcessJobDefinition     | .batchProcessJobDefinition     | batchProcessJobDefinitions     |

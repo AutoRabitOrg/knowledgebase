@@ -24,7 +24,7 @@ nCino 24.1 is a major release that encompasses the following release items:&#x20
     **Benefit:** This tool addresses the need for a reliable method to ensure consistency and accuracy in RBC deployments, reducing the risk of configuration errors and streamlining the configuration management process.\
     **Further documentation:** For more detailed information, please refer to our [Knowledge Base.](../../../product-guides/arm/arm-features/ncino/ncino-compare.md)<br>
 2.  **Enhanced Data Loader Pro Job Configuration**\
-    **Overview:** To provide users with greater flexibility and control over the data loading process by allowing the users to enable and disable the validation rules, workflow rules, and triggers.
+    **Overview:** Provides users with greater flexibility and control over the data loading process by allowing them to enable and disable the validation rules, workflow rules, and triggers.
 
     **Application:** Users can now enable or disable validation rules, workflow rules, and triggers as part of the Data Loader Pro job configuration. This feature allows users to leverage pre-configured selections during the scheduled execution of the job, ensuring that the data-loading process adheres to their specific requirements.
 

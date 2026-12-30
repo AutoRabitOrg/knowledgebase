@@ -264,7 +264,7 @@ Resolved an issue where the Record Type ID was not populated for Document Rule r
 
 #### Automatic Timeout Status for Stalled Jobs
 
-Jobs that remain in progress for more than 24 hours are now automatically marked as **Timeout** when the status scheduler runs. This prevents outdated job statuses from remaining active indefinitely. The update applies across nCino CI Jobs, and Feature Management operations.
+Jobs that remain in progress for more than 24 hours are now automatically marked as **Timeout** when the status scheduler runs. This prevents outdated job statuses from remaining active indefinitely. The update applies across nCino CI Jobs and Feature Management operations.
 
 #### Consistent Loading Across nCino Screens
 
@@ -272,7 +272,7 @@ Resolved intermittent blank screens and delayed content loading in the existing 
 
 #### Correct Job Statuses Following Instance Restarts
 
-Jobs interrupted by an instance restart no longer remain indefinitely in an **In Progress** state. Interrupted jobs are now marked as **Aborted** or **Failed**, preventing stale records from blocking later processing. The correction covers nCino Jobs, and Feature Management activities.
+Jobs interrupted by an instance restart no longer remain indefinitely in an **In Progress** state. Interrupted jobs are now marked as **Aborted** or **Failed**, preventing stale records from blocking later processing. The correction covers nCino Jobs and Feature Management activities.
 
 #### Automatic Recovery of Queued CI Job Commits
 

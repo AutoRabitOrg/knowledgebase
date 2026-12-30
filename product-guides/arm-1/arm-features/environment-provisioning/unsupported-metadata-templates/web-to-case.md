@@ -1,6 +1,6 @@
 # Web to Case
 
-To create a Web to Case template, follow the below below:
+To create a Web to Case template, follow the steps below:
 
 1. Log in to your AutoRABIT account.
 2. Navigate to the **Env. Pro.** module.

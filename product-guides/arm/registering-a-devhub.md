@@ -37,7 +37,7 @@ To register a Dev Hub, you must **enable Dev Hub**, and configure **Salesforce D
 
 6. It will redirect to the **Salesforce** login page where you need to click **Allow** to allow access to your Salesforce Org.&#x20;
 7. When your **Dev Hub** is ready, it will appear on the **HUB MANAGEMENT** page.
-8. Now, user with owner or admin access to the dev Hub, can limit activity to certain users and restrict all other users from interacting with it. This can be achieved using the **HUB LEVEL PERMISSIONS** option.
+8. Now, users with owner or admin access to the Dev Hub can limit activity to certain users and restrict all other users from interacting with it. This can be achieved using the **HUB LEVEL PERMISSIONS** option.
 
 <figure><img src="../../.gitbook/assets/image (1409).png" alt=""><figcaption></figcaption></figure>
 
@@ -57,7 +57,7 @@ To view the managed/unlocked packages for your dev hub, click on the **VIEW PACK
 
 <figure><img src="../../.gitbook/assets/image (1413).png" alt=""><figcaption></figcaption></figure>
 
-This lists down all the packages available in your dev hub in the record view. Click on the **expand** arrow for each package to view the version of the package in chronological order along with package details.
+This lists all the packages available in your dev hub in the record view. Click on the **expand** arrow for each package to view the version of the package in chronological order along with package details.
 
 <figure><img src="../../.gitbook/assets/image (1414).png" alt=""><figcaption></figcaption></figure>
 

@@ -1,7 +1,7 @@
 # Code Analysis in Studio
 
 {% hint style="warning" %}
-Before analyzing the source code in Studio, make sure you have either
+Before analyzing the source code in Studio, make sure you have either:
 
 * Installed and configured IZ Analyzer - [Anypoint Studio Plugin](../../integral-zone/iz-suite-legacy/iz-scan/anypoint-studio/installation/install-iz-analyzer-studio.md).
 * Installed and configured IZ Analyzer - [WSO2 Integration Studio Plugin](../../integral-zone/iz-suite-legacy/iz-scan/anypoint-studio/installation/install-iz-analyzer-studio.md).
@@ -11,7 +11,7 @@ Before analyzing the source code in Studio, make sure you have either
 
 **`On The Fly Results`** table/view will display the issues related to the project that user is working on. Project is determined based on the current active file (i.e. the file that user is working on) in Anypoint Studio.
 
-Issues will be detected and reported as and when the connectors are configured in the editor. With this, the issues can be fixed even before they exists.
+Issues will be detected and reported as and when the connectors are configured in the editor. With this, the issues can be fixed even before they exist.
 
 Follow the below steps to explore **`On The Fly Results`** view.
 
@@ -53,7 +53,7 @@ The Results tab provides options such as start or stop analysis, sync rules from
 
 ### Issue Fix Recommendation
 
-**`On The Fly Results`** precisely point out the problem in each file with line number, but many users might not be aware of issue fix.\
+**`On The Fly Results`** precisely points out the problem in each file with a line number, but many users might not know how to fix the issue.\
 Issue fix recommendation helps to deal with this scenario with detailed description and examples on how to fix the issue.
 
 1.  Double click on any issue that need a fix to open up the **`Rule Description`** view. <br>

@@ -81,7 +81,7 @@ This option is useful in the following scenarios:
 
         <figure><img src="../../../../.gitbook/assets/11 - Configuring Dataloader.png" alt=""><figcaption></figcaption></figure>
     * The configuration run is marked as completed.
-    * Results can then be reviewed or re-run as required.
+    * You can then review or re-run the results as required.
 12. **View Job Results**
     * From the **Dataloader Configuration** page, select the ellipsis (three dots) for the desired job.
     *   Choose **Job Results** from the dropdown menu.

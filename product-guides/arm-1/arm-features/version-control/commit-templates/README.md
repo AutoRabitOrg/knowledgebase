@@ -2,7 +2,7 @@
 
 ### What are Commit Templates?
 
-Commit Templates are predefined collections of metadata that you use regularly to commit, saving you time and eliminating the need to pick metadata each time you pull together. **For example-** If you frequently pull the two picklist fields Standard Case Reason field and the Custom Case Sub Reason field. Instead of having to search through each metadata type individually, it would be good if they were pre-bundled into a commit suite that included the standard value set, standard field, custom field, and common record type.
+Commit Templates are predefined collections of metadata that you use regularly to commit, saving you time and eliminating the need to pick metadata each time you pull together. **For example,** suppose you frequently pull two picklist fields: the standard Case Reason field and the custom Case Sub Reason field. Instead of having to search through each metadata type individually, it would be good if they were pre-bundled into a commit suite that included the standard value set, standard field, custom field, and common record type.
 
 ### How do I create a new Commit Template?
 
@@ -10,7 +10,7 @@ To create a fresh commit template:
 
 1. Sign in to your AutoRABIT account.
 2. Click **Create new > Commit template** from the left navigation or hover your mouse over the **Version Control** menu and select **Commit Templates**.
-3. Click on **Create commit template**. The **Commit Templates** screen is best viewed when the zoom setting is set to **75%** on your chrome/firefox browser.
+3. Click on **Create commit template**. The **Commit Templates** screen is best viewed when the zoom setting is set to **75%** on your Chrome/Firefox browser.
 
 <figure><img src="../../../../../.gitbook/assets/labels-03-commit-templates-create-button.png" alt=""><figcaption></figcaption></figure>
 
@@ -27,7 +27,7 @@ To create a fresh commit template:
 <figure><img src="../../../../../.gitbook/assets/labels-01-create-commit-template-form.png" alt=""><figcaption></figcaption></figure>
 
 8. Choose the **metadata components (including their members)** that should be included in the template. Use the **search** filter to quickly find and add any particular metadata member.
-9. The **Selected** tab will show you all of the metadata you've chosen and are ready to use in the template.
+9. The **Selected** tab will show you all of the metadata you've chosen that is ready to use in the template.
 
 <figure><img src="../../../../../.gitbook/assets/labels-02-commit-template-select-metadata.png" alt=""><figcaption></figcaption></figure>
 
@@ -52,13 +52,13 @@ For each commit template, you can find the below details:
 
 ### Filtering Commit Templates
 
-You can search for commit templates within a particular **salesforce organization** or view the templates that are created by yourself. To see all your teammates commit, simply turn **Created By Me** toggle bar to the left side, and all the commits templates will be shown there.
+You can search for commit templates within a particular **Salesforce organization** or view the templates that are created by yourself. To see all your teammates' commit templates, turn the **Created By Me** toggle to the left. All the commit templates will then be shown.
 
 It is also possible to search for templates based on the **content**. To filter the exact result, you need to enter the commit template label or title in the search field.
 
 <figure><img src="../../../../../.gitbook/assets/labels-05-commit-templates-filters.png" alt=""><figcaption></figcaption></figure>
 
-It's always a good idea to break data into multiple pages when dealing with multiple templates records. You can browse 10, 25, 50, or 100 records on a single page, or you can navigate to the previous or next page using the **Previous** and **Next** buttons.
+It's always a good idea to break data into multiple pages when dealing with multiple template records. You can browse 10, 25, 50, or 100 records on a single page, or you can navigate to the previous or next page using the **Previous** and **Next** buttons.
 
 ### Using a Commit Template during EZ-Commit
 
@@ -70,14 +70,14 @@ You can use the predefined components included in the template for your commit o
 4. On the **Fetch Changes** tab, select the Components as **Metadata Components**.
 5. Select the **Use Commit Template** option and choose your template from the drop-down list.
 6. Under the **Perform** tab, select the commit process (_prevalidate commit_ or _commit_ only).
-7. Leave the rest of the field as default and proceed to the next screen. Click **Next**.
+7. Leave the rest of the fields at their defaults and proceed to the next screen. Click **Next**.
 8. The next screen will be divided into 3-4 different tabs:
    * **Added/Modified Metadata Components:** On this page, you'll notice that some of the components are selected by default, while others are disabled. The auto-selected components are a part of both the commit template and your source org. The disabled components mean that they are part of the commit template, but they are missing from your source org.
-   * **Deleted:** AutoRABIT compares the change with the source org and the version control branch and lists all the components that are available in the branch. If you like to delete those components from the branch while committing, you can select those components in this tab.
-   * **All Metadata Components:** All of the metadata components that are available for your source org will be listed here. Select the components you like to commit to the Version Control branch.
-   * **Selected:** Total components that you have selected will get displayed in this tab. The metadata components that will be newly added or updated in the destination branch will be shown as A/M (Added/ Modified) and the components that will get deleted from the destination branch will be shown as D (Deleted) under the **Action** tab.
+   * **Deleted:** AutoRABIT compares the change with the source org and the version control branch and lists all the components that are available in the branch. If you want to delete those components from the branch while committing, you can select those components in this tab.
+   * **All Metadata Components:** All of the metadata components that are available for your source org will be listed here. Select the components you want to commit to the Version Control branch.
+   * **Selected:** All the components that you have selected are displayed in this tab. The metadata components that will be newly added or updated in the destination branch will be shown as A/M (Added/ Modified) and the components that will get deleted from the destination branch will be shown as D (Deleted) under the **Action** tab.
 9. Click **Next**.
-10. On the final screen, fill in with the necessary **Commit Setting** details.
+10. On the final screen, fill in the necessary **Commit Setting** details.
 11. To create a fresh template using the selected metadata components, select the checkbox: **Use Selected Metadata and Create a Commit Template**
 12. Give the template a unique **name** and a short **description** of it. Adding a description is optional.
 13. Click on **Save and Commit**.

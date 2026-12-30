@@ -5,7 +5,7 @@
 * Application source code will not be stored / displayed
 {% endhint %}
 
-To view all detailed report of the issues -
+To view a detailed report of all the issues -
 
 1. Navigate to **`IZ Eye`** and select any application type. Eg: Mule Projects or APIs
 2.  Click on the **`View Issues`** action of any of the applications\

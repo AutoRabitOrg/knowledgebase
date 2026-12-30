@@ -30,9 +30,9 @@ layout:
 {% step %}
 ### Pre-req: get your Callback URL (redirect URI) <a href="#id-1-pre-req-get-your-callback-url-redirect-uri" id="id-1-pre-req-get-your-callback-url-redirect-uri"></a>
 
-For AutoRABIT’s Guard ECA setup, you need **the callback URL**
+For AutoRABIT’s Guard ECA setup, you need **the callback URL**.
 
-Callback URL is depending on the instance:
+The callback URL depends on the instance:
 
 ```
 {$instancename}/oauth/_callback
@@ -48,7 +48,7 @@ https://yourguard.autorabit.com/oauth/_callback
 {% step %}
 ### Create the External Client App (ECA) in your Salesforce Org
 
-1. Login into Salesforce
+1. Log in to Salesforce
 
 <figure><img src="../../../.gitbook/assets/image (95).png" alt=""><figcaption></figcaption></figure>
 
@@ -74,7 +74,7 @@ https://yourguard.autorabit.com/oauth/_callback
 ### &#x20;Enable OAuth + set callback URL + scopes <a href="#arm-3-enableoauthsetcallbackurlscopes" id="arm-3-enableoauthsetcallbackurlscopes"></a>
 
 1. Click **Enable OAuth** (or expand **API (Enable OAuth Settings)** and check **Enable OAuth**).
-2.  Set \*_Callback URL_
+2.  Set **Callback URL**
 
     The URL you collected in step 1.
 3. Choose **OAuth Scopes**:
@@ -82,7 +82,7 @@ https://yourguard.autorabit.com/oauth/_callback
    2. Manage user data via APIs
    3. Manage user data via web browsers (web)
    4. Full access (full)
-   5. Perform requests at any time (refresh\_token, offline\_access.
+   5. Perform requests at any time (refresh\_token, offline\_access).
 
 <figure><img src="../../../.gitbook/assets/dceacf2f-02aa-4225-b825-5f36c013b167.png" alt=""><figcaption></figcaption></figure>
 {% endstep %}
@@ -99,7 +99,7 @@ https://yourguard.autorabit.com/oauth/_callback
 {% step %}
 ### Security toggles (common defaults) <a href="#arm-5-securitytoggles-commondefaults" id="arm-5-securitytoggles-commondefaults"></a>
 
-In the **Security** section the next options should be enabled:
+In the **Security** section, the following options should be enabled:
 
 * **Require secret for Web Server Flow**
 * **Require secret for Refresh Token Flow**
@@ -120,11 +120,11 @@ In the **Security** section the next options should be enabled:
 
 <figure><img src="../../../.gitbook/assets/d27e1bed-b3fa-4eaf-8853-49349a61c8d1.png" alt=""><figcaption></figcaption></figure>
 
-When you click the button for Consumer Key and Secret a code will be sent to the registered email for the user creating the configuration
+When you click the button for Consumer Key and Secret, a code will be sent to the registered email for the user creating the configuration.
 
 <figure><img src="../../../.gitbook/assets/5117773e-24dc-490e-bd4a-bfb39742eb18.png" alt=""><figcaption></figcaption></figure>
 
-After getting the code and verify in Salesforce the Consumer Key (CliendID) and Consumer Secret (Client Secret) will be displayed.
+After you get the code and verify it in Salesforce, the Consumer Key (Client ID) and Consumer Secret (Client Secret) will be displayed.
 
 **IMPORTANT: STORE THIS VALUE IN A SAFE PLACE WHERE IT CAN BE EASILY USED FOR FUTURE REFERENCE.**
 
@@ -152,25 +152,25 @@ Also, the internal direction is to be clear that **one ECA per customer org** ca
 
 ***
 
-After the configuration in salesforce is complete, and you have obtained the ClientID and Client Secret, we can go to Guard to create the connection
+After the configuration in Salesforce is complete, and you have obtained the Client ID and Client Secret, go to Guard to create the connection.
 
-Click in Salesforce Orgs
+Click Salesforce Orgs.
 
 <figure><img src="../../../.gitbook/assets/cdn (1).webp" alt=""><figcaption></figcaption></figure>
 
-Click in the button Add a new Org
+Click the Add a new Org button.
 
 <figure><img src="../../../.gitbook/assets/cdn-1.webp" alt=""><figcaption></figcaption></figure>
 
-If the org that wants to be connected already has the Guard Connected App installed and active, the connected app option should be selected if not, select External Client App as the connection type and enter all the required details in the corresponding fields.
+If the org you want to connect already has the Guard Connected App installed and active, the connected app option should be selected. If not, select External Client App as the connection type and enter all the required details in the corresponding fields.
 
 <figure><img src="../../../.gitbook/assets/cdn-2.webp" alt=""><figcaption></figcaption></figure>
 
-Once the form is completed, click on the button Login to Salesforce, and a salesforce login page is shown to login with the user we intend to use for the connection.
+Once the form is completed, click the Login to Salesforce button, and a Salesforce login page is shown to log in with the user you intend to use for the connection.
 
 <figure><img src="../../../.gitbook/assets/2ee0edd6-fd45-4ca0-9114-356995ca5351.png" alt=""><figcaption></figcaption></figure>
 
-A message from Salesforce will show to require granted permissions for the user to use the scopes defined in the ECA, Click Allow
+Salesforce will display a message asking you to grant the user permission to use the scopes defined in the ECA. Click Allow.
 
 <figure><img src="../../../.gitbook/assets/e6cc1945-e43c-4c68-802b-873dacaa0b2f.png" alt=""><figcaption></figcaption></figure>
 

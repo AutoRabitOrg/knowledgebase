@@ -52,7 +52,7 @@ Select the checkbox for Checkmarx One and click Save.
 
 ## Using Checkmarx One in EZ-Commit
 
-Set up a new EZ-Commit with Validation of Changes (before Commit) is enabled.
+Set up a new EZ-Commit with Validation of Changes (before Commit) enabled.
 
 <figure><img src="../../../../.gitbook/assets/Screenshot 2025-03-24 at 4.15.43 PM.png" alt=""><figcaption></figcaption></figure>
 
@@ -142,7 +142,7 @@ You can check the box for "Stop deployment if build does not meet global criteri
 
 <figure><img src="../../../../.gitbook/assets/Screenshot 2025-03-27 at 12.46.40 PM.png" alt=""><figcaption></figcaption></figure>
 
-As in EZ-Commit, for Merge operations, ARM allow you to download the CSV file for the SCA results. Navigate to the Version Control module.
+As in EZ-Commit, for Merge operations, ARM allows you to download the CSV file for the SCA results. Navigate to the Version Control module.
 
 <figure><img src="../../../../.gitbook/assets/Screenshot 2025-03-27 at 12.53.12 PM.png" alt=""><figcaption></figcaption></figure>
 

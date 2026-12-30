@@ -2,7 +2,7 @@
 
 ### Checkmarx: Overview <a href="#checkmarx-overview" id="checkmarx-overview"></a>
 
-Checkmarx is a unique source code analysis solution that helps in identifying, tracking, and repairing technical and logical flaws in the source code, such as security vulnerabilities, compliance issues, and business logic problems.
+Checkmarx is a unique source code analysis solution that helps identify, track, and repair technical and logical flaws in the source code, such as security vulnerabilities, compliance issues, and business logic problems.
 
 ### Registering Checkmarx in AutoRABIT  <a href="#registering-checkmarx-in-autorabit" id="registering-checkmarx-in-autorabit"></a>
 
@@ -16,4 +16,4 @@ Checkmarx is a unique source code analysis solution that helps in identifying, t
     * **Select Credential:** Choose the correct user's credential from the list. To create a new credential, click on the + icon.
 
     <figure><img src="../../../../.gitbook/assets/image (2872).png" alt=""><figcaption></figcaption></figure>
-5. &#x20;Click on **Test Connection**. Wait until the credentials are validated and the Success status is indicated. Once, the connection is successful, click on **OK**. &#x20;
+5. &#x20;Click on **Test Connection**. Wait until the credentials are validated and the Success status is indicated. Once the connection is successful, click **OK**. &#x20;

@@ -3,7 +3,7 @@
 The following articles describe using **Single DataLoader** to extract data from Salesforce. The information is stored in CSV format.
 
 1. Log in to your ARM account.
-2. Hover your mouse over the [**`DataLoader`**](https://www.autorabit.com/blog/10-benefits-of-salesforce-data-loader/) module and select **`DataLoader`**.The **DataLoader** screen is best viewed when the zoom setting is **75%** on your Chrome/Firefox browser.
+2. Hover your mouse over the [**`DataLoader`**](https://www.autorabit.com/blog/10-benefits-of-salesforce-data-loader/) module and select **`DataLoader`**. The **DataLoader** screen is best viewed when the zoom setting is **75%** on your Chrome/Firefox browser.
 3. Click **`Extract`** on the right side of the screen.
 
 <figure><img src="../../../../../.gitbook/assets/image (1400).png" alt=""><figcaption></figcaption></figure>
@@ -51,14 +51,14 @@ The following articles describe using **Single DataLoader** to extract data from
     * View the main **`Object`**.
     * View the operation **`Type`** (**`Extract`**).
     * View the number of extracted **`Records`**.
-    * **`Limit`** the export row count. Use this option to retrieve some rows from your export results.&#x20;
+    * **`Limit`** the export row count. Use this option to retrieve only some rows from your export results.&#x20;
 15. You can schedule your tasks so they start running regularly. You can choose between **`Daily`**, **`Weekly`**, or **`On-demand`** schedules.
 16. Finally, click **`Save`** to save your task and run it later.
 
 <figure><img src="../../../../../.gitbook/assets/8 (6).png" alt=""><figcaption></figcaption></figure>
 
-17. Your task is shown on top of the lists on the **`DataLoader Summary`** screen.
-18. Click **`Run`** to start the DataLoader immediately before the scheduled time.
+17. Your task is shown at the top of the list on the **`DataLoader Summary`** screen.
+18. Click **`Run`** to start the DataLoader immediately, before the scheduled time.
 
 <figure><img src="../../../../../.gitbook/assets/image (1409).png" alt="" width="563"><figcaption></figcaption></figure>
 
@@ -84,7 +84,7 @@ The following articles describe using **Single DataLoader** to extract data from
 3. **`Schedule:`** Sets the schedule at which the process must run.
 4. **`Delete:`** Deletes the extract process.
 5. **`Log:`** Provides information about the execution of the extracted task.
-6. **`VR/WFR:`** ARM lists all the validations/workflow rules that were set. The UI lists all the validation rules, and users must enable them for the disabled validation rules (if required). For more info, refer to the article: [Validation/ Workflow Rules](../validation-workflow-rules.md). Sample VR/WFR attached:
+6. **`VR/WFR:`** ARM lists all the validation/workflow rules that were set. The UI lists all the validation rules, and users must enable them for the disabled validation rules (if required). For more info, refer to the article: [Validation/ Workflow Rules](../validation-workflow-rules.md). Sample VR/WFR attached:
 
 <figure><img src="../../../../../.gitbook/assets/image (1413).png" alt=""><figcaption></figcaption></figure>
 

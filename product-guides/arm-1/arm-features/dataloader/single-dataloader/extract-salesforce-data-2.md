@@ -49,10 +49,10 @@ Basic DataLoader offers a convenient feature to extract data from Salesforce by 
 15. Use the **"+"** icon to add multiple conditions across different objects, enabling the construction of complex queries with precision.
 
     <figure><img src="../../../../../.gitbook/assets/8.1 - Extract.png" alt=""><figcaption></figcaption></figure>
-16. Fields can be added from the leftside "Fields" section at any point of the query building.
+16. Fields can be added from the left-side "Fields" section at any point of the query building.
 
     <figure><img src="../../../../../.gitbook/assets/9 - Extract (1).png" alt=""><figcaption></figcaption></figure>
-17. IIn the **Order By** section, specify whether the extracted records should be sorted in ascending or descending order based on the selected field, enabling structured and meaningful data output.
+17. In the **Order By** section, specify whether the extracted records should be sorted in ascending or descending order based on the selected field, enabling structured and meaningful data output.
     * Select a **`field`** to be your sorting criteria.
     * Select your sorting order: **`Ascending`** or **`Descending`**.
 18. Click on the "Enable Text Editor" button to make the query editor window editable.
@@ -61,7 +61,7 @@ Basic DataLoader offers a convenient feature to extract data from Salesforce by 
 19. Observe the editable query editor. Now, the query can be manually entered.
 
     <figure><img src="../../../../../.gitbook/assets/11 - Extract.png" alt=""><figcaption></figcaption></figure>
-20. Once the query editor is enabled for editing rest of the options to select the fields will be dissabled or grayed out.
+20. Once the query editor is enabled for editing, the rest of the options to select the fields will be disabled or grayed out.
 21. To go back to building the query using the field selection, click on the "Reset Text Editor" button.
 22. Clicking this option reverts all manual changes made to the query. A confirmation prompt appears before restoring the original field selection used for building the query.
 
@@ -94,10 +94,10 @@ Basic DataLoader offers a convenient feature to extract data from Salesforce by 
 32. Clicking save will redirect to the "Run Configuration" screen.
 
     <figure><img src="../../../../../.gitbook/assets/21 - Extract.png" alt=""><figcaption></figcaption></figure>
-33. Clicking "Run" on the configuration sceen will redirect to the job list screen with the job "in-progress" and the "Abort" options on the job.
+33. Clicking "Run" on the configuration screen will redirect to the job list screen with the job "in-progress" and the "Abort" options on the job.
 
     <figure><img src="../../../../../.gitbook/assets/22 - Extract.png" alt=""><figcaption></figcaption></figure>
-34. Click on the Eclipse icon to observe the options
+34. Click on the ellipsis icon to observe the options
 35. Click on the "Edit" option to initiate the edit flow of the job
 
     <figure><img src="../../../../../.gitbook/assets/23 - Extract.png" alt=""><figcaption></figcaption></figure>

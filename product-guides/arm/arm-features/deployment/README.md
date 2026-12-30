@@ -28,7 +28,7 @@ Once you are done with your development, you need to migrate your code from your
     * A hotfix build is created to fix a critical production issue.
     * You want to reuse the same build artifact across environments.
     * A deployment fails due to environment configuration issues.
-* **Deploy from Package.xml:** A package .xml file controls which metadata types and members are retrieved and deployed from the source org to the destination org. This type of file is also known as a project manifest. Using this type of control file allows you to initiate a deployment without manually selecting metadata components to be included in the deployment.
+* **Deploy from Package.xml:** A package.xml file controls which metadata types and members are retrieved and deployed from the source org to the destination org. This type of file is also known as a project manifest. Using this type of control file allows you to initiate a deployment without manually selecting metadata components to be included in the deployment.
 * **Deploy from Metadata Zip:** Upload the zip file and deploy to the [sandbox](https://www.autorabit.com/blog/the-impact-of-automation-in-salesforce-sandbox-management/) using the Metadata Zip facility.
 *   **Deploy from Version Control (Full Profiles):** Allows users to deploy complete Salesforce profile metadata directly from the version control repository to a target org. It retrieves the entire profile, including permissions, object access, field permissions, app visibility, and related settings, instead of deploying only selected profile components. This ensures the profile is deployed exactly as it exists in the repository.
 
@@ -52,7 +52,7 @@ Once you are done with your development, you need to migrate your code from your
     * When you need controlled promotion of tested changes across environments.
 * **Deploy from Previous Deployment Labels:** Redeploy a previously used deployment label to your destination org.
 * **Deploy from Unlocked Package:** Deploy using the Salesforce DX unlocked package.
-* **Deploy from Tag:** Deploy using the version control GIT tags.
+* **Deploy from Tag:** Deploy using the version control Git tags.
 * **Deploy from Vlocity Components:** Deploy the Vlocity components to your target org.
 
 ### Types of Deployment <a href="#types-of-deployment" id="types-of-deployment"></a>
@@ -97,7 +97,7 @@ In the Deployment Status page, deploy a recent validation by clicking **Quick De
 3. AutoRABIT creates a random Asynchronous Id for every validation and deployment in the destination environment. However, Asynchronous Id which is older than 4 days (96 hours) cannot be used for Quick deployment. Under the **Asynchronous Id** field, you have two options to choose from:
    * **AutoRABIT generated:** You can select the Asynchronous Id from the drop-down that was generated for the target environment.
    * **Custom:** As the name suggests, you can manually enter the Asynchronous Id of your choice.
-4. Select the **Take Backup** checkbox, if you would like to preserve the snapshot of members before deployment to ensure roll backing the deployment if any issues arise.
+4. Select the **Take Backup** checkbox, if you would like to preserve the snapshot of members before deployment so that you can roll back the deployment if any issues arise.
 5. Next, before running the quick deployment, you may like to run the functional test cases in order to test the functionality of the code being deployed to the destination environment. For example, If you would like to fetch the test cases from [AccelQ](https://www.autorabit.com/blog/autorabit-and-accelq-partner-to-achieve-a-complete-continuous-delivery-solution/), select **AccelQ** under **Fetch Test Cases From** drop-down.
 
 <figure><img src="../../../../.gitbook/assets/image (1207).png" alt="" width="473"><figcaption></figcaption></figure>

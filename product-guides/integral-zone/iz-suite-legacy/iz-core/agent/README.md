@@ -11,10 +11,10 @@ Every **`Agent`** has 2 main functionalities associated with it -
 #### As Workers <a href="#as-workers" id="as-workers"></a>
 
 1. While the server schedules the jobs at the configured interval, workers execute the jobs
-2. Workers can execute the jobs in parallel and its concurrency factor is determined by **`Total Workers`** parameter.
+2. Workers can execute the jobs in parallel. The number of parallel jobs is set by the **`Total Workers`** parameter.
 3. Pending job executions are allocated to free workers every 10 seconds. In a multi-tenant installation the allocation is fair across tenants: one tenant with a large backlog cannot prevent other tenants' jobs from running.
 4. To view the workers status, navigate to **`Global Settings`** -> **`Agents`** and click on **`View Workers`**
-   1. **`Free`** status indicates that the worker is free and ready to pickup new job executions
+   1. **`Free`** status indicates that the worker is free and ready to pick up new job executions
    2. **`Executing`** status indicates that the worker is busy executing a job
 
 #### Default Number of Workers <a href="#default-number-of-workers" id="default-number-of-workers"></a>

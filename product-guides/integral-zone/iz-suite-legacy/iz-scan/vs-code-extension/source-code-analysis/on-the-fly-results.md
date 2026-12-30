@@ -21,7 +21,7 @@ Follow the steps below to explore **`On The Fly Results`** view.
 
 ### On The Fly Results - Settings
 
-The Results tab provides options such as start or stop analysis, sync rules from the server, reload on the fly results.
+The Results tab provides options such as starting or stopping the analysis, syncing rules from the server, and reloading the on-the-fly results.
 
 1.  In the **`IZ Scan`** tab, all the options are displayed at the top right corner.<br>
 
@@ -35,13 +35,13 @@ The Results tab provides options such as start or stop analysis, sync rules from
 4.  Your organization might have added new rules or updated the rules in the server. By clicking on the **`Sync Rules`** option, you will be importing these updated rules onto VS Code Extension.<br>
 
     <figure><img src="../../../../../../.gitbook/assets/fly-results-sync-rules.png" alt=""><figcaption></figcaption></figure>
-5.  By Clicking on **`Reload Analysis Results`** option, your project will be validated against the rules to refresh the tab so as to display any new issues along with the previously displayed issues.
+5.  By clicking on **`Reload Analysis Results`** option, your project will be validated against the rules to refresh the tab so as to display any new issues along with the previously displayed issues.
 
     <figure><img src="../../../../../../.gitbook/assets/fly-results-reload-issues.png" alt=""><figcaption></figcaption></figure>
 
 ### Issue Fix Recommendation
 
-**`On The Fly Results`** precisely point out the problem in each file with line number, but many users might not be aware of issue fix.
+**`On The Fly Results`** precisely points out the problem in each file with its line number, but many users might not know how to fix the issue.
 
 Issue fix recommendation helps to deal with this scenario with detailed description and examples on how to fix the issue.
 

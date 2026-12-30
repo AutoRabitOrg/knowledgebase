@@ -3,7 +3,7 @@
 ### Default Login:
 
 {% hint style="info" %}
-* This step is required if the instance is being configuring for the first time.
+* This step is required if the instance is being configured for the first time.
 * A tenant onboarded by a platform administrator uses the one-time **`LOGIN CODE`** shown when the tenant was created instead. See [Onboard Tenant](../multi-tenancy/onboard-tenant.md)
 {% endhint %}
 

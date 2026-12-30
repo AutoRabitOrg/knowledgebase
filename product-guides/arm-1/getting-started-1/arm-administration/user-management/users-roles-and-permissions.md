@@ -51,7 +51,7 @@ General users work in ARM modules according to permissions their Admin assigns. 
 
 ## Edit a User Account <a href="#edit-a-user-account" id="edit-a-user-account"></a>
 
-1.  In **Settings › Users**, Locate the user and Click on **Actions** and click **Edit**.<br>
+1.  In **Settings › Users**, locate the user, click on **Actions**, and then click **Edit**.<br>
 
     <figure><img src="../../../../../.gitbook/assets/users-04-actions-menu.png" alt=""><figcaption></figcaption></figure>
 2. Update fields (Username and Email are immutable).
@@ -131,7 +131,7 @@ Admins can download all user data as CSV.
     <br>
 
     <figure><img src="../../../../../.gitbook/assets/users-13-permissions-tab.png" alt=""><figcaption></figcaption></figure>
-3. Go to **Roles** and select the required role\
+3. Go to **Roles** and select the required role.\
    \- Repeat the same process for **Salesforce Orgs**, **CI Jobs**, and **Version Control**.\
    \- Once all selections are made, click **Assign permissions**.
 

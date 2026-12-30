@@ -52,8 +52,8 @@ Options:
 Steps:
 
 1. Choose **AccelQ** as the fetch type.
-2. Provide your **Project Name** and **Test Job Name**
-3. Set any required **parameters**
+2. Provide your **Project Name** and **Test Job Name**.
+3. Set any required **parameters**.
 
 > Refer to AccelQ's **AUTH PROPERTIES** for Project Name and the **Job** section for Test Job Name.
 

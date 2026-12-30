@@ -30,7 +30,7 @@ Application reports can be scheduled to be generated and optionally emailed to u
 
 ### Download Scheduled Reports
 
-Generated reports can be download -
+Generated reports can be downloaded:
 
 1. From Job Schedules
    1. Click on the **`View Job Executions`** action item to view the reports generated.
@@ -46,10 +46,10 @@ Generated reports can be download -
 
 ### Generate Individual Application Report
 
-* Navigate to **`IZ Eye`** / **`IZ Scan`** -> Select any of the application type **`Mule`** / **`API`** / **`API Instance`**
+* Navigate to **`IZ Eye`** / **`IZ Scan`** -> Select any of the application types **`Mule`** / **`API`** / **`API Instance`**
 * Click on `Report Downloads` action item.
 * Click on `Schedule Report` action item to schedule the report generation for the application.
-*   `Download Report` action item will be enable once the report is generated.\
+*   `Download Report` action item will be enabled once the report is generated.\
     &#x20;
 
     <figure><img src="../../../../.gitbook/assets/ind-app-reports.png" alt=""><figcaption></figcaption></figure>

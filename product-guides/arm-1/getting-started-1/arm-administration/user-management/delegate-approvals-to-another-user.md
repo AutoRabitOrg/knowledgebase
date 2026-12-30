@@ -14,7 +14,7 @@ When a teammate is on vacation or otherwise unavailable, an administrator can **
 2.  Hover over **`Settings`** and click **`Users`**.<br>
 
     <figure><img src="../../../../../.gitbook/assets/users-02-settings-users-menu.png" alt=""><figcaption></figcaption></figure>
-3.  Locate the **user** whose responsibilities you need to delegate and click on **Actions** drop down and then click on **Delegate**.<br>
+3.  Locate the **user** whose responsibilities you need to delegate and click on the **Actions** drop-down and then on **Delegate**.<br>
 
     <figure><img src="../../../../../.gitbook/assets/users-08-delegate-menu.png" alt=""><figcaption></figcaption></figure>
 4. The delegation wizard opens and lists everything tied to the departing user:
@@ -31,7 +31,7 @@ When a teammate is on vacation or otherwise unavailable, an administrator can **
 * **Super Admin** and the **currently logged-in user** cannot be delegated.
 {% endhint %}
 
-5. At the bottom of the wizard, Click on drop down and choose the **delegate user** from the drop-down list of active users.
+5. At the bottom of the wizard, choose the **delegate user** from the drop-down list of active users.
 6.  Click **Release user** to finalize the transfer.\
     <br>
 

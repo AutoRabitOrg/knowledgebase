@@ -13,13 +13,13 @@ Now users can seamlessly specify the baseline revision from a set of revisions a
     * The system continuously monitors the repository.
     * At runtime, it picks up **all new commits made above the baseline**, ensuring that only incremental changes are deployed.
     * This behavior persists across multiple deployments, allowing the job to stay up to date with the latest committed templates without manual revision selection each time.
-2. This mechanism streamlines continuous integration workflows by reducing manual intervention and ensuring deployments always reflect the most recent changes since the defined baseline
+2. This mechanism streamlines continuous integration workflows by reducing manual intervention and ensuring deployments always reflect the most recent changes since the defined baseline.
 
 #### Step-by-Step Guide
 
 
 
-1.  Select the "Deploy From Version Control", option at the "Source Type".
+1.  Select the "Deploy From Version Control" option at the "Source Type".
 
 
 

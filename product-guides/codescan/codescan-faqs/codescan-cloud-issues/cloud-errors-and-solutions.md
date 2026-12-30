@@ -10,7 +10,7 @@ Issues in standalone branches are treated separately. The status can only be tra
 
 ### Why am I getting the error 'Background tasks failing'?&#x20;
 
-This error either occurs if it’s out of memory or when multiple analyses have been triggered at the same time. The analysis triggered last gets completed first.
+This error occurs either if it’s out of memory or when multiple analyses have been triggered at the same time. The analysis triggered last gets completed first.
 
 CodeScan is based on SonarQube™, an open-source reporting platform for coding languages. The Background Tasks that occur when an analysis report is run have been added by SonarQube™ to allow administrators to view technical details about why the processes fail.
 
@@ -78,7 +78,7 @@ Follow these steps:
 
 <figure><img src="https://knowledgebase.autorabit.com/~gitbook/image?url=https%3A%2F%2F1912836914-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252F9vAxMuDrkUkB4OXlH9CL%252Fuploads%252FVHZkjz1ZwMnN2M1yKWH1%252Fimage.png%3Falt%3Dmedia%26token%3D9bd14e0f-f243-497f-8278-addd4a5332fe&#x26;width=768&#x26;dpr=4&#x26;quality=100&#x26;sign=1f0315a4&#x26;sv=2" alt=""><figcaption></figcaption></figure>
 
-**Important!** Do **not** select the checkbox to '**Delete Project also?'** if you want to keep the current project and its history:
+**Important!** Do **not** select the checkbox to '**Delete Project also?**' if you want to keep the current project and its history:
 
 <figure><img src="https://knowledgebase.autorabit.com/~gitbook/image?url=https%3A%2F%2F1912836914-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252F9vAxMuDrkUkB4OXlH9CL%252Fuploads%252FT9x5wKokEeJl9EVROsWp%252Fimage.png%3Falt%3Dmedia%26token%3Dc8c35fc2-a285-4928-be5e-b53d9bb2516f&#x26;width=768&#x26;dpr=4&#x26;quality=100&#x26;sign=61a3418c&#x26;sv=2" alt=""><figcaption></figcaption></figure>
 
@@ -100,7 +100,7 @@ If the steps above were completed but the issue persists, contact [support@autor
 
 The **IP restricted** issue can be solved by relaxing the IP restrictions for the CodeScan connected app in the org you are trying to scan.
 
-To do this follow the below steps:
+To do this, follow the steps below:
 
 1. Log in to the org you are trying to scan.
 2. Go to **Setup** and search for **Connected Apps OAuth Usage**.
@@ -145,13 +145,13 @@ After this step, project reports will be accessible.
 
 ### Why am I getting the error: 'Salesforce returned an unexpected result'?
 
-The Salesforce Enhanced Domains feature was rolled out to Sandboxes on August 26, 2022, and available on September 9 for all environments.
+The Salesforce Enhanced Domains feature was rolled out to Sandboxes on August 26, 2022, and became available on September 9 for all environments.
 
 If your CodeScan Cloud Salesforce project was linked to a Sandbox or Org that this feature is enabled in, you will need to reattach your project analysis.
 
 [CodeScan Cloud](https://www.codescan.io/products/cloud/) allows you to do this _without erasing_ the historical data present in your project.
 
-To fix the above errors, first you need to delete the **Analysis Project**, to delete follow the steps below:
+To fix the above errors, you first need to delete the **Analysis Project**. To delete it, follow the steps below:
 
 1. Go to your **Project** and navigate to the **Project Settings > Project Analysis** page.
 

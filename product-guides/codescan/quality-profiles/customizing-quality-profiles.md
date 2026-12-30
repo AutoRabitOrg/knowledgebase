@@ -20,7 +20,7 @@ To customize the Quality Profile, follow the steps below:
 2.  Use the **Create** button at the top right of the page to create a new Quality Profile.<br>
 
     <figure><img src="../../../.gitbook/assets/image (1901).png" alt=""><figcaption><p>Create Quality Profile</p></figcaption></figure>
-3. Enter the **Name** and choose a **Language** for the profile. Additionally, you can either extend/copy an existing Quality Profile or create a blank Quality Profile..
+3. Enter the **Name** and choose a **Language** for the profile. Additionally, you can either extend/copy an existing Quality Profile or create a blank Quality Profile.
 
 <figure><img src="../../../.gitbook/assets/New QP Select 8.7.png" alt="" width="375"><figcaption><p>New Quality Profile</p></figcaption></figure>
 
@@ -65,6 +65,6 @@ To make sure that Quality Profiles used on CodeScan projects are up to date, you
 
 You can review updates and assign new rules to your Quality Profiles to make sure your code is clean and secure.
 
-Also, on the right side, the list of recently deprecated rules is available. We recommended you remove these from the Quality Profiles used:
+Also, on the right side, the list of recently deprecated rules is available. We recommend that you remove these from the Quality Profiles used:
 
 <figure><img src="../../../.gitbook/assets/Deprecated Rules 9.6.png" alt=""><figcaption><p>Deprecated Rules</p></figcaption></figure>

@@ -26,5 +26,5 @@ Refer to the [Activate Rules](activate-rules.md) section to create multiple **`Q
 
 ### See Also
 
-* For Creating custom rules custom rules - [Custom Rules](custom-rules.md)
+* For creating custom rules - [Custom Rules](custom-rules.md)
 * For Deactivating custom rules - [Deactivate Rules](deactivate-rules.md)

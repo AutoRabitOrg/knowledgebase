@@ -210,7 +210,7 @@ Users can verify the expiry date by reviewing the backup history in AutoRABIT Va
 
 ### Can I migrate data from other Salesforce backup solutions?
 
-All backup solutions will ideally provide an option for users to download their data, which can be uploaded to our storage bucket and connected to our application to reinstate the backups/archives as if they were done through AutoRABIT Vault. This is considered a professional service on our end, as there is significant effort involved from us to perform the migration.
+All backup solutions will ideally provide an option for users to download their data, and that data can be uploaded to our storage bucket and connected to our application to reinstate the backups/archives as if they were done through AutoRABIT Vault. This is considered a professional service on our end, as there is significant effort involved from us to perform the migration.
 
 ### Where in AutoRABIT Vault can I view the attachments that were backed up?
 
@@ -252,7 +252,7 @@ The logs will contain information about who initiated the backup (starting).
 
 ### Where can I find the backup after it expires in AutoRABIT Vault?
 
-Once a backup has reached its expiration, it will move to lower-tier storage, such as Glacier. The backup will stay there for a month after this, and then it will be permanently deleted. During the time it stays in Glacier, we can retrieve it with the help of SRO and share to customer if required.
+Once a backup has reached its expiration, it will move to lower-tier storage, such as Glacier. The backup will stay there for a month after this, and then it will be permanently deleted. During the time it stays in Glacier, we can retrieve it with the help of SRO and share it with the customer if required.
 
 ### Content Version Large File Processing
 

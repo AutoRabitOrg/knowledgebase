@@ -29,7 +29,7 @@ Before applying policy, confirm these values (replace placeholders later):
 * If using SSE-KMS:
   * **KMS key ARN(s)** used by those buckets
 
-> Note: Athena always needs access to **S3 query results location** usually needs **S3 read** access.
+> Note: Athena always needs access to the **S3 query results location** and usually needs **S3 read** access.
 
 ***
 

@@ -2,17 +2,17 @@
 
 ### Overview <a href="#overview" id="overview"></a>
 
-Data archives can be thought of as a data repository for infrequently accessed, but still readily available data. In AutoRABIT Vault, data archival is all about moving the unwanted data components from your Salesforce Org and freeing the space for new data. This data is safely stored for future use. In a nutshell, AutoRABIT Vault makes Salesforce data archiving and backup simple, productive, and a joy to use.
+Data archives can be thought of as a data repository for infrequently accessed, but still readily available data. In AutoRABIT Vault, data archival is all about moving the unwanted data components from your Salesforce Org and freeing the space for new data. This data is safely stored for future use. AutoRABIT Vault makes Salesforce data archiving and backup simple.
 
 ### Procedure <a href="#procedure" id="procedure"></a>
 
-1. Login to your AutoRABIT Vault account.
+1. Log in to your AutoRABIT Vault account.
 2. Go to **Setup** and search for the Salesforce Org from which the data has to be archived. You can use the **Search** filter to easily filter out the required Salesforce Org.
 
 <figure><img src="../../../.gitbook/assets/image (3968).png" alt=""><figcaption></figcaption></figure>
 
 3. Select the desired Salesforce Org.
-4. The next step is to create Archival Config, navigate to the **Configs** tab, and click on **Add Archival Config**. This will allow you to view all the components available in your Salesforce Org and choose the components for which you want to define the archival policy.
+4. To create an archival configuration, navigate to the **Configs** tab, and click on **Add Archival Config**. This will allow you to view all the components available in your Salesforce Org and choose the components for which you want to define the archival policy.
 
 <figure><img src="../../../.gitbook/assets/image (2758).png" alt=""><figcaption></figcaption></figure>
 
@@ -21,7 +21,7 @@ Data archives can be thought of as a data repository for infrequently accessed, 
 <figure><img src="../../../.gitbook/assets/image (2759).png" alt=""><figcaption></figcaption></figure>
 
 6. Using **Filter** you can define the criteria on which the records will get fetched.\
-   **For ex-** If you can define criteria to fetch Case records that are older than 1000 days and are in the closed state Validate your query to see whether the criteria set is correct and view the number of records that will be fetched. You can even set the record count limit for your data being fetched. Click on **Apply** to set the criteria and close the Filter dialog box. For easy identification of objects on which filter is applied, the filter icon is highlighted.
+   **For example:** You can define criteria to fetch Case records that are older than 1000 days and are in the closed state. Validate your query to see whether the criteria set is correct and view the number of records that will be fetched. You can even set the record count limit for your data being fetched. Click on **Apply** to set the criteria and close the Filter dialog box. For easy identification of objects on which filter is applied, the filter icon is highlighted.
 
 <figure><img src="../../../.gitbook/assets/image (2760).png" alt="" width="563"><figcaption></figcaption></figure>
 
@@ -44,7 +44,7 @@ Data archives can be thought of as a data repository for infrequently accessed, 
     * Select the **email notification** checkbox to receive an email notification whenever the objects are getting deleted from your Salesforce Org. If unchecked, data will be automatically deleted without any prior notification.
     * Select the date and time interval for the archival process to run under the **Schedule Archival** section. You can set the policy to run either daily, weekly, monthly, or input any duration manually.
     * You can specify to what time period you want to retain the archived data under the **Archival Retention period** section.
-    * Specify the **batch size** for components to retrieve records. 10K is the max batch size that you can set per batch. This option is useful in running large jobs that would exceed normal processing limits. As per the Salesforce governor limit, you can deploy or retrieve up to 10,000 files at once or a max size of 40MB. Using Batch Size, you can process records in batches to stay within platform limits. If you have a lot of records, processing records through batches are your best solution.
+    * Specify the **batch size** for components to retrieve records. 10K is the max batch size that you can set per batch. This option is useful in running large jobs that would exceed normal processing limits. As per the Salesforce governor limit, you can deploy or retrieve up to 10,000 files at once or a max size of 40MB. Using Batch Size, you can process records in batches to stay within platform limits. If you have a lot of records, processing records in batches is your best solution.
     * **Enable serial mode for Bulk API:** Serial mode processes batch one at a time, however, it can increase the processing time for a load.
 
     <figure><img src="../../../.gitbook/assets/image (2765).png" alt=""><figcaption></figcaption></figure>
@@ -60,7 +60,7 @@ Data archives can be thought of as a data repository for infrequently accessed, 
 
 <figure><img src="../../../.gitbook/assets/image (3978).png" alt=""><figcaption></figcaption></figure>
 
-16. Click on **Get Details** to etch all the existing archival configured for your Salesforce Org. If you've initiated the archival process for the first time in AutoRABIT Vault, you will not find any details on this page.
+16. Click on **Get Details** to fetch all the existing archivals configured for your Salesforce Org. If you've initiated the archival process for the first time in AutoRABIT Vault, you will not find any details on this page.
 17. To run on-demand archival before the scheduled archival set, use **Archive Now** button.
 
 <figure><img src="../../../.gitbook/assets/image (3979).png" alt=""><figcaption></figcaption></figure>
@@ -77,8 +77,8 @@ Data archives can be thought of as a data repository for infrequently accessed, 
 21. For each archival job, the following information will get displayed:
     * **Label**: An identification name for each archival performed in AutoRABIT Vault
     * **Configuration Name**: Archival configuration name
-    * **Date/Time**: The date and time stamp for the archival process took place
-    * **Expiry Date**: Till which date the archival job will remain with AutoRABIT Vault
+    * **Date/Time**: The date and time when the archival process took place
+    * **Expiry Date**: The date until which the archival job will remain in AutoRABIT Vault
     * **Duration**: Time taken to complete the archival operation
     * **Records**: Total number of records archived
     * **API Calls**: Api call duration (in seconds)

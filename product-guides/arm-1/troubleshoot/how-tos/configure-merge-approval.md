@@ -1,6 +1,6 @@
 # Merge Approval
 
-You can enforce this workflow using merge approvals to ensure one or more people approve every merge. Merge approvals allow you to set the necessary approvals that will need to approve every merge in a project.
+You can enforce this workflow using merge approvals to ensure one or more people approve every merge. Merge approvals allow you to set the approvals that are required for every merge in a project.
 
 ### Use Cases <a href="#use-cases" id="use-cases"></a>
 
@@ -12,7 +12,7 @@ You can enforce this workflow using merge approvals to ensure one or more people
 To configure the merge approvals:
 
 1. Log in to ARM with admin credentials.
-2. Navigate to **Admin > My Account** and expand the **Merge Settings**
+2. Navigate to **Admin > My Account** and expand the **Merge Settings** section.
 3. Tick the **Enable criteria-based Review Process** checkbox.
 4. Select the **Enable Merge Approver** checkbox.
 5. Set the minimum number of required approvals under the **Approval Level** box. _The minimum **Approval Level** can be **1**._

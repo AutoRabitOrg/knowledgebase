@@ -1,6 +1,6 @@
 # Salesforce Integration User Setup
 
-Create a dedicated Salesforce integration user and grant the permissions required for AutoRABIT Vault backup and restore operations.
+Create a dedicated Salesforce integration user and grant it the permissions required for AutoRABIT Vault backup and restore operations.
 
 {% hint style="info" %}
 **Purpose:** The integration user is the identity that the AutoRABITVault CC token impersonates. Use a dedicated service account that is not tied to an individual user.

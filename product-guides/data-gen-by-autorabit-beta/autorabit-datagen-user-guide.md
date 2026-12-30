@@ -42,7 +42,7 @@ Connections is where you link DataGen to your Salesforce org(s), so that every o
 * Approve access — DataGen returns you to the org list with the new connection registered.
 * Use the row actions to Reauthenticate (refresh expired tokens), Edit the org's display name/type, Update Connected App Credentials (if the Consumer Key/Secret were rotated in Salesforce Setup), or Delete the connection.
 
-\*\*Output:\*\*No file output — this screen manages the org credentials/connections used by the rest of the platform.
+**Output:** No file output — this screen manages the org credentials/connections used by the rest of the platform.
 
 {% hint style="info" %}
 Caution: Connecting a Production org is discouraged and triggers a warning dialog — DataGen is built for test-data use cases, not for generating or pushing data into live production orgs.
@@ -98,7 +98,7 @@ Agent-Aware: you pick a previously saved Agent Analyzer analysis; DataGen's AI p
 * Click “Generate” — name the dataset, review any active Salesforce validation rules that will be respected, and confirm.
 * Track progress on the run's detail page (per-object progress bars), then download each object's data as CSV, or push the generated records into a Salesforce org.
 
-\*\*Output:\*\*A CSV download per object, plus a JSON “generation metadata” file per object recording which fields were AI-generated vs. Faker-generated. After pushing to an org, a downloadable ID map (linking generated record IDs to the real Salesforce IDs created) and a push activity log are also available.
+**Output:** A CSV download per object, plus a JSON “generation metadata” file per object recording which fields were AI-generated vs. Faker-generated. After pushing to an org, a downloadable ID map (linking generated record IDs to the real Salesforce IDs created) and a push activity log are also available.
 
 {% hint style="info" %}
 **Dataset expiry:** Generated datasets have an expiry date shown on the run and are automatically deleted if not downloaded, used, or pushed within that window.
@@ -117,7 +117,7 @@ Test Case Factory generates AI-authored test-case scenarios formatted for Salesf
 * Set generation parameters (e.g., number/type of test cases) and start generation — a progress step shows the job formatting output for Agentforce Test Center.
 * Review the generated test cases in the results view, then download them.
 
-\*\*Output:\*\*The generated test case set as CSV or JSON, formatted for direct import into Agentforce Test Center. Past generation jobs remain listed with a per-job CSV download.
+**Output:** The generated test case set as CSV or JSON, formatted for direct import into Agentforce Test Center. Past generation jobs remain listed with a per-job CSV download.
 
 {% hint style="info" %}
 Coming soon: A second mode, “Prompt-Based” (describe your agent/tests in plain English, no prior analysis needed), appears in the mode dialog but is currently disabled and labeled Coming Soon — it is not yet clickable.

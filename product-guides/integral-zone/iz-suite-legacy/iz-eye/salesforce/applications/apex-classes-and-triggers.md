@@ -15,9 +15,9 @@
 
 a. **`Name`** - Name of the Apex Class or Trigger
 
-b. **`Organization`** - Organization to which the app belongs to
+b. **`Organization`** - Organization to which the app belongs
 
-c. **`Environment`** - Environment to which the app belongs to
+c. **`Environment`** - Environment to which the app belongs
 
 2. Click on the **`Plus`** icon to view the details
 
@@ -27,15 +27,15 @@ c. **`Environment`** - Environment to which the app belongs to
 
 a. **`Total Issues`** - Indicates total number of issues once the application is scanned
 
-b. **`Status`** - Indicated the status of class / trigger in Salesforce
+b. **`Status`** - Indicates the status of the class or trigger in Salesforce
 
 c. **`Last Scan`** - Time since the last scan was performed
 
 4. Actions include -
 
-a.**`View Dashboard`** - Summary report of all the issues.
+a. **`View Dashboard`** - Summary report of all the issues.
 
-b.**`View Issues`** - Detailed report of the issues with file names and line numbers.
+b. **`View Issues`** - Detailed report of the issues with file names and line numbers.
 
 ### To view only Apex Classes or Triggers
 

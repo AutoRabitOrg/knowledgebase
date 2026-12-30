@@ -17,7 +17,7 @@ Synthetic backup accelerates the process by capturing only the delta since the l
 
 ### Process Flow – Start Backup
 
-On triggering a backup, if a configuration for which the “Enable Synthetic Backup (Faster Backup)” is enabled. The option comes auto enabled on the “Start Backup” pop-up.
+When you trigger a backup with a configuration that has “Enable Synthetic Backup (Faster Backup)” enabled, the option is automatically enabled on the “Start Backup” pop-up.
 
 <figure><img src="../../../../.gitbook/assets/image (1892).png" alt=""><figcaption></figcaption></figure>
 

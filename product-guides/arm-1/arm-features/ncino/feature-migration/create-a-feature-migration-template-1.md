@@ -2,7 +2,7 @@
 
 ### Overview <a href="#overview" id="overview"></a>
 
-This details the step-by-step process to create a standard/community nCino migration template.
+This page details the step-by-step process to create a standard/community nCino migration template.
 
 ### Step-By-Step Guide <a href="#procedure" id="procedure"></a>
 
@@ -69,7 +69,7 @@ Under the **Salesforce Org** **Details** section, do the following:
 
 <div align="right"><figure><img src="../../../../../.gitbook/assets/image (3298).png" alt=""><figcaption></figcaption></figure></div>
 
-3. Based on the relationship between the objects, the AutoRABIT application will segregate the object sets, and applying a filter to each bucket is mandatory. By default, AutoRABIT will denote an object in a bucket as an entry point, which can be applied filter. This is not mandatory, but as a best practice, AutoRABIT recommends applying filters to the entry point object rather than any other object.
+3. Based on the relationship between the objects, the AutoRABIT application will segregate the object sets, and applying a filter to each bucket is mandatory. By default, AutoRABIT will denote an object in a bucket as an entry point, to which a filter can be applied. This is not mandatory, but as a best practice, AutoRABIT recommends applying filters to the entry point object rather than any other object.
 
 **Applying the Filters**
 
@@ -87,7 +87,7 @@ The filter criteria can be entered and the query can be built under this tab.
 
 <figure><img src="../../../../../.gitbook/assets/image (3303).png" alt=""><figcaption></figcaption></figure>
 
-4. Clicking on the operator drop-down field the available list of operators can be observed
+4. Click on the operator drop-down field to see the available list of operators.
 
 <figure><img src="../../../../../.gitbook/assets/image (3304).png" alt=""><figcaption></figcaption></figure>
 
@@ -117,7 +117,7 @@ Important Note:
 **Important Note:**
 
 1. If your nCino objects include an Attachment object, users must confirm whether they want to fetch the Attachment dataset.
-2. Check the number of attachments pulled for the job once the attachment object is selected for the data deployment. For each API call, Salesforce returns at least one and a maximum of five attachments based on the size of the attachments. More APIs calls will get triggered for more attachments, which may result in the API limit being exceeded and the application reporting an error.
+2. Check the number of attachments pulled for the job once the attachment object is selected for the data deployment. For each API call, Salesforce returns at least one and a maximum of five attachments based on the size of the attachments. More API calls will get triggered for more attachments, which may result in the API limit being exceeded and the application reporting an error.
 {% endhint %}
 
 10. The query should be added to all the buckets. Click on 'Next' to continue to the “Preview and Save” step of the “Feature Migration Creation.”

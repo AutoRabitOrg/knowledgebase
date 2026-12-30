@@ -2,12 +2,12 @@
 
 ### Commit Labels: Overview <a href="#commit-labels-overview" id="commit-labels-overview"></a>
 
-A Commit Label helps to label a commit. For example, changes related to a user story or task, etc. can be placed under a specific label. The main advantage of creating a commit label is to reuse the labels and perform many commits under it.
+A Commit Label helps to label a commit. For example, changes related to a user story or task can be placed under a specific label. The main advantage of creating a commit label is to reuse the labels and perform many commits under it.
 
 ### Creating a Commit Label <a href="#creating-a-commit-label" id="creating-a-commit-label"></a>
 
 1. Log in to your AutoRABIT account.
-2. Hover your mouse over the [**Version Control**](https://www.autorabit.com/blog/7-tips-for-salesforce-version-control-integration/) module and click on the **Change Labels > Commit Labels** or go directly to the **Change Labels** tab and select **Commit Labels** from the dropdown.The **Commit Labels** screen is best viewed when the zoom setting is set to **75%** on your Chrome/Firefox browser.
+2. Hover your mouse over the [**Version Control**](https://www.autorabit.com/blog/7-tips-for-salesforce-version-control-integration/) module and click on the **Change Labels > Commit Labels** or go directly to the **Change Labels** tab and select **Commit Labels** from the dropdown. The **Commit Labels** screen is best viewed when the zoom setting is set to **75%** on your Chrome/Firefox browser.
 
 <figure><img src="../../../../../.gitbook/assets/image (1475).png" alt="" width="225"><figcaption></figcaption></figure>
 
@@ -22,11 +22,11 @@ A Commit Label helps to label a commit. For example, changes related to a user s
 
 <figure><img src="../../../../../.gitbook/assets/image (1478).png" alt=""><figcaption></figcaption></figure>
 
-6. The commit label will be displayed under the **Commit Label** tabs along with other commit labels.
+6. The commit label will be displayed under the **Commit Label** tab along with other commit labels.
 
 <figure><img src="../../../../../.gitbook/assets/image (1479).png" alt=""><figcaption></figcaption></figure>
 
-7. Now, whenever you perform a merge or commit using the previously created commit label, a revision number generates. These revision details are available on the right side of your commit label.
+7. Now, whenever you perform a merge or commit using the previously created commit label, a revision number is generated. These revision details are available on the right side of your commit label.
 
 <figure><img src="../../../../../.gitbook/assets/image (1480).png" alt=""><figcaption></figcaption></figure>
 

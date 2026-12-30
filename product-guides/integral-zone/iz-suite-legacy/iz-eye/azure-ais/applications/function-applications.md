@@ -33,8 +33,8 @@ When the app's runtime is **Python** and IZ Suite can read the app's host keys, 
 
 1. Navigate to **`IZ Eye`** -> **`Azure`** -> **`Azure Function Apps`**. Overview includes -
    1. **`Name`** - Name of the Function App
-   2. **`Organization`** - Subscription to which the Function App belongs to
-   3. **`Environment`** - Resource Group to which the Function App belongs to
+   2. **`Organization`** - Subscription to which the Function App belongs
+   3. **`Environment`** - Resource Group to which the Function App belongs
 2. Click on the **`Plus`** icon to view the details
 3. Summary details include -
    1. **`Total Issues`** - Indicates total number of issues once the application is scanned

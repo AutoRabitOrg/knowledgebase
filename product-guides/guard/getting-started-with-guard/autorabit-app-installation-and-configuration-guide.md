@@ -243,7 +243,7 @@ If the Salesforce user connecting the org to the AutoRABIT product is not a Syst
 
 4\. Allow access.
 
-Review the Salesforce authorization request carefully. Confirm the displayed Salesforce account is the integration user you intend to use, then click “Allow."
+Review the Salesforce authorization request carefully. Confirm the displayed Salesforce account is the integration user you intend to use, then click “Allow.”
 
 <figure><img src="../../../.gitbook/assets/image (2835).png" alt="" width="267"><figcaption></figcaption></figure>
 
@@ -371,7 +371,7 @@ This section walks through configuring the AutoRABIT Guard permission set in Sal
 
 1\. Open Licensing & Permissions
 
-In Salesforce, open the AutoRABIT Connector app and click Licensing & Permissions
+In Salesforce, open the AutoRABIT Connector app and click Licensing & Permissions.
 
 <figure><img src="../../../.gitbook/assets/image (2981).png" alt=""><figcaption></figcaption></figure>
 

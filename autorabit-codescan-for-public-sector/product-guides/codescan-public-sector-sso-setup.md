@@ -50,7 +50,7 @@ To enable:
 PART 3 – Validate SSO is working
 
 \
-NOTE: For Organizations using multiple email domains
+NOTE: For organizations using multiple email domains:
 
 <figure><img src="../../.gitbook/assets/image (9) (1).png" alt=""><figcaption></figcaption></figure>
 

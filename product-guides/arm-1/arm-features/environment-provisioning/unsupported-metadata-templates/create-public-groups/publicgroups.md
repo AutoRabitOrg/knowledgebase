@@ -1,6 +1,6 @@
 # Public Groups
 
-Create **PublicGroup** template allow you to create and manage the new public group.
+The Create **PublicGroup** template allows you to create and manage a new public group.
 
 To create this template, follow the steps below:
 

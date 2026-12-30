@@ -20,7 +20,7 @@ This is a step-by-step guide on how to implement the local ECA flow to establish
 
 ### 1) Pre-requisite: get your Callback URL (redirect URI) <a href="#id-1-pre-req-get-your-callback-url-redirect-uri" id="id-1-pre-req-get-your-callback-url-redirect-uri"></a>
 
-For AutoRABIT’s CodeScan ECA setup, you need **the callback URL**
+For AutoRABIT’s CodeScan ECA setup, you need **the callback URL**.
 
 Callback URL depends on the instance:
 
@@ -32,7 +32,7 @@ _https://perf.codescan.io/\_codescan/oauth2/authorize_
 
 ### 2) Create the External Client App (ECA) in your Salesforce Org <a href="#id-2-create-the-external-client-app-eca-in-your-salesforce-org" id="id-2-create-the-external-client-app-eca-in-your-salesforce-org"></a>
 
-1. Login into Salesforce
+1. Log in to Salesforce
 
 <figure><img src="../../../.gitbook/assets/image (87).png" alt=""><figcaption></figcaption></figure>
 
@@ -55,7 +55,7 @@ _https://perf.codescan.io/\_codescan/oauth2/authorize_
 ### 3) Enable OAuth + set callback URL + scopes <a href="#id-3-enable-oauth--set-callback-url--scopes" id="id-3-enable-oauth--set-callback-url--scopes"></a>
 
 1. Click **Enable OAuth** (or expand **API (Enable OAuth Settings)** and check **Enable OAuth**).
-2.  Set \*_Callback URL_
+2.  Set _Callback URL_
 
     The URL you collected in step 1.
 3. Choose **OAuth Scopes**:
@@ -79,7 +79,7 @@ By default, refresh tokens are valid for **365 days**.
 
 ### 5) Security toggles (common defaults) <a href="#id-5-security-toggles-common-defaults" id="id-5-security-toggles-common-defaults"></a>
 
-In the **Security** section the next options should be enabled:
+In the **Security** section, the following options should be enabled:
 
 * **Require secret for Web Server Flow**
 * **Require secret for Refresh Token Flow**
@@ -102,7 +102,7 @@ After receiving the code and verifying in Salesforce, the Consumer Key (Client I
 <figure><img src="../../../.gitbook/assets/image (90).png" alt=""><figcaption></figcaption></figure>
 
 {% hint style="info" %}
-Store these values in a safe place and make sure you can access them as needed
+Store these values in a safe place and make sure you can access them as needed.
 {% endhint %}
 
 ### 7) Configure Policies <a href="#id-7-configure-policies-very-important" id="id-7-configure-policies-very-important"></a>
@@ -121,7 +121,7 @@ Once created, the set of values you’ll reference in your CodeScan configuratio
 
 Also, the internal direction is to be clear that **one ECA per customer org** can be used across products (rather than creating one per AR product).
 
-After the configuration in Salesforce is complete, and you have obtained the ClientID and Client Secret, we can go to CodeScan to create the connection.
+After the configuration in Salesforce is complete, and you have obtained the Client ID and Client Secret, we can go to CodeScan to create the connection.
 
 In Project analysis, click on Add Analysis Project
 
@@ -131,7 +131,7 @@ If no previous connections are found or the required org is not present in the C
 
 <figure><img src="../../../.gitbook/assets/image (4801).png" alt=""><figcaption></figcaption></figure>
 
-If that is the case, move the Salesforce Connections page, click on the existing connection, or select the Create connection button
+If that is the case, go to the Salesforce Connections page, click on the existing connection, or select the Create connection button
 
 <figure><img src="../../../.gitbook/assets/image (4802).png" alt=""><figcaption></figcaption></figure>
 

@@ -45,7 +45,7 @@ CodeScan Release 25.1.5 is comprised of the following 17 components:&#x20;
 
 #### Fixes&#x20;
 
-* Fixed issue ARM users receiving an error: “Component can't be null” while running a CodeScan analysis from ARM&#x20;
+* Fixed issue where ARM users received an error: “Component can't be null” while running a CodeScan analysis from ARM&#x20;
 * Fixed issue where after a user is deactivated, the user is still displayed on Members page&#x20;
 * Fixed issue with rule “Avoid running Soql and DML inside loops” {sf:AvoidSoqlInLoops}&#x20;
 * Fixed issue regarding restricted access for CodeScan Platform Integration Users&#x20;
@@ -83,7 +83,7 @@ Salesforce: salesforce&#x20;
 
 #### Feature Enhancements&#x20;
 
-* Users getting more verbose error messages (for clarity) when trying to restore quality profiles&#x20;
+* Users now get more verbose error messages (for clarity) when trying to restore quality profiles&#x20;
 * Pagination in Projects and Previous Analysis&#x20;
 * Email Limit & Validation for Multi-User Invites&#x20;
 
@@ -361,7 +361,7 @@ CodeScan Release 25.1.0 is comprised of the following 26 components:&#x20;
 * Removed invocation of oauth callback url while SAML Authentication&#x20;
 * Fixed Authorization Checks Around V2 SonarQube APIs&#x20;
 * Fixed Compliance Issue in Dockerfile Control ID: 19511&#x20;
-* Fixed and issue with Unauthorized Access to Quality Profiles & Org APIs & Quality gates and Navigation APIs&#x20;
+* Fixed an issue with Unauthorized Access to Quality Profiles & Org APIs & Quality gates and Navigation APIs&#x20;
 * Configured the application to return generic error messages instead of full stack traces in error messages&#x20;
 * Fixed Security Vulnerability in CodeScan Images CVE-2024-56171&#x20;
 * Fixed Security Vulnerability in CodeScan Images CVE-2025-24928&#x20;
@@ -382,7 +382,7 @@ CodeScan Release 25.1.1 is comprised of the following 4 components:&#x20;
 
 * Fixed Error: \[CS] API GET status code: 404 when users try to generate Sarif File on their environment.
 * Fixed issue with the IDP group mapping where the feature flag was not working as expected.&#x20;
-* Fixed issue in IDP group Mapping where a user is member of org 1 and owner of org 2, but from the org2 SAML connection was able promote users to owners of org1.&#x20;
+* Fixed issue in IDP group Mapping where a user is member of org 1 and owner of org 2, but from the org2 SAML connection was able to promote users to owners of org1.&#x20;
 * Fixed issue when users were attaching rule tags to rule in one org which was resulting in blocking analyses of another org.
 
 ## **CodeScan Changelog for Release GOV 25.0.3**
@@ -468,7 +468,7 @@ Feature Enhancements:&#x20;
 * Fixed issue with CodeScan plug-ins for VS Code and IntelliJ not working after 24.0.15 release (25.0.1)&#x20;
 * Fixed issue with rule “Flow DML Should Not Be Called In Loops" which was throwing null pointer exceptions because of access of parent node without null check. (25.0.1)&#x20;
 * Fixed issue with tracking IDE usage in CodeScan U.I. (25.0.1)&#x20;
-* Fixed rule “Require CSRF protection on GET requests” to distinguish Visual Force Page settings from Aura components (25.0.1) &#x20;
+* Fixed rule “Require CSRF protection on GET requests” to distinguish Visualforce page settings from Aura components (25.0.1) &#x20;
 
 **Technical Enhancements**
 
@@ -505,7 +505,7 @@ Feature Enhancements:&#x20;
 
 * Block SSO configuration if saml\_email parameter is absent (24.0.14)&#x20;
 * Cloud Billing Plugin improvements (24.0.14)&#x20;
-* Sync Platform Integration Users to Codescan DB (24.0.14)&#x20;
+* Sync Platform Integration Users to CodeScan DB (24.0.14)&#x20;
 * Billing Plugin UI Changes (24.0.14)&#x20;
 
 ***
@@ -514,13 +514,13 @@ Feature Enhancements:&#x20;
 
 **Feature Enhancements**&#x20;
 
-* Enhancement to Rule for VF: “"vf:AvoidJavaScriptScriptlets”  by implementing Regex to detect the use of Lightning components within a \{{\<script>\}} tag in Visualforce pages (24.0.13)&#x20;
+* Enhancement to Rule for VF: “vf:AvoidJavaScriptScriptlets”  by implementing Regex to detect the use of Lightning components within a \{{\<script>\}} tag in Visualforce pages (24.0.13)&#x20;
 
 **Fixes**
 
 * Fixed issue with reference branch analyses to ensure the quality gate consistently fails whenever unresolved new issues exist in the code, preventing deployment until all issues are addressed. (24.0.13)&#x20;
 * Fixed issue in rule “sf:OptimizeParallelUnitTests” where the rule detection logic has expanded from looking at annotation being defined/set individually but NOW also in combination with other annotations. (24.0.13)&#x20;
-* &#x20;Fixed issue in rule for VF “vf:AvoidExternalResources” to ensure that the check is limited to the “value” attribute only, to avoid false positives and ensure the rule functions as intended.(24.0.13)&#x20;
+* &#x20;Fixed issue in rule for VF “vf:AvoidExternalResources” to ensure that the check is limited to the “value” attribute only, to avoid false positives and ensure the rule functions as intended. (24.0.13)&#x20;
 
 ***
 
@@ -532,4 +532,4 @@ Feature Enhancements:&#x20;
 
 **Feature Enhancements**
 
-* &#x20;Enhanced the rule sf: \{{FieldLevelSecurity\}} to eliminate false positives that are being flagged when a SOQL query has a inner query calling the related Object. by checking if using isAccessible() before accessing its data (24.0.12)&#x20;
+* &#x20;Enhanced the rule sf: \{{FieldLevelSecurity\}} to eliminate false positives that are being flagged when a SOQL query has an inner query calling the related object, by checking for the use of isAccessible() before accessing its data (24.0.12)&#x20;

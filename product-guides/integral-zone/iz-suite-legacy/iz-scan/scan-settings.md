@@ -4,7 +4,7 @@ Configuration to control the projects that are being scanned from CICD Pipelines
 
 1. Navigate to **`Settings`** -> **`Global Settings`**.
 2. Search for **`IZ Scan Settings`** and click on edit.
-3. Updated the required pattern to exclude or include the projects -
+3. Update the required pattern to exclude or include the projects -
    1. **`PROJECT_NAME_INCLUDE_PATTERN`** - By default, all the projects will be scanned
    2. **`PROJECT_NAME_EXCLUDE_PATTERN`** - By default, no projects will be excluded from scan
    3. **`ABORT_ON_PATTERN_VALIDATION_FAILURE`** - Indicates if the build should be aborted if it's not allowed based on the pattern configuration

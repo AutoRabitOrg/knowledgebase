@@ -1,6 +1,6 @@
 # Automation Task Logs
 
-Any Automation Task execution logs will be available here, including the execution logs, request, response, etc.
+The execution logs of every Automation Task are available here, including the request and response.
 
 ### Automation Task Logs
 
@@ -13,7 +13,7 @@ Any Automation Task execution logs will be available here, including the executi
 | **`Execution Status`** | Status of the execution. Eg: **`Completed`**,**`Rejected`**,**`Waiting for Approval`**, **`Failed`**   |
 | **`Executed By`**      | User who executed the automation task                                                                  |
 | **`Executed On`**      | Date and Time when the automation task was executed                                                    |
-| **`Actions`**          | Include - Execution log of the automation task, Re run automation task, View the request and response. |
+| **`Actions`**          | Include - Execution log of the automation task, Re-run automation task, and View the request and response. |
 
 ### Approving Automation Task
 

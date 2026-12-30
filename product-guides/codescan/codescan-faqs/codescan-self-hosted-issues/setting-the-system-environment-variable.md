@@ -19,7 +19,7 @@ A CodeScan license key can be passed on by setting the path and environment vari
 3. In the **`System`** window, scroll to the bottom and click the **`About`** option.
 4. In the **`System > About`** window, click the **`Advanced system settings`** link at the bottom of the **`Device specifications`** section.
 5. In the **`System Properties`** window, click the **`Advanced`** tab, then click the **`Environment Variables`** button near the bottom of that tab.
-6. In the **`Environment Variables`** window, click on **`New`** button in the **`System variables`** section.
+6. In the **`Environment Variables`** window, click the **`New`** button in the **`System variables`** section.
 7. Enter the following details:
    * **`Variable name`:** **codescanLicense**
    * **`Value:`** **\<License\_Key>**
@@ -32,7 +32,7 @@ A CodeScan license key can be passed on by setting the path and environment vari
 2. In the **`Power User Task`** menu, select the **`System`** option.
 3. In the **`About`** window, click the **`Advanced system settings`** link under **Related settings** on the far-right side.
 4. In the **`System Properties`** window, click the **`Advanced`** tab, then click the **`Environment Variables`** button near the bottom of that tab.
-5. In the **`Environment Variables`** window, click on **`New`** button in the **`System variables`** section.
+5. In the **`Environment Variables`** window, click the **`New`** button in the **`System variables`** section.
 6. Enter the following details:
    * **`Variable name`:** **codescanLicense**
    * **`Value:`** **\<License\_Key>**

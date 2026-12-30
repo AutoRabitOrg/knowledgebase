@@ -11,7 +11,7 @@ Make sure you:
 1. Install the latest Cursor version.
 2. Have a CodeScan **Cloud** account:
    * Have a valid enterprise license (or a **cloud** trial version—trial **not** available with self-hosted)
-3. For CodeScan **Self Hosted**:
+3. For CodeScan **Self-Hosted**:
    * Have a working **SonarQube™ 9.9+ LTA** server
    * Have a licensed version (no trial available) of the latest **CodeScan** plugin to get started ([more info](https://knowledgebase.autorabit.com/codescan/docs/what-is-a-codescan-license-key)).
 4. In the **CodeScan UI**, ensure the user has permissions to execute the analysis; otherwise, a 'license not set' error will occur.
@@ -37,7 +37,7 @@ Follow the installation instructions for the CodeScan extension and bind the ext
 **Step 1: Install the CodeScan Extension**
 
 1. Open the **Extensions** tab
-2. Search for **CodeScan** and click on **Install** to install the latest CodeScan extension. You will notice the extension page mentions Visual Studio Code, this is expected. Cursor is originally forked from VS Code.
+2. Search for **CodeScan** and click on **Install** to install the latest CodeScan extension. You will notice the extension page mentions Visual Studio Code; this is expected. Cursor is originally forked from VS Code.
 3. Once installed, restart or reload Cursor to ensure it's taken effect.
 
 **Step 2: Java Runtime (JRE) 17 Installation**
@@ -60,7 +60,7 @@ CodeScan should automatically find the JRE installed on your computer. Or you ca
 4. Click on 'Generate Token.' This will open CodeScan in a browser.
 5. Click 'Allow Connection' to send the newly generated token back to your IDE.
 6. Add your organization key.
-7. You can always find your **organization key** at the top right of your \*\***organization**\*\* home page.<br>
+7. You can always find your **organization key** at the top right of your **organization** home page.<br>
 8. Enter a Unique Connection Name.
 9. Click on 'Save Connection.' You will see your connection appear in your connected mode window.
 
@@ -153,7 +153,7 @@ keytool -delete -noprompt **-alias** _{alias-name for the certificate}_ **-keyst
 
 #### CodeScan Update Binding Failed <a href="#codescan-update-binding-failed" id="codescan-update-binding-failed"></a>
 
-If the CodeScan update binding is getting failed, try disabling the VPN and antivirus, then try updating the binding again.
+If the CodeScan binding update fails, try disabling the VPN and antivirus, then try updating the binding again.
 
 **If the binding successfully updates,** the error occurred due to antivirus blocking CodeScan. Add CodeScan to the list of allowed sites for the antivirus in use.
 
@@ -214,7 +214,7 @@ New CodeScan Issue Filter: Quickly sort and filter issues by type and severity f
 
 <figure><img src="../../../../.gitbook/assets/image (4677).png" alt=""><figcaption></figcaption></figure>
 
-The released plugin can be updated directly from VSCode and also can be found in this link: [https://marketplace.visualstudio.com/items?itemName=codescansf.codescan-vscode](https://marketplace.visualstudio.com/items?itemName=codescansf.codescan-vscode)
+The released plugin can be updated directly from VS Code and can also be found at this link: [https://marketplace.visualstudio.com/items?itemName=codescansf.codescan-vscode](https://marketplace.visualstudio.com/items?itemName=codescansf.codescan-vscode)
 
 ***
 
@@ -222,7 +222,7 @@ The released plugin can be updated directly from VSCode and also can be found in
 
 Before raising a support ticket, perform the following checks in VS Code:
 
-* **Is the Sonarlint or ApexPMD plugin installed alongside CodeScan?** _If so, uninstall it._
+* **Is the SonarLint or ApexPMD plugin installed alongside CodeScan?** _If so, uninstall it._
 * **Is the Salesforce extension pack installed in VS Code?** _If not, install, as this is mandatory._
 * **What version of Java is installed?** Version 2.0.0 onward requires Java Runtime (JRE) / JDK versions 17 or later. Prior CS versions will still work with older JRE / JDK versions 11.
 * **Is the Java path passed to CodeScan (codescan.ls.javaHome)?** Verify by going to **`VS Code Settings > Settings > Extensions > CodeScan`** and under **`Codescan › Ls: Java Home (Not synced),`** you should see the **`JAVA_HOME`** path mentioned. If not present, please enter the **`JAVA_HOME`** path.

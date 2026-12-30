@@ -20,7 +20,7 @@ Our Integration with Copado SFDX pipelines is currently a modification of their 
 
 ### CodeScan Project Setup
 
-First create a GitHub, BitBucket, or GitLab project in CodeScan. This will serve as the project for your Copado Pipeline and will run the analysis in CodeScan for all Production deployments automatically. Make sure to create the project on the main/master branch of your repository.
+First create a GitHub, Bitbucket, or GitLab project in CodeScan. This will serve as the project for your Copado Pipeline and will run the analysis in CodeScan for all Production deployments automatically. Make sure to create the project on the main/master branch of your repository.
 
 See below for our articles on creating these projects:
 

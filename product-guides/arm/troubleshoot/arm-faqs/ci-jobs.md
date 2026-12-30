@@ -57,13 +57,13 @@ The CI job process will consider the triggered **User Credential,** which is map
 \
 If the credentials are invalid/expired, authentication fails and an error message is displayed upon build initiation.\
 \
-To resolve this issue, the user initiating the build must update the credentials in **My Profile** and perform a **Test Connection**. If it is successful, reinitiate the CI Job
+To resolve this issue, the user initiating the build must update the credentials in **My Profile** and perform a **Test Connection**. If it is successful, reinitiate the CI Job.
 
 #### **Build on Commit and Scheduled CI Job:**
 
 The CI Job process will consider the last modifying user's credentials, which are mapped with the respective Repo and Branch in the **My Profile** section.\
 \
-If the credentials are invalid/expired, the CI Job build fails and authentication error message is displayed in the CI Job Build log.\
+If the credentials are invalid/expired, the CI Job build fails and an authentication error message is displayed in the CI Job Build log.\
 \
 To resolve this issue, the user who last modified the CI Job must update the credentials in **My Profile** and perform a **Test Connection**. If it is successful, the job will be executed in the next cycle.
 
@@ -73,7 +73,7 @@ The CI Job process will consider the **Token** user credential, which is mapped 
 \
 If the credentials are invalid/expired, the CI Job build fails and an authentication error message is displayed in the CI Job Build log.\
 \
-To resolve this issue, user generating the token must update the credentials in **My Profile** and perform a **Test Connection**. If it is successful, the job will be executed in the next cycle.
+To resolve this issue, the user who generated the token must update the credentials in **My Profile** and perform a **Test Connection**. If it is successful, the job will be executed in the next cycle.
 
 ### Why is CI Jobs deploying a metadata type I deselected in the "Exclude Metadata Types" section? <a href="#id-9-why-is-ci-jobs-deploying-a-metadata-type-i-deselected-in-the-exclude-metadata-types-section" id="id-9-why-is-ci-jobs-deploying-a-metadata-type-i-deselected-in-the-exclude-metadata-types-section"></a>
 
@@ -85,7 +85,7 @@ You might have selected the option to **Include default Apex tests for run test 
 
 ### Why am I getting an error while trying to access CI job builds more than 3 months old? <a href="#id-11-why-am-i-getting-an-error-while-trying-to-access-3monthold-ci-job-builds" id="id-11-why-am-i-getting-an-error-while-trying-to-access-3monthold-ci-job-builds"></a>
 
-The reason you are unable to get the details of specific builds older than 3 months is due to ARM’s **Retention Policy**. There are some details which are archived and become unretrievable.
+The reason you are unable to get the details of specific builds older than 3 months is due to ARM’s **Retention Policy**. Some details are archived and can no longer be retrieved.
 
 You can change the retention period to 6 months or 12 months from the **Admin** section of your ARM account.
 
@@ -103,7 +103,7 @@ Review this [Knowledge Base article](../../arm-features/deployment/destructive-c
 
 This may be a **GIT** behavior where the **QuickAction** metadata members are added and deleted again. As per GIT behavior, when it has to generate the delta between **From** and **To** revisions, in the case of a conflict, it skips such files from package preparation.
 
-There is no Git logic under **File Diff** because it simply displays what was **added/modified/deleted** for better UI visibility to understand the changes and be reviewed.&#x20;
+There is no Git logic under **File Diff** because it simply displays what was **added/modified/deleted** for better UI visibility so that the changes can be understood and reviewed.&#x20;
 
 You can work around this by **updating the baseline** revision **CI job** and using **Single Revision** in the **Deployment** module.
 

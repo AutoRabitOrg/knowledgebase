@@ -13,10 +13,10 @@ As of 9 September 2025, app username and passwords have been deprecated as a typ
 GitHub and Bitbucket are hosting platforms that offer developers access to both public and private repositories. The functionality of Bitbucket and GitHub is very similar, and both allow you to perform basic operations, such as:
 
 * Create and manage repositories
-* Utilizing **Two-Factor Authentication (2FA)**
+* Use **Two-Factor Authentication (2FA)**
 * Make pull requests
 * Perform code reviews
-* Enhances team collaboration and efficiency of the process.
+* Enhance team collaboration and process efficiency
 * Make use of inline editing and Markdown support
 * Keep track of issues, etc.
 
@@ -24,13 +24,13 @@ GitHub and Bitbucket are hosting platforms that offer developers access to both 
 
 #### Prerequisites for registering Bitbucket with ARM <a href="#prerequisites-for-registering-bitbucket-with-arm" id="prerequisites-for-registering-bitbucket-with-arm"></a>
 
-* You must have a Bitbucket account. If you don’t already have a Bitbucket account, you can create one at [https://start.atlassian.com/](https://start.atlassian.com/) Once you have a Bitbucket account, you can create a new repository or use an existing one.
+* You must have a Bitbucket account. If you don’t already have a Bitbucket account, you can create one at [https://start.atlassian.com/](https://start.atlassian.com/). Once you have a Bitbucket account, you can create a new repository or use an existing one.
 * You must have permission to register a repository.
-* Store your Bitbucket’s credentials in ARM.
+* Store your Bitbucket credentials in ARM.
 
 ### Creating Your Bitbucket Credential in ARM <a href="#store-your-bitbucket-credential-in-arm" id="store-your-bitbucket-credential-in-arm"></a>
 
-This is an initial step where you store your user's credential (usually a username, password, or token) in ARM.
+This is an initial step where you store your user credentials (usually a username, password, or token) in ARM.
 
 To authenticate Bitbucket, you’ll have to use **API Token** instead of the regular password to login to your Bitbucket account.
 
@@ -78,7 +78,7 @@ If you wish to set up a Bitbucket repository, ensure that you have an account cr
 
 1. Log in to your ARM account.
 2. Hover your mouse over the **`Admin`** module and click on **`VC Repos`**.
-3. Click on the **`Register Repository`** available on the right corner of the screen.
+3. Click the **`Register Repository`** button in the right corner of the screen.
 4. On the **`Register Repository`** page, select the **`Version Control System`** as **`GIT`**.
 5. Enter the **`name`** of the repository to display it locally.
 6. Paste the **`Clone URL`** that Bitbucket provides you.
@@ -86,10 +86,10 @@ If you wish to set up a Bitbucket repository, ensure that you have an account cr
 > Follow the steps to copy the URL from the Bitbucket account:\
 > a. Select your registered Bitbucket repository.\
 > b. Click on **`Clone`** and select **`HTTPS`**.\
-> c. **`Copy the URL`** to paste in the ARM.\
+> c. **`Copy the URL`** to paste into ARM.\
 > **Note:** _Make sure to remove “git clone” before pasting the URL._
 
 7. Choose the correct user's **`Credentials`** from the list that you saved earlier.
-8. The **`Default Branch`** selection will be in disabled mode by default. Click on the **`refresh`** button to fetch and list down all the available branches on your remote repository.
+8. The **`Default Branch`** selection will be in disabled mode by default. Click on the **`refresh`** button to fetch and list all the available branches on your remote repository.
 9. Select one of the default branches from the list.
-10. Once the registration is successfully done, you can find the newly added repository on **`VC Repo's`** home page.
+10. Once the registration is successfully done, you can find the newly added repository on the **`VC Repo's`** home page.

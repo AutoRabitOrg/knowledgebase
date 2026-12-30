@@ -12,7 +12,7 @@ You can use our CSV plugin if you want a self-hosted GUI tool. See below for det
 **Note:** The .CSV plugin requires a SonarQube™ (**6.5+**) installation.
 {% endhint %}
 
-1. First, download the **.CSV export plugin** from [here](https://github.com/VillageChief/sonarqube-csv-export-plugin/releases/tag/v0.4.0). It’s available as a ready-to-go **.JAR file** or an archive of source code (**.ZIP** and **.TAR.GZ**) .
+1. First, download the **.CSV export plugin** from [here](https://github.com/VillageChief/sonarqube-csv-export-plugin/releases/tag/v0.4.0). It’s available as a ready-to-go **.JAR file** or an archive of source code (**.ZIP** and **.TAR.GZ**).
 2.  Copy the **.JAR file** into your SonarQube™ plugins folder at "(your SonarQube™ directory)/extensions/plugins/".
 
     * Start your SonarQube™ server and run a scan on one or more projects. When the scan is finished, click on the **More** drop-down menu at the top of the screen. Click on **CSV Issue Export** and you’ll be given a list of filters and all projects currently in SonarQube™.

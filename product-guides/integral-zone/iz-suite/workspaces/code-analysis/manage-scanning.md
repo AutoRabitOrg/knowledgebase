@@ -32,9 +32,9 @@ The **Manage** (or **More**) menu opens the other settings of the source:
 * **Scan schedules**.
 * **Pull-request scanning** (Bitbucket only).
 
-These open the same drawers as [Setup](../../administration/setup.md)
+These open the same drawers as [Setup](../../administration/setup.md).
 
-.
+
 
 ## Connect Design Center
 
@@ -83,7 +83,7 @@ You need a role that can manage connections and configure jobs to change automat
 | ------------------------------------ | ----------------------------------------------------------------------------------------------------------- |
 | **All** / **Enabled** / **Excluded** | Filters the list by eligibility, with counts.                                                               |
 | Search                               | **Search repositories** by name.                                                                            |
-| **Export**                           | Downloads this page of repositories as CSV. Refresh reloads the list and Columns chooses the columns shown. |
+| **Export**                           | Downloads this page of repositories as CSV. **Refresh** reloads the list and **Columns** chooses the columns shown. |
 | **Repository**                       | Name. **Open application dossier** opens the dossier of a scanned repository.                               |
 | **Scan eligibility**                 | **Enabled** or **Excluded**.                                                                                |
 | **Organization / environment**       | The organization the repository belongs to and its environment.                                             |

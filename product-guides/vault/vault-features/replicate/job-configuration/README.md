@@ -42,7 +42,7 @@ When creating the job configuration, select from: Backup, Hierarchical Backup, A
 <figure><img src="../../../../../.gitbook/assets/image (551).png" alt=""><figcaption></figcaption></figure>
 
 10. Make the required selections under the “Metadata” tab.
-11. Navigate to the “Data” tab to make the rquired selection(s).
+11. Navigate to the “Data” tab to make the required selection(s).
 12. Schema Viewer:
 
     The schema viewer feature in AutoRABIT Vault provides a structured view of parent and child relationships for Salesforce objects. This capability enables efficient navigation, selection, and dependency management while configuring data operations. Enhanced search controls, visual indicators, and guided navigation improve usability when working with complex object hierarchies.
@@ -175,8 +175,8 @@ When creating the job configuration, select from: Backup, Hierarchical Backup, A
     <figure><img src="../../../../../.gitbook/assets/image (2308).png" alt=""><figcaption></figcaption></figure>
 * **Search Text:** The user can search the fields.
 * **Slider:** By enabling and disabling the slider, the user can make the search case sensitive or case-insensitive
-* **Choose File**: The user can input the file using this option..
-* **Change View**: The user can the additional fields required to be displayed on the page and can remove the fields that are not required.
+* **Choose File**: The user can input the file using this option.
+* **Change View**: The user can add the additional fields required to be displayed on the page and can remove the fields that are not required.
 
 <figure><img src="../../../../../.gitbook/assets/image (555).png" alt=""><figcaption></figcaption></figure>
 
@@ -211,7 +211,7 @@ When creating the job configuration, select from: Backup, Hierarchical Backup, A
 18. The user can fill in all required details for the “Config Details”:
 
     * **Replicate Config Label**: The user can enter the name of the config to be created.
-    * **Batch Size**: The user can specify the custom batch size and which AutoRABIT Vault will utilize for processing the data.
+    * **Batch Size**: The user can specify the custom batch size that AutoRABIT Vault will use for processing the data.
     * **Email Notification**: The email to which the notifications can be triggered and sent.
     * The user can switch on all the required triggers available on the page.
     * **Schedule**: The user can set a custom schedule through the “Schedule” option available. The user’s set schedule will be utilized to run the job at different intervals.
@@ -245,7 +245,7 @@ When creating the job configuration, select from: Backup, Hierarchical Backup, A
 
 <figure><img src="../../../../../.gitbook/assets/image (565).png" alt=""><figcaption></figcaption></figure>
 
-4. **Include all child objects:** Ensures that all the child’s directly related and the recursively related childs will also be included.
+4. **Include all child objects:** Ensures that all the child’s directly related and recursively related children will also be included.
    * To ensure optimal performance, only fixed objects are allowed to be selected. If any further child objects are to be selected, the selection can be made by going through the schema.
 5.  **Mappings**: The user will click on the mappings to map the fields on the source against the fields on the destination.
 
@@ -299,7 +299,7 @@ When creating the job configuration, select from: Backup, Hierarchical Backup, A
       1.  A warning can be observed on the top of the pop-up, which states that the target environment is missing the respective metadata.
 
           <figure><img src="../../../../../.gitbook/assets/image (5045).png" alt=""><figcaption></figcaption></figure>
-      2.  Please verify the following information displayed on the pop-up and may continue to clone by clicking on “CONFIRM”.
+      2.  Please verify the following information displayed on the pop-up. You may then continue to clone by clicking on “CONFIRM”.
 
           Only on user confirmation by clicking on “CONFIRM” button, the replication will be initiated.
 6.  **Schedule**: Will set a schedule for the config to automatically run periodically.

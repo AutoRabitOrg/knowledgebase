@@ -8,7 +8,7 @@ The configuration backup job creates a snapshot of the data/metadata from your S
 
 <figure><img src="../../../.gitbook/assets/image (3959).png" alt="" width="358"><figcaption></figcaption></figure>
 
-4. The next screen will display the entire nCino objects configured for Salesforce org. Here, you can either select/deselect the objects which will be part of the backup configuration.
+4. The next screen will display all the nCino objects configured for your Salesforce org. Here, you can select or deselect the objects that will be part of the backup configuration.
 
 <figure><img src="../../../.gitbook/assets/image (3960).png" alt=""><figcaption></figcaption></figure>
 
@@ -43,7 +43,7 @@ Once you are done with the selection of nCino objects, set up when you would lik
 
 <figure><img src="../../../.gitbook/assets/image (3966).png" alt="" width="563"><figcaption></figcaption></figure>
 
-6. You can specify till what time period you want to retain the backed data under the **Backup Retention period** field.
+6. You can specify how long you want to retain the backed-up data under the **Backup Retention period** field.
 7. Click **Save Config**.
 8. The next screen will display the summary list of nCino objects selected and the manner in which the backup will be carried out.
 

@@ -1,6 +1,6 @@
 # CodeScan with Linux/Unix Agents
 
-To fail a Jenkins job based on the outcome of your Quality gate takes a bit of setting up but is a great way to track the health of your projects from Jenkins. This is achieved with our SFDX plugin.
+Failing a Jenkins job based on the outcome of your Quality Gate takes a bit of setting up, but it is a great way to track the health of your projects from Jenkins. This is achieved with our SFDX plugin.
 
 ### Requirements <a href="#requirements" id="requirements"></a>
 
@@ -45,5 +45,5 @@ sfdx plugins:update
 ```
 {% endcode %}
 
-4. Run the **pipeline**. If everything is set up correctly and your Quality Gate passes, you will be able to see you pipeline pass.
+4. Run the **pipeline**. If everything is set up correctly and your Quality Gate passes, you will be able to see your pipeline pass.
 5. If your Quality Gate fails, you will see the error in the CodeScan stage of the build.

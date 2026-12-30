@@ -12,7 +12,7 @@ Please follow the simple steps below, making sure you are on the latest 23.1 bui
 2.  From the User tab, you will see the \* symbol next to the current Super Admin name. Click on the Edit icon.<br>
 
     <figure><img src="../../../../.gitbook/assets/image (2311).png" alt=""><figcaption></figcaption></figure>
-3.  Edit the previous Super Admin user, remove the Admin access by pressing the 'Deactivate' button on the right.<br>
+3.  Edit the previous Super Admin user and remove the Admin access by pressing the 'Deactivate' button on the right.<br>
 
     <figure><img src="../../../../.gitbook/assets/image (2312).png" alt=""><figcaption></figcaption></figure>
 4.  Once the deactivation is completed, you will see the other Admin being promoted to Super Admin.<br>

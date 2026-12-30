@@ -2,7 +2,7 @@
 
 ## Overview
 
-Change Monitoring in AutoRABIT Guard provides an enhanced, comprehensive Audit trail for your Salesforce org. Built on top of Salesforce’s native Setup Audit Trail, Change Monitoring significantly improves visibility and accountability for changes made in the production environment. Whether changes occur directly in Salesforce, through AutoRABIT deployments, or via other methods, Change Monitoring captures them, organizes them, and presents them in an accessible and actionable way.
+Change Monitoring in AutoRABIT Guard provides an enhanced, comprehensive audit trail for your Salesforce org. Built on top of Salesforce’s native Setup Audit Trail, Change Monitoring significantly improves visibility and accountability for changes made in the production environment. Whether changes occur directly in Salesforce, through AutoRABIT deployments, or via other methods, Change Monitoring captures them, organizes them, and presents them in an accessible and actionable way.
 
 With Change Monitoring, you can ensure complete visibility into every change made in your Salesforce org, making it an invaluable tool for security, governance, and compliance.
 
@@ -119,7 +119,7 @@ This detailed parsing and categorization process allows teams to perform a deep 
 
 ### Tracking Supported Events
 
-* Change Monitoring enhances and tracks events related to various Salesforce components. Currently, the following metadata types are supported:
+* Change Monitoring enhances and tracks events related to various Salesforce components. The following metadata types are currently supported:
 
 \[
 

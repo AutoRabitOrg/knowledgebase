@@ -6,7 +6,7 @@
 Before analyzing the source code using **`[SonarScanner™](https://docs.sonarqube.org/latest/analysis/scan/sonarscanner/)`**, make sure you have
 
 * Downloaded and installed **`[SonarScanner™](https://docs.sonarqube.org/latest/analysis/scan/sonarscanner/)`** CLI plugin. Refer to [Installing Sonar Scanner](../../iz-suite-legacy/iz-scan/anypoint-studio/installation/install-iz-analyzer-studio.md)
-* Follow the instructions [here](../../iz-suite-legacy/iz-scan/anypoint-studio/installation/install-iz-analyzer-studio.md) to generate security token
+* Follow the instructions [here](../../iz-suite-legacy/iz-scan/anypoint-studio/installation/install-iz-analyzer-studio.md) to generate a security token
 * For on-premises instances, please use your organization-specific service URL instead of [https://analyzer.integralzone.com](https://analyzer.integralzone.com/)
 {% endhint %}
 
@@ -15,14 +15,14 @@ There are 2 ways in which the projects can be analyzed.&#x20;
 * By creating and adding required properties in sonar-project.properties file in the parent directory of the project.&#x20;
 * By directly passing all the properties as command line arguments
 
-Steps outlined below uses the command line approach
+The steps below use the command line approach
 
 1. Go to the project root directory from command line/terminal
 2. Run **`sonar-scanner`** command with following options
    1. -Dsonar.projectKey=xxx\
       _&#x55;nique key for the project being uploaded_
    2. -Dsonar.projectName=xxx\
-      _&#x44;iplay name of the project being uploaded_
+      _&#x44;isplay name of the project being uploaded_
    3. -Dsonar.projectVersion=x.x\
       _&#x56;ersion of the project being uploaded_
    4. -Dsonar.sources=.\
@@ -31,8 +31,8 @@ Steps outlined below uses the command line approach
       _&#x53;ecurity token generated from the server. This parameter is deprecated from SonarQube version > 10.x, use sonar.token instead_
    6. -Dsonar.token=xxx\
       _&#x53;ecurity token generated from the server. This parameter is applicable from SonarQube version > 10.x, for versions < 10.x use sonar.login parameter_
-   7. -Dsonar.organization=xxx + _Optional. Applicable only for cloud version_
-   8. -Dsonar.branch.name=xxx + _Optional. SCM branch for which code is being analysed. Eg: -Dsonar.branch.name=master_
+   7. -Dsonar.organization=xxx _Optional. Applicable only for cloud version_
+   8. -Dsonar.branch.name=xxx _Optional. SCM branch for which code is being analysed. Eg: -Dsonar.branch.name=master_
 3. Complete example may look like
    1. Using IZ Analyzer cloud instance PROJECT\_ROOT\_DIR> sonar-scanner\
       -Dsonar.projectKey=xxx\
@@ -57,7 +57,7 @@ Steps outlined below uses the command line approach
 Before analyzing the source code using **`Maven Plugin`**, make sure you have:
 
 * Downloaded and installed **`Apache Maven`**. Refer to [Installing Apache Maven](https://maven.apache.org/)
-* Follow the instructions [here](../../iz-suite-legacy/iz-scan/anypoint-studio/installation/install-iz-analyzer-studio.md) to generate security token
+* Follow the instructions [here](../../iz-suite-legacy/iz-scan/anypoint-studio/installation/install-iz-analyzer-studio.md) to generate a security token
 {% endhint %}
 
 1. Go to the project root directory from command line/terminal
@@ -65,7 +65,7 @@ Before analyzing the source code using **`Maven Plugin`**, make sure you have:
    * -Dsonar.projectKey=xxx\
      _&#x55;nique key for the project being uploaded_
    * -Dsonar.projectName=xxx\
-     _&#x44;iplay name of the project being uploaded_
+     _&#x44;isplay name of the project being uploaded_
    * -Dsonar.projectVersion=x.x\
      _&#x56;ersion of the project being uploaded_
    * -Dsonar.sources=.\
@@ -74,8 +74,8 @@ Before analyzing the source code using **`Maven Plugin`**, make sure you have:
      _&#x53;ecurity token generated from the server. This parameter is deprecated from SonarQube version > 10.x, use sonar.token instead_
    * -Dsonar.token=xxx\
      _&#x53;ecurity token generated from the server. This parameter is applicable from SonarQube version > 10.x, for versions < 10.x use sonar.login parameter_
-   * -Dsonar.organization=xxx + _Optional. Applicable only for cloud version_
-   * -Dsonar.branch.name=xxx + _Optional. SCM branch for which code is being analysed. Eg: -Dsonar.branch.name=master_
+   * -Dsonar.organization=xxx _Optional. Applicable only for cloud version_
+   * -Dsonar.branch.name=xxx _Optional. SCM branch for which code is being analysed. Eg: -Dsonar.branch.name=master_
 3. Complete example may look like
    * Using IZ Analyzer cloud instance PROJECT\_ROOT\_DIR> mvn sonar:sonar\
      -Dsonar.projectKey=xxx\
@@ -92,7 +92,7 @@ Before analyzing the source code using **`Maven Plugin`**, make sure you have:
      -Dsonar.login= \\
 
 {% hint style="info" %}
-Follow the instructions from [Scanner for Maven](https://docs.sonarqube.org/display/SCAN/Analyzing+with+SonarQube+Scanner+for+Maven) for addition information about configuring the plugin
+Follow the instructions from [Scanner for Maven](https://docs.sonarqube.org/display/SCAN/Analyzing+with+SonarQube+Scanner+for+Maven) for additional information about configuring the plugin
 {% endhint %}
 
 ### Setting Proxy Details

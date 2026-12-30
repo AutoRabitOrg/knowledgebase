@@ -1,6 +1,6 @@
 # Private Status Page
 
-Private Status Pages displays both public & private endpoints and status page URLs are authenticated. To view the private status page -
+Private status pages display both public and private endpoints, and their URLs are authenticated. To view the private status page -
 
 1.  Navigate to **`IZ Pulse`** -> **`Status Pages`**<br>
 
@@ -13,7 +13,7 @@ Private Status Pages displays both public & private endpoints and status page UR
    2. **`Category Status`** - Status of the category, which can be one of
       1. **`OPERATIONAL`** - All endpoints are operational
       2. **`DOWN`** - All endpoints are down
-      3. **`PARTIAL DISRUPTION`** - Few of the endpoints might be down and few might be operational
+      3. **`PARTIAL DISRUPTION`** - Some endpoints might be down and some might be operational
    3. **`Endpoint Name`** - Name of the endpoint system
    4. **`Endpoint Status`** - Status of the endpoint system, which can be one of
       1. **`OPERATIONAL`** - All endpoints are operational

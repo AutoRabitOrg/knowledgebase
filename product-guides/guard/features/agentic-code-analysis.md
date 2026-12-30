@@ -16,7 +16,7 @@ Also, Agentic Code Analysis is not enabled in AutoRABIT Guard by default. Please
 
 ### Overview <a href="#overview" id="overview"></a>
 
-**Agentic Code Analysis** in AutoRABIT Guard reviews your code with AI-powered agents, achieving more accurate and reliable results than pattern-based scanning alone. It runs in your CI/CD pipeline via the **Guard CLI** , uploads structured results to Guard and recommends code patches.
+**Agentic Code Analysis** in AutoRABIT Guard reviews your code with AI-powered agents, achieving more accurate and reliable results than pattern-based scanning alone. It runs in your CI/CD pipeline via the **Guard CLI**, uploads structured results to Guard, and recommends code patches.
 
 ### Key Capabilities <a href="#key-capabilities" id="key-capabilities"></a>
 
@@ -24,7 +24,7 @@ Also, Agentic Code Analysis is not enabled in AutoRABIT Guard by default. Please
 
 Users can define and extend policies through multiple options:
 
-* **PDF upload**: Directly drop-in your security policy pdf file. AI extracts and normalizes your coding standards into rules.
+* **PDF upload**: Drop in your security policy PDF file. AI extracts and normalizes your coding standards into rules.
 * **Natural language**: Type in your intent and get AI-powered feedback.
 * **Prebuilt / standard rules**: framework-aligned rules maintained by AutoRABIT.
 

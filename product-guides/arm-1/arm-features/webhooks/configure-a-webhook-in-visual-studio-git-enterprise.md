@@ -9,7 +9,7 @@ Old URL: [https://na25.autorabit.com/**autorabitrest/**&#x77;ebhook/triggerSCMPu
 
 Updated URL: [https://na25.autorabit.com/api/webhook/v2/\<OrgName>/trigger-scm-push-request](https://na25.autorabit.com/api/webhook/v2/%3COrgName%3E/trigger-scm-push-request)[st](https://na25.autorabit.com/api/webhook/triggerSCMPushrequest)
 
-Unless you update the Payload URL, you might face pull request/trigger build-on-commit jobs triggering.
+Unless you update the Payload URL, you might face issues with pull request/trigger build-on-commit jobs triggering.
 {% endhint %}
 
 ## A. Create a Webhook API Token from ARM

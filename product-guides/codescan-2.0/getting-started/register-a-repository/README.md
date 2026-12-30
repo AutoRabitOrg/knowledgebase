@@ -43,7 +43,7 @@ The Add Project window is the same for every git host. Create your access token 
 | ----------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **`Project Name`**      | Optional. The name your team will see in CodeScan. Leave it blank to use the name from the URL.                                                                                                                             |
 | **`Repository URL`**    | The repository's web address, for example `https://github.com/your-org/your-repo`, `https://gitlab.com/your-group/your-project` or `https://bitbucket.org/your-workspace/your-repo`. Do not add `.git` or a trailing slash. |
-| **`Repository Access`** | **`Private`** or **`Public`**. As per your repo visibility in the provider.                                                                                                                                                 |
+| **`Repository Access`** | **`Private`** or **`Public`**. Match the visibility set in your git host.                                                                                                                                                 |
 
 {% hint style="warning" %}
 **Important Note:** CodeScan matches repositories by URL exactly. A URL that differs in upper and lower case, or ends in `.git`, is treated as a different repository, with its own settings and accepted findings.

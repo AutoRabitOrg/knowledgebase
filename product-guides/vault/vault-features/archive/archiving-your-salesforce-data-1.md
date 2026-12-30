@@ -43,7 +43,7 @@ Validate your query to see whether the criteria set is correct and view the numb
     * Select the **email notification** checkbox to receive an email notification whenever the objects are getting deleted from your Salesforce Org. If unchecked, data will be automatically deleted without any prior notification.
     * Select the date and time interval for the archive process to run under the **Schedule Archive** section. You can set the policy to run either daily, weekly, monthly, or input any duration manually.
     * You can specify till what time period you want to retain the archived data under the **Archive retention period** section.
-    * Specify the **batch size** for components to retrieve records. 10K is the max batch size that you can set per batch. This option is useful in running large jobs that would exceed normal processing limits. As per the Salesforce governor limit, you can deploy or retrieve up to 10,000 files at once or a max size of 40MB. Using Batch Size, you can process records in batches to stay within platform limits. If you have a lot of records, processing records through batches are your best solution.
+    * Specify the **batch size** for components to retrieve records. 10K is the max batch size that you can set per batch. This option is useful in running large jobs that would exceed normal processing limits. As per the Salesforce governor limit, you can deploy or retrieve up to 10,000 files at once or a max size of 40MB. Using Batch Size, you can process records in batches to stay within platform limits. If you have a lot of records, processing records in batches is your best solution.
     *   **Enable serial mode for Bulk API:** Serial mode processes batch one at a time, however, it can increase the processing time for a load.
 
         <figure><img src="../../../../.gitbook/assets/1.1 - Archive Automation Rules.png" alt=""><figcaption></figcaption></figure>
@@ -111,7 +111,7 @@ This provision is useful in filtering the “backed up” and archived records. 
 
 **Step-By-Step Guide:**
 
-1. Follow the following flow for the backup records download:
+1. Follow this flow to download backup records:
 2. Go to the backup module of the AutoRABIT Vault application
 3. Click on the “Label Name” to open the backup details
 4.  On landing on the backup details section, click on the “Records”

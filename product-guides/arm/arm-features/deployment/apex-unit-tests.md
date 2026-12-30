@@ -9,7 +9,7 @@ To facilitate the development of robust, error-free code, Apex supports the crea
 Salesforce recommends the following components that need to be tested:
 
 1. **Single Records:** This includes testing to verify that a single record produces the correct, expected result.
-2. **Bulk Records:** Any apex code, whether a trigger, a class, or an extension, may be used for 1 to 200 records. We must test not only the single record case but the bulk cases as well.
+2. **Bulk Records:** Any Apex code, whether a trigger, a class, or an extension, may be used for 1 to 200 records. We must test not only the single record case but the bulk cases as well.
 3. **Positive scenarios:** This type of component testing expects a system to save a record without error.
 4. **Negative scenarios:** This type of component testing expects a system to give an error.
 5. **Restricted User:** Test whether users with restricted access to the objects used in the code see the expected behavior, i.e., whether they can run the code or receive error messages.
@@ -25,7 +25,7 @@ The following test options are available when you deploy or commit or use CI job
   Code coverage requirements differ from the default coverage requirements when using this test level. The executed tests must cover each class and trigger in the deployment package for a minimum of 75% code coverage. This coverage is computed for each class and trigger individually and differs from the overall coverage percentage.
 * **`Run Local Tests:`** All tests in your organization are run, except the ones that originate from installed managed packages. This test level is the default for production deployments that include Apex classes or triggers.
 * **`Run All Tests In Org:`** All tests are run. The tests include all tests in your organization, including tests of managed packages.
-* **`Run Tests Based On Changes:`** This option will identify apex test classes from your source package in addition to the default configured apex classes and run the identified tests to the destination environment. Also, if you want to include the newly identified apex classes from the packages in your [default apex test class configuration](../../troubleshoot/how-tos/default-apex-class-configuration.md) list, please check the "**`Do you want us to update the test classes`**" checkbox.
+* **`Run Tests Based On Changes:`** This option will identify Apex test classes from your source package in addition to the default configured Apex classes and run the identified tests in the destination environment. Also, if you want to include the newly identified Apex classes from the packages in your [default apex test class configuration](../../troubleshoot/how-tos/default-apex-class-configuration.md) list, please check the "**`Do you want us to update the test classes`**" checkbox.
 
 <figure><img src="../../../../.gitbook/assets/image (1212).png" alt="" width="413"><figcaption></figcaption></figure>
 
@@ -46,7 +46,7 @@ _\*\*\*\*\*\*\*\*\*\*\* DEPLOYMENT FAILED \*\*\*\*\*\*\*\*\*\*\*_
 {% hint style="info" %}
 **Point to Note**:
 
-1. Please make sure to execute all apex tests before configuring this option. This allows you to configure the mapping between the main class and the test class.
+1. Please make sure to execute all Apex tests before configuring this option. This allows you to configure the mapping between the main class and the test class.
 2. If you have cleared the last run history in your destination org, you must again execute run all tests. If not done, the dependent test execution will fail.
 3. If you have refreshed your sandbox, then again you are required to execute run all tests. If not done, the dependent test execution will fail.
 4. If the test classes do not exist in the package, the test level is configured based on the Run local Tests.
@@ -68,14 +68,14 @@ In the **`New Merge`** screen and under the **`Prevalidate Merge`** section, sel
 
 #### During Deployment <a href="#during-deployment" id="during-deployment"></a>
 
-In the **`Deployment Settings`** screen, you can choose the apex test level to validate the deployment.
+In the **`Deployment Settings`** screen, you can choose the Apex test level to validate the deployment.
 
 <figure><img src="../../../../.gitbook/assets/image (1215).png" alt="" width="563"><figcaption></figcaption></figure>
 
 #### During Continuous Integration (CI) Jobs <a href="#during-continuous-integration-ci-jobs" id="during-continuous-integration-ci-jobs"></a>
 
-You can set the apex test level when creating or editing a CI job in the **New/Edit CI job** screen under the **`Deploy`** section.
+You can set the Apex test level when creating or editing a CI job in the **New/Edit CI job** screen under the **`Deploy`** section.
 
 <figure><img src="../../../../.gitbook/assets/image (1216).png" alt=""><figcaption></figcaption></figure>
 
-For more information on Apex unit tests, Refer to the [Salesforce Trailhead](https://trailhead.salesforce.com/en/modules/apex_testing/units/apex_testing_intro) module on Apex test level testing.
+For more information on Apex unit tests, refer to the [Salesforce Trailhead](https://trailhead.salesforce.com/en/modules/apex_testing/units/apex_testing_intro) module on Apex test level testing.

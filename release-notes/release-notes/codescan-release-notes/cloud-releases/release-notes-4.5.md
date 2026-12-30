@@ -6,7 +6,7 @@
 
 **New Cloud Features**
 
-* **Native GitLab Integration**: Your GitLab cloud repo's are now just one click away from our new GUI integration.
+* **Native GitLab Integration**: Your GitLab cloud repos are now just one click away from our new GUI integration.
 * **Verbose Billing Warnings**: Billing warnings will now be more verbose.
 
 **New Apex Rules**
@@ -21,7 +21,7 @@
 #### Enhancements
 
 * DMLWithoutSharingEnabled now takes Inheritance into account (**v4.5.2**).
-* FieldLevelSecurity now has a parameter to check classes that extend system level classes ie. Database.Batchable, Queueable, and Install Handler (**v4.5.3**).
+* FieldLevelSecurity now has a parameter to check classes that extend system level classes, i.e., Database.Batchable, Queueable, and Install Handler (**v4.5.3**).
 * CommentRequired now checks for private methods via parameter (**v4.5.3**).
 
 #### Fixes

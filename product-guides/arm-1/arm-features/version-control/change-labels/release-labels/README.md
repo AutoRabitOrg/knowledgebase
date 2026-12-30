@@ -20,13 +20,13 @@ This article will guide you through the process of creating a new Release Label 
 ## Create a new Release Label <a href="#create-a-new-release-label" id="create-a-new-release-label"></a>
 
 1. Log in to your ARM account.
-2. Hover your mouse over the [**`Version Control`**](https://www.autorabit.com/blog/do-i-really-need-salesforce-version-control/) module and click on the **`Manage Labels > Release labels`**&#x6F;r go directly to the **`Manage Labels`** tab and select **`Release Labels`** from the dropdown.
+2. Hover your mouse over the [**`Version Control`**](https://www.autorabit.com/blog/do-i-really-need-salesforce-version-control/) module and click on the **`Manage Labels > Release labels`** &#x6F;r go directly to the **`Manage Labels`** tab and select **`Release Labels`** from the dropdown.
 
 {% hint style="info" %}
 **NOTE**: The **Release Label** screen is best viewed when the zoom setting is set to **80%** on your Chrome/Firefox browser.
 {% endhint %}
 
-3. Click on **`Create release label.`**\\
+3. Click on **`Create release label.`**
 
 <figure><img src="../../../../../../.gitbook/assets/labels-23-create-release-label-button.png" alt=""><figcaption></figcaption></figure>
 
@@ -34,7 +34,7 @@ This article will guide you through the process of creating a new Release Label 
 
 <figure><img src="../../../../../../.gitbook/assets/labels-24-new-release-label-form.png" alt=""><figcaption></figcaption></figure>
 
-5.  Select the **`Repository`** and the **`Branch`**&#x63;ontaining the commit labels.\
+5.  Select the **`Repository`** and the **`Branch`** &#x63;ontaining the commit labels.\
     \
     Note: For the version control repository registered in the SFDX structure, you must choose an additional option: Package Directory. To learn more about Package Directory, refer to: [Salesforce DX Metadata Format](../../../../../arm/arm-features/salesforce-dx/salesforce-dx-metadata-format.md).
 
@@ -53,7 +53,7 @@ This article will guide you through the process of creating a new Release Label 
 
 **Supported Components for Delta Metadata Generation in Release Label Deployments**
 
-Delta generation is restricted to specific metadata types for DX and non-DX Release Labels, ensuring consistent and efficient processing by focusing on compatible key metadata. Only the components listed above are supported for delta metadata generation in Release Label Deployments. Metadata types outside of these lists are not currently supported, which applies to both DX and non-DX Release Labels.
+Delta generation is restricted to specific metadata types for DX and non-DX Release Labels, ensuring consistent and efficient processing by focusing on compatible key metadata. Only the components listed below are supported for delta metadata generation in Release Label Deployments. Metadata types outside of these lists are not currently supported, which applies to both DX and non-DX Release Labels.
 
 Note: For a Release Label Full deployment in Salesforce DevOps, no metadata will support incremental (delta) changes. Instead, the deployment will include a complete package based on the updated files, containing the entire file rather than just the changes.
 
@@ -102,7 +102,7 @@ Important Note: If you choose just one revision while creating a new Release Lab
 
 1. Click **`Save`**. The newly created release label will be displayed on the **`Release labels`** screen.
 
-\\
+
 
 <figure><img src="../../../../../../.gitbook/assets/labels-27-release-label-move-all.png" alt=""><figcaption></figcaption></figure>
 
@@ -127,7 +127,7 @@ The **`Release labels`** screen has been designed to enhance user experience and
 6. Click on the **Merge** icon (![](https://cdn.document360.io/8711f4e7-c040-4616-aac9-d947f87e4619/Images/Documentation/image-1669113759125.png)) to merge the release label to a branch.
 7. Click on the **Edit** icon (![](https://cdn.document360.io/8711f4e7-c040-4616-aac9-d947f87e4619/Images/Documentation/image-1669114041351.png)) to update the Release Label information if required. You can also use the **`Search`** box to filter the results based on the label name.
 8. Click on the **Delete** icon (![](https://cdn.document360.io/8711f4e7-c040-4616-aac9-d947f87e4619/Images/Documentation/image-1669114143063.png)) to delete a Release Label. This process cannot be undone.
-9. Click **`Create artifact`** to manually create a package that got failed or was not prepared. This option will not be clickable if the package creation has been completed or is in progress. This option will be available for orange and red release labels but not for green.
+9. Click **`Create artifact`** to manually create a package that failed or was not prepared. This option will not be clickable if the package creation has been completed or is in progress. This option will be available for orange and red release labels but not for green.
 
 {% hint style="warning" %}
 On the **New Deployment** page, for the **Release Label** dropdown, the new release labels for which the package has been successfully prepared will be shown. The dropdown menu will not show Release labels created before the ARM **22.3** release.

@@ -69,7 +69,7 @@ Under the **`Salesforce Org Details`** section, do the following:
 
 ### Record Configuration <a href="#record-configuration" id="record-configuration"></a>
 
-This section allows users to configure nCino records. The nCino platform that will be available to your end users solely depends on how the records are configured. Every record of nCino that the end user interacts with, you can configure a different outcome for the same. The entire platform’s behavior lies on these Record-Based Configurations (RBCs).&#x20;
+This section allows users to configure nCino records. The nCino platform that will be available to your end users solely depends on how the records are configured. You can configure a different outcome for every nCino record that the end user interacts with. The entire platform’s behavior depends on these Record-Based Configurations (RBCs).&#x20;
 
 1.  **Selected List**&#x20;
 
@@ -129,12 +129,12 @@ Similar steps are to be followed for objects in other buckets as well. Once done
 **Important Note:**
 
 1. If your nCino objects include an **Attachment** object, the users must confirm whether they want to fetch the **Attachment** dataset.
-2. Please check the number of attachments pulled for the job once the attachment object is selected as part of the data deployment. For each API call, Salesforce returns at least one and a maximum of five attachments based on the size of the attachments. For more attachments, more APIs call will get triggered, which may result in the APIs limit exceeding and the application to throw an error.&#x20;
+2. Please check the number of attachments pulled for the job once the attachment object is selected as part of the data deployment. For each API call, Salesforce returns at least one and a maximum of five attachments based on the size of the attachments. For more attachments, more API calls will be triggered, which may result in the API limit being exceeded and the application reporting an error.&#x20;
 {% endhint %}
 
 #### Preview and Save <a href="#preview-and-save" id="preview-and-save"></a>
 
-This is the summary page for the feature migration template you're about to create. You can view the features details, and filters you have applied for the last time before the template is created. Any change log information that needs to be added can be mentioned in the **`Change Log`** box.
+This is the summary page for the feature migration template you're about to create. You can view the feature details and filters you have applied for the last time before the template is created. Any change log information that needs to be added can be mentioned in the **`Change Log`** box.
 
 <figure><img src="../../../../../.gitbook/assets/image (2963).png" alt=""><figcaption><p>Summary Page</p></figcaption></figure>
 
@@ -142,4 +142,4 @@ This is the summary page for the feature migration template you're about to crea
 **Important Note:`Related List`** section will display only if the **`Attachment`** object is a part of the Feature Migration Template.&#x20;
 {% endhint %}
 
-Click **`Save,`** and you will be redirected to the [Feature Migration Summary](feature-migration-summary-page.md) screen, where you can track your recently created template .
+Click **`Save,`** and you will be redirected to the [Feature Migration Summary](feature-migration-summary-page.md) screen, where you can track your recently created template.

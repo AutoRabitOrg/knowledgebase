@@ -27,11 +27,11 @@ Changes made to a SOQL query while cloning a DataLoader Basic Extract Job were n
 
 Resolved an issue where editing a Test Environment job repeatedly requested Salesforce organization and object data, leaving the page stuck in a loading state. Job initialization now runs only once and prevents duplicate requests. Users can open and edit Test Environment jobs normally. Automatic Timeout Status for Stalled Jobs
 
-Jobs that remain in progress for more than 24 hours are now automatically marked as **Timeout** when the status scheduler runs. This prevents outdated job statuses from remaining active indefinitely. The update applies across DataLoader Jobs, and Feature Management operations.
+Jobs that remain in progress for more than 24 hours are now automatically marked as **Timeout** when the status scheduler runs. This prevents outdated job statuses from remaining active indefinitely. The update applies across DataLoader Jobs and Feature Management operations.
 
 #### Correct Job Statuses Following Instance Restarts
 
-Jobs interrupted by an instance restart no longer remain indefinitely in an **In Progress** state. Interrupted jobs are now marked as **Aborted** or **Failed**, preventing stale records from blocking later processing. The correction covers DataLoader Jobs, and Feature Management activities.
+Jobs interrupted by an instance restart no longer remain indefinitely in an **In Progress** state. Interrupted jobs are now marked as **Aborted** or **Failed**, preventing stale records from blocking later processing. The correction covers DataLoader Jobs and Feature Management activities.
 
 #### Automatic Recovery of Stalled nCino and DataLoader Jobs
 
@@ -77,7 +77,7 @@ Corrected inconsistent behavior between manual and scheduled executions after a 
 
 #### Summary Side Panel Alignment Fix
 
-The Summary side pop-up in Dataloader Pro and DL Config now displays content with proper left alignment. This reduces unused blank space, improves readability, and helps prevent long values from appearing clipped at the right edge.
+The Summary side pop-up in DataLoader Pro and DL Config now displays content with proper left alignment. This reduces unused blank space, improves readability, and helps prevent long values from appearing clipped at the right edge.
 
 ***
 
@@ -87,7 +87,7 @@ The Summary side pop-up in Dataloader Pro and DL Config now displays content wit
 
 #### External ID Mapping Persistence
 
-Addressed a DataLoader issue reported through Support Case, where saved custom **External ID** field mappings reverted after a browser refresh. The mapping now persists as expected, helping users retain intended source-to-destination field relationships across sessions.
+Addressed a DataLoader issue reported through a support case, where saved custom **External ID** field mappings reverted after a browser refresh. The mapping now persists as expected, helping users retain intended source-to-destination field relationships across sessions.
 
 ***
 
@@ -97,7 +97,7 @@ Addressed a DataLoader issue reported through Support Case, where saved custom *
 
 #### DataLoader Pro Job Visibility for Subusers (DevHub Orgs)
 
-Fixed an issue where Dataloader Pro jobs created by a subuser were not visible to the same subuser who created them. Jobs now correctly appear for both the creator (subuser) and admin users, ensuring consistent ownership-based visibility.
+Fixed an issue where DataLoader Pro jobs created by a subuser were not visible to the same subuser who created them. Jobs now correctly appear for both the creator (subuser) and admin users, ensuring consistent ownership-based visibility.
 
 ***
 
@@ -221,10 +221,10 @@ Fixed an issue where multiple jobs could be triggered for the same org without p
 **Release date:** 22 March 2026
 
 **Flexible Result File Downloads**\
-Users can now download Dataloader Pro job results in their preferred file format, making it easier to consume and share output data. This enhancement allows teams to align exports with their reporting standards or downstream tools without needing manual conversions after download.
+Users can now download DataLoader Pro job results in their preferred file format, making it easier to consume and share output data. This enhancement allows teams to align exports with their reporting standards or downstream tools without needing manual conversions after download.
 
 **Default Columns in Dataloader UI**\
-Default column configurations have been introduced and corrected across Dataloader Basic and Pro screens. Previously, no default view options were applied, forcing users to manually adjust columns each time they accessed a screen. With this fix, users now see a sensible default column set, improving usability and reducing setup time for common workflows.
+Default column configurations have been introduced and corrected across DataLoader Basic and Pro screens. Previously, no default view options were applied, forcing users to manually adjust columns each time they accessed a screen. With this fix, users now see a sensible default column set, improving usability and reducing setup time for common workflows.
 
 **Correct Status for Aborted DL Pro Jobs**\
 Aborted DL Pro jobs from the old UI now show an accurate status instead of incorrectly appearing as “Failed” in both the old and new interfaces. This fix improves the reliability of job status reporting, enabling teams to distinguish between genuine failures and intentional aborts, and to analyze actual failure trends more accurately.

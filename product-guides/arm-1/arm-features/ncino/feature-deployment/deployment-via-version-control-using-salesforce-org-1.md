@@ -2,20 +2,20 @@
 
 This section covers the deployment of **nCino metadata and data** through **version control**, leveraging the **Salesforce dataset** for streamlined and traceable delivery.
 
-1. The "Feature Deployment" can be triggered in the following way
-   1.  Click on the "Create" drop-down to observe the options to select the "Feature Deployment" as option
+1. The "Feature Deployment" can be triggered in the following ways:
+   1.  Click on the "Create" drop-down to observe the options to select the "Feature Deployment" as an option.
 
        <figure><img src="../../../../../.gitbook/assets/1 - Feature Deployment.png" alt=""><figcaption></figcaption></figure>
 2.  Click on the "Deployment History" under the nCino tab to access the "Create feature deployment"
 
     <figure><img src="../../../../../.gitbook/assets/1.1 - Feature Deployment.png" alt=""><figcaption></figcaption></figure>
-3.  Upon clicking on the **"Create Feature Deployment" or** selecting the **"Feature Deployment," the** Source Type screen will appear—choose from the available options to proceed.
+3.  Upon clicking on **"Create Feature Deployment"** or selecting **"Feature Deployment,"** the Source Type screen will appear—choose from the available options to proceed.
 
     <figure><img src="../../../../../.gitbook/assets/2 - Deploy Using SF and VC.png" alt=""><figcaption></figcaption></figure>
 4.  Continue to input the fields on the screen with the required inputs
 
     <figure><img src="../../../../../.gitbook/assets/3- Deploy Using SF and VC.png" alt=""><figcaption></figcaption></figure>
-5. The following fields are available on the screen to from:
+5. The following fields are available on the screen:
    1. **Label name:** Input label name of the deployment here
    2. **Description:** Enter a description that suits the deployment
    3. **Source ORG**: Select the source org here
@@ -28,7 +28,7 @@ This section covers the deployment of **nCino metadata and data** through **vers
          2.  Single Revision
 
              <figure><img src="../../../../../.gitbook/assets/2.0 - Deploy Using SF and VC (1).png" alt=""><figcaption></figcaption></figure>
-      2.  **Entire Branch**: This option will fetch the feature migration templates configured on your branch. You'll be asked to choose the **feature/template** and **version when selecting** the entire branch option.
+      2.  **Entire Branch**: This option will fetch the feature migration templates configured on your branch. You'll be asked to choose the **feature/template** and **version** when selecting the entire branch option.
 
           <figure><img src="../../../../../.gitbook/assets/3- Deploy Using SF and VC.png" alt=""><figcaption></figcaption></figure>
       3.  **Single Revision**: This option will pull all of the versions from your repo, allowing you to choose which revision to use in the deployment.
@@ -133,13 +133,13 @@ Please note that **AutoRABIT-defined External ID fields** are **not supported** 
 10. **Applied Filters**: If any filters have been applied to the objects, they will be displayed in this section. You can modify an existing filter at any time by selecting **Edit Filter**.
 
     <figure><img src="../../../../../.gitbook/assets/4 - FD Using VC SF.png" alt=""><figcaption></figcaption></figure>
-11. On completing the required selection click next to continue to the "Job Settings" section of the "Feature Deployment" flow.
+11. On completing the required selection, click next to continue to the "Job Settings" section of the "Feature Deployment" flow.
 12. Observe the following screenshot for the "Deployment Options" available on this section:
 
     <figure><img src="../../../../../.gitbook/assets/7 - Deploy Using SF and VC.png" alt=""><figcaption></figcaption></figure>
 
-* **Disable Workflow Rules:** This option will deactivate the workflow rules associated with objects part of the deployment
-* **Use Bulk API (Batch API will be used if the option is not enabled):** You can transfer bulk records in a go from the source and destination org.
+* **Disable Workflow Rules:** This option will deactivate the workflow rules associated with objects that are part of the deployment.
+* **Use Bulk API (Batch API will be used if the option is not enabled):** You can transfer bulk records at one time from the source and destination org.
 * **Use UTF-8 file encoding for file read and write operations:** Use **UTF-8** as the internal representation for all string data. Text is automatically transcoded between the local encoding and UTF-8 when reading from or writing to files.
   * **Enable UTF-8** if your data contains **only English alphabets**.
   * **Disable UTF-8** if your data includes **non-English characters** to avoid encoding issues.
@@ -152,6 +152,6 @@ Please note that **AutoRABIT-defined External ID fields** are **not supported** 
 13. Based on your destination selection, you will have different deployment options to choose from:
     1. **Create Dataset:** Create a dataset from your Salesforce Org
     2. **Create Dataset Commit & Deploy:** Create a dataset and proceed for both commit and deployment.
-14. Clicking on ether of the deployment options available "**Create Dataset" or "Create Dataset Commit & Deploy"**, the flow will be redirected to the "Deployment History" page.
+14. After you click either of the deployment options available, "**Create Dataset" or "Create Dataset Commit & Deploy"**, the flow will be redirected to the "Deployment History" page.
 
     <figure><img src="../../../../../.gitbook/assets/8 - Deploy Using SF and VC.png" alt=""><figcaption></figcaption></figure>

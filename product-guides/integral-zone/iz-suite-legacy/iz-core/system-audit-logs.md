@@ -1,7 +1,7 @@
 # System Audit Logs
 
 {% hint style="warning" %}
-* **`System Audit Logs`** can only be accessed by users with appropriate permissions. Permission required to view the audit logs is **`View System Audit Log` .**
+* **`System Audit Logs`** can only be accessed by users with appropriate permissions. Permission required to view the audit logs is **`View System Audit Log`**.
 {% endhint %}
 
 1. Navigate to **`Audit`** -> **`System Audit Logs`**&#x20;

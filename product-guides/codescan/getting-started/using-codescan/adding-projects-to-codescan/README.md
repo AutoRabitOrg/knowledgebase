@@ -1,6 +1,6 @@
 # Adding Projects to CodeScan
 
-This document provides a description about how to create a project in CodeScan.
+This document describes how to create a project in CodeScan.
 
 ### Minimum Permissions for the CodeScan Integration User After ECA
 
@@ -45,7 +45,7 @@ To be able to analyze code in CodeScan, you need to add a project first. This ca
 > 1. [Salesforce](https://knowledgebase.autorabit.com/codescan/docs/adding-new-salesforce-project-to-codescan)
 > 2. [GitHub](https://knowledgebase.autorabit.com/codescan/docs/add-a-project-to-codescan-from-github)
 > 3. [Atlassian Bitbucket](https://knowledgebase.autorabit.com/codescan/docs/add-a-project-to-codescan-from-bitbucket)
-> 4. [Gitlab](https://knowledgebase.autorabit.com/codescan/docs/add-a-project-to-codescan-from-gitlab)
+> 4. [GitLab](https://knowledgebase.autorabit.com/codescan/docs/add-a-project-to-codescan-from-gitlab)
 > 5. [Git](https://knowledgebase.autorabit.com/codescan/docs/add-a-project-to-codescan-from-git)
 > 6. [Webhooks](https://knowledgebase.autorabit.com/codescan/docs/codescan-webhooks)
 

@@ -3,7 +3,7 @@
 ## Connected App Scopes
 
 {% hint style="info" %}
-Appropriate permissions might be required to create Connect App in Anypoint Platform.
+Appropriate permissions might be required to create a Connected App in Anypoint Platform.
 {% endhint %}
 
 ### Creating Connected App
@@ -48,7 +48,7 @@ From version 26.3.1 and above the **`Job Types`** screen is not available to the
 
     <figure><img src="../../../../../.gitbook/assets/anypoint-sync-job-type-configure.png" alt=""><figcaption></figcaption></figure>
 5. Click on **`Ok`**
-6. The **`Anypoint Sync`** scheduler will now automatically sync the appropriate Organizations/Business Groups and Environments which it has access to
+6. The **`Anypoint Sync`** scheduler will now automatically sync the appropriate Organizations/Business Groups and Environments that it has access to
 
 ### See Also
 

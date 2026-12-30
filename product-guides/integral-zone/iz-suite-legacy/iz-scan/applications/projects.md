@@ -17,7 +17,7 @@ To view all the Applications -
 2. Click on the **`Plus`** icon to view all the branches or pull requests associated with the application.
 3. Summary details include -
    1. **`Type`** - Branch or Pull Request
-   2. **`Name`** - name of the Branch or Pull Request
+   2. **`Name`** - Name of the Branch or Pull Request
    3. **`Total Issues`** - Indicates the total number of issues identified when the application was scanned
    4. **`Quality Gate`** - Status of the Quality Gate
    5. **`Last Scan`** - Time since the last scan was performed

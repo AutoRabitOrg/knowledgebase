@@ -28,9 +28,9 @@ layout:
 
 ### Pre-req: get your Callback URL (redirect URI) <a href="#id-1-pre-req-get-your-callback-url-redirect-uri" id="id-1-pre-req-get-your-callback-url-redirect-uri"></a>
 
-For AutoRABIT’s Vault ECA setup, you need **the callback URL**
+For AutoRABIT’s Vault ECA setup, you need **the callback URL**.
 
-Callback URL is depending on the instance:
+The callback URL depends on the instance:
 
 ```
 {$isntancename}/dashboard/setup/addSfOrg
@@ -46,7 +46,7 @@ https://vault-qa.autorabit.com/dashboard/setup/addSfOrg
 {% step %}
 ### Create the External Client App (ECA) in your Salesforce Org
 
-1. Login into Salesforce
+1. Log in to Salesforce
 
 <figure><img src="../../../.gitbook/assets/image (95).png" alt=""><figcaption></figcaption></figure>
 
@@ -78,7 +78,7 @@ https://vault-qa.autorabit.com/dashboard/setup/addSfOrg
 ### Enable OAuth + set callback URL + scopes <a href="#arm-3-enableoauthsetcallbackurlscopes" id="arm-3-enableoauthsetcallbackurlscopes"></a>
 
 1. Click **Enable OAuth** (or expand **API (Enable OAuth Settings)** and check **Enable OAuth**).
-2.  Set \*_Callback URL_
+2.  Set **Callback URL**
 
     The URL you collected in step 1.
 3. Choose **OAuth Scopes**:
@@ -86,7 +86,7 @@ https://vault-qa.autorabit.com/dashboard/setup/addSfOrg
    2. Manage user data via APIs
    3. Manage user data via web browsers (web)
    4. Full access (full)
-   5. Perform requests at any time (refresh\_token, offline\_access.
+   5. Perform requests at any time (refresh\_token, offline\_access).
 
 <figure><img src="../../../.gitbook/assets/87d2dfba-10dd-4045-919b-555c15d1092f.png" alt=""><figcaption></figcaption></figure>
 {% endstep %}
@@ -103,7 +103,7 @@ https://vault-qa.autorabit.com/dashboard/setup/addSfOrg
 {% step %}
 ### Security toggles (common defaults) <a href="#arm-5-securitytoggles-commondefaults" id="arm-5-securitytoggles-commondefaults"></a>
 
-In the **Security** section the next options should be enabled:
+In the **Security** section, the following options should be enabled:
 
 * **Require secret for Web Server Flow**
 * **Require secret for Refresh Token Flow**
@@ -120,11 +120,11 @@ In the **Security** section the next options should be enabled:
 
 <figure><img src="../../../.gitbook/assets/37254284-9b62-4fd6-940f-df5576eb0718.png" alt=""><figcaption></figcaption></figure>
 
-When you click the button for Consumer Key and Secret a code will be sent to the registered email for the user creating the configuration
+When you click the button for Consumer Key and Secret, a code will be sent to the registered email for the user creating the configuration.
 
 <figure><img src="../../../.gitbook/assets/5caba430-fb77-494d-a717-1958d333d168.png" alt=""><figcaption></figcaption></figure>
 
-After getting the code and verify in Salesforce the Consumer Key (CliendID) and Consumer Secret (Client Secret) will be displayed.
+After you get the code and verify it in Salesforce, the Consumer Key (Client ID) and Consumer Secret (Client Secret) will be displayed.
 
 **IMPORTANT: STORE THIS VALUE IN A SAFE PLACE WHERE IT CAN BE EASILY USED FOR FUTURE REFERENCE.**
 
@@ -137,7 +137,7 @@ After getting the code and verify in Salesforce the Consumer Key (CliendID) and 
 After creating the ECA, open the **Policies** tab and adjust as needed (exact options vary by org/security posture), commonly:
 
 * **Permitted Users**: often set to **Admin approved users are pre-authorized** for controlled rollouts.
-* Add the required **profiles/permission sets** (or approved users) for whom is allowed to authorize.
+* Add the required **profiles/permission sets** (or approved users) for those who are allowed to authorize.
 {% endstep %}
 
 {% step %}
@@ -152,9 +152,9 @@ Also, the internal direction is to be clear that **one ECA per customer org** ca
 
 ***
 
-After the configuration in Salesforce is complete, and you have obtained the ClientID and Client Secret, we can go to Vault to create the connection
+After the configuration in Salesforce is complete, and you have obtained the Client ID and Client Secret, go to Vault to create the connection.
 
-In the menu Click Salesforce Org Integration
+In the menu, click Salesforce Org Integration.
 
 <figure><img src="../../../.gitbook/assets/8245333d-b8d7-49db-a774-c1c712a8cb2e.png" alt=""><figcaption></figcaption></figure>
 
@@ -166,11 +166,11 @@ Enter the Client ID and Client Secret that you received from Salesforce.
 
 <figure><img src="../../../.gitbook/assets/4afab8d3-c577-4432-951e-2f02e69ffb42.png" alt=""><figcaption></figcaption></figure>
 
-Once the continue button is clicked, a Salesforce login is shown for the user we intend to use with the connection.
+Once the continue button is clicked, a Salesforce login is shown for the user you intend to use with the connection.
 
 <figure><img src="../../../.gitbook/assets/2ee0edd6-fd45-4ca0-9114-356995ca5351.png" alt=""><figcaption></figcaption></figure>
 
-A message from Salesforce will show to require granted permissions for the user to use the scopes defined in the ECA, Click Allow.
+Salesforce will display a message asking you to grant the user permission to use the scopes defined in the ECA. Click Allow.
 
 <figure><img src="../../../.gitbook/assets/e6cc1945-e43c-4c68-802b-873dacaa0b2f.png" alt=""><figcaption></figcaption></figure>
 

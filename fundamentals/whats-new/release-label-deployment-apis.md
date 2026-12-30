@@ -129,11 +129,11 @@ Deployments initiated through the API are recorded in ARM Deployment History.
 1. Log in to ARM.
 2. Navigate to **Deployments → Deployment History**.
 3. Locate the deployment using the specified deployment label.
-4. Review the execution status, logs, and deployment results._y._
+4. Review the execution status, logs, and deployment results.
 
 ### **Important Considerations**
 
-* The Release Label must already exist(artifact generated) in ARM.
+* The Release Label must already exist (artifact generated) in ARM.
 * The destination Salesforce org must be registered in ARM.
 * Both APIs require valid ARM API authentication and authorization.
 * Setting `validateOnly` to `true` performs validation without deploying changes.

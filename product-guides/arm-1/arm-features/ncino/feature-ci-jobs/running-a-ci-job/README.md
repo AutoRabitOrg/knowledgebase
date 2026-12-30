@@ -2,7 +2,7 @@
 
 ### Overview <a href="#overview" id="overview"></a>
 
-ARM facilitates the creation of CI jobs, allowing users to migrate or deploy nCino data and metadata into their destination environments using the following ways:
+ARM facilitates the creation of CI jobs, allowing users to migrate or deploy nCino data and metadata into their destination environments in the following ways:
 
 | Deployment Methods                   | Description                                                                                                                                                                                                                                                                                                            |
 | ------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -87,11 +87,11 @@ _**For example,** you will need **Edit** and **Delete** permissions to edit or d
 **Point to Note:** Committing to the version control will not be available for _**Deployment via Version Control**_ and _**Deployment via Version Control using Salesforce Org** feature_.
 {% endhint %}
 
-11. Under **`Object Configuration`**, view the objects available for your selected templates. Click on the **+** sign will render the object list and the applied mappings and filters for each template version.
+11. Under **`Object Configuration`**, view the objects available for your selected templates. Clicking the **+** sign will display the object list and the applied mappings and filters for each template version.
 
 <figure><img src="../../../../../../.gitbook/assets/image (4481).png" alt=""><figcaption></figcaption></figure>
 
-12. **`Applied Mapping:`** The application will default use AutoRABIT external ID for record mapping between source and destination org. Users will have the option to choose their own external ID based on the requirement.\
+12. **`Applied Mapping:`** By default, the application will use the AutoRABIT external ID for record mapping between source and destination org. Users will have the option to choose their own external ID based on the requirement.\
     **LookupKey\_\_c** is auto-chosen as a default field. If the _lookupKey\_\_c_  field is unavailable, **AutorabitExtId\_\_c**  would be the next choice, and similarly, **Name** will be the third preference if both _lookupKey\_\_c_ and _AutorabitExtId\_\_c_ are unavailable.
 
     * In the **`'Source'`** field, you must select the source field whose values will be populated in the destination external Id field.
@@ -103,11 +103,11 @@ _**For example,** you will need **Edit** and **Delete** permissions to edit or d
 <figure><img src="https://cdn.document360.io/8711f4e7-c040-4616-aac9-d947f87e4619/Images/Documentation/image-1677391749901.png" alt=""><figcaption></figcaption></figure>
 
 14. Click **`Next`** to proceed to the next screen.
-15. Under the **`Notifications`** section, select the user email id to send email notifications on the success or failure of a build. Use the **`Add User Email (s)`** button to add the custom email address of the users to get notified of the CI job pass or fail. &#x20;
+15. Under the **`Notifications`** section, select the user email id to send email notifications on the success or failure of a build. Use the **`Add User Email (s)`** button to add the custom email address of the users so that they are notified when the CI job passes or fails. &#x20;
 
 <figure><img src="../../../../../../.gitbook/assets/image (4483).png" alt=""><figcaption></figcaption></figure>
 
-16. Next, under the **`Schedule`** section, you can schedule the process it must run.
+16. Next, under the **`Schedule`** section, you can schedule when the process must run.
 
     * **`Daily:`** The process will run daily at the scheduled time or interval set.
     * **`Weekly:`** The process will run weekly on the scheduled day and time.

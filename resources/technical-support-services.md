@@ -51,7 +51,7 @@ We encourage each of our customers to access the [AutoRABIT LearningHub](https:/
 
 ### How will I track all the support tickets that I have created in ARM? <a href="#how-will-i-track-all-the-support-tickets-that-i-have-created-in-arm" id="how-will-i-track-all-the-support-tickets-that-i-have-created-in-arm"></a>
 
-View all your support tickets via **Quick Links > Help Center** from the ARM application which redirects to the Support portal page where you can see the list of open cases created by you or by your team.
+View all your support tickets via **Quick Links > Help Center** from the ARM application, which redirects to the Support Portal page, where you can see the list of open cases created by you or by your team.
 
 ## How can I view my organization-related support tickets in AutoRABIT? <a href="#how-can-i-view-my-organizationrelated-support-tickets-in-autorabit" id="how-can-i-view-my-organizationrelated-support-tickets-in-autorabit"></a>
 

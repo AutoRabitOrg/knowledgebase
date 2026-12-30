@@ -43,7 +43,7 @@ You’ll need the **`Deployment History`** access permission.
 8.  List of Options available under the Deployment History screen.
 
     1. As a User:
-       1.  The user who initiated the deployment can see the history screen and the deployment with details, like who the approvers are and the status of the deployment. Also, they can see the list of components' part of the deployment with any comments from the approvers. If it is a Salesforce deployment, they are able to view the SCA report as well.
+       1.  The user who initiated the deployment can see the history screen and the deployment with details, like who the approvers are and the status of the deployment. Also, they can see the list of components that are part of the deployment with any comments from the approvers. If it is a Salesforce deployment, they are able to view the SCA report as well.
 
            Users can also add any comments if required, e.g., "Deployment is waiting for approval."\
            \
@@ -66,7 +66,7 @@ You’ll need the **`Deployment History`** access permission.
            5. If the user enables SCA (Only available for Salesforce not for Vlocity Deployments),\
               SCA will run before it goes to the Approver. If it fails, the deployment gets automatically rejected.
            6. If SCA passes, the deployment will go for approval. An email will be sent to the Approver.
-        2.  Once the Approver clicks on Approve → It is Auto-deployed. Users and approvers are notified via email.\
+        2.  Once the approver clicks Approve, the deployment runs automatically. Users and approvers are notified via email.\
             Pending L1 Approval<br>
 
             <figure><img src="../../../../.gitbook/assets/image (4896).png" alt=""><figcaption></figcaption></figure>
@@ -83,7 +83,7 @@ You’ll need the **`Deployment History`** access permission.
 
     <figure><img src="../../../../.gitbook/assets/image (4898).png" alt=""><figcaption></figcaption></figure>
 
-    1. Once the Approver clicks on Reject, the → Approver should reject with comments. Users and approvers are notified via email.
+    1. Once the approver clicks Reject, the approver should add comments. Users and approvers are notified via email.
     2. The user can go to the rejected deployment and see the approver’s comments.
     3. The user will only have the option to select/reselect from the redeploy/promote screen, not the metadata changes.
     4. Once that is done, the User can reinitiate the deployment.
@@ -231,7 +231,7 @@ Here is the list of changes that Audit Trail tracks:
 * Session settings, like session timeout (excluding Session time-out after and Session security level required at login profile settings)
 * Delegated administration groups and the items delegated admins can manage (setup changes made by delegated administrators are also tracked)
 * Lightning Login, enabling or disabling, enrollments, and cancellations
-* How many records a user permanently delete from their recycle bin and from the org recycle bin
+* How many records a user permanently deletes from their recycle bin and from the org recycle bin
 * SAML (Security Assertion Markup Language) configuration settings
 * Salesforce certificates
 * Identity providers, enabling or disabling

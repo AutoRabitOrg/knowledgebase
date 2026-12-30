@@ -40,7 +40,7 @@ The **Clone rule** action appears only for technologies your workspace is licens
 5. Optionally, add an **Automatic fix (optional)**: a script that corrects the finding when someone applies the fix.
 6. Click **Create rule**. The rule opens with the message that profile membership is managed separately.
 
-See [Severities & Categories](severities-and-categories.md) to choose the severity and **Create a Quality Rule** in category, and [Quality Rules](quality-rules.md) for every field.
+See [Severities & Categories](severities-and-categories.md) to choose the severity and category, and **Create a Quality Rule** in [Quality Rules](quality-rules.md) for every field.
 
 <figure><img src="../../../../../.gitbook/assets/v2-qc-custom-implementation.png" alt="Implementation tab of Create quality rule with the implementation language and detection logic editor"><figcaption></figcaption></figure>
 

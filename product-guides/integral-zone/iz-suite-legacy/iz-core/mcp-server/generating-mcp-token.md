@@ -8,7 +8,7 @@ To configure the IZ MCP Server, you must generate a valid access token. Follow t
 
 1. Navigate to **`Organization`** → **`Roles`**
 2. Click **`Create Role`**
-3. Name the role as **`MCP Role`** or any meaningful equivalent\
+3. Name the role **`MCP Role`** or something similar\
    (skip this step if the role already exists)
 
 ### 2. Assign Permissions

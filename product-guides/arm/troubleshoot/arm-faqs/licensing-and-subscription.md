@@ -14,7 +14,7 @@ Update the total subscription allotted on your account. To do so, go to the **Ad
 
 ### ()Why am I not able to add more users to my account? <a href="#why-am-i-not-able-to-add-more-users-to-my-account" id="why-am-i-not-able-to-add-more-users-to-my-account"></a>
 
-You're getting this because you've used up all of your membership licenses, and you won't be able to add any more users. For any discrepancies or additional licenses, please contact to your account manager or reach out to us via support.
+You're getting this because you've used up all of your membership licenses, and you won't be able to add any more users. For any discrepancies or additional licenses, please contact your account manager or reach out to us via support.
 
 ### Why am I not able to assign more users to my team?
 

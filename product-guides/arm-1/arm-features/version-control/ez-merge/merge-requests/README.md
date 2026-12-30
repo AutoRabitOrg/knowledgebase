@@ -35,7 +35,7 @@ The **Merge Request History** screen is best viewed when the zoom setting is set
 
 <figure><img src="../../../../../../.gitbook/assets/image (1601).png" alt="" width="561"><figcaption></figcaption></figure>
 
-8. In the **ALM DETAILS** section, you will have the list of the Jira IDs with the current status and the expected status after a successful merge.For no ALM configured, you will have the message popup stating **"No ALM details found."**
+8. In the **ALM DETAILS** section, you will have the list of the Jira IDs with the current status and the expected status after a successful merge. If no ALM is configured, you will see a message popup stating **"No ALM details found."**
 
 <figure><img src="../../../../../../.gitbook/assets/image (1602).png" alt="" width="563"><figcaption></figcaption></figure>
 
@@ -80,7 +80,7 @@ It's a good idea to break data into multiple pages when dealing with multiple me
     <figure><img src="../../../../../../.gitbook/assets/image (1608).png" alt="" width="497"><figcaption></figcaption></figure>
 
     * **Log Statuses:** For each operation performed in the commit phase, the log report will be available. A (![](<../../../../../../.gitbook/assets/image (1609).png>)) mark against each log segment shows the completion of the operation; you will have (![](<../../../../../../.gitbook/assets/image (1610).png>)) and (![](<../../../../../../.gitbook/assets/image (1611).png>)) icons, respectively present against each log segment for a failed or a partially successful operation.
-    * **Files Changed**: This tab displays the number of insertions and deletions to each metadata file. The lines highlighted in **RED** color indicate those are updated (added/deleted/modified) in the source branch and in **GREEN** color indicate those are updated (added/deleted/modified) in the destination branch. The highlighted lines are the modified lines.
+    * **Files Changed**: This tab displays the number of insertions and deletions to each metadata file. Lines highlighted in **RED** were updated (added/deleted/modified) in the source branch, and lines highlighted in **GREEN** were updated (added/deleted/modified) in the destination branch. The highlighted lines are the modified lines.
 
     <figure><img src="../../../../../../.gitbook/assets/image (1612).png" alt=""><figcaption></figcaption></figure>
 
@@ -100,7 +100,7 @@ It's a good idea to break data into multiple pages when dealing with multiple me
 
 <figure><img src="../../../../../../.gitbook/assets/image (1615).png" alt=""><figcaption></figcaption></figure>
 
-7. **CI Info**: This tab details when you have enabled pull requests while creating a CI job. Along with your CI job details, you can also find the SCA report in detail (PMD).
+7. **CI Info**: This tab shows details if you have enabled pull requests while creating a CI job. Along with your CI job details, you can also find the SCA report in detail (PMD).
 
 <figure><img src="../../../../../../.gitbook/assets/image (1616).png" alt=""><figcaption></figcaption></figure>
 

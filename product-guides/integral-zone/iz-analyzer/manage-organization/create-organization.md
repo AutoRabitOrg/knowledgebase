@@ -2,8 +2,8 @@
 
 ### Create New Organization:
 
-1. Browse to **`[IZ Analyzer](https://analyzer.integralzone.com/)`** -> **`Login with your credentials`**. +
-2.  click on the plus icon beside profile icon -> Select **`Create New Organization`** -> Enter **`Organization Name`**-> click on **`Continue`**. <br>
+1. Browse to **`[IZ Analyzer](https://analyzer.integralzone.com/)`** -> **`Login with your credentials`**.
+2.  Click on the plus icon beside the profile icon -> Select **`Create New Organization`** -> Enter **`Organization Name`**-> click on **`Continue`**. <br>
 
     <figure><img src="../../../../.gitbook/assets/create-organization-enter-org-details.png" alt=""><figcaption></figcaption></figure>
 3. Confirm by clicking **`Create Organization`**

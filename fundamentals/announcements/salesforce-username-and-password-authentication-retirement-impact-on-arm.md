@@ -97,6 +97,6 @@ Salesforce organizations using Standard authentication will no longer be able to
 
 * [Salesforce Knowledge Article – SOAP API login() Retirement (KA 005132110)](https://help.salesforce.com/s/articleView?id=005132110\&type=1)
 
-For further assistance with migrating Salesforce organizations to OAuth authentication using ECA, please contact our **Support Team**
+For further assistance with migrating Salesforce organizations to OAuth authentication using ECA, please contact our **Support Team**.
 
 **Note:** AutoRABIT recommends completing the migration before the Salesforce authentication restrictions take effect to ensure uninterrupted connectivity and business continuity.

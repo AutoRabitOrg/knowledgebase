@@ -11,7 +11,7 @@ To create this template, follow the steps below:
 5. Give the template a **name** and a **short description** of it.
 6. Select the **DisableAccount** checkbox available under **Account Teams.**
 7. Click **Add**.
-8. On the next screen, you will find a **Test Case Name** and **Deleting Account** appear automatically by default. To add the custom test data, click on **Add** button.
+8. On the next screen, a **Test Case Name** and **Deleting Account** appear automatically by default. To add the custom test data, click on **Add** button.
 9. Find an additional option, **Replace Value on records with**: enter the desired new value you would like to replace the existing value in a picklist.
 10. If you want to **delete multiple Replacing Values** for the auto-generated or custom test case name, you can do so. Do the following to create a new **deleting field**:
 

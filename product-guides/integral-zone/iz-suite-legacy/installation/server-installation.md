@@ -144,7 +144,7 @@ services:
 ```
 
 3. Make sure valid SSL certificates are copied to **`conf`** directory -
-   1. **`tls.crt`** - CA signed certificated
+   1. **`tls.crt`** - CA-signed certificate
    2. **`tls.key`** - Key used to generate the certificate
 4. Replace the value of **`IZSUITE_SERVER_VERSION`** with a valid server version
 5. Replace **`USERNAME`**,**`PASSWORD`**,**`HOST`**,**`PORT`**,**`DB_NAME`** with appropriate Database credentials and DB name

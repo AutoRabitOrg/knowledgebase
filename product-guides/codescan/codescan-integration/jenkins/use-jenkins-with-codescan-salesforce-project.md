@@ -13,10 +13,10 @@ The following is a guide to setting up Jenkins for use with CodeScan. It assumes
    * Make the default value _**1**_
 3. Add another **string parameter**:
    * Name it _**salesforce.username**_
-   * Make the default value your Saleforce username eg. **will@example.com**
+   * Make the default value your Salesforce username, e.g., **will@example.com**
 4. Add a **password parameter**:
    * Name it _**salesforce.password**_
-   * Make the default value your Salesforce password + your Salesforce token eg. **passwordtoken**
+   * Make the default value your Salesforce password + your Salesforce token, e.g., **passwordtoken**
 5. Add another **string parameter**:
    * Name it _**salesforce.url**_
    * Make the default value [https://login.salesforce.com](https://login.salesforce.com/) to pull from your production instance or [https://test.salesforce.com/](https://test.salesforce.com/) to pull from your sandbox instance

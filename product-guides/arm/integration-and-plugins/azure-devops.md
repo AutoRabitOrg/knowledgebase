@@ -2,7 +2,7 @@
 
 ### What is Azure DevOps? <a href="#what-is-azure-devops" id="what-is-azure-devops"></a>
 
-Azure DevOps provides developer services for support teams to plan work, collaborate on code development, and build and deploy applications. Azure DevOps supports culture and set of processes that bring developers and project managers and contributors together to complete software development. It allows organizations to create and improve products at a faster pace than they can with traditional software development approaches.
+Azure DevOps provides developer services for support teams to plan work, collaborate on code development, and build and deploy applications. Azure DevOps supports a culture and set of processes that bring developers and project managers and contributors together to complete software development. It allows organizations to create and improve products at a faster pace than they can with traditional software development approaches.
 
 To learn more about Azure DevOps Services, see [Introduction to Azure DevOps](https://docs.microsoft.com/en-us/azure/devops/user-guide/what-is-azure-devops?view=azure-devops)
 
@@ -68,9 +68,9 @@ To integrate Azure DevOps as a plugin in AutoRABIT, follow the below steps:
 
 Once you are done registering the plugins with AutoRABIT, make sure you map the Azure DevOps ALM with your required Salesforce Org/Version Control.
 
-1. Login to your AutoRABIT account.
+1. Log in to your AutoRABIT account.
 2. Hover your mouse over the **Admin** module and select the option: **SF Org Mgmt**
-3. Select the **Salesforce org** for which you like to map the Azure DevOps as an **ALM**.
+3. Select the **Salesforce org** for which you would like to map Azure DevOps as an **ALM**.
 4. Under **Salesforce Org- Mappings** tab, choose **Azure DevOps** as ALM type and click on **Mapping**.
 
 <figure><img src="../../../.gitbook/assets/image (1723).png" alt=""><figcaption></figcaption></figure>

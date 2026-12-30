@@ -96,7 +96,7 @@ During **Commit** or **Submit for Validation**, pick your rule under **Search an
 
 ### CI Job <a href="#performing-ci-job-with-new-rule-assigned" id="performing-ci-job-with-new-rule-assigned"></a>
 
-When creating a **CI Job**, expand the **Deploy** section and choose the rule<br>
+When creating a **CI Job**, expand the **Deploy** section and choose the rule.<br>
 
 <figure><img src="../../../.gitbook/assets/Screenshot 2025-08-16 at 9.50.42 PM.png" alt="" width="563"><figcaption></figcaption></figure>
 

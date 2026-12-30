@@ -32,7 +32,7 @@ IZ Analyzer suite consists of Mule and API components for implementing enterpris
 ### Create a Database
 
 {% hint style="info" %}
-* This step is required if the instance is being configuring for the first time.
+* This step is required if the instance is being configured for the first time.
 * This step can be ignored if the marketplace product instance is being updated to a new version.
 {% endhint %}
 
@@ -44,7 +44,7 @@ IZ Analyzer suite consists of Mule and API components for implementing enterpris
 4.  Click on the created RDS database instance and copy the endpoint <br>
 
     <figure><img src="../../../.gitbook/assets/falcon-suite-rds.png" alt=""><figcaption></figcaption></figure>
-5.  Click on **`Actions`** -> **`Setup EC2 Connection`**. Select the EC2 Instance created earlier and click on `Continue` to setup the connection between EC2 and RDS.\
+5.  Click on **`Actions`** -> **`Setup EC2 Connection`**. Select the EC2 Instance created earlier and click on `Continue` to set up the connection between EC2 and RDS.\
     &#x20;
 
     <figure><img src="../../../.gitbook/assets/setup-ec2-connection (1).png" alt=""><figcaption></figcaption></figure>

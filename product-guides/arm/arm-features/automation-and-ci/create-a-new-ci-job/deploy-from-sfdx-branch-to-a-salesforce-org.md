@@ -14,7 +14,7 @@ Use ARM CI intelligence to extract and package from a [Version Control](https://
 
 ## Procedure <a href="#procedure" id="procedure"></a>
 
-1. Login to your ARM account.
+1. Log in to your ARM account.
 2. From the top navigation pane, navigate to **Create New > New CI Job**.
 
 <figure><img src="../../../../../.gitbook/assets/image (1280).png" alt=""><figcaption></figcaption></figure>
@@ -25,8 +25,8 @@ Use ARM CI intelligence to extract and package from a [Version Control](https://
 
 4. On the next screen, give the job a descriptive name in the **Job Name** field.
 5. Add a brief **description** of the current CI job.
-6. To group your CI job for easier identification, choose the group from the dropdown. You can create a new group using the **"+"** symbol and assign your current and further CI jobs to such a group.
-7. Here, the user interface is separated into different sections, we will cover each one of them separately.
+6. To group your CI job for easier identification, choose the group from the dropdown. You can create a new group using the **"+"** symbol and assign your current and future CI jobs to it.
+7. Here, the user interface is separated into different sections. Each one is covered separately below.
 
 ### Build <a href="#build" id="build"></a>
 
@@ -47,17 +47,17 @@ Under the **Build** section, fill in the below details:
 
 1. For the first CI Job to run, you need to choose the **Baseline Revision** of your selected Version Control Repository.
 2. **Get Latest HEAD** points out the last commit in the current checkout branch.
-3. When you wish to perform Git Merge-operation from one branch to another, you are requested to select the correct development start revision (from source branch) since it will get all revisions from the source branch to destination branch based on the commit date and generate a new merged revision.
+3. When you wish to perform a Git merge operation from one branch to another, you are requested to select the correct development start revision (from the source branch), since it will get all revisions from the source branch to the destination branch based on the commit date and generate a new merged revision.
 {% endhint %}
 
 **Time Range:** This option allows you to create a CI job using a timeline. You need to specify the time period from where the revisions will get fetched. This improves the usability of our CI server and helps build a package based on time rather than commits.
 
 <figure><img src="../../../../../.gitbook/assets/image (1314).png" alt=""><figcaption></figcaption></figure>
 
-4. Next, select the **Source Folder** under the **Package Directory** drop-down field for your SFDX Repo. However, this is optional and it will allow users to package the SFDX structure without the App folder being a necessity.
+4. Next, select the **Source Folder** under the **Package Directory** drop-down field for your SFDX Repo. This is optional and allows users to package the SFDX structure without the App folder being a necessity.
 
 {% hint style="info" %}
-**Important Note:** For the SFDX repository created outside and registered later with ARM, the source folder has to be declared in the **sfdx-project.json** file under the array named **packageDirectories**. This will allow you to pick the source folder that you have declared in the **sfdx-project.json** during the CI job operation. If you are in trouble finding the declared source folder yet, press the Refresh button to re-scan the Package Directories for the new source folder path.
+**Important Note:** For the SFDX repository created outside and registered later with ARM, the source folder has to be declared in the **sfdx-project.json** file under the array named **packageDirectories**. This will allow you to pick the source folder that you have declared in the **sfdx-project.json** during the CI job operation. If you still cannot find the declared source folder, press the Refresh button to re-scan the Package Directories for the new source folder path.
 {% endhint %}
 
 #### Additional Build options <a href="#additional-build-options" id="additional-build-options"></a>
@@ -73,12 +73,12 @@ Under the **Build** section, fill in the below details:
 
 5. **Trigger Build on commit:** A new build is triggered when changes are committed to the mapped version control system.
    *   **Process commit revision via hook only:** This option is visible only for Version Control as GIT (Enterprise BITBUCKET, BITBUCKET, VSGIT, GITLAB, GITHUB) type. Upon selection, the build agent will read the commit revision number and generate a package from that revision number to the branch head.\
-       **Let’s take the below scenario:**\
+       **Let’s take the scenario below:**\
        Two developers (**Developer A** and **Developer B**) both working on the same code base.
 
-       1. **Developer A** has committed some changes to its local repository at 10 AM this morning but did not push the changes to the remote repository.
+       1. **Developer A** committed some changes to their local repository at 10 AM but did not push the changes to the remote repository.
        2. **Developer B** has also performed some changes in the code, but he pushed the changes into the remote repository by 10:05 AM this morning.\
-          So, when ARM builds get triggered by webhook, **Developer B** changes will be packaged and deployed and the codes get updated with the latest revision. However, **Developer A** changes are ahead of **Developer B**, ARM will show no modifications for the build since the **Developer B** changes are in the **HEAD** position. To overcome this scenario, ARM has come with an option to **"Process commit revision via hook only"**. This will prepare the build from the revision of **Developer A** to the HEAD revision of the branch, therefore no commits are skipped through the ARM cycle.
+          So, when ARM builds get triggered by webhook, **Developer B** changes will be packaged and deployed and the codes get updated with the latest revision. However, **Developer A** changes are ahead of **Developer B**, ARM will show no modifications for the build since the **Developer B** changes are in the **HEAD** position. To handle this scenario, ARM has an option to **"Process commit revision via hook only"**. This will prepare the build from the revision of **Developer A** to the HEAD revision of the branch, therefore no commits are skipped through the ARM cycle.
 
        <figure><img src="../../../../../.gitbook/assets/image (1315).png" alt="" width="553"><figcaption></figcaption></figure>
 6. **Incremental Build:** Incremental builds are important for managing continuous builds for continuous delivery. Incremental Builds substantially decrease build times by avoiding the execution of previous metadata that is not needed. This will fetch all the metadata changes beyond the selected Baseline Revision till the successfully deployed revision to the destination org. On the next CI Job run, the previous Baseline Revision automatically gets changed to the successfully deployed revision. Hence, there will be a substantial increase in build time performance for large-project incremental builds when a change to a single file or a small number of files is performed.
@@ -92,7 +92,7 @@ Under the **Build** section, fill in the below details:
 
 <figure><img src="../../../../../.gitbook/assets/image (1291).png" alt=""><figcaption></figcaption></figure>
 
-**For ApexPMD and Checkmarx:** ARM allows you to set the criteria for running the ApexPMD SCA tool. This means running for all the apex classes or stating the period from where it will run. Also, you can set the priority, which means if the priority set is not achieved, the current build is unstable. This helps us in reporting the code quality of the developer team.
+**For ApexPMD and Checkmarx:** ARM allows you to set the criteria for running the ApexPMD SCA tool. This means running for all the Apex classes or stating the period from where it will run. Also, you can set the priority, which means if the priority set is not achieved, the current build is unstable. This helps in reporting the code quality of the developer team.
 
 <figure><img src="../../../../../.gitbook/assets/image (1288).png" alt="" width="506"><figcaption></figcaption></figure>
 
@@ -101,7 +101,7 @@ Under the **Build** section, fill in the below details:
 <figure><img src="../../../../../.gitbook/assets/image (1290).png" alt="" width="345"><figcaption></figcaption></figure>
 
 * **Run on all supported Metadata types:** Analysis is performed on all the metadata types that are supported. For example, if the build includes 2 classes and 2 triggers, then the analysis will run on all the supported components that are retrieved for these 2 classes and 2 Triggers in the build.
-* **Run on Newly added supported Metadata types:** Analysis is performed only on those components which are received during build retrieval. For example, if there are added as well as modified components in the build, then the analysis runs on the newly added components, not on the modified components
+* **Run on Newly added supported Metadata types:** Analysis is performed only on those components which are received during build retrieval. For example, if there are added as well as modified components in the build, then the analysis runs on the newly added components, not on the modified components.
 * **Run on all supported Metadata types from the Full source:** Analysis is performed on the entire branch, including all supported metadata types, regardless of any build changes.
 
 <figure><img src="../../../../../.gitbook/assets/image (1289).png" alt="" width="368"><figcaption></figcaption></figure>
@@ -111,7 +111,7 @@ For more information on running **Static Code Analysis in CI Jobs**, refer [HERE
 7. **Additional Profile Packaging Options:**
    1. **Remove login IP Ranges:** If you want to log in with a Salesforce org, you have an option to restrict IP ranges. Upon selection, login IP details will not be deployed to Salesforce Org.
    2. **Remove System and User Permissions:** System permissions control a user’s ability to perform tasks that apply to their VCS or Org. To not deploy this permission, select this option.
-8. **Exclude Metadata Types:** These exclude the metadata no longer required for build/deployment. To avoid fetching unwanted metadata types during a CI job, ensure that you have excluded them. If the 'Exclude Metadata Types' checkbox is not checked, all metadata types will get chosen. That globally excluded metadata will be auto-populated if you select this option.
+8. **Exclude Metadata Types:** These exclude the metadata no longer required for build/deployment. To avoid fetching unwanted metadata types during a CI job, ensure that you have excluded them. If the 'Exclude Metadata Types' checkbox is not checked, all metadata types will get chosen. The globally excluded metadata will be auto-populated if you select this option.
 
 {% hint style="info" %}
 **Note:** To set this option at a global level, go to the **'My Salesforce Settings'** section on the **My Account** page. Next, select the metadata types to exclude. This reflects in all CI jobs that get created henceforth and across other modules as well.
@@ -129,8 +129,8 @@ This section is about deploying or validating the above package onto a different
 <figure><img src="../../../../../.gitbook/assets/image (1321).png" alt="" width="407"><figcaption></figcaption></figure>
 
 3. **Use Salesforce Defaults:** It keeps the default behavior for all tests. In the sandbox, no tests are executed. In production, all local tests are executed if it contains Apex classes or triggers. Local tests are all tests, except the ones that originate from managed packages. If the package doesn’t contain Apex components, no tests are run.
-4. **No Test Run:** No apex test is run unless it is a production deployment.
-5. **Run Specified Tests:** Only the tests that the user specify are run. The benefit of choosing this option is that it checks code coverage criteria at the ARM level rather than checking it at the entire org level. The executed tests must cover the classes or triggers contained with a minimum of 75% code coverage. This coverage is computed for each class or trigger individually and is different from the overall coverage percentage.
+4. **No Test Run:** No Apex test is run unless it is a production deployment.
+5. **Run Specified Tests:** Only the tests that the user specifies are run. The benefit of choosing this option is that it checks code coverage criteria at the ARM level rather than checking it at the entire org level. The executed tests must cover the classes or triggers contained with a minimum of 75% code coverage. This coverage is computed for each class or trigger individually and is different from the overall coverage percentage.
 
 {% hint style="info" %}
 **Note:** Make sure for the runTests parameter, you're specifying the test class names separated by ",". The runTests parameter will be used only when the test level is set to Run Specified Tests.
@@ -138,13 +138,13 @@ This section is about deploying or validating the above package onto a different
 
 6. **Run Local Tests:** All tests in your organization are run, except the ones that originate from installed managed packages. This test level is the default for production deployments that include Apex classes or triggers.
 7. **Run All Tests in Org:** In this, all tests in the organization are run, including tests of managed packages.
-8. **Run Tests Based On Changes—**&#x54;his option will identify apex test classes from your source package in addition to the default configured apex classes and run the identified tests to the destination environment. Also, if you would like to include the newly identified apex classes from the packages in your [default apex test class configuration](../../../troubleshoot/how-tos/default-apex-class-configuration.md) list, please check the **"Do you want us to update the test classes"**&#x63;heckbox.
+8. **Run Tests Based On Changes—**&#x54;his option will identify Apex test classes from your source package in addition to the default configured Apex classes and run the identified tests in the destination environment. Also, if you would like to include the newly identified apex classes from the packages in your [default apex test class configuration](../../../troubleshoot/how-tos/default-apex-class-configuration.md) list, please check the **"Do you want us to update the test classes"**&#x63;heckbox.
 9. **Run Relevant Tests** – Executes only Salesforce-identified impacted Apex tests during validations, deployments, and Quick Deploys to reduce deployment time while maintaining required test coverage.
 
 {% hint style="info" %}
 **Important Notes:**
 
-1. Only CI Jobs have the **"Do you want us to update the test classes"** checkbox enabled. This feature is yet to be implemented in other modules yet.
+1. Only CI Jobs have the **"Do you want us to update the test classes"** checkbox enabled. This feature is yet to be implemented in other modules.
 2. Please make sure to execute all apex tests before configuring this option. This allows you to configure the mapping between the main class and the test class.
 3. If you have cleared the last run history in your destination org, again you are required to execute run all tests. If not done, the dependent test execution will fail.
 4. If you have refreshed your sandbox, then again you are required to execute run all tests. If not done, the dependent test execution will fail.
@@ -162,7 +162,7 @@ This section is about deploying or validating the above package onto a different
 **Note:** Build triggers do not execute **Test Cases** if the **Validate Only** check box is selected.
 {% endhint %}
 
-2. **Rollback:** Keep a copy of the changes before deployment and can revert the changes later.
+2. **Rollback:** Keep a copy of the changes before deployment so you can revert the changes later.
 3. **Ignore Missing Visibility Settings, If Package Contains Profiles Or PermissionSets:** With this option, differences in visibility settings between the source and destination orgs will not cause the deployment to fail. ARM will compare the source and destination orgs and keep only the profile/permission sets settings that are common between both orgs.
 
 {% hint style="info" %}
@@ -171,15 +171,15 @@ Note: **Standard fields** are not supported for **Ignore Missing Visible Setting
 
 4. **Ignore Installed (Managed) components:** This option will exclude any **Managed packages** that the user may have installed.
    * **Ignore all manually created components:** All manually added components in the installed (managed) package will also get excluded.
-5. **Ignore warnings:** These allow the metadata members to get deployed even though errors/warnings are encountered during deployment.
-6. **Do not include 'Skip members' during Deployment:** This option will get displayed only if the user has configured certain metadata types for their Salesforce Org which gets skipped whenever deployment happens for the same Salesforce Org. The user can configure such metadata members in the [Salesforce Org Management](../../../registration/salesforce-org/salesforce-org-management.md) page in our application.
+5. **Ignore warnings:** This allows the metadata members to be deployed even though errors/warnings are encountered during deployment.
+6. **Do not include 'Skip members' during Deployment:** This option will get displayed only if the user has configured certain metadata types for their Salesforce Org that are skipped whenever a deployment happens for the same Salesforce Org. The user can configure such metadata members in the [Salesforce Org Management](../../../registration/salesforce-org/salesforce-org-management.md) page in our application.
 7. **Run Destructive Changes:** Here you can specify whether to run pre or post-destructive changes while carrying out the deployment process.
-8. **Apply Search and Substitute Rules:** If you have created the SEARCH and SUBSTITUTE rules to define custom find and substitute rules that ARM applies whenever you commit and deploy files from one Sandbox to another Sandbox, one Sandbox to Version Control or vice-versa, such rule can be found here.
+8. **Apply Search and Substitute Rules:** If you have created the SEARCH and SUBSTITUTE rules to define custom find and substitute rules that ARM applies whenever you commit and deploy files from one Sandbox to another Sandbox, one Sandbox to Version Control or vice-versa, such rules can be found here.
 9.  **On successful Deployment**
 
     <figure><img src="../../../../../.gitbook/assets/image (1300).png" alt=""><figcaption></figcaption></figure>
 
-    1. **Run Skuid Pages:** As the name suggests, this option, on selection, will let you run another skuid page.
+    1. **Run Skuid Pages:** As the name suggests, this option, on selection, will let you run another Skuid page.
     2. **Trigger another CI Job:** Trigger another build on successful deployment of the current build.
     3. **Run Environment Provisioning Template:** Run Environment Provisioning templates that are stored in ARM to automate manual post-deployment tasks.
     4. **Run DataLoader Process or Group:** Trigger the dataloader process once the build is successful.
@@ -190,10 +190,10 @@ Note: **Standard fields** are not supported for **Ignore Missing Visible Setting
 
         <figure><img src="../../../../../.gitbook/assets/image (1327).png" alt=""><figcaption></figcaption></figure>
     6. **Trigger Jenkins Job:** Triggers Jenkins jobs on successful deployment.
-    7. **Configure Parallel Processor:** This is covered in a separate topic, do check out the link [HERE](../parallel-processor.md).
+    7. **Configure Parallel Processor:** This is covered in a separate topic. See the link [HERE](../parallel-processor.md).
     8. **Set Sequence For Post Activities- On Success:** This option creates a sequencing workflow that runs a particular action after the CI Job is successfully executed. For example, you can create a workflow to run a merge process or a dataloader job once your CI job is deployed. However, in order to create a workflow sequence, a minimum of two (2) activities need to be selected.
 
-    To have a better understanding of the post-activity sequence, let's take the below scenario: User **'XYZ'** would like to trigger one of the CI Job through ARM and parallelly would like to carry other post activities such as running an Environment Provisioning Template, dataloader job and triggering another CI Job as well. Therefore, **XYZ** user navigate to the **Deploy > On Successful Deployment** section and select the necessary post activities checkbox as shown below. The above-selected post-deployment activities will run in parallel with the initial CI job once it is successfully deployed.
+    To have a better understanding of the post-activity sequence, let's take the below scenario: User **'XYZ'** would like to trigger one of the CI Jobs through ARM and, in parallel, carry out other post activities such as running an Environment Provisioning Template, dataloader job and triggering another CI Job as well. Therefore, user **XYZ** will navigate to the **Deploy > On Successful Deployment** section and select the necessary post activities checkbox as shown below. The above-selected post-deployment activities will run in parallel with the initial CI job once it is successfully deployed.
 
     <figure><img src="../../../../../.gitbook/assets/image (1298).png" alt="" width="431"><figcaption></figcaption></figure>
 
@@ -201,8 +201,8 @@ Note: **Standard fields** are not supported for **Ignore Missing Visible Setting
 
     * First, the DataLoader job
     * Second, CI Job and
-    * Environment Provisioning template at last.\
-      Therefore, a workflow sequence is required to run the activities based on his requirement. This can be achieved using **Set Sequence For Post Activities- On Success** option. So, **XYZ** will select Dataloader as a first activity, so this will be the initial task that will get carried out. If the Dataloader operation is successfully performed, the next task will be to trigger another CI Job process. Therefore, **XYZ** will select the CI Job checkbox as the next activity. However, if the Dataloader task failed due to any reason, the post activities stop there itself and no further actions will be carried out.\
+    * Environment Provisioning template last.\
+      Therefore, a workflow sequence is required to run the activities based on his requirement. This can be achieved using **Set Sequence For Post Activities- On Success** option. So, **XYZ** will select Dataloader as a first activity, so this will be the initial task that will get carried out. If the Dataloader operation is successfully performed, the next task will be to trigger another CI Job process. Therefore, **XYZ** will select the CI Job checkbox as the next activity. However, if the Dataloader task fails for any reason, the post activities stop there and no further actions are carried out.\
       Click to assign the sequence for the remaining activities. In the new auto-populated screen, select the CI Job option as the second activity. So, if the CI Job operation is successfully executed, the third and final task will be to run the Environment Provisioning template. Select the Environment Provisioning checkbox for the next activity. Using the above steps, the user can easily set the sequential order in which the post-deployment activities will get executed.
 
     <figure><img src="../../../../../.gitbook/assets/image (1299).png" alt=""><figcaption></figcaption></figure>
@@ -246,7 +246,7 @@ There are different ways to fetch the test cases:
     **Additional options:**
 
     * **Run Test even when the Deployment fails:** Till now, the user was able to run the test module (Selenium, Provar, or AccelQ) only if the deploy stage is successful. This leads to failure of the deployment of the test cases fail in the 'test' stage. In the recent release, the user will be able to proceed with the test even if the deployment gets failed.
-    * **Test Browsers:** Cross-browser compatibility testing needs to be performed to ensure if the rendering of data is correct across multiple browsers. Select the browser in which you would like to run the test cases.
+    * **Test Browsers:** Cross-browser compatibility testing needs to be performed to ensure that the rendering of data is correct across multiple browsers. Select the browser in which you would like to run the test cases.
 
     <figure><img src="../../../../../.gitbook/assets/image (1304).png" alt=""><figcaption></figcaption></figure>
 2. **AccelQ:** Select the Fetch Test Cases as **'AccelQ'**. Enter your **Project Name** and the **Test Job Name** and set the **parameter(s)** for your AccelQ test.
@@ -261,9 +261,9 @@ There are different ways to fetch the test cases:
 
     **Additional options:**
 
-    1. **Stop Deployment if Test cases fail to compile:** This prevents the deployment to proceed if any errors/warnings occur during running the test cases.
+    1. **Stop Deployment if Test cases fail to compile:** This prevents the deployment from proceeding if any errors/warnings occur during running the test cases.
     2. **Run Test even when the Deployment fails:** Till now, the user was able to run the test module (Selenium, Provar, or AccelQ) only if the deploy stage is successful. This leads to failure of the deployment of the test cases fail in the 'test' stage. With the 19.3 release, the user will be able to proceed with the test even if the deployment gets failed.
-    3. **Test Browsers:** Cross-browser compatibility testing needs to be performed to ensure if the rendering of data is correct across multiple browsers. Select the browser in which you would like to run the test cases.
+    3. **Test Browsers:** Cross-browser compatibility testing needs to be performed to ensure that the rendering of data is correct across multiple browsers. Select the browser in which you would like to run the test cases.
 
     <figure><img src="../../../../../.gitbook/assets/image (1306).png" alt=""><figcaption></figcaption></figure>
 
@@ -279,7 +279,7 @@ Send email notifications to selected users' emails on the success or failure of 
 
 #### Schedule <a href="#schedule" id="schedule"></a>
 
-Allows you to schedule the process at which it must run.
+Allows you to schedule when the process must run.
 
 1. **Daily:** The process will run every day at the scheduled time or time interval set.
 2. **Weekly:** The process will run weekly on the scheduled day and time.
@@ -302,4 +302,4 @@ For more information on **Credential Usage** for different types of CI jobs, ref
 
 #### What Next? <a href="#what-next" id="what-next"></a>
 
-Once you filled in all the details for your CI job, you will be redirected to the [CI Job Results](../ci-job-history.md) page where you can trigger a build for your CI job.
+Once you have filled in all the details for your CI job, you will be redirected to the [CI Job Results](../ci-job-history.md) page where you can trigger a build for your CI job.

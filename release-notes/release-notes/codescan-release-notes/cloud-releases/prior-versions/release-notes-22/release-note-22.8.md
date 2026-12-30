@@ -11,7 +11,7 @@
 
 The user registration flow is now _enhanced_ for improved user experience in the CodeScan cloud by updating several options and removing others that no longer apply.
 
-* **Validate Email address-** The CodeScan team to allow users to register for a new CodeScan account using corporate email addresses only.
+* **Validate Email address-** The CodeScan team allows users to register for a new CodeScan account using corporate email addresses only.
 * The users who attempt to sign up using an email domain not registered with us require approval from the CodeScan team. To simplify the approval process, it is recommended that you only invite persons whose email domains already exist with us.
 
 #### SOQL/DML Rule Upgrade
@@ -49,11 +49,11 @@ This is a maintenance release. The following items were fixed and/or added:
 This is a maintenance release. The following items were fixed and/or added:
 
 * Fixed an issue with the **`Custom Metadata components must have a description field`** rule. The user added the description field to their quality profile's metadata and implemented the aforementioned rule, yet the problem still persists (#[65227](https://support.autorabit.com/support/autorabit/ShowHomePage.do#Cases/dv/241415000104349078)).
-* Fixed an issue where the master scan was failing in the CodeScan application. The multiple scan running for the same environment caused the issue. (#[61134](https://support.autorabit.com/support/autorabit/ShowHomePage.do#Cases/dv/241415000098014584)).
+* Fixed an issue where the master scan was failing in the CodeScan application. Multiple scans running for the same environment caused the issue. (#[61134](https://support.autorabit.com/support/autorabit/ShowHomePage.do#Cases/dv/241415000098014584)).
 * Fixed an issue where the rule was missing the below case when permissions are checked through a local variable instance:\
   **`{noformat}SObject objAcc;`**\
   **`if (objAcc != null && objAcc.getSObjectType().getDescribe().isUpdateable()) {{noformat}`**\
-  This case is now added to the rule.(#[58534](https://support.autorabit.com/support/autorabit/ShowHomePage.do#Cases/dv/241415000095397001)).
+  This case is now added to the rule. (#[58534](https://support.autorabit.com/support/autorabit/ShowHomePage.do#Cases/dv/241415000095397001)).
 
 ***
 
@@ -63,7 +63,7 @@ This is a maintenance release. The following items were fixed and/or added:
 
 This is a maintenance release. The following items were fixed and/or added:
 
-* Fixed an issue where the **`Avoid running Soql and DML inside loops`** rules were not evaluating properly and throws wrong issue (#[62432](https://support.autorabit.com/support/autorabit/ShowHomePage.do#Cases/dv/241415000100116773)).
+* Fixed an issue where the **`Avoid running Soql and DML inside loops`** rules were not evaluating properly and threw incorrect issues (#[62432](https://support.autorabit.com/support/autorabit/ShowHomePage.do#Cases/dv/241415000100116773)).
 * Fixed an issue with the integration of VS Code and CodeScan where, when a user clicked on the quality profile in the project information page, they were sent to a screen that read, **`The requested Quality Profile was not found`** (#[63569](https://support.autorabit.com/support/autorabit/ShowHomePage.do#Cases/dv/241415000101941939)).
 
 ***
@@ -76,7 +76,7 @@ This is a maintenance release. The following items were fixed and/or added:
 
 * Fixed an issue where the **`\triggers`** and **`\aura`** folders were not scanned for full code coverage. (#[62178](https://support.autorabit.com/support/autorabit/ShowHomePage.do#Cases/dv/241415000099818356)).
 * Added a new column **Rull Name** to the CSV export report for better issue/rule identification (#[53040](https://support.autorabit.com/support/autorabit/ShowHomePage.do#Cases/dv/241415000087182005)).
-* Fixed an issue where the users were not receieving notification for _My issues/My new issues/Issues_ with false positive although the notifications feature was enabled (#[61309](https://support.autorabit.com/support/autorabit/ShowHomePage.do#Cases/dv/241415000098509229)).
-* Fixed an issue where the user when initiated a manual analysis inside CodeScan, the application throws the **`classes/WSRS_DistributionPartnerDAEventHandler.cls`** error (#[59746](https://support.autorabit.com/support/autorabit/ShowHomePage.do#Cases/dv/241415000096706361)).
-* Fixed an issue whehre the unit test did not include the System.Assert() Update.
-* Update the input text on the **SSO Login** screen from **"Your company email"** to **“Company SSO Domain”**.
+* Fixed an issue where the users were not receiving notifications for _My issues/My new issues/Issues_ with false positive although the notifications feature was enabled (#[61309](https://support.autorabit.com/support/autorabit/ShowHomePage.do#Cases/dv/241415000098509229)).
+* Fixed an issue where, when the user initiated a manual analysis inside CodeScan, the application threw the **`classes/WSRS_DistributionPartnerDAEventHandler.cls`** error (#[59746](https://support.autorabit.com/support/autorabit/ShowHomePage.do#Cases/dv/241415000096706361)).
+* Fixed an issue where the unit test did not include the System.Assert() Update.
+* Updated the input text on the **SSO Login** screen from **"Your company email"** to **“Company SSO Domain”**.

@@ -2,7 +2,7 @@
 
 ## IZ Suite for Salesforce
 
-IZ Suite for Salesforce provides one unified platform for visibility, code analysis, and governance across Salesforce environments - helping teams understand their Apex codebase, uncover risks across orgs.
+IZ Suite for Salesforce provides one unified platform for visibility, code analysis, and governance across Salesforce environments - helping teams understand their Apex codebase and uncover risks across orgs.
 
 ### Salesforce Development Challenges
 

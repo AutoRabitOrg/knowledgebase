@@ -8,7 +8,7 @@ You can change how a built-in rule behaves for one project: lower or raise its s
 
 ### Changing a Rule
 
-1. Open the Repository, navigate to **`Code Analysis Rules`**.&#x20;
+1. Open the repository and navigate to **`Code Analysis Rules`**.&#x20;
 2. Utilise **`Filter`** for faster search.
 3. Find the rule.
 4. To switch it off, clear **`Enabled`**.

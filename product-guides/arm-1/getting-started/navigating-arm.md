@@ -10,7 +10,7 @@ Let's get to know the main areas of the ARM application.
 
 ## The Menu <a href="#the-menu" id="the-menu"></a>
 
-You see a list of icons with the context in the top-right corner and at the top of the left navigation bar.<br>
+You see a list of icons with their context in the top-right corner and at the top of the left navigation bar.<br>
 
 <figure><img src="../../../.gitbook/assets/navigating-arm-02-top-right-icons.png" alt=""><figcaption></figcaption></figure>
 
@@ -22,7 +22,7 @@ The **Experience Toggle** allows users to switch between the classic interface a
 
 **Create New**
 
-A **`Create New`** drop-down is available, which allows users to perform the primary and most used features in ARM, such as creating a CI job or a merge operation, etc., The users can also find the listed **`Create New`** operations within the ARM sub-module.
+A **`Create New`** drop-down is available, which allows users to perform the primary and most used features in ARM, such as creating a CI job or a merge operation. Users can also find the listed **`Create New`** operations within the ARM sub-module.
 
 Hover your mouse over the **`Create New`** menu at the top of the left navigation bar. The menu will allow the users to select a value from a predefined set of choices.\
 <br>
@@ -35,14 +35,14 @@ Here you can:
 
 1. View your profile or update your basic information, Salesforce org, version control and ALM mappings, default page, etc.
 2. Change your current password
-3.  Logout from your ARM account\
+3.  Log out of your ARM account\
     <br>
 
     <figure><img src="../../../.gitbook/assets/user-profiles-01-user-menu.png" alt=""><figcaption></figcaption></figure>
 
 ## Left Navigation Bar <a href="#left-navigation-bar" id="left-navigation-bar"></a>
 
-On the left-hand side of the application, you see a list of icons with the context in it. These icons are nothing but the modules or features of ARM. The sub-modules which are part of it will be listed by hovering your mouse over each module.
+On the left-hand side of the application, you see a list of icons with their context. These icons represent the modules or features of ARM. Hover your mouse over a module to see its sub-modules.
 
 Let's examine each of these links in detail:\
 <br>
@@ -56,7 +56,7 @@ The ARM Dashboards enable you to display multiple performance analytics, reporti
 ### [Version Control (VC)](../../arm/arm-features/version-control/introduction-to-version-control/) <a href="#version-control-vc" id="version-control-vc"></a>
 
 Version control helps you track changes you make in your code over time. Using a version control system, you can create snapshots of your code by creating branches or copies and isolating the codebase from the central repository. Every change made to the source is tracked, along with who made the change, why they made it, and references to problems fixed or enhancements introduced by the change. This makes it easier to make changes and enhances the overall quality of the code.\
-A list of action items related to the Version Control system will get displayed, such as EZ-Commit, Merge, Manage Labels, etc.
+A list of action items related to the Version Control system is displayed, such as EZ-Commit, Merge, Manage Labels, etc.
 
 ### [Continuous Integration Job (CI Job)](../../arm/arm-features/automation-and-ci/) <a href="#continuous-integration-job-ci-job" id="continuous-integration-job-ci-job"></a>
 
@@ -64,7 +64,7 @@ ARM's Continuous Integration (CI) is designed to help customers rapidly release 
 
 ### [Deployment](../../arm/arm-features/deployment/) <a href="#deployment" id="deployment"></a>
 
-The **Deployment** process allows you to quickly and safely transfer new developments from your sandbox instance to a production instance. You can transfer validation rules, custom objects, new fields, apex codes, and many other components from your development environment to a live production environment using the deployment process.
+The **Deployment** process allows you to quickly and safely transfer new developments from your sandbox instance to a production instance. You can transfer validation rules, custom objects, new fields, Apex code, and many other components from your development environment to a live production environment using the deployment process.
 
 ### [Data Loader](../../arm/arm-features/dataloader/) <a href="#dataloader" id="dataloader"></a>
 
@@ -76,7 +76,7 @@ Salesforce Developer Experience (DX) is a new set of tools that streamlines the 
 
 ### [Reports](../../arm/arm-features/reports/reports-overview.md) <a href="#reports" id="reports"></a>
 
-ARM allows its users to view all the deployment, merge, and data loader-related information carried out in the Salesforce Org in the form of reports. This information improves productivity, accountability, and insight into your business data in the form of reports.
+ARM lets users view all deployment, merge, and data loader activity carried out in the Salesforce org in the form of reports. This information improves productivity, accountability, and insight into your business data.
 
 ### [Environment Provisioning](https://knowledgebase.autorabit.com/product-guides/arm/arm-features/environment-provisioning) <a href="#environment-provisioning" id="environment-provisioning"></a>
 

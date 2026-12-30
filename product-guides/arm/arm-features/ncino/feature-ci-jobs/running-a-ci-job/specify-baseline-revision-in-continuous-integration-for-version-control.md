@@ -7,7 +7,7 @@ Now users can seamlessly specify the baseline revision from a set of revisions a
 ### Feature Overview
 
 1. Users can select the baseline revision from which the system can select all the revisions available until that date as part of the deployment.
-2. Once a user specifies a the baseline revision, the system will automatically pick up all the commits available from that point forward, every time a deployment is triggered on that job.
+2. Once a user specifies the baseline revision, the system will automatically pick up all the commits available from that point forward, every time a deployment is triggered on that job.
 
 ### Step-by-Step Guide
 

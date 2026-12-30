@@ -32,16 +32,16 @@ Various metrics will be calculated by IZ Analyzer for the mule application on su
 | Global Exception Handler | `iz_global_exception_conf` | Indicates if Global Exception handling is configured in the application                                                                                                   |
 | Scripting Components     | `iz_scripting_components`  | Total Number of Scripting Components used in the mule application                                                                                                         |
 | MUnit Exists ?           | `iz_muit_exists`           | Indicates if the Mule project has MUnit test cases                                                                                                                        |
-| Mule Version             | `iz_mule_version`          | Indicates if the Mule project version                                                                                                                                     |
+| Mule Version             | `iz_mule_version`          | Indicates the Mule project version                                                                                                                                     |
 | Project Score            | `iz_project_score`         | Total score of the mule project based on number of Blocker, Major, Critical, Minor, Info issues. Details of how the project score will be calculated can be found below - |
 | Project Grade            | `iz_project_score`         | Rating of the Mule project based on project score                                                                                                                         |
 
 ### Project Score Calculation
 
-1. Why do we need project score ?
+1. Why do we need project score?
    1. Project analysis to show bugs, vulnerabilities and issues is NOT ENOUGH
    2. Static rules dictate ANY issues in the project - from minor/info issues to critical bugs
-   3. Quality gate works mainly works based on number of issues of a particular type to determine whether the project passes the quality check or not (i.e., the quality gate could be set up to ignore all the errors too and hence not a reliable indicator!)
+   3. A quality gate works mainly based on the number of issues of a particular type to determine whether the project passes the quality check or not (i.e., the quality gate could be set up to ignore all the errors too and hence not a reliable indicator!)
    4. There is no one metric that we can use to qualitatively analyze the QUALITY of the project!
 2. What does generating project score provide?
    1. Single score used to find out how the project is doing at a summary level
@@ -50,7 +50,7 @@ Various metrics will be calculated by IZ Analyzer for the mule application on su
 3. How is a project score calculated?
    1. Project score is calculated based on number of Blocker, Major, Critical, Minor, Info issues.
    2. Each of the above issue types will be given a default weightage (Organization can customize the default weightage)
-   3. Each project in the organization has a calculated graded average calculated based on weightage set and individual metrics
+   3. Each project in the organization has a graded average calculated from the weightage set and the individual metrics
    4. Project Score is also represented as a project grade as below:&#x20;
 
 | **`Score Range`** | **`Grade`** |

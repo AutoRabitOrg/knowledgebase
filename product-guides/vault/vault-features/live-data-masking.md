@@ -21,9 +21,9 @@
 9.  Select the required objects to continue with the rules creation.
 
     <figure><img src="../../../.gitbook/assets/2 - Live Masking (1).png" alt=""><figcaption></figcaption></figure>
-10. If there any rules available created under that object, all the available rules will come selected as depicted in the above screen.
+10. If any rules have already been created under that object, all the available rules will be selected as depicted in the above screen.
 11. If any object doesn’t hold the rules, the following “No masking rule” will be displayed under the “Selected Masking Rules” column.
-    1. **Note: -** All the available selected rules will be displayed in a comma-separated fashion under the “Selected Masking Rules.”
+    1. **Note:** All the available selected rules will be displayed in a comma-separated fashion under the “Selected Masking Rules.”
 12. Click on any object that holds rules to view the available rules.
 
     <figure><img src="../../../.gitbook/assets/3 - Live Masking.png" alt=""><figcaption></figcaption></figure>
@@ -31,7 +31,7 @@
 
     <figure><img src="../../../.gitbook/assets/4 - Live Masking.png" alt=""><figcaption></figcaption></figure>
 14. Observe the rule and click cancel or anywhere outside the “Masking Rule” window to close the window.
-15. Every selected object should have at least one rule associated to it. Observe the following screen flows.
+15. Every selected object should have at least one rule associated with it. Observe the following screen flows.
 
     <figure><img src="../../../.gitbook/assets/8.1 - Live Masking.png" alt=""><figcaption></figcaption></figure>
 16. Clicking on ”Next” would show the following message prompting to create at least one rule for the selected object.
@@ -55,13 +55,13 @@
     5. **Masking Style**: Enter the required pattern which should reflect on the selected ‘Field Type’.
     6. **Masking Value**: Enter the pattern that should be applied for the selected field type.
 22. Add to Org “ORGNAME” Masking Rules List:
-    1. Selecting this will make sure, the rule being created will be a global rule.
+    1. Selecting this will make sure the rule being created will be a global rule.
 23. Observe the following screen for reference:
 
     <figure><img src="../../../.gitbook/assets/12 - Live Masking.png" alt=""><figcaption></figcaption></figure>
 24. Select the “Add to Org ‘ORG NAME” Masking Rule List”, if the rule should be a global rule.
 25. On entering all the required details, click on the “SAVE” button to save the created masking rule.
-26. On clicking save a dialogue with info would be displayed confirming the save on the masking rule.
+26. After you click save, a dialog is displayed confirming that the masking rule was saved.
 
     <figure><img src="../../../.gitbook/assets/13 - Live Masking.png" alt=""><figcaption></figcaption></figure>
 27. Upon saving the masking rule, the workflow automatically navigates to the **Selected Object** screen, where the newly created rule will be displayed and available for further configuration or review.
@@ -141,7 +141,7 @@
 47. On clicking the rollback, the following “Rollback” window will be displayed.
 
     <figure><img src="../../../.gitbook/assets/29 - Live Masking.png" alt=""><figcaption></figcaption></figure>
-48. Select the required objects to rollback the maskings. On selecting at least one object, the “Rollback” button will become enabled.
+48. Select the required objects to roll back the masking. On selecting at least one object, the “Rollback” button will become enabled.
 
     <figure><img src="../../../.gitbook/assets/30 - Live Masking.png" alt=""><figcaption></figcaption></figure>
 49. On clicking the rollback option, the following window will be displayed, confirming the rollback

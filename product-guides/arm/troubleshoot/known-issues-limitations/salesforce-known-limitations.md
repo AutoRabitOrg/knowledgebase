@@ -25,7 +25,7 @@ Supported:
 
 * Developer and Developer Pro sandboxes (if enabled in production)
   * Scratch orgs (always supported)
-* UnSupported:
+* Unsupported:
   * Production orgs
   * Developer Edition orgs
   * Partial Copy sandboxes
@@ -179,7 +179,7 @@ This is an alternative if you cannot modify the source metadata.
 
 ## Version Control <a href="#version-control" id="version-control"></a>
 
-1. While performing an **EZ-Commit**, Salesforce Org is unable to retrieve the complete information on whether some members of the **WaveDataflow** metadata type are available or not in the package.xml file; and if it is available then whether it is **Added, Modified,** and **Deleted.** If the metadata type is available in the package.xml file, it will be listed in both **Added/Modified** and **Deleted** tabs. Select the metadata type in the correct tab, and it will become unavailable in the other tab immediately.
+1. While performing an **EZ-Commit**, Salesforce Org is unable to retrieve the complete information on whether some members of the **WaveDataflow** metadata type are available or not in the package.xml file; and if it is available then whether it is **Added, Modified,** or **Deleted.** If the metadata type is available in the package.xml file, it will be listed in both **Added/Modified** and **Deleted** tabs. Select the metadata type in the correct tab, and it will become unavailable in the other tab immediately.
 2. For Salesforce API version **57.0**, **OmniSupervisorConfig** metadata type is not supported in **Unlocked Package** creation, but is working as expected in **Commits** and **Deployments**.
 
 ## SFDX <a href="#sfdx" id="sfdx"></a>
@@ -197,9 +197,9 @@ Listed below in the table are the [metadata types](https://www.autorabit.com/blo
 
 ## Profiles & Permission Sets Limitations <a href="#profiles-permission-sets-limitations" id="profiles-permission-sets-limitations"></a>
 
-1. Any profile permission (say Object’s FLS, User permission) which holds a Boolean value is changed from True to False, the change cannot be committed to a branch through AutoRABIT.
+1. If any profile permission (such as an object’s FLS or a user permission) that holds a Boolean value is changed from True to False, the change cannot be committed to a branch through AutoRABIT.
 2. Any Object CRUD for the profile is only fetched if at least one value is chosen. For example, if I change an Object CRUD from Create, Read, Update to None, this change is not fetched for Commit. In order to fetch Object CRUD at least one of Create, Edit, Read, Delete, View All, Modify All options should be selected.
-3. The same behavior is applicable for Permission Sets as well. Any permission that holds Boolean value is changed from True to False, the change cannot be committed to a branch through AutoRABIT.
+3. The same behavior is applicable for Permission Sets as well. If any permission that holds a Boolean value is changed from True to False, the change cannot be committed to a branch through AutoRABIT.
 
 ## Why does Salesforce recommend moving from SFDX to SFCLI?
 
@@ -247,10 +247,10 @@ AutoRABIT is committed to delivering an exceptional customer experience. Please 
 1. Execution Governors Limitations handled by AutoRABIT's Data Loader Pro
    * A total number of records retrieved by SOQL queries if it is greater than 50,000 limits- Dataloader Pro uses the **"Querymore"** operator to retrieve all the records that are greater than 50,000 limits.
    * SOQL query runtime before Salesforce cancels the transaction is above 120 seconds- As per the Salesforce execution governors limitation, the maximum SOQL query runtime before Salesforce cancels the transaction is 120 seconds. If it is beyond 120 seconds, this cannot be handled by our Dataloader Pro.
-   * SOQL characters length should be 20,000 characters- Dataloader Pro divides a single query into multiple queries and execute them. Getting proper estimation while saving a [Dataloader](https://www.autorabit.com/blog/10-benefits-of-salesforce-data-loader/) job, is very difficult as the queries are randomly generated. This normally occurs in two different scenarios:
+   * SOQL characters length should be 20,000 characters- Dataloader Pro divides a single query into multiple queries and executes them. Getting a proper estimate while saving a [Dataloader](https://www.autorabit.com/blog/10-benefits-of-salesforce-data-loader/) job is very difficult as the queries are randomly generated. This normally occurs in two different scenarios:
      * When fetching parents and child records that are linked to the master objects and
      * When extracting data of a particular object with all the linked fields. Since there are millions of records, there are more chances of the query being timed out. Therefore, it is highly recommended to create two or more jobs rather than creating a single job; apply proper filters on the master objects and select a minimum multiple reference option during execution.
-2. Salesforce does not retrieve Validation rules from destination org for a particular object if the same object is duplicated and is available in **Deleted objects** list.
+2. Salesforce does not retrieve Validation rules from the destination org for a particular object if the same object is duplicated and is available in **Deleted objects** list.
 3. Salesforce restricts access to create an **External Id** for the following objects in AutoRABIT. These listed objects are not supported in **Dataloader Pro&#x20;**_**(**&#x66;or more details, refer_ _to_ [_How to perform Dataloader Pro Operation_](../../arm-features/dataloader/dataloader-pro.md), step &#x36;_**)**_ and **Test Environment Setup&#x20;**_**(**&#x66;or more details, refer to_ [_Create a New Test Environment Setup_](../../arm-features/dataloader/test-environment-setup.md)_, step &#x35;**)**_.
 
 | ActionLinkGroupTemplate | ActivityHistory       | AccountTeamMember      | AggregateResult      | EmailStatus              | DuplicateRecordItem             | DandBCompany             |

@@ -23,14 +23,14 @@
 #### Enhancements
 
 * **Pre Restore/ Replicate Checklist:** Now you can achieve improved governance for restore/ replicate jobs by following a set of guidelines to maximize the success rate.
-* **UI Improvement:** With this release, you will see all the jobs on a single summary page. The In-Progress tab under Backup, Restore, Replicate, Archival, GDPR module has been deprecated.&#x20;
-* AutoRABIT Vault now provides a capability to download backed-up metadata files for the on-premises offering&#x20;
-* **Improved security:** We have worked on strengthening security by adding an additional layer of security.&#x20;
+* **UI Improvement:** With this release, you will see all the jobs on a single summary page. The In-Progress tab under Backup, Restore, Replicate, Archival, and GDPR modules has been deprecated.&#x20;
+* AutoRABIT Vault now provides a capability to download backed-up metadata files for the on-premises offering.&#x20;
+* **Improved security:** We have worked on strengthening security by adding an additional layer.&#x20;
 
 #### Fixes
 
-* **Field-level restores fix for On-Premise offering:** The field-level restore showed peculiar behavior for on-prem hosting this issue was identified and fixed. Now you can successfully restore at field level for the on-prem offering.&#x20;
-* **Backup member count for Dashboard, Reports, and EmailTemplate:** There was an issue identified on backup count mismatch for incremental backups for metadata (Dashboard, Reports, and EmailTemplate). This issue has been fixed, now you can see the exact count of the metadata that got changed and picked up in an incremental backup.
+* **Field-level restores fix for On-Premise offering:** The field-level restore showed unexpected behavior for on-prem hosting. This issue was identified and fixed. Now you can successfully restore at the field level for the on-prem offering.&#x20;
+* **Backup member count for Dashboard, Reports, and EmailTemplate:** There was an issue identified on backup count mismatch for incremental backups for metadata (Dashboard, Reports, and EmailTemplate). This issue has been fixed. Now you can see the exact count of the metadata that got changed and picked up in an incremental backup.
 
 ***
 

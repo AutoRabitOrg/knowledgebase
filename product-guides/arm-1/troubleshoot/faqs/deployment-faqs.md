@@ -2,7 +2,7 @@
 
 ### Is it possible to transfer Analytics Dataset Metadata, Dashboards, and Dataflows from one Salesforce Org to another using AutoRABIT? <a href="#is-it-possible-to-transfer-analytics-dataset-metadata-dashboards-and-dataflows-from-one-salesforce-o" id="is-it-possible-to-transfer-analytics-dataset-metadata-dashboards-and-dataflows-from-one-salesforce-o"></a>
 
-Yes, AutoRABIT can move Analytics Components Metadata, Dashboards, and Dataflows from one Salesforce Org to another Org and the data will be available under the **Wave Components** list.
+Yes, AutoRABIT can move Analytics Components Metadata, Dashboards, and Dataflows from one Salesforce Org to another, and the data will be available under the **Wave Components** list.
 
 When you want to deploy the Analytics data, make sure you have enabled **Tableau CRM** in your Source Org and assigned permissions to your user record page through the permission set.
 
@@ -140,7 +140,7 @@ Please follow the troubleshooting steps given by Salesforce to enable the **Exem
 
 ### **Various Deployment sources and their functionalities:** <a href="#various-deployment-sources-and-their-functionalities" id="various-deployment-sources-and-their-functionalities"></a>
 
-1. **Deployment via Commit Label:** The entire files from the most recent revision under the commit label will be packaged together.\
+1. **Deployment via Commit Label:** All files from the most recent revision under the commit label will be packaged together.\
    **Example:** The entire profile will be part of the deployment.
 2. **Deployment via Single Revision:** The delta change of the revision will be packaged.\
    **Example:** If file permissions are included in the revision, only the file permissions will be considered as part of the change.

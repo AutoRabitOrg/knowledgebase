@@ -75,7 +75,7 @@ A user whose link has expired can request a new one with **`Forgot password?`**.
 #### Multi-Factor Authentication <a href="#multi-factor-authentication" id="multi-factor-authentication"></a>
 
 \
-Multi-factor authentication (MFA) is switched on per tenant with the **`MFA Enabled`** entry of (`false` by default). It applies to **`IZ User`** sign-in; users who sign in through single sign-on use the MFA of their identity provider.
+Multi-factor authentication (MFA) is switched on per tenant with the **`MFA Enabled`** entry of **Login Settings** (`false` by default). It applies to **`IZ User`** sign-in; users who sign in through single sign-on use the MFA of their identity provider.
 
 
 

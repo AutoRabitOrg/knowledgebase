@@ -1,7 +1,7 @@
 # Schedule Configuration
 
 {% hint style="info" %}
-* It is required to create the Microsoft Entra Id’s App registration before configuring the schedules - App Registration
+* It is required to create the Microsoft Entra ID app registration before configuring the schedules - App Registration
 * Repeatedly creating a schedule for the same organization and environment will simply overwrite the pre-existing schedule.
 {% endhint %}
 
@@ -18,11 +18,11 @@ This schedule is required to sync the applicable subscriptions and resource grou
 
 <figure><img src="../../../../../.gitbook/assets/azure_ais_sync_sch_2.png" alt=""><figcaption></figcaption></figure>
 
-4. Once the schedule completed successfully, we should be able to see all the Subscriptions and Resource Groups under **`Organization`** main menu.
+4. Once the schedule completes successfully, you should be able to see all the Subscriptions and Resource Groups under **`Organization`** main menu.
 
 <figure><img src="../../../../../.gitbook/assets/azure_ais_sync_sch_3.png" alt=""><figcaption></figcaption></figure>
 
-5. Click on **`View Environments`** to view all the resource groups under thee subscription.
+5. Click on **`View Environments`** to view all the resource groups under the subscription.
 
 ### Configuring schedule for continuous code scans
 

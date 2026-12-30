@@ -2,9 +2,9 @@
 
 ### Vlocity Known Limitations <a href="#vlocity-known-limitations" id="vlocity-known-limitations"></a>
 
-1. **Review Artifacts** option is disabled for vlocity components in the **EZ-Commit** screen.
+1. **Review Artifacts** option is disabled for Vlocity components in the **EZ-Commit** screen.
 2. Vlocity processing time depends on the size of the Salesforce Org metadata.
-3. Vlocity commits remain in an in-progress state for a longer time: This may occur if your org storage limit has been reached. To avoid this, it's better to clean up your unwanted data from your org and re-trigger the vlocity commit once again.
+3. Vlocity commits remain in an in-progress state for a longer time: This may occur if your org storage limit has been reached. To avoid this, clean up unwanted data in your org and re-trigger the Vlocity commit.
 4. AutoRABIT supports the below YAML file structures while uploading the YAML file manually during EZ- Commit operation.
 
 **Structure 1**

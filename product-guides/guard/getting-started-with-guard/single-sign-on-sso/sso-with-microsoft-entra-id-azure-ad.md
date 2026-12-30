@@ -6,7 +6,7 @@ Use this guide when your organization authenticates Guard users through Microsof
 
 You need:
 
-* Administrator access to Microsoft Entra ID:
+* Administrator access to Microsoft Entra ID
 * From us:
   * Reply URL (also called Redirect URI or ACS URL)
   * Identifier (Service Provider Entity ID)
@@ -16,7 +16,7 @@ You need:
 1. Sign in to the [Microsoft Entra admin centre](https://entra.microsoft.com/).
 2. Go to Identity → Applications → Enterprise applications.
 3. Select New application → Create your own application.
-4. Enter a name such as `Guard` . Choose "Integrate any other application you don’t find in the gallery (Non-gallery)" and create the app.
+4. Enter a name such as `Guard`. Choose "Integrate any other application you don’t find in the gallery (Non-gallery)" and create the app.
 5. Open the app and select Single sign-on → SAML.
 
 ### Step 2: Enter the Guard SAML values

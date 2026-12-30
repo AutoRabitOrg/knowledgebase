@@ -32,7 +32,7 @@ The following content provides information and videos on new capabilities associ
 Access Controls
 {% endembed %}
 
-* Users can now Export Data Classification results in the CSV format.&#x20;
+* Users can now export Data Classification results in the CSV format.&#x20;
 
 {% embed url="https://www.loom.com/share/63e759f364c4475e9c239928e0304efc?sid=4a7f31b6-0a6e-41b5-b569-face66fe39b7" %}
 CSV Format Export&#x20;
@@ -52,7 +52,7 @@ This release included several bug fixes as well as back-end enhancements designe
 
 **Release date:** 21 May 2025
 
-AutoRABIT Guard's Automated Data Classification scans and classifies data based on major regulatory standards—PCI, HIPAA, GDPR, COPPA, and more. It provides visibility into sensitive data within your Salesforce environments and helps understand where and how it is used.
+AutoRABIT Guard's Automated Data Classification scans and classifies data based on major regulatory standards—PCI, HIPAA, GDPR, COPPA, and more. It provides visibility into sensitive data within your Salesforce environments and helps you understand where and how it is used.
 
 {% embed url="https://www.loom.com/share/d138a8ed553048bba934ef443012c18b?sid=bd90c408-8777-4a16-b168-f6f64328b1a0" %}
 Automated Data Classification

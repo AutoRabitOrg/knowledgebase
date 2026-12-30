@@ -2,19 +2,19 @@
 
 ### Overview <a href="#overview" id="overview"></a>
 
-The Record Type node contains certain picklist fields and their corresponding picklist values that are assigned to Record Type.
+The Record Type node contains certain picklist fields and their corresponding picklist values that are assigned to a Record Type.
 
 <figure><img src="../../../../.gitbook/assets/image (1747).png" alt="" width="389"><figcaption></figcaption></figure>
 
-As per the behavior of Salesforce, if a user likes to retrieve a certain picklist field along with the Record type, only those picklist values in the Record Type Node get retrieved.
+As per the behavior of Salesforce, if a user wants to retrieve a certain picklist field along with the Record type, only those picklist values in the Record Type Node get retrieved.
 
-* **RecordTypes PicklistValues** configuration as **Replace**: For every EZ-Commit operation, if the Record Type has no picklist values, it will override the Record Type node in the version control even it has more than one picklist field value.
+* **RecordTypes PicklistValues** configuration as **Replace**: For every EZ-Commit operation, if the Record Type has no picklist values, it will override the Record Type node in the version control even if it has more than one picklist field value.
 * **RecordTypes PicklistValues** configuration as **Replace All**: This is the same as **'Replace,'** the only difference is it will replace the entire existing picklist values.
 * **RecordTypes PicklistValues** configuration as **Append**: Instead of overriding the entire record type picklist values, it adds to the existing picklist values.
 
 <figure><img src="../../../../.gitbook/assets/image (1748).png" alt=""><figcaption></figcaption></figure>
 
-The below table highlights the expected behavior on **Picklist Fields** and **Picklist Values** of Record Type node for **Append**, **Replace** and **Replace All** configuration.
+The table below highlights the expected behavior on **Picklist Fields** and **Picklist Values** of Record Type node for **Append**, **Replace** and **Replace All** configuration.
 
 | ITEM                                           | OPERATION                                                                                                                                                                                                                                                                                                                                            | ACTION _(Performed in your CustomObject file in Version Control)_                                                                                                                                                                                                                                                           |             |
 | ---------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------- |
@@ -77,9 +77,9 @@ There can also be two possible scenarios:
 
 <figure><img src="../../../../.gitbook/assets/image (1756).png" alt=""><figcaption></figcaption></figure>
 
-**After:** Picklist field 1 being available, new Picklist Values gets added
+**After:** Picklist field 1 being available, new Picklist Values get added
 
-**Scenario 2- Picklist Field does not exist in the Record Type:** Its searches for the Picklist Field availability in the Record Type and if the Picklist Field is not present, it gets added to the Record Type. Refer to the screenshot attached below:
+**Scenario 2- Picklist Field does not exist in the Record Type:** It searches for the Picklist Field availability in the Record Type and if the Picklist Field is not present, it gets added to the Record Type. Refer to the screenshot attached below:
 
 <figure><img src="../../../../.gitbook/assets/image (1751).png" alt=""><figcaption></figcaption></figure>
 

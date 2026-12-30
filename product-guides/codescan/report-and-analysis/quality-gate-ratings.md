@@ -24,11 +24,11 @@ The Reliability Rating is based on the highest severity Bug that is present in y
 
 ### Maintainability Rating
 
-The Maintainability Rating is based on the Technical Debt Ratio.  in CodeScan, each issue is given an issue remediation effort which represents the estimated time to fix that issue.
+The Maintainability Rating is based on the Technical Debt Ratio.  In CodeScan, each issue is given an issue remediation effort which represents the estimated time to fix that issue.
 
 <figure><img src="../../../.gitbook/assets/image (2576).png" alt=""><figcaption></figcaption></figure>
 
-The Technical Debt Ratio is the ratio between the cost of developing code and the cost of fixing it. This is calculated with the following formula (where the cost to develop one line is 30 minutes:
+The Technical Debt Ratio is the ratio between the cost of developing code and the cost of fixing it. This is calculated with the following formula (where the cost to develop one line is 30 minutes):
 
 Technical Debt Ratio = Technical Debt /(cost to develop one line of code \* number of lines of code)
 

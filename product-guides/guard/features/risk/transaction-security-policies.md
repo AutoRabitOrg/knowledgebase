@@ -24,7 +24,7 @@ Evaluate login and API events against your policy conditions as they happen. Whe
 
 * **Detect Large PII Exports:** Flags or blocks API and report exports of more than 2,000 Lead or Contact rows, to reduce the risk of mass exfiltration of sensitive records.
 * **Impossible Travel:** Flags or blocks a login when the same user appears from two geographically distant locations within a short window. The same user logging in from, for example, London and then from Singapore forty minutes later is a strong signal of credential theft or account takeover.
-* **Legacy Device Access:** Flags or blocks logins from vulnerable or outdated operating systems and devices that expand your attack surface (Android and IOS).
+* **Legacy Device Access:** Flags or blocks logins from vulnerable or outdated operating systems and devices that expand your attack surface (Android and iOS).
 * **Unapproved App Access:** Monitors and blocks API query calls from connected apps that are not on your trusted-app list, so unapproved integrations cannot quietly read org data.
 
 **Choose your response**
@@ -87,7 +87,7 @@ When you create and activate a policy, Guard turns on Salesforce Event Monitorin
 4. Choose a policy template: **Detect Large PII Exports**, **Impossible Travel**, **Legacy Device Access**, or **Unapproved App Access**.
 5. Enter a name for the policy.
 6. Select the Salesforce orgs the policy should apply to.
-7. Configure any template-specific options
+7. Configure any template-specific options:
    * For Unapproved App Access, choose the trusted connected apps
    * For Impossible Travel, add in any whitelisted IP addresses that apply
 8. Set the action: **Block** or **Notify**.
@@ -127,7 +127,7 @@ The policy evaluates the login platform. Logins from Android versions below 5, a
 #### Create an Unapproved App Access policy
 
 {% hint style="danger" %}
-Before using this policy, please ensure you have first given the Guard user **Transaction Security Exempt** as a permission in Salesforce. Otherwise, you could block Guard and loose functionality across the app.
+Before using this policy, please ensure you have first given the Guard user **Transaction Security Exempt** as a permission in Salesforce. Otherwise, you could block Guard and lose functionality across the app.
 {% endhint %}
 
 Use this template to stop unapproved connected apps from running API query calls against your org.

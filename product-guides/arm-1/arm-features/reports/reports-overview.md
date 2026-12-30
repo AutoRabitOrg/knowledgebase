@@ -4,9 +4,9 @@
 The **Report** screen is best viewed when the zoom setting is 80% on your Chrome/Firefox browser.
 {% endhint %}
 
-ARM allows its users to view all the deployment, merge, and dataloader-related information that is carried out in the Salesforce Org in the form of reports. This information improves productivity, accountability, and insight into your business data by generating reports.
+ARM allows its users to view all the deployment, merge, and DataLoader-related activity carried out in the Salesforce Org in the form of reports. This information improves productivity, accountability, and insight into your business data by generating reports.
 
-Also, users have the option to produce reports either weekly, monthly, yearly, or between specific dates.
+Also, users have the option to produce weekly, monthly, or yearly reports, or reports between specific dates.
 
 ### Viewing Audit Reports <a href="#viewing-audit-reports" id="viewing-audit-reports"></a>
 
@@ -36,9 +36,9 @@ Also, users have the option to produce reports either weekly, monthly, yearly, o
 
 ### Downloading Reports <a href="#downloading-reports" id="downloading-reports"></a>
 
-Select the required date range to download under the Analytics screen, Click on **Fetch Latest Reports**.\
+Select the required date range to download on the Analytics screen, then click on **Fetch Latest Reports**.\
 \
-Click on **Download** you can export the report to a Zip format.\
+Click on **Download** to export the report in Zip format.\
 <br>
 
 <figure><img src="../../../../.gitbook/assets/image (2817).png" alt=""><figcaption></figcaption></figure>

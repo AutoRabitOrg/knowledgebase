@@ -54,7 +54,7 @@ Retrieve the name of an Account and its owner's Name via getRecord:
 
 <img src="../../../../../.gitbook/assets/unknown (117).png" alt="" height="312" width="513">
 
-This way, we are enhancing the performance of LWC components and streamlining the data retrieval process from the Salesforce database.
+This improves the performance of LWC components and streamlines the data retrieval process from the Salesforce database.
 
 #### Avoid Querying Fields That Aren’t Used Rule
 
@@ -190,7 +190,7 @@ Best practices recommend organizing all Salesforce records into properly structu
 * Role-based access controls
 * Regular audits and cleanup processes
 
-Move metadata from unfiled public folders to dedicated folders with restricted access aligns to business requirements and the principle of least privilege.
+Moving metadata from unfiled public folders to dedicated folders with restricted access aligns with business requirements and the principle of least privilege.
 
 **Type**: Vulnerability
 
@@ -199,7 +199,7 @@ Move metadata from unfiled public folders to dedicated folders with restricted a
 **Tags**: **CWE**: 732\
 **Remediation**: 5 minutes
 
-Verified the newly added rule _sf-meta:AvoidUnfiledPublic_ **(Avoid Using Unfiled Public Folders**) via the following scenarios:
+Verified the newly added rule _sf-meta:AvoidUnfiledPublic_ **(Avoid Using Unfiled Public Folders)** via the following scenarios:
 
 * The rule description is visible in CodeScan and correctly explains the security and governance risks associated with storing Salesforce metadata in unfiled public folders.
 * The rule is working as expected and consistently raises violations whenever Salesforce metadata is stored under a file path containing /unfiled$public/.
@@ -276,7 +276,7 @@ If the rule details how an input variable flows into a dynamic query without pro
 
 **Value/Purpose:**
 
-Improves developer trust in reported SOQL injection issues by offering context-rich, data flow–backed explanations and reducing guesswork in identifying the unsafe variable.Bottom of Form
+Improves developer trust in reported SOQL injection issues by offering context-rich, data flow–backed explanations and reducing guesswork in identifying the unsafe variable.
 
 Verified the enhancement for sf:SOQLInjection via the following scenarios:
 
@@ -400,7 +400,7 @@ The violation for DML operations inside the flow will be skipped for Platform Ev
 
 Verified the new, configurable Ignore parameters for the sfmeta:DmlInFlowLoop rule, allowing selective exclusion of specific Salesforce Flow types from DML-in-loop violations via the following scenarios:
 
-All the parameters that are mentioned are added and are default to false supporting the correct behavior.
+All the parameters mentioned have been added and default to false, supporting the correct behavior.
 
 #### New Parameter added to rule Outer Class Explicit Sharing Rule
 
@@ -431,7 +431,7 @@ BEFORE the parameter was added, the rule sf:OuterClassExplicitSharing enforced e
 * Classes declared with inherited sharing → No violation
 * Classes without any sharing keyword → Violation raised
 
-A new configurable parameter EnableForAbstractAndVirtual has been added, this parameter allows to control whether the rule should enforce explicit sharing on abstract and virtual outer classes
+A new configurable parameter EnableForAbstractAndVirtual has been added. This parameter controls whether the rule should enforce explicit sharing on abstract and virtual outer classes.
 
 Current Behavior:
 
@@ -448,7 +448,7 @@ We have identified false positives and have concluded that there is an edge case
 
 This behavior has now been fully remediated with this release.
 
-Verified the Sf:fieldlevelsecurity – USER\_MODE subquery false positive via several scenarios and confirm that the rule now correctly skips FLS violations when AccessLevel.USER\_MODE is provided via direct assignment, including:
+Verified the Sf:fieldlevelsecurity – USER\_MODE subquery false positive via several scenarios and confirmed that the rule now correctly skips FLS violations when AccessLevel.USER\_MODE is provided via direct assignment, including:
 
 * Inline usage in Database.getQueryLocator
 * Simple variable assignment (AccessLevel mode = AccessLevel.USER\_MODE)
@@ -475,14 +475,14 @@ The default of this parameter is to use the preexisting current functionality of
 
 Further, we decided that the parameter field should never be empty.
 
-The value of this parameter is providing customers the flexibility to add any patterns that they allow as acceptable naming conventions without restriction to our logic.
+The value of this parameter is that it gives customers the flexibility to add any patterns that they allow as acceptable naming conventions without restriction to our logic.
 
 Validated the enhancement for the Sf:testclassnaming rule by verifying the following scenarios:
 
 * Able to see the configurable parameter allowedPatterns (comma-separated regex list) to support custom naming conventions.
 * Default behavior remains unchanged.
 * Validation ensures parameter cannot be empty.
-* Particular Reg expressions given in the allowed parameters skips the violations cccordingly.
+* Regular expressions given in the allowed parameters skip the violations accordingly.
 
 #### Enhanced Parser for Methods Named “void”
 
@@ -493,7 +493,7 @@ Current behavior:
 * Ensures accurate parsing of valid Apex code
 * Improves analysis reliability
 
-The parser enhancement to support Apex methods named void has been thoroughly validated by QA across multiple scenarios on Preview instance.
+The parser enhancement to support Apex methods named void has been thoroughly validated by QA across multiple scenarios on the Preview instance.
 
 Positive Validation Scenarios:
 
@@ -608,7 +608,7 @@ Improves rule accuracy and helps detect governor-limit risks that were previousl
 
 #### Fixed issue with data flow analysis logic in Avoid Untrusted/Unescaped Variables in DML Query Rule
 
-We identified an issue in CodeScan where the Data Flow Trace for a SOQL injection rule where the trace repeatedly shows the same assignment instead of a clean, non-duplicated trace.
+We identified an issue in CodeScan with the Data Flow Trace for a SOQL injection rule, where the trace repeatedly shows the same assignment instead of a clean, non-duplicated trace.
 
 The image displays a software project dashboard with a highlighted vulnerability: a potential SQL injection issue in the 'ProductController.getProducts' method.
 
@@ -676,7 +676,7 @@ As such, we are reporting that this issue has been fully remediated.
 
 #### Fixed issue with Unescaped Error Message XSS Rule
 
-Earlier, the Unescaped Output Rule was able to trace data flow through methods but not through assignment chains effectively. Due to missing/inefficient assignment data flow handling, the rule repeatedly re-entered isSanitized while resolving sanitization status for variables passed through assignments. This resulted in deep recursive calls and ultimately a StackOverflowError, instead of reporting a violation
+Earlier, the Unescaped Output Rule was able to trace data flow through methods but not through assignment chains effectively. Due to missing/inefficient assignment data flow handling, the rule repeatedly re-entered isSanitized while resolving sanitization status for variables passed through assignments. This resulted in deep recursive calls and ultimately a StackOverflowError, instead of reporting a violation.
 
 **Validation**
 

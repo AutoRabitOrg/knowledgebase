@@ -13,7 +13,7 @@ ARM works best in the two most recent versions of these browsers:
 
 1. Try logging in to your account using Chrome incognito mode.
 2. Clear the Chrome browser cache.
-3. If cleaning the cache does not help, try a different browser (Firefox) and see if the problem persists.
+3. If clearing the cache does not help, try a different browser (Firefox) and see if the problem persists.
 4. If the problem is solely with Chrome, reinstall it.
 
 

@@ -4,11 +4,11 @@
 
 AutoRABIT offers a suite of products to automate CI/CD and data and metadata backup processes for Salesforce. The [Automated Release Management (ARM)](https://www.autorabit.com/products/automated-release-management/) Suite for Salesforce allows teams to configure, build, test, and manage development, environments, and deployments on their Salesforce instance.
 
-This will help Salesforce developers, admins, analysts, and release managers with out-of-the-box automation of version control.
+It gives Salesforce developers, admins, analysts, and release managers out-of-the-box automation of version control.
 
 ### Purpose
 
-VS Code extension allows our developers to commit the code via a pre-validation framework thereby boosting team productivity.
+VS Code extension allows developers to commit the code via a pre-validation framework, thereby boosting team productivity.
 
 ### Prerequisite
 

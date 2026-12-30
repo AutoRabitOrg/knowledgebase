@@ -34,7 +34,7 @@ With IZ Suite by your side, say goodbye to manual code reviews and time consumin
 ### Create a Database
 
 {% hint style="info" %}
-* This step is required if the instance is being configuring for the first time.
+* This step is required if the instance is being configured for the first time.
 * This step can be ignored if the marketplace product instance is being updated to a new version.
 {% endhint %}
 
@@ -47,7 +47,7 @@ With IZ Suite by your side, say goodbye to manual code reviews and time consumin
     &#x20;
 
     <figure><img src="../../../../.gitbook/assets/iz-suite-rds.png" alt=""><figcaption></figcaption></figure>
-5.  Click on **`Actions`** -> **`Setup EC2 Connection`**. Select the EC2 Instance created earlier and click on `Continue` to setup the connection between EC2 and RDS. <br>
+5.  Click on **`Actions`** -> **`Setup EC2 Connection`**. Select the EC2 Instance created earlier and click on `Continue` to set up the connection between EC2 and RDS. <br>
 
     <figure><img src="../../../../.gitbook/assets/setup-ec2-connection.png" alt=""><figcaption></figcaption></figure>
 
@@ -56,7 +56,7 @@ With IZ Suite by your side, say goodbye to manual code reviews and time consumin
 1. Log in to the created EC2 instance using the downloaded pem file. Eg: ssh -i \<downloaded.pem> ubuntu@\<publicip>
 2. Navigate to **`/home/ubuntu/iz-server`**
 3. Open .env.defaults file and update the database connection details
-   1. Search for **`DATABASE_URL`** key replace the **`dbhost`**, **`port`**, **`username`**, **`password`** and **`dbname`**
+   1. Search for **`DATABASE_URL`** key and replace the **`dbhost`**, **`port`**, **`username`**, **`password`** and **`dbname`**
 4. Navigate to /home/ubuntu and start the IZ suite server
    1. ./start-falcon-suite.sh
 5. This will run the IZ server and cloud agent in background

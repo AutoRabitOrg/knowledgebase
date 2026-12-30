@@ -11,7 +11,7 @@ Self hosted agents can be used when you do not want -
 
 1. Navigate to **`Global Settings`** -> **`Agents`** and click on **`Configure Agent`**
    1. Specify the agent name. For example: On-Prem Agent
-   2. Specify number of worker. For example, a value of 3 indicates that the agent can perform 3 parallel scans/jobs at a time.
+   2. Specify the number of workers. For example, a value of 3 indicates that the agent can perform 3 parallel scans/jobs at a time.
    3. Specify the Agent type as **`SELF-HOSTED`**
    4. Select the Job Types handled by agent. If you are not sure, all the available job types can be selected
    5. Click on Submit&#x20;

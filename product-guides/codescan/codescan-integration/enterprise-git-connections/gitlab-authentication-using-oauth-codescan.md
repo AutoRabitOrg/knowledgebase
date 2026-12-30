@@ -1,10 +1,10 @@
 # GitLab Authentication using OAuth (CodeScan)
 
-Connecting AutoRABIT (Codescan) to GitLab Enterprise requires a secure handshake based on the OAuth 2.0 Authorization Framework.
+Connecting AutoRABIT (CodeScan) to GitLab Enterprise requires a secure handshake based on the OAuth 2.0 Authorization Framework.
 
 **Applies To**
 
-* GitLab Enterprise Server (self-managed); not applicable to [GitLab](http://gitlab.com/) .
+* GitLab Enterprise Server (self-managed); not applicable to [GitLab](http://gitlab.com/).
 
 **Generate Client ID and Client Secret**
 

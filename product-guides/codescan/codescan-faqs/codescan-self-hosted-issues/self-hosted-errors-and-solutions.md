@@ -6,7 +6,7 @@
 
 ### Why is my CodeScan update binding getting failed?
 
-If the CodeScan update binding is getting failed, try disabling the VPN and antivirus, then try updating the binding again.
+If the CodeScan binding update fails, try disabling the VPN and antivirus, then try updating the binding again.
 
 **If the binding successfully updates,** the error occurred due to antivirus blocking CodeScan. Add CodeScan to the list of allowed sites for the antivirus in use.
 
@@ -53,7 +53,7 @@ This error can be solved by manually adding a parameter to dedicate memory to th
    * **Ant Version**: [CodeScan](https://www.codescan.io/) Bundled Ant
    * **Targets**: sonar
 3. Click on **Advanced**.
-4. In the **Java Options** field, add the parameter -**Xmx2000m**. This will assign **2000mb** of memory to you build.
+4. In the **Java Options** field, add the parameter -**Xmx2000m**. This will assign **2000mb** of memory to your build.
 
 If after increasing the heap space, you get the error:
 

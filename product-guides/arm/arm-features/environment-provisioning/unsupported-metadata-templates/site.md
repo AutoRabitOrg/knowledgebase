@@ -1,6 +1,6 @@
 # Site
 
-To create this template, follow the below steps:
+To create this template, follow the steps below:
 
 1. Login to your [AutoRABIT](https://www.autorabit.com/) account.
 2. Click on **Env. Pro.** module.
@@ -9,7 +9,7 @@ To create this template, follow the below steps:
 5. Give the template a **name** and a **short description** of it.
 6. Select the **Site** checkbox.
 7. Click **Add**.
-8. On the next screen, you'll notice that a **Test Case Name** appears by default. Click the **Add** button to add the custom test data. Fill the required information in the fields below, then click the **Save** button.
+8. On the next screen, you'll notice that a **Test Case Name** appears by default. Click the **Add** button to add the custom test data. Fill in the required information in the fields below, then click the **Save** button.
 
 <figure><img src="../../../../../.gitbook/assets/image (915).png" alt=""><figcaption></figcaption></figure>
 

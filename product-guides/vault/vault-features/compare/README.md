@@ -27,7 +27,7 @@ This functionality serves as a powerful validation mechanism for teams managing 
 
 #### Use Case Example
 
-For instance, when comparing "**two snapshot versions of Salesforce Accounts data, or comparing the backed-up data against the live org"** AutoRABIT Vault will highlight all record-level changes, such as:
+For instance, when comparing **two snapshot versions of Salesforce Accounts data, or comparing the backed-up data against the live org**, AutoRABIT Vault will highlight all record-level changes, such as:
 
 * New records added in the latest snapshot.
 * Modified fields in existing records.

@@ -166,10 +166,10 @@ Basic DataLoader offers a convenient feature to extract data from Salesforce by 
 22. Clicking save will redirect to the "Run Configuration" screen.
 
     <figure><img src="../../../../../.gitbook/assets/21 - Extract.png" alt=""><figcaption></figcaption></figure>
-23. Clicking "Run" on the configuration sceen will redirect to the job list screen with the job "in-progress" and the "Abort" options on the job.
+23. Clicking "Run" on the configuration screen will redirect to the job list screen with the job "in-progress" and the "Abort" options on the job.
 
     <figure><img src="../../../../../.gitbook/assets/22 - Extract.png" alt=""><figcaption></figcaption></figure>
-24. Click on the Eclipse icon to observe the options
+24. Click on the ellipsis icon to observe the options
 25. Click on the "Edit" option to initiate the edit flow of the job
 
     <figure><img src="../../../../../.gitbook/assets/23 - Extract.png" alt=""><figcaption></figcaption></figure>

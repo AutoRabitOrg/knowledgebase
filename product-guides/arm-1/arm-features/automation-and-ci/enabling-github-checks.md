@@ -2,7 +2,7 @@
 
 ### About GitHub Status Checks <a href="#about-github-status-checks" id="about-github-status-checks"></a>
 
-GitHub status checks are an excellent way to track and control the [CI/CD](../../../arm/troubleshoot/best-practices/branching-strategy-and-ci-cd-pipeline.md) status of your projects. AutoRABIT will send status checks for the pull requests to your GitHub repo and allows you to control when pull requests can be merged based on the results of the CI Job. AutoRABIT reports the status of workflows and all corresponding jobs under the **Checks** tab on GitHub.
+GitHub status checks are an excellent way to track and control the [CI/CD](../../../arm/troubleshoot/best-practices/branching-strategy-and-ci-cd-pipeline.md) status of your projects. AutoRABIT sends status checks for the pull requests to your GitHub repo and allows you to control when pull requests can be merged based on the results of the CI Job. AutoRABIT reports the status of workflows and all corresponding jobs under the **Checks** tab on GitHub.
 
 <figure><img src="../../../../.gitbook/assets/image (1376).png" alt=""><figcaption></figcaption></figure>
 
@@ -44,20 +44,20 @@ Enable the checkbox: **Status Check API** for your GitHub Repo under the **Build
 
 Whenever the job runs, AutoRABIT will automatically post the build status back to GitHub, referencing the relevant Git commit and the outcome of the job (success or failure).
 
-If a user selects CI deployment job (build and deploy), status check API is updated in the final step, i.e.,  after the build is successful and the deployment is completed.
+If a user selects a CI deployment job (build and deploy), the status check API is updated in the final step, i.e.,  after the build is successful and the deployment is completed.
 
-If a user selects CI job to build only, status check API is updated after the build is completed.
+If a user selects a CI job to build only, the status check API is updated after the build is completed.
 
 ### PR Validation
 
-GitHub Status Checks API works on the Commit revision number, but not on the Pull Request. It is to use the REST API to allow external services to mark commits with an error, failure, pending, or success state, which is then reflected in Pull Requests involving those commits.
+GitHub Status Checks API works on the Commit revision number, but not on the Pull Request. It uses the REST API to allow external services to mark commits with an error, failure, pending, or success state, which is then reflected in Pull Requests involving those commits.
 
 **Let’s consider an example:**&#x20;
 
 Let's say we have three branches: A, B, and C.
 
 1. Branch B is configured in the CI job with status check API.
-2. Suppose we have created the Pull request between branch A and branch B. -> above created CI job is triggered automatically on revision number 1234567, which is the latest revision of branch A.
+2. Suppose we have created the Pull request between branch A and branch B. The CI job created above is triggered automatically on revision number 1234567, which is the latest revision of branch A.
 3. Status Check API is triggered on CI job build revision number 1234567, which means this revision is available in branch A. So, two Pull requests contain the same source branch, and that’s the reason it is showing in multiple pull requests.
 
 ### Troubleshooting required status checks <a href="#troubleshooting-required-status-checks" id="troubleshooting-required-status-checks"></a>
@@ -70,7 +70,7 @@ Let's say we have three branches: A, B, and C.
 This outlines the functionality of the Status Check API based on the different statuses of CI Jobs. The Status Check API triggers different responses depending on the current status of the CI Job, as detailed below.
 
 * Status check API is triggered as "Pending" if the CI job status is "In progress."
-* Status check API is triggered as "Success" if the CI Job status is "Completed," "Partial.”
+* Status check API is triggered as "Success" if the CI Job status is "Completed," "Partial."
 * Status check API is triggered as "Error" if the CI Job status is "Aborted."
 * Status check API is triggered as "Failure" if the job status is "Failed" or "Unstable."
 * If the CI Job status shows as "No Modifications," then the Status Check API should not get triggered at all.

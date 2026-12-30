@@ -71,7 +71,7 @@ You add monitors from the monitor side:
 To move a monitor to another objective, click **Change objective** next to the objective name in the monitor's **Objectives** column. To take it off, click **Remove from objective** there, or in the objective's list of covered monitors. Removing a monitor does not change the monitor, its results or incidents. An objective covers up to 50 monitors.
 
 {% hint style="warning" %}
-You need a role that can create or edit monitors to define, edit, archive objectives and add monitors to them.
+You need a role that can create or edit monitors to define, edit and archive objectives, and to add monitors to them.
 {% endhint %}
 
 ## Next Steps

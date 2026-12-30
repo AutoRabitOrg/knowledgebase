@@ -49,13 +49,13 @@ To run a static code tool on your [Salesforce Org](/broken/pages/9pLgfInGvztETx4
 <figure><img src="../../../../.gitbook/assets/image (1039).png" alt="" width="563"><figcaption></figcaption></figure>
 
 {% hint style="info" %}
-**Note:** Before running the **Static Code Analysis** tool, you must enable them under the **My Account > Plugins** section.
+**Note:** Before running the **Static Code Analysis** tool, you must enable it under the **My Account > Plugins** section.
 {% endhint %}
 
 6. The list of respective **Metadata Types** is displayed for the selected SCA tool. By default, all are selected. You can unselect certain metadata types as per your requirements.\
    Supported Metadata Types:
    * For **ApexPMD, Checkmarx, SonarQube**: _Apex Classes, Apex Triggers, Apex Pages, AuraDefinitionBundle, LightningComponentBundle._
-   * For **Codescan, Salesforce Scanner**: _ApexClasses, ApexPages, ApexTriggers, AuraDefinitionBundle, CustomObjects, Flow, LightningComponentBundle, PermissionSets, Profiles, Settings, SharingRules, Workflows, StaticResource._
+   * For **CodeScan, Salesforce Scanner**: _ApexClasses, ApexPages, ApexTriggers, AuraDefinitionBundle, CustomObjects, Flow, LightningComponentBundle, PermissionSets, Profiles, Settings, SharingRules, Workflows, StaticResource._
 7. For **CodeScan** or **SonarQube**, choose the **Baseline Branch** if you want to run comparisons between reports.<br>
 
 <figure><img src="../../../../.gitbook/assets/image (1040).png" alt="" width="432"><figcaption></figcaption></figure>
@@ -84,7 +84,7 @@ To run a static code tool on your [Salesforce Org](/broken/pages/9pLgfInGvztETx4
 
 2. Choose the desired report frequency (daily, weekly, monthly, etc.).
 3. Specify the exact times for reports to run.
-4. Please add/remove an email If you want to send/not send the notification.
+4. Please add/remove an email if you want to send/not send the notification.
 5. Click on **UPDATE** to save and confirm the changes made to the schedule.
 
 <figure><img src="../../../../.gitbook/assets/image (1045).png" alt=""><figcaption></figcaption></figure>

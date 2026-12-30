@@ -8,16 +8,16 @@ You can initiate an RTBF request for your backed-up [Salesforce data](https://ww
 
 ### Procedure <a href="#procedure" id="procedure"></a>
 
-1. Login to [AutoRABIT Vault ](https://www.autorabit.com/products/vault-data-backup-recovery/)using your username and password.
+1. Log in to [AutoRABIT Vault](https://www.autorabit.com/products/vault-data-backup-recovery/) using your username and password.
 2. Go to the **GDPR** module and select your Salesforce Org.
 3. Click on **Create GDPR Request**.
 
 <figure><img src="../../../../.gitbook/assets/image (257).png" alt=""><figcaption></figcaption></figure>
 
 4. In the **Create GDPR Request** dialog box, select Request type as **Forget**.
-5. The label name is auto-generated, however, you can enter the label name of your choice.
+5. The label name is auto-generated; however, you can enter the label name of your choice.
 6. Under the **Object Name**, select the component for which the records need to be erased.
-7. Based on the primary object selected, enter its subsequent records (separated using semicolon).
+7. Based on the primary object selected, enter its subsequent records (separated by semicolons).
 8. You can even upload your own file that contains record details from your local machine. Select the **Upload File** option and click on **Choose File** to upload the file (in .csv format) from your local machine.
 9. Make sure GDPR Forget has been implemented for the records you chose to erase/forget in Salesforce.
 10. Click **Submit**.

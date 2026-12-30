@@ -1,15 +1,15 @@
 # Self Service Public Solutions Edit
 
-To create this template, follow the below steps:
+To create this template, follow the steps below:
 
-1. Login to your AutoRABIT account.
+1. Log in to your AutoRABIT account.
 2. Click on **Env. Pro.** module.
 3. Click on **Create New Template**.
 4. Go to the **Create Unsupported Metadata Template** tab.
 5. Give the template a **name** and a **short description** of it.
 6. Select the **SearchSetting** checkbox available under **Search Settings**.
 7. Click **Add**.
-8. On the next screen, you'll notice that a **Test Case Name** appears by default. Click the **Add** button to add the custom test data. Fill the required information in the fields below, then click the **Save** button.
+8. On the next screen, you'll notice that a **Test Case Name** appears by default. Click the **Add** button to add the custom test data. Fill in the required information in the fields below, then click the **Save** button.
 
 <figure><img src="../../../../../.gitbook/assets/image (914).png" alt=""><figcaption></figcaption></figure>
 

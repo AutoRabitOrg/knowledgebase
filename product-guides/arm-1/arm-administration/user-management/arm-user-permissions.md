@@ -16,7 +16,7 @@ _Users with the **Admin** role manage their own permissions under that role and 
     <br>
 
     <figure><img src="../../../../.gitbook/assets/image (8) (1) (1) (1) (1) (1) (2) (1) (1).png" alt=""><figcaption></figcaption></figure>
-3. Go to **Roles** and select the required role\
+3. Go to **Roles** and select the required role.\
    \- Repeat the same process for **Salesforce Orgs**, **CI Jobs**, and **Version Control**.\
    \- Once all selections are made, click **Save**.
 

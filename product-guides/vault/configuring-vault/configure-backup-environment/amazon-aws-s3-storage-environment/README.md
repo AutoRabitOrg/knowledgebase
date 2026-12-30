@@ -13,12 +13,12 @@ The following article deals with configuring the AWS S3 bucket as a storage envi
 
 <figure><img src="../../../../../.gitbook/assets/image (3572).png" alt=""><figcaption></figcaption></figure>
 
-4. Enter the **Bucket name**.The Bucket name must:
-   * Should be unique across the globe
+4. Enter the **Bucket name**. The bucket name must:
+   * Be unique across the globe.
    * Be between 3 and 63 characters long.
    * Not contain uppercase characters.
    * Start with a lowercase letter or number.
-5. In **Region**, choose the AWS Region where you want the bucket to reside (keep a note of the AWS region chosen by you. _For ex- us-east-2_). This will come in handy when you configure the bucket in AutoRABIT Vault.
+5. In **Region**, choose the AWS Region where you want the bucket to reside (keep a note of the AWS region chosen by you. _For example, us-east-2_). This will come in handy when you configure the bucket in AutoRABIT Vault.
 6. Choose **Create bucket**.
 
 <figure><img src="../../../../../.gitbook/assets/image (3573).png" alt="" width="563"><figcaption></figcaption></figure>
@@ -34,7 +34,7 @@ The following article deals with configuring the AWS S3 bucket as a storage envi
 
 <figure><img src="../../../../../.gitbook/assets/image (3575).png" alt=""><figcaption></figcaption></figure>
 
-12. Switch to the **JSON** tab and paste the below text by replacing '**bucket\_name'** with the name of the bucket that was created in previous steps.
+12. Switch to the **JSON** tab and paste the text below, replacing '**bucket\_name**' with the name of the bucket that was created in previous steps.
 
 ```
 { 

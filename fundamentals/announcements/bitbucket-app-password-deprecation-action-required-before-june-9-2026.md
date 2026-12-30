@@ -48,7 +48,7 @@ As part of this change, Bitbucket now requires the **email address associated wi
 
 Any API integrations that currently use only the Bitbucket username must be updated to use the account's registered email address along with the API Token.
 
-**User Guide(ARM)**
+**User Guide (ARM)**
 
 {% embed url="https://knowledgebase.autorabit.com/product-guides/arm-1/getting-started-1/registration/version-control-repository/bitbucket/configuring-bitbucket-token-authentication-and-email-support" %}
 

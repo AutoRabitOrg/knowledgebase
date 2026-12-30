@@ -31,7 +31,7 @@ Improved handling of Apex data-flow analysis scenarios that could previously res
 
 * LocaleInOldApi Rule Stability&#x20;
 
-Improved handling of chained method invocations such as DateTime.now().format()to prevent internal rule execution errors while analyzing valid Apex code.&#x20;
+Improved handling of chained method invocations such as DateTime.now().format() to prevent internal rule execution errors while analyzing valid Apex code.&#x20;
 
 * Defensive Null Handling Across Rule Execution&#x20;
 
@@ -94,7 +94,7 @@ and other organization-specific fields that may contain regulated personal infor
 
 **Outcome**&#x20;
 
-* Improves understanding of the rules' purpose and scope. &#x20;
+* Improves understanding of the rule's purpose and scope. &#x20;
 * Provides clearer guidance for identifying and protecting sensitive data. &#x20;
 * Helps organizations extend detection coverage to custom fields. &#x20;
 * Supports privacy, security, and compliance initiatives through improved rule documentation.&#x20;

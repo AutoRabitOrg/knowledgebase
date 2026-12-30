@@ -2,7 +2,7 @@
 
 ## About This Guide
 
-Anomaly Detection scans configured Salesforce data and metadata for activity that exceeds defined deviation thresholds. This guide follows the supplied application flow from initial setup through anomaly review, rollback, comparison, pausing, stopping, and resuming monitoring.
+Anomaly Detection scans configured Salesforce data and metadata for activity that exceeds defined deviation thresholds. This guide covers the application flow from initial setup through anomaly review, rollback, comparison, pausing, stopping, and resuming monitoring.
 
 Interface examples use Salesforce org 100\_GB\_Org and the Account object. Displayed dates, record counts, labels, email addresses, and object fields reflect the captured application state.
 

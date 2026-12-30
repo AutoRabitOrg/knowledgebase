@@ -28,7 +28,7 @@ AutoRABIT enables selective deployments by leveraging pre-prepared artifacts ins
 
 * **Increased Efficiency:** Selective deployments using pre-prepared artifacts reduce deployment times by eliminating redundant Git steps.&#x20;
 * **Reduced Error Risk:** This method minimizes manual Git interactions, reducing the potential for deployment errors.&#x20;
-* Enh**anced Release Management:** The streamlined process improves the overall efficiency of release management for selective changes. &#x20;
+* **Enhanced Release Management:** The streamlined process improves the overall efficiency of release management for selective changes. &#x20;
 
 #### **Conclusion**&#x20;
 

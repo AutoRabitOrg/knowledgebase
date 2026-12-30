@@ -19,4 +19,4 @@
 6. Depending on your team's requirements, you can also enable MFA (can be done later)
 7. Congrats! You should be able to access CodeScan now.
 
-If you encounter any issues, please reach out to [support@autorabit.com](mailto:support@autorabit.com)
+If you encounter any issues, please reach out to [support@autorabit.com](mailto:support@autorabit.com).

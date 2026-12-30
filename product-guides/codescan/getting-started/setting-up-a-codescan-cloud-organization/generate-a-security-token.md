@@ -10,10 +10,10 @@ To generate the security tokens, follow the steps below:
     <figure><img src="../../../../.gitbook/assets/S Account.png" alt="" width="375"><figcaption></figcaption></figure>
 3.  CodeScan supports two types of security tokens - **User** and **Project** tokens:<br>
 
-    Generally, user's **User** token gives you full rights to the instance. A **Project** token gives you only right to run an analysis on the specific project it was generated for.
+    Generally, a **User** token gives you full rights to the instance. A **Project** token gives you only the right to run an analysis on the specific project it was generated for.
 
     Select the type according to your needs.
-4.  Next, click on **`Security`** tab.<br>
+4.  Next, click on the **`Security`** tab.<br>
 
     <figure><img src="../../../../.gitbook/assets/Security Token.png" alt=""><figcaption></figcaption></figure>
 5.  **Name** your token and click **`Generate`**. The tokens page appears.<br>

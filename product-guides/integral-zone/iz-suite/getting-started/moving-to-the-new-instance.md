@@ -8,9 +8,9 @@ description: >-
 
 ## Moving to the New Instance
 
-IZ Suite >=26.4.2 bring a new user interface and many new features. To make the move easy, AutoRABIT gives every existing customer on IZ Suite 26.4.1 or earlier a **new instance** that runs the latest release with a copy of your own data. Your current instance keeps running unchanged, so you can try the new one at your own pace and tell us about anything that does not work as you expect.
+IZ Suite >=26.4.2 brings a new user interface and many new features. To make the move easy, AutoRABIT gives every existing customer on IZ Suite 26.4.1 or earlier a **new instance** that runs the latest release with a copy of your own data. Your current instance keeps running unchanged, so you can try the new one at your own pace and tell us about anything that does not work as you expect.
 
-The new instances also has a new address. IZ Suite is moving from `*.integralzone.com` to `*.autorabit.com`: The new address is the one you keep using after the move.
+The new instance also has a new address. IZ Suite is moving from `*.integralzone.com` to `*.autorabit.com`: the new address is the one you keep using after the move.
 
 {% hint style="info" %}
 Your data was copied on the date AutoRABIT gave you. Anything you change in your current instance after that date (new users, rules, schedules, scans) is not copied to the new one, and the other way round.&#x20;

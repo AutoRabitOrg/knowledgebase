@@ -2,7 +2,7 @@
 
 ### Overview
 
-AutoRABIT Guard’s API Security monitors Salesforce connected applications across the Salesforce orgs. It aggregates usage signals and a simple security posture per app, highlighting apps that are unverified, over-permissive (broad OAuth self-authorization), or secure, so that teams can spot integration risk early and prioritize remediation.
+AutoRABIT Guard’s API Security monitors Salesforce connected applications across your Salesforce orgs. It aggregates usage signals and a simple security posture per app, highlighting apps that are unverified, over-permissive (broad OAuth self-authorization), or secure, so that teams can spot integration risk early and prioritize remediation.
 
 ### Key Capabilities
 
@@ -66,7 +66,7 @@ The dashboard and Top 5 list answer “where is our exposure concentrated?” wi
 1. Open API Security.
 2. Wait for the All Apps query to complete; review totals, Top 5 orgs, and the All Connected Apps table.
 3. Optionally restrict orgs with the multi-select, then export if you need a filtered report.
-4. Select each app to review details
+4. Select each app to review details.
 
 ### Benefits
 

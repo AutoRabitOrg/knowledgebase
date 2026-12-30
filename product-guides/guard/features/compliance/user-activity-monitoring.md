@@ -2,7 +2,7 @@
 
 ## Overview
 
-The **User Activity Monitoring** feature provides full visibility into user activity within your Salesforce organization. By consolidating License Usage, Profiles, and account statuses into a single dashboard, it helps administrators ensure proper Access Management, optimize licensing, and maintain Compliance.
+The **User Activity Monitoring** feature provides full visibility into user activity within your Salesforce organization. By consolidating license usage, Profiles, and account statuses into a single dashboard, it helps administrators ensure proper access management, optimize licensing, and maintain compliance.
 
 ## Key Benefits
 

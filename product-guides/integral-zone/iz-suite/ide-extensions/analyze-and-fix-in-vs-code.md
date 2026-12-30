@@ -101,7 +101,7 @@ Run these from the Command Palette (`Ctrl+Shift+P`, or `Cmd+Shift+P` on macOS). 
 | **Reload Analysis Results**                      | Analyzes the current project again.                                          |
 | **Start Auto Analysis** / **Stop Auto Analysis** | Turns automatic analysis on or off.                                          |
 | **Auto Fix Logs**                                | Shows the autofix log of the current project.                                |
-| **Custom Rule Editor**                           | Opens the [Custom Rule Editor](rules-playground.md). See Custom Rule Editor. |
+| **Custom Rule Editor**                           | Opens the [Custom Rule Editor](rules-playground.md). |
 
 ## Your Results in IZ Suite
 

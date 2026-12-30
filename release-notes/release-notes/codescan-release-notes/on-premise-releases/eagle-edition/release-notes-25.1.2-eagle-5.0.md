@@ -102,7 +102,7 @@ Validated the logic by verifying that users are able to see violations for use o
 
 **6.  Enhancement to Suppress Warnings Rule**
 
-Our rule, TrackSuppressWarnings, had logic to find @SuppressWarnings, but the logic didn’t include find @suppresswarnings.
+Our rule, TrackSuppressWarnings, had logic to find @SuppressWarnings, but the logic didn’t find @suppresswarnings.
 
 This suppression tag works in any case, and we recognized that our TrackSuppressWarnings rule needs to do the same (meaning the rule needs to be case-insensitive.)
 
@@ -114,7 +114,7 @@ Verified the SuppressWarnings rule enhancement and validated that the suppressio
 
 **7.  Enhancement to Apex rule “Unused Formal Parameter” {sf:UnusedFormalParameter}**
 
-CodeScan has offered this rule since Dec 2017. Recently, a customer reported that the Unused Formal parameter doesn’t find when variables are used in SOQL. We replicated this issue where CodeScan flagged a variable as an unused variable, even though it is used in the SOQL string.
+CodeScan has offered this rule since Dec 2017. Recently, a customer reported that the Unused Formal parameter doesn’t detect when variables are used in SOQL. We replicated this issue where CodeScan flagged a variable as an unused variable, even though it is used in the SOQL string.
 
 We have enhanced this rule to detect additional cases where string parameters are part of SOQL. The rule now detects cases where string parameters are used as part of building a SOQL query.
 
@@ -173,7 +173,7 @@ Verified the rule sf:UnusedFormalParameter and validated the following condition
   * Name
   * Parameters
   * Visibility
-* The containing class uses the implements keyword with one of the **known Salesforce interface**s (e.g., Schedulable, Database.Batchable).
+* The containing class uses the implements keyword with one of the **known Salesforce interfaces** (e.g., Schedulable, Database.Batchable).
 *   **Parameter types match exactly**, including types such as:
 
     * SchedulableContext

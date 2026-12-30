@@ -144,8 +144,8 @@ Each row shows:
 * Framework (Aura or LWR)
 * Category (for example API Exposure, Access Control, File Exposure or CSP)
 * Severity (High, Medium or Low)
-* Last Updated – when risk acceptance for that risk last changed in your tenant. Blank if the risk has never been accepted. _This tracks risk acceptance activity only, not AutoRABIT updates to the risk definition_
-* Risk accepted sites – site names, where the risk has been accepted
+* Last Updated – when risk acceptance for that risk last changed in your tenant. Blank if the risk has never been accepted. _This tracks risk acceptance activity only, not AutoRABIT updates to the risk definition._
+* Risk accepted sites – names of the sites where the risk has been accepted
 
 You can filter by Framework, Category, Severity and Risk accepted sites. Library filters are independent of Scan History filters.
 

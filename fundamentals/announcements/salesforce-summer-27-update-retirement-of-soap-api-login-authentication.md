@@ -39,7 +39,7 @@ Salesforce is moving toward a modern integration model using **External Client A
 
 External Client Apps are designed for **secure API-based integrations** and provide stronger authentication and governance controls for external systems.
 
-AutoRABIT recommends using authentication based on **OAuth authentication via External Client Apps**.
+AutoRABIT recommends using **OAuth authentication via External Client Apps**.
 
 This approach aligns with Salesforce’s long-term **security and integration strategy**.
 

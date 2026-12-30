@@ -1,6 +1,6 @@
 # Registering Your Salesforce Org
 
-You must register the organization to use any Salesforce Org functionality inside ARM. When you register your Salesforce organization in ARM, ARM connects to your organization with the required permissions
+You must register the organization to use any Salesforce Org functionality inside ARM. When you register your Salesforce organization in ARM, ARM connects to your organization with the required permissions.
 
 ### Adding a Salesforce Org connection via OAuth <a href="#adding-a-salesforce-org-connection-via-oauth" id="adding-a-salesforce-org-connection-via-oauth"></a>
 
@@ -22,7 +22,7 @@ You must register the organization to use any Salesforce Org functionality insid
 10. Click **`Allow`** when prompted to grant ARM access to the Salesforce Org.
 11. The org will now be added to your list of saved connections. It will appear in the list of available orgs via the dropdown for future comparisons and automation jobs.
 
-Important Note:If your Salesforce Org is configured with nCino objects, you can select the **`Is nCino Installed`** checkbox. The nCino logo is added for each nCino configured Salesforce Org for easier identification from other Salesforce Org.
+Important Note: If your Salesforce Org is configured with nCino objects, you can select the **`Is nCino Installed`** checkbox. The nCino logo is added for each nCino configured Salesforce Org for easier identification from other Salesforce Org.
 
 ### Connecting to a Salesforce Org using username/password <a href="#connecting-to-a-salesforce-org-using-usernamepassword" id="connecting-to-a-salesforce-org-using-usernamepassword"></a>
 
@@ -54,7 +54,7 @@ If you can’t remember your security token and have deleted the email containin
 
 When you create a Salesforce account, Salesforce sends an email message from support@salesforce.com with the subject: _salesforce.com security token confirmation_ to the email address associated with the account. This email message contains the Security Token for the account and is the only place where you can find the Security Token value. When you change the account password, the security token is regenerated (the previous one expires), and a similar email is sent.
 
-To get the security token for your Salesforce account, In the mailbox for the email address associated with the Salesforce account, look for the latest email message received from _support@salesforce.com_ with the subject: _salesforce.com security token confirmation_.&#x20;
+To get the security token for your Salesforce account, in the mailbox for the email address associated with the Salesforce account, look for the latest email message received from _support@salesforce.com_ with the subject: _salesforce.com security token confirmation_.&#x20;
 
 If you cannot find the latest email with the security token, reset the security token:&#x20;
 

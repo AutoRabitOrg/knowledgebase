@@ -1,6 +1,6 @@
 # Getting Set Up with ARM
 
-User Management enables you to manage your account where you can add a new user, edit user roles, remove a user etc.
+User Management enables you to manage your account where you can add a new user, edit user roles, remove a user, etc.
 
 The initial setup of ARM relies on several key steps:
 

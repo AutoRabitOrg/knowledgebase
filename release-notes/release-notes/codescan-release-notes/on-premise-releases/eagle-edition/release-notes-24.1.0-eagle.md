@@ -44,7 +44,7 @@ Further details are within the following article: [https://knowledgebase.autorab
    \
    Metadata pulled with SFDX has a different structure than Metadata pulled with Salesforce’s Metadata API. CodeScan can scan this different structure with some additions to the sf-meta suffixes. However, we need to make sure that the differences are covered within the types of metadata that have these differences. For example, the Object metadata contains all field metadata when pulled from the metadata API. When this is pulled with SFDX, the object and field metadata are separate.\
    \
-   See the following SF article for details of these differences:[https://developer.salesforce.com/docs/atlas.en-us.sfdx\_dev.meta/sfdx\_dev/sfdx\_dev\_source\_file\_format.htm|https://developer.salesforce.com/docs/atlas.en-us.sfdx\_dev.meta/sfdx\_dev/sfdx\_dev\_source\_file\_format.htm|smart-link](https://developer.salesforce.com/docs/atlas.en-us.sfdx_dev.meta/sfdx_dev/sfdx_dev_source_file_format.htm|https:/developer.salesforce.com/docs/atlas.en-us.sfdx_dev.meta/sfdx_dev/sfdx_dev_source_file_format.htm|smart-link)NOTE: This rule is only applicable to nCino customers.
+   See the following SF article for details of these differences: [https://developer.salesforce.com/docs/atlas.en-us.sfdx\_dev.meta/sfdx\_dev/sfdx\_dev\_source\_file\_format.htm|https://developer.salesforce.com/docs/atlas.en-us.sfdx\_dev.meta/sfdx\_dev/sfdx\_dev\_source\_file\_format.htm|smart-link](https://developer.salesforce.com/docs/atlas.en-us.sfdx_dev.meta/sfdx_dev/sfdx_dev_source_file_format.htm|https:/developer.salesforce.com/docs/atlas.en-us.sfdx_dev.meta/sfdx_dev/sfdx_dev_source_file_format.htm|smart-link) NOTE: This rule is only applicable to nCino customers.
 4. **Enhancement to rule “Misuse of Assert Class”**\
    This CodeScan rule was introduced in Self-Hosted version 24.0.8. It is comprised of several parameters. This enhancement ensures that a newly created instance is never null.\
    With the fix, a violation is now thrown at the line in bold.\
@@ -84,17 +84,17 @@ Further details are within the following article: [https://knowledgebase.autorab
 
 The root causes of these issues were identified, and the following enhancements were added:
 
-Top of Form
 
-Added condition to check if the method call is matching to the Method name; if not, do not flag as a violationBottom of Form
 
-Top of Form
+Added condition to check if the method call is matching to the Method name; if not, do not flag as a violation
 
-· When checking the nested method call, if method name matches, only then it will throw violation.
 
-· Bottom of Form
 
-Top of Form
+· When checking the nested method call, if method name matches, only then will it throw a violation.
+
+
+
+
 
 · Avoid false positive when a recursive call happens without matching to the method name
 

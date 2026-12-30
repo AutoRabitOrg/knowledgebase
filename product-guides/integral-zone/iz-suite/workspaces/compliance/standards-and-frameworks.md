@@ -48,7 +48,7 @@ Card actions:
 
 ## ISMS Objectives
 
-The **ISMS objectives scorecard** tracks your information security objectives against their targets. The chips above the table count the objectives that **Misses target**, are **Near target**, **Meets target**, have **No data** or are **Measured live**; select a chip to list those objectives. The same scorecard appears on [Overview](overview.md).
+The **ISMS objectives scorecard** tracks your information security objectives against their targets. The chips above the table count the objectives in each state: **Misses target**, **Near target**, **Meets target**, **No data** and **Measured live**; select a chip to list those objectives. The same scorecard appears on [Overview](overview.md).
 
 Click **Add** to add an objective:
 

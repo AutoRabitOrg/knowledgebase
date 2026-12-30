@@ -17,13 +17,13 @@ Run your tests in your org using _**sfdx force:apex:test:run**_ and the followin
 * _**-u your-username**_ This is the username or alias of the org you would like to run tests in.
 * _**-r json**_ This defines the output type as a JSON file.
 
-The end command should look something like as below, run this command:
+The final command should look like the one below. Run this command:
 
 ```
 sfdx force:apex:test:run -c -d . -u username -r json
 ```
 
-If all goes with the plan, you should find a **JSON file** in your project’s directory named this as _**test-result-TESTRUNID.json**_ where _**TESTRUNID**_ is the ID of your test run.
+If all goes to plan, you should find a **JSON file** in your project’s directory named _**test-result-TESTRUNID.json**_ where _**TESTRUNID**_ is the ID of your test run.
 
 In order to import this into **SonarQube™**, pass the parameter _**sf.testfile**_ with your build.\
 For the file you have just created in the root folder of your project, you will need to pass _**sf.testfile=test-result-TESTRUNID.json**_.

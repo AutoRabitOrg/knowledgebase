@@ -54,7 +54,7 @@ By understanding how Git handles merges and commits, AutoRABIT users can build m
 
 This is not an ARM issue but rather an expected behavior from Git. Perform the following actions outside of ARM to determine whether the issue stems from ARM or Git:
 
-1. Take a local clone of the repository and then checkout of that branch using the command below:\
+1. Take a local clone of the repository and then check out that branch using the command below:\
    &#xNAN;_**git checkout \<Targetbranchname>**_
 2. Cherry-pick merge the revision by executing the command in the applying merge log which is as shown below:\
    &#xNAN;_**git cherry-pick < revision > -n --strategy recursive --strategy-option ignore-cr-at-eol**_

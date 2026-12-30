@@ -119,7 +119,7 @@ Resolved discrepancies in CI job execution. All triggered actions are now accura
 **Post-Deploy ORGs Selection**
 
 * Introduced a validation that prevents selecting post-deployment ORGs unless the main ORG is selected, enhancing deployment integrity.
-* Fixed an issue where rollbacks for parallelly triggered ORGs did not behave as intended.
+* Fixed an issue where rollbacks for ORGs triggered in parallel did not behave as intended.
 * Resolved a bug ensuring post-deployment ORG statuses are now independently tracked and are not tied to the destination ORG’s status.
 
 **CI Job Fixes**

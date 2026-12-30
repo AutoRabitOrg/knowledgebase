@@ -9,7 +9,7 @@ If you are using **custom workers**, please make sure you **update Node to v24**
 
 **Failure to do this could cause your pipeline to fail during the CodeScan task steps**.
 
-If you have specified your CodeScan for Azure DevOps versions in your pipeline, you will not be automatically upgraded.  To use **v3.0.2**, specify the version using "**@3.0.2**" at the end of the Task name. eg. "**CodeScanCloudPrepare@3.0.2**". &#x20;
+If you have specified your CodeScan for Azure DevOps versions in your pipeline, you will not be automatically upgraded.  To use **v3.0.2**, specify the version using "**@3.0.2**" at the end of the Task name, e.g., "**CodeScanCloudPrepare@3.0.2**". &#x20;
 
 [You can learn more about task versioning in Azure DevOps here.](https://learn.microsoft.com/en-us/azure/devops/pipelines/process/tasks?view=azure-devops\&tabs=yaml#task-versions)
 {% endhint %}
@@ -30,7 +30,7 @@ If you have specified your CodeScan for Azure DevOps versions in your pipeline, 
 2. Under **Pipelines** select **Service Connections**
 3. Select **CodeScanCloud** from the list and click Next
 4. Add your CodeScan server URL (e.g., https://app.codescan.io/)
-5. You will need a **token** from your CodeScan Cloud account for this step. [Learn how to create security token here](https://knowledgebase.autorabit.com/product-guides/codescan/getting-started/setting-up-a-codescan-cloud-organization/generate-a-security-token).
+5. You will need a **token** from your CodeScan Cloud account for this step. [Learn how to create a security token here](https://knowledgebase.autorabit.com/product-guides/codescan/getting-started/setting-up-a-codescan-cloud-organization/generate-a-security-token).
 6. Add a name for your connection.
 7. If you would like this connection available everywhere, click **Grant access permissions to all pipelines**. If you would like to restrict the use of this connection, leave this box unchecked and [see this article](https://learn.microsoft.com/en-us/azure/devops/pipelines/policies/permissions?view=azure-devops#set-service-connection-security-in-azure-pipelines).
 8. Click **Verify and Save**
@@ -41,7 +41,7 @@ If you have specified your CodeScan for Azure DevOps versions in your pipeline, 
 2. Once you are in the "**Where is your code?**" page, select the source of your code. &#x20;
 3. On the **Select a Repository** page, select the repository you would like to scan from.
 4. On the **Configure Your Pipeline** page, select **Starter Pipeline**
-5. You should see a bare bones YAML file.  Remove the header comments, test step and script as you wont need those.
+5. You should see a bare-bones YAML file.  Remove the header comments, test step and script as you won't need those.
 
 #### Add Prepare Analysis Configuration <a href="#azure-devops-repo" id="azure-devops-repo"></a>
 
@@ -64,7 +64,7 @@ If you have specified your CodeScan for Azure DevOps versions in your pipeline, 
 #### Now, back to Azure DevOps. <a href="#now-back-to-azure-devops" id="now-back-to-azure-devops"></a>
 
 1. Enter the **Project Name** and **Project Key** you just created.
-2. Click on **Advanced.** Remove the contents and add **sonar.qualitygate.wait=true .** This will fail the analysis if the Quality Gate fails.
+2. Click on **Advanced.** Remove the contents and add **sonar.qualitygate.wait=true**. This will fail the analysis if the Quality Gate fails.
 3. Click **Add**
 
 #### Add Run Code Analysis

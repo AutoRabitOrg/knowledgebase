@@ -36,7 +36,7 @@ The following article describes using **Single DataLoader** to update data in Sa
 14. Use the **`search`** option to look up a field by name from the long list to map it.
 15. Use the **`Filter`** dropdown to choose which fields to display:
     * **`All:`** Displays all fields, whether they have been mapped or not.
-    * **`Mapped:`** Displays only the fields that have been mapped yet.
+    * **`Mapped:`** Displays only the fields that have been mapped.
     * **`Unmapped:`** Displays only the fields that haven't been mapped yet.\
       After selecting the filter, the list updates automatically as you map or unmap each field.
 16. Make sure you have mapped all the required fields. Otherwise, you can't move forward. Click **`Next`**.
@@ -45,14 +45,14 @@ The following article describes using **Single DataLoader** to update data in Sa
     <figure><img src="../../../../../.gitbook/assets/4 (7).png" alt=""><figcaption></figcaption></figure>
 
     * Give the process/job a **`Name`**.
-    * Select the **`Category`**. Categories are used to classify and group similar processes having similar functionality. In simple terms, you are assigning similar processes to a category. You can either select an existing category or create a new category by clicking the **`+`** icon.
+    * Select the **`Category`**. Categories are used to classify and group processes having similar functionality. In simple terms, you are assigning similar processes to a category. You can either select an existing category or create a new category by clicking the **`+`** icon.
     * View the main **`Object`**.
     * View the operation **`Type`** (**`Update`**).
     * View the number of impacted **`Records`**.
 18. You can schedule your tasks so they start running regularly. You can choose between **`Daily`**, **`Weekly`**, or **`On-demand`** schedules.
 19. Finally, click **`Save`** to save your task and run it later.
-20. Your task is listed on top of the lists in the **`DataLoader Summary`** screen.
-21. Click **`Run`** to run the DataLoader immediately before the scheduled time.
+20. Your task is listed at the top of the list in the **`DataLoader Summary`** screen.
+21. Click **`Run`** to run the DataLoader immediately, before the scheduled time.
 
 <figure><img src="../../../../../.gitbook/assets/image (1409).png" alt="" width="563"><figcaption></figcaption></figure>
 
@@ -63,7 +63,7 @@ The following article describes using **Single DataLoader** to update data in Sa
 | **`Batch Size`**                                                 | Salesforce Batch API is based on SOAP principles and is optimized for real-time client applications that update small numbers of records at a time. Although SOAP API can also process large numbers of records, it becomes less practical when the data sets contain hundreds of thousands of records. In those cases, Bulk API is the best option. Batch API processes data in smaller batches than Bulk API, resulting in a higher API call usage per operation on large volumes of data. |
 | **`Disable workflow rules`**                                     | All the workflows of the Salesforce objects are deactivated, and the data is transferred from the source to the destination sandbox. Once the migration is complete, workflows are reactivated.                                                                                                                                                                                                                                                                                              |
 | **`Disable Validation Rules`**                                   | Validation rules verify that the data a user enters in a record meets the specified criteria before the user can save the record. On selection, all the validation rules of the Salesforce objects are deactivated, and the data is transferred from the source to the destination sandbox. Once the migration is complete, validation rules are reactivated.                                                                                                                                |
-| **`Insert/Update with null values`**                             | This will either insert or update record field values with null (if the value is null in source org) in destination org.                                                                                                                                                                                                                                                                                                                                                                     |
+| **`Insert/Update with null values`**                             | This will either insert or update record field values with null (if the value is null in the source org) in the destination org.                                                                                                                                                                                                                                                                                                                                                                     |
 | **`Use UTF-8 file encoding for file read and write operations`** | Use UTF-8 as the internal representation of strings. Text is transcoded from the local encoding to UTF-8 when data is written to or read from a file. UTF-8 must be enabled in your data exclusively containing English alphabets. UTF-8 must be disabled if your data contains non-English alphabets. UTF-8 should be enabled by default as per Salesforce.                                                                                                                                 |
 
 23. Click **`Run`**.
@@ -85,7 +85,7 @@ The following article describes using **Single DataLoader** to update data in Sa
 3. **`Schedule:`** Sets the schedule at which the process must run.
 4. **`Delete:`** Deletes the update process.
 5. **`Log:`** Provides information about the execution of the updated task.
-6. **`VR/WFR:`** ARM lists all the validations/workflow rules that were set. The UI lists all the validation rules, and users must enable them for the disabled validation rules (if required). For more info, refer to the article: [Validation/ Workflow Rules](../validation-workflow-rules.md). Sample VR/WFR attached:
+6. **`VR/WFR:`** ARM lists all the validation/workflow rules that were set. The UI lists all the validation rules, and users must enable them for the disabled validation rules (if required). For more info, refer to the article: [Validation/ Workflow Rules](../validation-workflow-rules.md). Sample VR/WFR attached:
 
 <figure><img src="../../../../../.gitbook/assets/image (1413).png" alt=""><figcaption></figcaption></figure>
 

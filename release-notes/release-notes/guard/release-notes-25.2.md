@@ -219,7 +219,7 @@ Change Monitoring now records granular details when user permissions change on P
 
 Introduced an alternative table view for displaying risks, complete with sorting and filtering by name or properties.
 
-**Impact:** Simplifies navigation and analysis, especially for large number of orgs.
+**Impact:** Simplifies navigation and analysis, especially for a large number of orgs.
 
 #### Separated Status and Severity in Risk Assessment
 
@@ -320,7 +320,7 @@ The platform now provides comprehensive event logging to strengthen accountabili
 ### Fixes
 
 * Salesforce Org Registration OAuth Error: Fixed an issue preventing new Salesforce Orgs from being registered due to OAuth flow failures.
-* Password Reset Flow: Password policy error messages now clearly display complete requirements
+* Password Reset Flow: Password policy error messages now clearly display complete requirements.
 * Permission Explorer – User Metadata: “User Created By” displays details properly
 * Permission Explorer – Custom Objects: Object access results are displayed correctly for custom objects.
 * Access Controls – User Dropdown Limit: Fixed limitation where only 2,000 users were displayed in the “Define Allowed Users” dropdown; now supports all users in large Salesforce Orgs.
@@ -423,7 +423,7 @@ These changes make Risk Assessment more accessible for both technical and non-te
 ### Backend & Infrastructure
 
 * Database Cleanup: Removed legacy tables for improved performance and maintainability.
-* Tenant Deletion API: A new API introduced to enable safe and auditable tenant removal.
+* Tenant Deletion API: A new API was introduced to enable safe and auditable tenant removal.
 
 ***
 
@@ -444,7 +444,7 @@ Creating new users is now faster and more flexible. Admins can set up accounts w
 
 To enhance security and prevent accidental or malicious account removals:
 
-* **Admins** can no longer delete or deactivate their own accounts but still can manage Standard User accounts.
+* **Admins** can no longer delete or deactivate their own accounts but can still manage Standard User accounts.
 * **Standard Users** cannot delete or deactivate their own or any other accounts.
 
 This change helps maintain system stability and protects privileged accounts.
@@ -464,7 +464,7 @@ Guard now supports **Single Sign-On (SSO)** using **encrypted SAML assertions**.
 This ensures:
 
 * Sensitive authentication data is securely transmitted.
-* Reduced risk of data interception or tampering.
+* The risk of data interception or tampering is reduced.
 * Compliance with **federal security standards**.
 
 ### Fixes
@@ -508,7 +508,7 @@ Users can see their progress towards achieving each Goal and remediate the assoc
 
 2. Custom Permission Explorer queries can be saved
 
-Just give your query a name and definitive description, and it will be saved for your future revisits:
+Give your query a name and a clear description, and it will be saved for later use:
 
 <figure><img src="../../../.gitbook/assets/image (1927).png" alt=""><figcaption></figcaption></figure>
 
@@ -536,6 +536,6 @@ To improve application navigation, in this release we have added a new menu:
 
 ### Fixes
 
-1\. Zoho desk link now works as expected.
+1\. Zoho Desk link now works as expected.
 
 2\. User menu is no longer cut off by browser window.

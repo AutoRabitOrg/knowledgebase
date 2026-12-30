@@ -14,7 +14,7 @@ An API key lets the CodeScan CLI, the VS Code extension and your CI pipelines co
 
 1. Open **`CodeScan API Keys`**.&#x20;
 2. Select **`Create CodeScan API Key`**.
-3. Create **`Name`**, select **`Expiry Period`**, click **`Create`**.
+3. Enter a **`Name`**, select an **`Expiry Period`**, and click **`Create`**.
 4. Copy the key and store it somewhere safe, such as your password manager or your CI system's secret store.
 
 {% hint style="warning" %}

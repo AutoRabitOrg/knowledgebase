@@ -150,7 +150,7 @@ After the deployment succeeds:
 
 * Create a **DevOps Data Kit** with all your Data Cloud metadata.
 * Use **EZ-Commit** with `package.xml` (DX repo only).
-* Non DX Repo's are not supported as of now.
+* Non-DX repositories are not currently supported.
 * Deploy via **Single Revision** and activate from **Data Cloud Setup**.
 * Always reauthorize connectors and verify Data Space configurations.
 * Do **not** mix standard Salesforce metadata with Data Cloud types.

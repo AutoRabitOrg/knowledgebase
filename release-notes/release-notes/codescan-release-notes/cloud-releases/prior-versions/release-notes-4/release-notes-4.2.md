@@ -28,9 +28,9 @@
 **New Visualforce Rules**
 
 * **Avoid using GETSESSIONID() and $API.Session\_Id**: Lightning Experience does not have access to the API session token. Visualforce pages that access the session ID should be tested within Lightning Experience.
-* **External Script and Style Resources Should Be Avoided**: Including content from untrusted sources can lead to various security issues including include injection of malware.
+* **External Script and Style Resources Should Be Avoided**: Including content from untrusted sources can lead to various security issues including injection of malware.
 * **Remove OnClick Javascript**: Javascript in "onclick", "onmouseover" and similar actions within components are ignored.
-* **Require CSRF Protection On GET Requests**: Require CSRF protection on GET requests must be enabled from the Visual Force Page settings.
+* **Require CSRF Protection On GET Requests**: Require CSRF protection on GET requests must be enabled from the Visualforce Page settings.
 * **Unencoded Formulas In Style Tags XSS**: Makes sure that all values obtained from URL parameters are properly escaped / sanitized to avoid XSS attacks.
 * **Unescaped Value Could Cause XSS**: Reflected Cross-site Scripting (XSS) occurs when an attacker injects browser executable code within a single HTTP response. Using unescaped parameters can be a security risk.
 * **Avoid Apex Tags Within Script**: Avoid using \<apex:\*> tags within \<script> tags for readability and security.
@@ -49,7 +49,7 @@
 * Fixed issue that caused certain tags starting with "\\" in comments to not parse (**v4.2.3**)
 * Fixed issue that caused code coverage to not be applied. (**v4.2.3**)
 * Fixed bug in Long Javascript rule that causes the length to be improperly calculated (**v4.2.3**)
-* Fixed issue that caused files to not highlight correctly **(v4.2.3**)
+* Fixed issue that caused files to not highlight correctly (**v4.2.3**)
 * Fixed bug that caused Class Without Test Class rule to ignore certain files (**v4.2.3**)
 * Fixed bug that caused errors to appear and disappear (**v4.2.3**)
 * Fixed bug that caused certain code coverage data to be displayed incorrectly (**v4.2.5**)
@@ -59,7 +59,7 @@
 
 #### Other Changes
 
-* The rule "Class with only Private Constructors should be Final" has been deprecated and removed completely.  Classes are final by default therefore this rule is unnecessary.
+* The rule "Class with only Private Constructors should be Final" has been deprecated and removed completely.  Classes are final by default; therefore, this rule is unnecessary.
 * The rule "Remove OnClick Javascript" has been removed from the default Visualforce and Lightning Quality Profile.
 * SonarQube™ 7.6 Support
 * A selection of new rules has been added to the default Quality Profiles (**4.2.1**).

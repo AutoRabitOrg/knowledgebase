@@ -34,11 +34,11 @@ This is an initial step where the user's JIRA credential, such as username and p
 {% hint style="warning" %}
 **Troubleshooting:**
 
-While registering JIRA with ARM, JIRA fails to connect and results in **"Authentication Failure,"** please use the below steps to re-authenticate the JIRA.
+If JIRA fails to connect while you are registering it with ARM and shows **"Authentication Failure,"** use the steps below to re-authenticate JIRA.
 
 1. Use the **"https://id.atlassian.com/manage/api-tokens"** link to generate a new API token.
 2. Click on **"Create API Token,"** provide the label name and click on **Create**.
-3. The token gets created. You will be able to see the **"Your new API token"** popup; click on the **"Copy to Clipboard."**
+3. The token gets created. You will be able to see the **"Your new API token"** popup; click **"Copy to Clipboard."**
 4. Use the copied token as a password for creating/updating the credential in ARM.
 5. Once updated, please use the same credential to authenticate the JIRA.
 {% endhint %}
@@ -59,7 +59,7 @@ While registering JIRA with ARM, JIRA fails to connect and results in **"Authent
 6. Enter your JIRA subdomain (e.g., _https://\[subdomain].atlassian.net_) in the **URL** field.
 7. Select the same **user's credential** created in **Step 1**.
 8. Click **Test Connection** to check if the connection has been authenticated or not. A success message is displayed after the authentication is completed.
-9. Click **Save** and your Jira integration are ready.
+9. Click **Save** and your Jira integration is ready.
 10. Once you log in, JIRA is integrated with your ARM account, and you can start logging bugs and issues with just one click directly to JIRA.
 
 ### Steps to Configure OAuth in ARM
@@ -87,9 +87,9 @@ While registering JIRA with ARM, JIRA fails to connect and results in **"Authent
 
 Once you are done registering the plugins with ARM, make sure you map the JIRA ALM type with your required Salesforce Org/ Version Control. Mapping will help you manage a seamless and accurate Salesforce change management process directly from within your Jira projects and teams.
 
-1. Go to the **Salesforce Org Management(Admin > SF Org Mgmt.)** page.
-2. Select the **Salesforce org** for which you like to map the JIRA as a plugin.
-3. Under **Salesforce Org- Mappings** tab, choose **JIRA** as ALM type and click on **Mapping**.
+1. Go to the **Salesforce Org Management (Admin > SF Org Mgmt.)** page.
+2. Select the **Salesforce org** for which you would like to map JIRA as a plugin.
+3. On the **Salesforce Org- Mappings** tab, choose **JIRA** as ALM type and click on **Mapping**.
 4. Select the **label** and the **project**.
 5. Click **Save Mappings**. The selected plugin will be mapped with your Salesforce Org.
 
@@ -140,8 +140,8 @@ Configuring the Jira work items is applicable to the following CI jobs:
 
 <figure><img src="../../../.gitbook/assets/image (1711).png" alt=""><figcaption></figcaption></figure>
 
-7. Select the **Work Item** type. Here you can select multiple work items that you like the update the status in your ALM. To use all the work item types, keep the **'All Work Item Type'** option selected by default.
-8. Based on the above work item selected, you need to update the status for each work item type. See the screenshot attached.
+7. Select the **Work Item** type. Here you can select multiple work items whose status you would like to update in your ALM. To use all the work item types, keep the **'All Work Item Type'** option selected by default.
+8. Based on the work items selected above, update the status for each work item type. See the screenshot attached.
 
 <figure><img src="../../../.gitbook/assets/image (1712).png" alt=""><figcaption></figcaption></figure>
 

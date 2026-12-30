@@ -14,12 +14,12 @@ Click on the version number in the chart below to go to the release notes.
 
 ### CodeScan 23.2.7 (Minor Release)
 
-* The VS code version 1.6.12 fixed several issues that were impacting the performance during the binding process. The issues that were identified and fixed are as follows:&#x20;
+* The VS Code version 1.6.12 fixed several issues that were impacting the performance during the binding process. The issues that were identified and fixed are as follows:&#x20;
   1. Fixed NPM audit vulnerability to use the latest version of dependencies as the context menu&#x20;
   2. Added the CSS language that is supported in Sonar version 4.19&#x20;
   3. Upgraded to SonarQube LTS version 9.9 which has a single language plugin for JavaScript/TypeScript/CSS
-  4. Activated the CSS rules in the VS code Quality Profile so that the VS code extension and CodeScan UI are in sync
-* IntelliJ extension 7.0.0  Added support for newer IntelliJ versions (2023.1 and above)&#x20;
+  4. Activated the CSS rules in the VS Code Quality Profile so that the VS Code extension and CodeScan UI are in sync
+* IntelliJ extension 7.0.0: Added support for newer IntelliJ versions (2023.1 and above)&#x20;
 
 [<mark style="background-color:blue;">NOTE:  This is ONLY for Cloud customers</mark> ](#user-content-fn-1)[^1]
 
@@ -138,7 +138,7 @@ For an in-depth look at this process, refer to the upcoming **Quality Profiles**
 
 **5. Understanding Mule Quality Profile Rules**
 
-* Inside your mule quality profile, you'll find rules that govern the profile's behavior.
+* Inside your Mule quality profile, you'll find rules that govern the profile's behavior.
 * Click on the number of rules to view a filtered list of active rules within that profile.
 
 For details on a rule:
@@ -205,7 +205,7 @@ There are 19 new rules for Salesforce flows:
 
 * **Inactive flows should be removed:** Inactive flows may cause clutter in the Salesforce org.  In extreme cases, they can begin to hit the organization’s limits. These should be removed if not being used.&#x20;
 * **Avoid Large Flows**: Too many nodes can cause your Flow to become complex and unmanageable.  Consider using Subflows to make your Flow logic reusable and scalable.&#x20;
-* **DML statements should not be included in the loops:** SOQL and DML in Salesforce is bound by “Governor Limits”.  If a large amount of SOQL and or DML calls are made in a short amount of time, you can run into a Governor Limit Exception. This rule minimizes the chances of this by letting the user know when they are calling these in a loop.&#x20;
+* **DML statements should not be included in the loops:** SOQL and DML in Salesforce are bound by “Governor Limits”.  If a large amount of SOQL and/or DML calls are made in a short amount of time, you can run into a Governor Limit Exception. This rule minimizes the chances of this by letting the user know when they are calling these in a loop.&#x20;
 * **Avoid creating nested loops in flows:** Nested loops within your Flows can cause them to become unreadable, inefficient, and complex.  Consider using Invoked Actions to clean up complex Flows.&#x20;
 * **Document Flows and the flow components:** Flows should have adequate documentation.  Any flow elements without a description should have a violation thrown independently.&#x20;
 * **Avoid Hard-Coded Values in Flows:** Hard-coded values in flows can lead to unexpected output and make maintenance difficult. Instead, Get Records can be used for the respective object using the DeveloperName.  If you’re creating criteria in an entry condition, you can reference DeveloperName (API Name) fields with a formula.&#x20;
@@ -229,7 +229,7 @@ There are 19 new rules for Salesforce flows:
 
 ### CodeScan 23.2.4
 
-* ·Task definition changes for SMTP on API and worker on all SaaS instances.
+* Task definition changes for SMTP on API and worker on all SaaS instances.
 
 ### CodeScan 23.2.3
 

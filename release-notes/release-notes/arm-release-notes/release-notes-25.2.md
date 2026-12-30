@@ -10,11 +10,11 @@ Resolved an issue where the Delta step was incorrectly marked as failed during c
 
 **Support Case: #165779**
 
-Fixed an issue where the validation deployment report was not visible for a failed CI job build due to a missing deployment Async ID. The backend logic has been updated to handle such exceptions gracefully, ensuring deployment reports are displayed correctly in CI Job deployment reports
+Fixed an issue where the validation deployment report was not visible for a failed CI job build due to a missing deployment Async ID. The backend logic has been updated to handle such exceptions gracefully, ensuring deployment reports are displayed correctly in CI Job deployment reports.
 
 **Support Case: #161304**
 
-Resolved an issue where CI jobs did not detect picklist value name changes even when _Include Picklist Modifications_ was enabled. Backend logic has been updated to correctly track picklist value changes based on manageable states, ensuring CI jobs now pick up these updates reliabl**y.**\
+Resolved an issue where CI jobs did not detect picklist value name changes even when _Include Picklist Modifications_ was enabled. Backend logic has been updated to correctly track picklist value changes based on manageable states, ensuring CI jobs now pick up these updates reliably.\
 \
 **Support Case: #161295**
 
@@ -28,15 +28,15 @@ Fixed an issue where scheduled CI jobs for rebasing hotfix and pre-prod branches
 
 **User Story:  Commit Retrieval Issue**
 
-We’ve introduced a new **feature flag** that allows customers to continue using the **legacy “Select Manually” behavior** in EZ Commit.
+We’ve introduced a new **feature flag** that allows customers to continue using the **legacy “Select Manually” behavior** in EZ-Commit.
 
 When this feature is enabled, selecting **“Select Manually”** will retrieve **all detected changes across all authors**, regardless of the author selected in the user interface. This helps support existing workflows that depend on the earlier behavior for managing metadata dependencies.
 
-If the feature is not enabled, EZ Commit will continue to behave as it does today, retrieving changes only for the selected author.
+If the feature is not enabled, EZ-Commit will continue to behave as it does today, retrieving changes only for the selected author.
 
 **Support Case: #172610**
 
-Subject: EZ Commit – Package Manifest Selection Fix
+Subject: EZ-Commit – Package Manifest Selection Fix
 
 We fixed an issue where component selections made using **“Select All”** in the Package Manifest flow were reset when navigating between pages. Selections now persist correctly across all pages, improving bulk commits for larger packages in both **Autodraft** and **Package Manifest** workflows.
 
@@ -82,8 +82,8 @@ Resolved an issue where editing a CI Job with a configured Parallel Processor ca
 \
 **Support Ticket: #158630**
 
-**Fix for Incorrect File Count and Missing Metadata in EZ Commit Code Scan**\
-Addressed an issue where EZ Commit using **“Only Newly Added Supported Metadata Types”** produced inaccurate scan results. Some metadata types—such as Custom Fields and Permission Sets—were not included in the static code analysis, and the SCA logs always reported **“Total number of files identified for static analysis: 1”** regardless of the actual count. The logic has been updated to correctly include Custom Fields and Permission Sets during analysis and to display an accurate file count in the logs.
+**Fix for Incorrect File Count and Missing Metadata in EZ-Commit Code Scan**\
+Addressed an issue where EZ-Commit using **“Only Newly Added Supported Metadata Types”** produced inaccurate scan results. Some metadata types—such as Custom Fields and Permission Sets—were not included in the static code analysis, and the SCA logs always reported **“Total number of files identified for static analysis: 1”** regardless of the actual count. The logic has been updated to correctly include Custom Fields and Permission Sets during analysis and to display an accurate file count in the logs.
 
 ***
 
@@ -132,7 +132,7 @@ Addressed an issue where EZ Commit using **“Only Newly Added Supported Metadat
 
 \
 **Downstream CI job chaining enhancement**\
-AutoRABIT now allows downstream CI jobs to trigger even when a parent job completes without identifying artifacts during the delta build process. This removes unnecessary pipeline breaks, eliminates manual intervention, and ensures uninterrupted job chaining, especially for Vlocity and other metadata patterns where no-change builds are common. (This would be available basis only on feature flag).\
+AutoRABIT now allows downstream CI jobs to trigger even when a parent job completes without identifying artifacts during the delta build process. This removes unnecessary pipeline breaks, eliminates manual intervention, and ensures uninterrupted job chaining, especially for Vlocity and other metadata patterns where no-change builds are common. (This would be available only with a feature flag.)\
 \
 **Expanded Agentforce metadata support**\
 ARM now supports a wider set of Agentforce metadata types across CI, Deployments, and Version Control flows.
@@ -165,7 +165,7 @@ A rollback issue caused DX CI Jobs to fail when only RecordTypes and StandardVal
 (Support Case: 155931)
 
 **EZ-Commit in-flight fetch optimization**\
-Introduced an in-flight check to prevent repeated fetch calls during EZ-Commit table data loading. The update adds a fetch-state tracker, improves the loading indicator, stabilizes table rendering to occur only after a successful fetch, and resets state cleanly on errors resulting in faster UI responsiveness and reduced redundant API calls.\
+Introduced an in-flight check to prevent repeated fetch calls during EZ-Commit table data loading. The update adds a fetch-state tracker, improves the loading indicator, stabilizes table rendering to occur only after a successful fetch, and resets state cleanly on errors, resulting in faster UI responsiveness and reduced redundant API calls.\
 (Support Case: 155994)
 
 **Tomcat upgrade to version 11.0.13**\
@@ -261,7 +261,7 @@ Resolved an issue in EZ-Commit where both validation circles appeared green even
 (Support Case: 154962)\
 \
 **Caching Issue in EZ-Commit AutoDraft Flow**\
-In version 25.4.4, a cache-related issue caused errors when expanding metadata components in the AutoDraft step of the EZ-Commit flow. Users encountered the message “Cannot invoke 'java.lang.Comparable.compareTo(Object)' because 'k1' is null.”This issue has been resolved in the current release. Metadata components now expand and display their contents correctly without any errors.
+In version 25.4.4, a cache-related issue caused errors when expanding metadata components in the AutoDraft step of the EZ-Commit flow. Users encountered the message “Cannot invoke 'java.lang.Comparable.compareTo(Object)' because 'k1' is null.” This issue has been resolved in the current release. Metadata components now expand and display their contents correctly without any errors.
 
 ***
 
@@ -317,7 +317,7 @@ In version 25.4.4, a cache-related issue caused errors when expanding metadata c
   Fixed an issue where CI job email reports did not display deployment failure details for Apex Classes. The notification logic now correctly includes all error and failed test details in the email report.\
   (Support Case: 154005)
 * **Backup CI Jobs – Git Push Pre-Receive Hook Error**\
-  Addressed a problem causing Backup CI Jobs to fail with the error “GIT Push remote update Result: pre-receive hook declined.” The exception is now taken care and the UI displays a simplified message: “No modifications exist.”\
+  Addressed a problem causing Backup CI Jobs to fail with the error “GIT Push remote update Result: pre-receive hook declined.” The exception is now handled, and the UI displays a simplified message: “No modifications exist.”\
   (Support Case: 154837)
 * **EZ-Commit Validation – File Copy Failure**\
   Resolved a FileNotFoundException that occurred during EZ-Commit validation when a metadata file was missing from the source folder. The updated logic now skips missing files and continues copying remaining files, allowing the commit process to complete successfully.\
@@ -418,7 +418,7 @@ In version 25.4.4, a cache-related issue caused errors when expanding metadata c
 * **Deployment Logs – UI Visibility Issue:** Customers reported deployment logs not consistently showing in the UI. While the root cause is still under review, additional logging has been added to capture scenarios when logs fail to display.
 * **Release Label – Deployment with Apex Meta Files:** Fixed an issue where Release Label deployments failed when changes existed only in the Apex `-meta.xml` file and not in the corresponding `.cls` file. Such changes are now correctly included in the manifest.\
   _&#x43;ommunication_: For existing Release Labels, customers must re-run artifact preparation to apply this fix. New Release Labels will work as expected.
-* **EZ Commit – Pre-Validation Error:** Addressed a parsing error ("XML document structures must start and end within the same entity") that caused pre-validation EZ-Commits to fail. A new file copy library has been implemented to resolve this in **EZ-Commit (Validate Deploy)**, **CI Jobs**, and **Deployments**.
+* **EZ-Commit – Pre-Validation Error:** Addressed a parsing error ("XML document structures must start and end within the same entity") that caused pre-validation EZ-Commits to fail. A new file copy library has been implemented to resolve this in **EZ-Commit (Validate Deploy)**, **CI Jobs**, and **Deployments**.
 * **Salesforce ALM Integration – Status Updates:** Fixed an issue where ALM work items failed to update if the **status field’s API name** differed from the picklist label. Updates now correctly use the API name for mapping.
 * **CI Jobs – Missing Debug Information in Failed Builds:** Fixed an issue where failed builds did not display detailed error logs. The UI now shows schema validation errors with file and line details, helping users quickly identify and resolve issues.
 * **File Upload Error in EZ-Merge Conflict Resolution**: Customers reported being unable to re-upload modified files after downloading the conflict resolution zip in EZ-Merge. The issue was caused by restrictive file size limits.  \
@@ -472,7 +472,7 @@ In version 25.4.4, a cache-related issue caused errors when expanding metadata c
 
 ### Fixes
 
-1. **EZ Commit – Case Values Removed from CustomObjectTranslation:** Resolved an issue where case values were being removed from the CustomObjectTranslation file when performing multiple EZ-Commits under Japanese language. The problem was caused by unmarshalling and marshalling logic comparing values incorrectly. The comparison logic has been updated to rely on additional fields to properly support translations for different languages.
+1. **EZ-Commit – Case Values Removed from CustomObjectTranslation:** Resolved an issue where case values were being removed from the CustomObjectTranslation file when performing multiple EZ-Commits in Japanese. The problem was caused by unmarshalling and marshalling logic comparing values incorrectly. The comparison logic has been updated to rely on additional fields to properly support translations for different languages.
 2. **Webhooks – API Token Last Access Not Updating:** Fixed an issue where webhook API tokens continued to display “Never Accessed” even after recent runs triggered by CI jobs. The back-end logic has been corrected to update and display the last access time accurately.
 3. **Rollback – Iteration and Components Not Available After Revert:** Addressed an issue where rolling back a previously deployed iteration caused both the iteration and its components to disappear. A change event has been added to ensure iterations and components are available after a revert rollback.
 
@@ -551,11 +551,11 @@ In version 25.4.4, a cache-related issue caused errors when expanding metadata c
 
 **Release date:** 13 July 2025
 
-Highlights: Stability and accuracy improvements across EZ Commit, Branching Baseline, and CI Jobs.
+**Highlights**: Stability and accuracy improvements across EZ-Commit, Branching Baseline, and CI Jobs.
 
-* **EZ Commit** – Deployment-validation reports older than 30 days were missing in EZ Commit. It's now available.<br>
-* **EZ Commit** – Malformed XML errors when committing permission-set files are resolved by refining the copy logic.<br>
-* **Branching Baseline** – UNKNOWN\_EXCEPTION errors during batch processing eliminated by removing the parent Workflow entry and explicitly adding the child Workflow metadata types (WorkflowTask, WorkflowFieldUpdate, WorkflowAlert, WorkflowFlowAutomation, WorkflowKnowledgePublish, WorkflowOutboundMessage, WorkflowRule, WorkflowSend) to metadatatypes.json.<br>
+* **EZ-Commit** – Deployment-validation reports older than 30 days were missing in EZ-Commit. They are now available.<br>
+* **EZ-Commit** – Malformed XML errors when committing permission-set files were resolved by refining the copy logic.<br>
+* **Branching Baseline** – UNKNOWN\_EXCEPTION errors during batch processing were eliminated by removing the parent Workflow entry and explicitly adding the child Workflow metadata types (WorkflowTask, WorkflowFieldUpdate, WorkflowAlert, WorkflowFlowAutomation, WorkflowKnowledgePublish, WorkflowOutboundMessage, WorkflowRule, WorkflowSend) to metadatatypes.json.<br>
 * **CI Jobs** – Object-level permissions in permission sets were unintentionally wiped during CI Job deployments. Back-end logic now preserves object permissions while propagating FLS changes.
 
 ***
@@ -575,9 +575,9 @@ Highlights: Stability and accuracy improvements across EZ Commit, Branching Base
 * **CI Jobs – Sharing Rules Not Deployed**\
   Resolved an issue where Sharing Rules were skipped during deployment when linked to custom objects from installed packages.<br>
 * **VS Code Plugin – File Diff Undefined Error**\
-  Fixed an undefined error in EZ Commit via VS Code when accessing file diffs post-commit. The file diff generation model is now available.<br>
+  Fixed an undefined error in EZ-Commit via VS Code when accessing file diffs post-commit. The file diff generation model is now available.<br>
 * **Destructive Changes – Entitlement Process Commit Fail**\
-  Addressed commit failures during the Entitlement Process, destructive changes by updating the logic for DX Repositories.<br>
+  Addressed commit failures for Entitlement Process destructive changes by updating the logic for DX repositories.<br>
 * **Deployment – Missing Permissions in Profile Deployments**\
   Corrected permission deployment for profiles with “Ignore Missing Visibility” enabled. This included handling for PushTopic permissions.<br>
 * **Audit Reports – Triggered Date Incorrect**\
@@ -627,9 +627,9 @@ This release delivers targeted improvements to Vlocity deployments, CI job proce
 
 #### Internal – Vlocity Calculation Matrix Fix
 
-**1. Issue: After a commit, comma-separated Calculation Matrix Components were not being correctly committed to the branch. Only the YAML file was pushed, and that too in an incorrect format.**
+**1. Issue: After a commit, comma-separated Calculation Matrix Components were not being correctly committed to the branch. Only the YAML file was pushed, and in an incorrect format.**
 
-**Fix:** Introduced logic to backup the Calculation Matrix member name, fetch the correct member, and update the YAML file accordingly. Now, the Calculation Matrix Components are committed as expected, supporting direct commits, commit labels, and release labels.
+**Fix:** Introduced logic to back up the Calculation Matrix member name, fetch the correct member, and update the YAML file accordingly. Now, the Calculation Matrix Components are committed as expected, supporting direct commits, commit labels, and release labels.
 
 * Vlocity Version Control Deployments (including release, commit label, and AutoRABIT build) now retrieve and deploy comma-separated Calculation Matrix Components accurately.
 * Vlocity Org-to-Org Deployments are verified and working correctly.
@@ -647,7 +647,7 @@ This release delivers targeted improvements to Vlocity deployments, CI job proce
 
 
 
-**3. Issue: During a sandbox refresh, the template failed because the Sandbox Access field was missing for the production. Salesforce updates now require explicit configuration of access levels during the refresh process.**
+**3. Issue: During a sandbox refresh, the template failed because the Sandbox Access field was missing for production. Salesforce updates now require explicit configuration of access levels during the refresh process.**
 
 **Fix:** Introduced a new Sandbox Access field to the environment provisioning template. Users can now define the appropriate access level, enabling complete control during sandbox refresh.
 
@@ -720,7 +720,7 @@ This release introduces support for **Salesforce API 64 (Summer ‘24)** and add
 
 **Issue:** Profiles with special characters in their names were not being retrieved properly. This was due to URL decoding and formatting that altered the original profile name, preventing matching and retrieval.
 
-**Fix:** Removed unnecessary decoding and now presents the profile name in the exact format received from Salesforce, ensuring such profiles are correctly processed.
+**Fix:** Removed unnecessary decoding. ARM now presents the profile name in the exact format received from Salesforce, ensuring such profiles are correctly processed.
 
 **Module:** Admin → Salesforce Settings → Profiles and Permissions
 
@@ -788,7 +788,7 @@ This release brings critical improvements and feature enhancements across multip
 
 **Issue:** During CI Job deployments involving Search and Substitute rules, changes were not being applied to the destination org, even though the deployment was marked successful.
 
-**Fix:** Provided Fix and also Extended support to apply substitution logic to the following metadata types:\
+**Fix:** Provided a fix and also extended support to apply substitution logic to the following metadata types:\
 AutoResponseRule, CustomLabel, CustomMetadata, CustomObject, CustomSite, Dashboard, DashboardFolderShare, Network, NamedCredential, PermissionSet, Portal, Queue, RemoteSiteSetting, Report, ReportFolderShare, SamlSsoConfig, SharingCriteriaRule, SharingOwnerRule, and Workflow.
 
 **Module:** Search and Substitute
@@ -807,12 +807,12 @@ AutoResponseRule, CustomLabel, CustomMetadata, CustomObject, CustomSite, Dashboa
 
 **Release date:** 24 August 2025
 
-Highlights: Fixes to EZ-Commit translations, webhook API token status, and rollback iterations.
+**Highlights**: Fixes to EZ-Commit translations, webhook API token status, and rollback iterations.
 
 #### Fixes
 
-1. **EZ Commit – Case Values Removed from CustomObjectTranslation**\
-   Resolved an issue where case values were being removed from the CustomObjectTranslation file when performing multiple EZ-Commits under Japanese language. The problem was caused by unmarshalling and marshalling logic comparing values incorrectly. The comparison logic has been updated to rely on additional fields to properly support translations for different languages.\
+1. **EZ-Commit – Case Values Removed from CustomObjectTranslation**\
+   Resolved an issue where case values were being removed from the CustomObjectTranslation file when performing multiple EZ-Commits in Japanese. The problem was caused by unmarshalling and marshalling logic comparing values incorrectly. The comparison logic has been updated to rely on additional fields to properly support translations for different languages.\
    (Support Case: 142756)
 2. **Webhooks – API Token Last Access Not Updating**\
    Fixed an issue where webhook API tokens continued to display “Never Accessed” even after recent runs triggered by CI jobs. The backend logic has been corrected to update and display the last access time accurately.\
@@ -955,7 +955,7 @@ Enhanced logic to correctly capture FLS changes by appending `Task` and `Event` 
 #### Deployment Abort Functionality
 
 **Issue:**\
-When performing a **Single Revision Deployment**, even after aborting it (a confirmation popup showing a successful cancellation), the deployment continued and was marked as successful.
+When performing a **Single Revision Deployment**, even after aborting it (with a confirmation popup showing a successful cancellation), the deployment continued and was marked as successful.
 
 **Fix:**\
 Fixed the abort logic within the deployment module to correctly halt execution and reflect the accurate status post-abortion.
@@ -963,7 +963,7 @@ Fixed the abort logic within the deployment module to correctly halt execution a
 #### Unlocked Managed Package CI Job Failure
 
 **Issue:**\
-Customer experienced failures when triggering a CI Job to **create and install an unlocked managed package** from a version control branch.
+A customer experienced failures when triggering a CI Job to **create and install an unlocked managed package** from a version control branch.
 
 **Fix:**\
 Improved JSON handling during CI Job execution, ensuring compatibility with both internal and customer-specific JSON structures. Now, even in case of exceptions during package creation, the system attempts fallback version creation instead of complete failure, similar to the existing SFDX module behavior.
@@ -971,10 +971,10 @@ Improved JSON handling during CI Job execution, ensuring compatibility with both
 #### Provar Upgrade Request
 
 **Request:**\
-Customer requested support for **Provar v25.2.1**
+A customer requested support for **Provar v25.2.1**.
 
 **Update:**\
-Support for Provar version 25.2.1 has been added to ensure compatibility with automated test execution workflows. This version will be available on a demand basis.
+Support for Provar version 25.2.1 has been added to ensure compatibility with automated test execution workflows. This version will be available on demand.
 
 ***
 
@@ -1013,13 +1013,13 @@ An error occurred when comparing profiles across 2 or 3 environments.
 **CI Job Fails When All Standard Value Sets Are Excluded**\
 CI Jobs failed to run if standard value sets were excluded from selection.
 
-* **Fix:** Job logic updated to handle scenarios where standard value sets are excluded.
+* **Fix:** Job logic was updated to handle scenarios where standard value sets are excluded.
 * **Impacted Module:** CI Jobs
 
 **Failure in Scheduled Apex Test Runs for Production Orgs**\
 Daily scheduled Apex test executions failed due to an issue handling multiple concurrent jobs.
 
-* **Fix:** Logic in `ApexTestClassesSchedulerJob` refined to support multiple scheduled jobs.
+* **Fix:** Logic in `ApexTestClassesSchedulerJob` was refined to support multiple scheduled jobs.
 * **Impacted Module:** Apex Test Scheduling
 
 **Text Change in Merge Screen UI**\
@@ -1127,7 +1127,7 @@ This release brings meaningful enhancements that improve reliability, accuracy, 
 
 **CustomObjectTranslation Handling in DX Repositories** Improved the EZ-Commit process to correctly handle CustomObjectTranslation metadata in DX repositories. Previously, some nodes were unintentionally removed, and unrelated changes like validation rules appeared in the compare changes section. The commit process now includes only selected components, matching the behavior of non-DX repositories. _Impacted Modules: EZ-Commit while selecting 'customobjecttranslation' \[DX/NonDX]._
 
-**Custom Settings Deployment in Environment Provisioning** Resolved an issue where custom settings were not being deployed through the Environment Provisioning module. Although no errors were shown on the history page, specified changes were not applied. This enhancement ensures that custom settings are now correctly deployed as part of the provisioning process. _Impacted Modules: Env Pro -> migrate custom settings._
+**Custom Settings Deployment in Environment Provisioning** Resolved an issue where custom settings were not being deployed through the Environment Provisioning module. Although no errors were shown on the history page, the specified changes were not applied. This enhancement ensures that custom settings are now correctly deployed as part of the provisioning process. _Impacted Modules: Env Pro -> migrate custom settings._
 
 **File Difference Display in Comparison Dialog** Fixed an issue where the comparison dialog box did not consistently display full file differences for all metadata types. Previously, the UI showed only a limited number of lines without offering a "Load More" option, while the downloaded file revealed additional differences. The "Load More" functionality has been restored, now loading up to 200 lines per click to ensure complete visibility of metadata changes. _Impacted Modules: Compare Metadata in Deployment Module._
 
@@ -1208,7 +1208,7 @@ This release introduces significant new capabilities and key enhancements across
 * **LWC API Check Support in CodeScan Analysis**\
   Files with `.js-meta.xml` suffixes are now included in the CodeScan analysis, enabling proper API checks on Lightning Web Components (LWC) from ARM. This ensures more accurate validation during the scan process. _Impacted Modules: ARM CodeScan integration._&#x20;
 * **Accurate File Name Display in Review Artifact**\
-  The Review Artifact UI now correctly updates the file name when switching files, ensuring clarity while reviewing changes. _Impacted Modules: EZ Commit -> Review-Artifact -> Edit In IDE -> File Names in editor view._&#x20;
+  The Review Artifact UI now correctly updates the file name when switching files, ensuring clarity while reviewing changes. _Impacted Modules: EZ-Commit -> Review-Artifact -> Edit In IDE -> File Names in editor view._&#x20;
 * **Commit Revisions Sorted by Committed Timestamp**\
   Commit revisions in the Commit module are now displayed based on the committed timestamp, aligning with GitHub's behavior. Previously, revisions were shown using the author timestamp, causing confusion. The backend logic has been updated to ensure commits are sorted and displayed consistently. _Impacted Modules: New Deployment, New CI Jobs, New Merge, VC Repositories, Release Labels._&#x20;
 * **Support for Special Characters and Extended Name Lengths in User Profiles**\
@@ -1290,7 +1290,7 @@ The ARM Release 25.1.0 introduces key upgrades, new features, and critical fixes
 
 * **Clearer Error Messages:** Improved UI messages provide more precise and actionable feedback, making troubleshooting easier.
 * **Tag Deployment Fix:** Previously, deploying a tag would always result in the same changes, even when those changes were not present in the specified tag or branch. Tags now deploy the correct updates as expected. _Impacted Modules: Custom Deployments._&#x20;
-* **Flow Access & LoginFlows Retrieval:** Users can now retrieve and compare Flow Access and LoginFlows seamlessly. Previously, LoginFlows were not visible during change comparisons. _Impacted Modules: EZ-Commit with validate deploy, Merge with validate deploy , Profile duplicates._&#x20;
+* **Flow Access & LoginFlows Retrieval:** Users can now retrieve and compare Flow Access and LoginFlows seamlessly. Previously, LoginFlows were not visible during change comparisons. _Impacted Modules: EZ-Commit with validate deploy, Merge with validate deploy, Profile duplicates._&#x20;
 * **EZ-Merge Report Accuracy:** The EZ-Merge report CSV now includes missing details, such as dates and L1/L2 review statuses, improving tracking and transparency. _Impacted Modules: Weekly Report, EZ-Merge report._&#x20;
 * **CI Job Stability:** Resolved issues causing CI job failures and deployment errors for AccelQ tests. Test results now display the correct status and test counts in the Test Summary Report. &#x49;_&#x6D;pacted Modules: AccelQ CI Jobs._
 * **Deployment Rules Visibility:** Deployment rules are now consistently displayed in the Deployment Submit popup window across all deployment types. _Impacted Modules: Custom Deployments._

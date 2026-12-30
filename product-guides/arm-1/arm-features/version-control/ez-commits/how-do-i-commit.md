@@ -20,7 +20,7 @@ The **New EZ-Commit** screen is best viewed when the zoom setting is set to **80
 
     <figure><img src="../../../../../.gitbook/assets/ezcommit-13-new-commit-form.png" alt=""><figcaption></figcaption></figure>
 
-_**\*\*\*\*\*The branch creation process in ARM has been enhanced to improve responsiveness by creating the branch instantly using the GitHub API when the user initiates the action. This allows users to access and start working on the branch immediately without any delay. The required registration process is handled asynchronously in the background, ensuring a seamless experience without impacting performance or existing repository integrity.**_
+_**The branch creation process in ARM has been enhanced to improve responsiveness by creating the branch instantly using the GitHub API when the user initiates the action. This allows users to access and start working on the branch immediately without any delay. The required registration process is handled asynchronously in the background, ensuring a seamless experience without impacting performance or existing repository integrity.**_
 
 _**Note: This optimized flow is applicable only when GitHub Pull Request functionality is enabled for the repository; otherwise, the system will fall back to the existing branch creation process.**_
 
@@ -34,12 +34,12 @@ _**Note: This optimized flow is applicable only when GitHub Pull Request functio
 {% endhint %}
 
 7. Under the **`Fetch changes`** tab, select how the components are to be fetched from the above-selected source org.<br>
-   * **`Metadata Components:`** When selected, this retrieves all the metadata components available in the source Salesforce Org. Different ways to fetch the [**`Metadata Components`**](https://www.autorabit.com/blog/7-salesforce-security-concerns-relating-to-metadata/)are:
-     1.  **`Auto Draft:`** This brings all the changes the author has made in the Salesforce org that is not yet committed to the Version Control (ARM does the calculation by using the last modified date in the Salesforce Org and comparing it against the last commit date to Version Control branch).<br>
+   * **`Metadata Components:`** When selected, this retrieves all the metadata components available in the source Salesforce Org. Different ways to fetch the [**`Metadata Components`**](https://www.autorabit.com/blog/7-salesforce-security-concerns-relating-to-metadata/) are:
+     1.  **`Auto Draft:`** This brings all the changes the author has made in the Salesforce org that have not yet been committed to Version Control (ARM does the calculation by using the last modified date in the Salesforce Org and comparing it against the last commit date to Version Control branch).<br>
 
          <figure><img src="../../../../../.gitbook/assets/image (2450).png" alt=""><figcaption></figcaption></figure>
      2. **`Select Manually:`** Choose the metadata components individually to be committed to the destination branch.
-     3. **Detect Changes:** When enabled, compares the source(Org) and destination branches and displays component change status (A–Added, M–Modified, D–Deleted); when disabled, metadata components are loaded directly from the Salesforce org without change analysis for faster performance in large orgs
+     3. **Detect Changes:** When enabled, compares the source (Org) and destination branches and displays component change status (A–Added, M–Modified, D–Deleted); when disabled, metadata components are loaded directly from the Salesforce org without change analysis for faster performance in large orgs.
      4. **`Package Manifest:`** A package .xml file controls which metadata types and members are retrieved and deployed from the source org to the destination org. This type of file is also known as the project manifest. This control file allows you to initiate a commit process without manually selecting individual metadata components.
 
 {% hint style="info" %}
@@ -59,11 +59,11 @@ Use **Auto Draft** when you want ARM to identify metadata changes from the Sales
 
 Use **Select Manually** when you already know which metadata components need to be committed. This path avoids the full Auto Draft analysis and allows you to choose the required components directly.
 
-**Detect Changes:** When enabled, compares the source and destination branches and displays component change status (A–Added, M–Modified, D–Deleted); when disabled, metadata components are loaded directly from the Salesforce org without change analysis for faster performance in large orgs
+**Detect Changes:** When enabled, compares the source and destination branches and displays component change status (A–Added, M–Modified, D–Deleted); when disabled, metadata components are loaded directly from the Salesforce org without change analysis for faster performance in large orgs.
 
 For large Salesforce orgs, Auto Draft can take longer because ARM must evaluate a larger metadata set. If the developer already knows the target components, Select Manually is the recommended and faster workflow.
 
-*   **`Re-use Previous Validated Commit Label:`** If you placed changes related to a user story or task, etc., under a specific commit label, you can choose the same in this field. The main advantage of creating a commit label is to reuse the labels and perform multiple commits under a given label.<br>
+*   **`Re-use Previous Validated Commit Label:`** If you placed changes related to a user story or task under a specific commit label, you can choose the same in this field. The main advantage of creating a commit label is to reuse the labels and perform multiple commits under a given label.<br>
 
     <figure><img src="../../../../../.gitbook/assets/image (2451).png" alt=""><figcaption></figcaption></figure>
 * **`Vlocity Components:`** This option exports Vlocity data packs from a Salesforce org through a YAML manifest describing your project and committing the same to a VCS. The primary goal is to enable [Continuous Integration](https://www.autorabit.com/ebooks/how-banks-benefit-from-continuous-integration-and-delivery/) for Vlocity metadata through source control.
@@ -103,7 +103,7 @@ If you check the **Review Artifact** box and choose only commit options for Prof
       <figure><img src="../../../../../.gitbook/assets/image (2454).png" alt="" width="563"><figcaption></figcaption></figure>
 * Under the **`Post Commit`** section, you can invoke certain processes after the commit is completed.
   1. **`Create/Append Revision to existing Label`**
-     * **`Commit Label:`** Commit Label helps to label a commit. For example, for changes related to a user story or task, etc., under a specific label, you can reuse the labels and perform multiple commits under a given label. Select the label from the dropdown or create a new one by clicking the + icon.
+     * **`Commit Label:`** Commit Label helps to label a commit. For example, you can place changes related to a user story or task under a specific label, then reuse the label for multiple commits. Select the label from the dropdown or create a new one by clicking the + icon.
      *   **`Release Label:`** A Release Label is created by grouping multiple EZ-Commit labels as a singular release label.<br>
 
          <figure><img src="../../../../../.gitbook/assets/image (2455).png" alt="" width="563"><figcaption></figcaption></figure>
@@ -136,7 +136,7 @@ The next screen is displayed based on your commit process selection (prevalidate
 ARM allows performing a validation deployment before actually committing the changes.
 
 1. Under the **`Validation Report`** section, you can:
-   1. **`Generate Diff Report at current Head:`**&#x53;elect this option to auto-generate a code difference report upon commit completion.Important Note:In some scenarios, this option is selected by default. This usually occurs if you set the criteria for the commit process globally, which enables you to generate a Diff Report by default. Your commit criteria are under the **`Settings > Admin settings > Commit Validation - Approval Settings`** section. However, remember that once the criteria is set, the commit is automatically rejected if you deselect the **`Generate Diff Report`** checkbox.
+   1. **`Generate Diff Report at current Head:`**&#x53;elect this option to auto-generate a code difference report upon commit completion. Important Note: In some scenarios, this option is selected by default. This usually occurs if you set the criteria for the commit process globally, which enables you to generate a Diff Report by default. Your commit criteria are under the **`Settings > Admin settings > Commit Validation - Approval Settings`** section. However, remember that once the criteria is set, the commit is automatically rejected if you deselect the **`Generate Diff Report`** checkbox.
    2. **`Run Static Code Analysis:`** You can initiate a [Static Code Analysis tool](https://www.autorabit.com/products/codescan/) to identify potential software quality issues before the code moves to production. Like **`Generate Diff Report at current HEAD`**, this option is auto-selected by default if the criteria are set globally (under the **`Settings > Admin settings > Commit Validation - Approval Settings`** section).
       * For _ApexPMD_, _Checkmarx_, _CodeScan_, and _SonarQube_: ARM allows you to set the criteria for running the SCA tool, whether to run on all supported metadata types from the full source or to run on the newly added components:
         * **All Supported Metadata Types:** This option executes a comprehensive security analysis across all selected metadata components, irrespective of their creation or modification timestamps. This approach is recommended for complete security audits.
@@ -208,8 +208,8 @@ Directly commit to your Version Control System without extra validations. Differ
 3. **`Commit Options For PermissionSets:`**&#x54;his option allows you to choose to commit settings for a permission set operation.
    * **`Commit Access Settings for selected metadata (PermissionSets Only):`** Commits the permissions of the metadata members for permission sets metadata you have worked on or modified.
 4. **`Remove IP Ranges:`** This removes the IP range from your profile/permissionsets when committing them.
-5. **`Remove User Permissions:`** This removes the user permissions from your profile or permissionsets when committing them. By default, it applies to profiles and not permissionsets.Important Point to Note:
-   * The **`Remove User Permissions`** checkbox appears the profile and permissionsets files are selected for commit.
+5. **`Remove User Permissions:`** This removes the user permissions from your profile or permissionsets when committing them. By default, it applies to profiles and not permissionsets. Important Point to Note:
+   * The **`Remove User Permissions`** checkbox appears if the profile and permissionsets files are selected for commit.
    * By default, **`Remove User Permissions`** only applies to profiles, not permissionsets.
    * If you choose the **`Commit Options for PermissionSet`** option, the **`Remove User Permissions`** checkbox will be accessible.
    * If you check the **`Remove User Permissions`** checkbox without selecting the **`Commit Options for PermissionSets`** checkbox, the Remove User Permissions will only apply to profiles, not permissionsets.
@@ -270,7 +270,7 @@ To avoid this, contact your admin to select the **Skip Mappings** checkbox under
 
 ### How can I commit restricted 'Profile User Permissions'? <a href="#how-can-i-commit-restricted-profile-user-permissions" id="how-can-i-commit-restricted-profile-user-permissions"></a>
 
-CommentShare feedback on the editorDue to limitations from Salesforce, **User Permissions** set to **`False`** cannot be retrieved via **Metadata API** call. Hence, those changes are not displayed under the **File Diff** report in **EZ-Commit** for **Profiles**. This is an expected behavior.\
+Due to limitations from Salesforce, **User Permissions** set to **`False`** cannot be retrieved via **Metadata API** call. Hence, those changes are not displayed under the **File Diff** report in **EZ-Commit** for **Profiles**. This is an expected behavior.\
 For more information on the Profile Metadata, click [here](https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_profile.htm?q=profile).
 
 <img src="https://cdn.document360.io/8711f4e7-c040-4616-aac9-d947f87e4619/Images/Documentation/image-AFEGV45F.png" alt="" data-size="original">

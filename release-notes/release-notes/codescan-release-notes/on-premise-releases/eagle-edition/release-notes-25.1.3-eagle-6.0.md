@@ -149,7 +149,7 @@ Sanitize input to avoid possible resource injection. Data Flow Trace : {Class.me
 
 Example:
 
-Sanitize input to avoid possible resource injection. Data Flow Trace : APIVersionsRetiredTrigger.processOldAPIVersionReferences: line 88 --> APIVersionsRetiredTrigger.processOldAPIVersionReferences: line 92Top of Form
+Sanitize input to avoid possible resource injection. Data Flow Trace : APIVersionsRetiredTrigger.processOldAPIVersionReferences: line 88 --> APIVersionsRetiredTrigger.processOldAPIVersionReferences: line 92
 
 **Code Example:**
 
@@ -213,7 +213,7 @@ Providing contextual information about where and how SOQL queries are invoked wi
 
 **Value/Purpose:**
 
-Enhances readability and educational value of performance warnings by showing contextual flow, helping developers refactor code more efficiently. Top of Form
+Enhances readability and educational value of performance warnings by showing contextual flow, helping developers refactor code more efficiently.
 
 Update the issue description for the sf:ServerSideRequestForgery rule to include data flow information once tracking is implemented.
 
@@ -267,7 +267,7 @@ CALL (CaseProcessor.processCase: line 11) -->
 
 LOOP (CaseProcessor.processAllCases: line 6)
 
-Executed the Above scenario and validated the rule description was updated as expected.
+Executed the above scenario and validated the rule description was updated as expected.
 
 * Verified the updated behavior of the sf:AvoidSoqlInLoops rule.
 * Multi-hop scenarios (loop → method → method → SOQL) correctly show the full Data Flow Trace with SOQL → CALL → LOOP.
@@ -411,7 +411,7 @@ Example:
 
 ![](https://internal-kb.autorabit.com/~gitbook/image?url=https%3A%2F%2F3078893355-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FsVI1KPpGaAiGiskLR12x%252Fuploads%252FNaUaCdibOr99gGX5pLTA%252Fimage.png%3Falt%3Dmedia%26token%3De9253ae6-c4b9-4149-b535-fc878d34c0bc\&width=768\&dpr=4\&quality=100\&sign=35b71da9\&sv=2)
 
-Verified these rules updated by confirming that users are able to see the updated description and the example.<br>
+Verified these rule updates by confirming that users are able to see the updated description and the example.<br>
 
 <figure><img src="../../../../../.gitbook/assets/image (2575).png" alt=""><figcaption></figcaption></figure>
 
@@ -451,7 +451,7 @@ We have updated the rule description for the rule "CodeScan Other Rules" rule ke
 
 This rule detects ESLint rule references written in code comments that are not currently recognized by the plugin. It helps identify placeholder or upcoming rules that may be added in future updates.
 
-We have verified the Rule Description Updates on “CodeScan Other Rules (cs-vf:unknown and cs-js:unknown) and confirmed that users are able to see the updated descriptions.
+We have verified the Rule Description Updates on “CodeScan Other Rules” (cs-vf:unknown and cs-js:unknown) and confirmed that users are able to see the updated descriptions.
 
 <figure><img src="../../../../../.gitbook/assets/image (1953).png" alt=""><figcaption></figcaption></figure>
 
@@ -467,7 +467,7 @@ The new parameter is “allowedTriggerFrameworks”
 
 Description: A comma separated list of Trigger frameworks to allow. Violations will still be reported if complex logic is present within the allowed parameters.
 
-For more information, please review an overview of triggerframeworks: [https://www.saasguru.co/salesforce-trigger-frameworks-guide/?srsltid=AfmBOopNA\_BxSsI\_tjZ1EGP3n59fi-\_TW5Q-TQaoFFv1tIIYKZEyDJ5f](https://www.saasguru.co/salesforce-trigger-frameworks-guide/?srsltid=AfmBOopNA_BxSsI_tjZ1EGP3n59fi-_TW5Q-TQaoFFv1tIIYKZEyDJ5f)
+For more information, please review an overview of trigger frameworks: [https://www.saasguru.co/salesforce-trigger-frameworks-guide/?srsltid=AfmBOopNA\_BxSsI\_tjZ1EGP3n59fi-\_TW5Q-TQaoFFv1tIIYKZEyDJ5f](https://www.saasguru.co/salesforce-trigger-frameworks-guide/?srsltid=AfmBOopNA_BxSsI_tjZ1EGP3n59fi-_TW5Q-TQaoFFv1tIIYKZEyDJ5f)
 
 Details of the new parameter:
 
@@ -490,7 +490,7 @@ However, if Trigger.is… appears inside a for loop, it’s still a Violation.\
 3\. If a method is added to the rule parameter (allow-list) (e.g., checkPermission), then an if using it → No Violation.\
 But: for, while, do-while, SOQL, DML → always Violation (allow-list does not suppress these).
 
-But: for, while, do-while, SOQL, DML → always Violation (allow-list does not suppress these).
+
 
 <figure><img src="../../../../../.gitbook/assets/image (4391).png" alt=""><figcaption></figcaption></figure>
 
@@ -505,7 +505,7 @@ During our routine testing of our rules, we noted that this rule is outdated, as
 **Fix:**\
 Updated the rule logic to support detection of @IsTest annotation on test classes, ensuring compliance with current Apex best practices
 
-Verified the enhanced rule logic in “Use Annotation on Test Class” via on the the below scenarios
+Verified the enhanced rule logic in “Use Annotation on Test Class” via the below scenarios:
 
 1. A non-test class or Utility class without test methods → Verified: No violation raised.
 2. @IsTest annotated class with test methods (@IsTest and/or testMethod) → Verified: No violation raised.
@@ -654,7 +654,7 @@ The current xpath for this rule is:
 
 //Document//Element\[@Name='confirmationtokenrequired']\[Text\[@Image='false']]
 
-We recognize that this will not work as expected, as the confirmation token is actually in the metadata of the page and the tag is in camel-case (confirmationTokenRequired)\\
+We recognize that this will not work as expected, as the confirmation token is actually in the metadata of the page and the tag is in camel-case (confirmationTokenRequired).
 
 The logic was updated to:
 
@@ -667,9 +667,9 @@ With this enhancement, the rule will:
 
 Verified the below scenarios and confirmed that the updated rule logic is working as expected.
 
-_“vf:RequireConfirmationToken” getting triggered only_ when the corresponding meta.xml has false for ConfirmationToken tag .
+_“vf:RequireConfirmationToken” getting triggered only_ when the corresponding meta.xml has false for ConfirmationToken tag.
 
-* Verified the rule behavior using by uploading only page file and then with corresponding meta.xml file with true and meta.xml file with false.
+* Verified the rule behavior by uploading only the page file and then with corresponding meta.xml file with true and meta.xml file with false.
 
 <figure><img src="../../../../../.gitbook/assets/image (2577).png" alt=""><figcaption></figcaption></figure>
 
@@ -681,7 +681,7 @@ _“vf:RequireConfirmationToken” getting triggered only_ when the correspondin
 
 Some customers have reported that this rule throws out of bounds exceptions. Upon investigation, we determined that this is caused by an empty switch statement, which manifests as a parser error when this class is added in Salesforce.
 
-The aim of fix is to make sure that the CodeScan parser sees empty switch statements as syntax errors.
+The aim of this fix is to make sure that the CodeScan parser sees empty switch statements as syntax errors.
 
 Verified that the below scenarios are working as expected.
 

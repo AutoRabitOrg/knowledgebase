@@ -19,7 +19,7 @@
 
 ### Obtaining Your Access Token <a href="#obtaining-your-access-token" id="obtaining-your-access-token"></a>
 
-To interact with API, you need to have a unique, personal access token. This will be used to authenticate yourself within the API. Please contact the AutoRABIT Team to update the following properties in the **config** file once the API token gets generated:
+To interact with the API, you need to have a unique, personal access token. This will be used to authenticate yourself within the API. Please contact the AutoRABIT Team to update the following properties in the **config** file once the API token gets generated:
 
 `/home/ubuntu/.rabit/auditlogs/auditConfig.json`
 
@@ -130,7 +130,7 @@ The response will contain the audit logs based on the specified parameters.
 * If only the `startTime` is provided, logs are retrieved up to the current day.
 * The date range (from `startTime` to `endTime` or the current day) must be within 90 days.
 * The downloaded logs are provided in a ZIP file.
-* • Audit events are only written when the organization audit setting and CEF logging are enabled. These controls are not currently exposed in the ARM product UI.
+* Audit events are only written when the organization audit setting and CEF logging are enabled. These controls are not currently exposed in the ARM product UI.
 
 #### Example Download Request
 

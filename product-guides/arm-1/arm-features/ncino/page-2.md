@@ -31,7 +31,7 @@ The Compare and Selective Deployment functionality in nCino enables users to per
 
 **Feature Deployment – Template & Version Control**
 
-1.  Click on "Create Feature Dployment" to initate the featre deployment creatio
+1.  Click on "Create Feature Dployment" to start creating the feature deployment.
 
     <figure><img src="../../../../.gitbook/assets/image (4794).png" alt=""><figcaption></figcaption></figure>
 2.  Select **“Template”** or **“Version Control”** to reveal the **Retrieve Dataset** option.
@@ -43,7 +43,7 @@ The Compare and Selective Deployment functionality in nCino enables users to per
 **Feature Deployment – Using Salesforce Org**
 
 1. Select **Template Using Salesforce Org** or **VC Using Salesforce Org** to see **Create Dataset**.
-2.  Refer the "[Feature Deployment](https://knowledgebase.autorabit.com/product-guides/arm/arm-features/ncino/feature-deployment)" section for the creation of a feature deployment.
+2.  Refer to the "[Feature Deployment](https://knowledgebase.autorabit.com/product-guides/arm/arm-features/ncino/feature-deployment)" section for the creation of a feature deployment.
 
     <figure><img src="../../../../.gitbook/assets/Compare - 1.2.png" alt=""><figcaption></figcaption></figure>
 3. Click **Retrieve Dataset** to start a comparison.

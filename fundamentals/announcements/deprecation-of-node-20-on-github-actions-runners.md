@@ -31,14 +31,14 @@ If you run your GitHub Actions workflows on custom (self-hosted) runners rather 
 
 #### Runtime Configuration Option
 
-GitHub provides an environmental variable to help you manage the transition on your own timeline. This is optional — updating your Action versions as described above is the recommended path.
+GitHub provides an environment variable to help you manage the transition on your own timeline. This is optional — updating your Action versions as described above is the recommended path.
 
 **To temporarily continue on Node 20:**&#x20;
 
 Once Node 24 becomes the default, you can temporarily opt out by setting `ACTIONS_ALLOW_USE_UNSECURE_NODE_VERSION=true`&#x20;
 
 {% hint style="info" %}
-Please note that this is a temporary measure until Node 20 full removal.&#x20;
+Please note that this is a temporary measure until Node 20 is fully removed.&#x20;
 {% endhint %}
 
 #### Need Help?

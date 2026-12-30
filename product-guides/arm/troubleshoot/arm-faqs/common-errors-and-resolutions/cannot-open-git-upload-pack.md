@@ -11,4 +11,4 @@ Users may encounter this error message when trying to register the Bitbucket rep
 To resolve this issue:
 
 * Try recreating a new credential and updating the credentials under the **Admin > Credential** section.
-* Re-register your bitbucket repository in ARM.
+* Re-register your Bitbucket repository in ARM.

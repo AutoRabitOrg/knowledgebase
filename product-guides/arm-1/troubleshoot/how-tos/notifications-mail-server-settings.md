@@ -20,7 +20,7 @@ To set up a mail client, it’s necessary to configure the server that will take
 
 <figure><img src="../../../../.gitbook/assets/image (1764).png" alt="" width="536"><figcaption></figcaption></figure>
 
-Fill in the required details as listed below (mandatory fields are marked with an asterisk (\*) mark.
+Fill in the required details as listed below (mandatory fields are marked with an asterisk (\*)).
 
 1. **Host Name:** Your incoming mail server name. _Ex- smtp.office365.com_
 2. **Port:** The port number your incoming mail server uses. _Ex- Port 25_
@@ -40,7 +40,7 @@ You won't be able to switch back to the default AutoRABIT mail preferences once 
 
 #### Send a Test Mail <a href="#send-a-test-mail" id="send-a-test-mail"></a>
 
-Before using your customized email style, be sure to preview it once to be sure everything is displaying correctly. Simply enter your email address in the **Recipient** field and click on the **Test** button to receive a test mail notification. Sample email notification attached.
+Before using your customized email style, preview it once to make sure everything is displaying correctly. Simply enter your email address in the **Recipient** field and click on the **Test** button to receive a test mail notification. Sample email notification attached.
 
 <figure><img src="../../../../.gitbook/assets/image (1766).png" alt=""><figcaption></figcaption></figure>
 

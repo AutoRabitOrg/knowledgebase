@@ -11,7 +11,7 @@ After completing this unit, you'll be able to:
 
 ### Get Started with CodeScan IntelliJ plugin <a href="#get-started-with-codescan-intellij-plugin" id="get-started-with-codescan-intellij-plugin"></a>
 
-The [CodeScan IntelliJ plugin](https://www.codescan.io/products/editor-plugins/) provides on-the-fly feedback to developers on bugs and quality issues. It is a fully-integrated user experience in the IntelliJ IDE.
+The [CodeScan IntelliJ plugin](https://www.codescan.io/products/editor-plugins/) provides on-the-fly feedback to developers on bugs and quality issues. It is a fully integrated user experience in the IntelliJ IDE.
 
 The plugin is derived from [SonarLint™](https://www.sonarlint.org/).
 
@@ -43,14 +43,14 @@ Make sure you have the following:
 
 ### Configuration Of CodeScan Plugin in IntelliJ <a href="#configuration-of-codescan-plugin-in-intellij" id="configuration-of-codescan-plugin-in-intellij"></a>
 
-After successfully restarting the IntelliJ platform, you will require to configure the CodeScan plugin inside IntelliJ IDEA app.
+After successfully restarting the IntelliJ platform, you will need to configure the CodeScan plugin inside the IntelliJ IDEA app.
 
 1. In the IntelliJ IDEA app, go to **`Settings`** (**`Preferences`** on Mac).
 
 <figure><img src="../../../../.gitbook/assets/image (4114).png" alt=""><figcaption></figcaption></figure>
 
 2. Select or double click on **`Tools`** and choose **`CodeScan`** in the dropdown.
-3. You will see another **`Settings`** tab under which you can see the (**+**) icon, click on it.
+3. You will see another **`Settings`** tab under which you can see the (**+**) icon. Click on it.
 
 <figure><img src="../../../../.gitbook/assets/image (4115).png" alt="" width="563"><figcaption></figcaption></figure>
 
@@ -82,9 +82,9 @@ After successfully restarting the IntelliJ platform, you will require to configu
 
 <figure><img src="../../../../.gitbook/assets/image (4118).png" alt="" width="563"><figcaption></figcaption></figure>
 
-3. Select the **`Connection`** under the **`Project binding`** that you have just setup or choose from the existing one and the project you want to bind and analyze.
+3. Select the **`Connection`** under the **`Project binding`** that you have just set up or choose from the existing one and the project you want to bind and analyze.
 4. Click on **`Apply`**, for the changes to take effect.
-5. You will now be able to see the errors under the CodeScan window at the bottom in the IDE if there are any, automatically, for the file which is open.
+5. If there are any errors in the open file, they appear automatically in the CodeScan window at the bottom of the IDE.
 6. If the errors don't show up immediately, reopen the **file** and you will be able to see the changes.
 
 <figure><img src="../../../../.gitbook/assets/image (4119).png" alt="" width="563"><figcaption></figcaption></figure>
@@ -93,7 +93,7 @@ After successfully restarting the IntelliJ platform, you will require to configu
 
 #### CodeScan Project binding updates gets failed <a href="#codescan-project-binding-updates-gets-failed" id="codescan-project-binding-updates-gets-failed"></a>
 
-If the CodeScan update binding is getting failed, try disabling the VPN and antivirus, then try updating the binding again.
+If the CodeScan binding update fails, try disabling the VPN and antivirus, then try updating the binding again.
 
 **If the binding successfully updates,** the error occurred due to antivirus blocking CodeScan. Add CodeScan to the list of allowed sites for the antivirus in use.
 

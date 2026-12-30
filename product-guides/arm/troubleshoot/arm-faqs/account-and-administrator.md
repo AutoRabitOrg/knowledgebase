@@ -24,11 +24,11 @@ Now you will be able to view your org-related tickets here.
 
 If you're having trouble logging into your AutoRABIT account, here are some things you can try.
 
-1. **The account is not created**: Please check with AutoRABIT admin for creating a new account
+1. **The account is not created**: Please check with the AutoRABIT admin about creating a new account
 2. **The User ID and Password supplied to access the AutoRABIT account were incorrect or invalid**: Try resetting the password by following the instructions [here](https://knowledgebase.autorabit.com/product-guides/arm/arm-administration/user-management/reset-account-password).
 3. **Check if your account subscription has expired or your account is disabled**: If your AutoRABIT account has been disabled, you'll see a message saying your account is disabled when you try to log in.
 4. If you get the following error **“getAttribute: Session already invalidated"**, try clearing your browser cache.
-5. **Restriction of your IP address**: Verify with your network team internally and verify if there are any issues or restrictions for your IP address from the network side.
+5. **Restriction of your IP address**: Verify with your network team internally whether there are any issues or restrictions for your IP address from the network side.
 6. If nothing works out, please reach out to us by raising a [Support Ticket](https://support.autorabit.com/portal/en/home)
 
 ### ()Why did I not receive the email to reset my account password? <a href="#not-receiving-email-to-reset-your-account-password" id="not-receiving-email-to-reset-your-account-password"></a>
@@ -64,7 +64,7 @@ If the user is on a proxy-enabled server and receives an error such as **"Userna
 
 ### ()How will I track all the support tickets that I have created in ARM? <a href="#how-will-i-track-all-the-support-tickets-that-i-have-created-in-arm" id="how-will-i-track-all-the-support-tickets-that-i-have-created-in-arm"></a>
 
-View all your support tickets via **Quick Links > Help Center** from the ARM application which redirects to the Support portal page where you can see the list of open cases created by you or by your team.
+View all your support tickets via **Quick Links > Help Center** from the ARM application, which redirects to the Support Portal page, where you can see the list of open cases created by you or by your team.
 
 ### ()Which version of TLS does ARM run? <a href="#which-version-of-tls-does-arm-run" id="which-version-of-tls-does-arm-run"></a>
 
@@ -97,7 +97,7 @@ ARM works best in the two most recent versions of these browsers:
 
 1. Try logging in to your account using Chrome incognito mode.
 2. Clear the Chrome browser cache.
-3. If cleaning the cache does not help, try a different browser (Firefox) and see if the problem persists.
+3. If clearing the cache does not help, try a different browser (Firefox) and see if the problem persists.
 4. If the problem is solely with Chrome, reinstall it.
 
 ### ()Given the shift in IP ranges, is it possible to migrate from one AutoRABIT instance to another? <a href="#given-the-shift-in-ip-ranges-is-it-possible-to-migrate-from-one-autoabit-instance-to-another" id="given-the-shift-in-ip-ranges-is-it-possible-to-migrate-from-one-autoabit-instance-to-another"></a>
@@ -175,7 +175,7 @@ Once the GitHub cloud account is created, you should be able to set it up with A
 
 ### Why can't we see the Diff when a Commit is created, but we can see a Diff during the process of Commit? <a href="#we-can-see-the-diff-when-a-commit-is-created-but-can-we-see-a-diff-during-the-process-of-commit" id="we-can-see-the-diff-when-a-commit-is-created-but-can-we-see-a-diff-during-the-process-of-commit"></a>
 
-Using the **Compare Changes** option, you can file the **Diff** before performing a Commit.
+Using the **Compare Changes** option, you can view the **Diff** before performing a Commit.
 
 ### Why is the Branching Baseline job status in ARM showing as hanged for more than 24 hours? <a href="#i-am-trying-to-run-the-branching-baseline-job-in-arm-why-is-the-job-status-showing-as-hanged-for-mor" id="i-am-trying-to-run-the-branching-baseline-job-in-arm-why-is-the-job-status-showing-as-hanged-for-mor"></a>
 

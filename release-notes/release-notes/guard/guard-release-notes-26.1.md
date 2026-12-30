@@ -245,7 +245,7 @@ What’s changed:&#x20;
 
 Customer Action Required:&#x20;
 
-* When adding new Salesforce orgs via External Connected Apps, the following to be provided:&#x20;
+* When adding new Salesforce orgs via External Connected Apps, provide the following:&#x20;
 * Client ID&#x20;
 * Client Secret&#x20;
 
@@ -274,7 +274,7 @@ Fixed an intermittent issue that caused a “Session Token Expired” error when
 
 #### Permission Explorer Stuck on Org Switch
 
-Resolved loading issue when switching orgs with multiple permissions selected. Org switching complete successfully now (where applicable)&#x20;
+Resolved a loading issue when switching orgs with multiple permissions selected. Org switching now completes successfully (where applicable).&#x20;
 
 #### Invalid ZIP when no Records found
 
@@ -380,7 +380,7 @@ Guard now goes beyond metadata analysis and can scan field data to identify sens
 
 Sensitive data often resides in free-text or unstructured fields, such as comments or notes. With Deep Data Scanning, Guard can now detect regulated data patterns (such as emails, phone numbers, or other sensitive content) directly within field values.
 
-Note: Deep Data Scanning is disabled by default and can only be enabled when explicitly allowing it.
+Note: Deep Data Scanning is disabled by default and can only be enabled when you explicitly allow it.
 
 Key capabilities include:
 

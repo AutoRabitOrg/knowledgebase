@@ -10,7 +10,7 @@ To run the code analysis manually using our CodeScan Plugin and Salesforce CLI, 
 * **Java 17**
 * **Node.js 20**
 
-1. To install the **CodeScan SFDX plugin, follow these steps**:
+1. To install the **CodeScan SFDX plugin**, follow these steps:
    * Use **`sfdx plugins:install sfdx-codescan-plugin`**.
    * You'll be prompted that Salesforce does not sign this plugin; type **Y** to continue.
    * Check the installation using sfdx plugins.

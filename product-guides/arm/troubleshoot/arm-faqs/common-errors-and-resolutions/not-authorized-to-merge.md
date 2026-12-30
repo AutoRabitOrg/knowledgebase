@@ -8,4 +8,4 @@ This error message occurs when performing a merge when credentials are not prope
 2. In ARM, go to **Admin > Credential** and create a new credential.
 3. Re-test the connection after mapping the credential to your version control branch (in the _**Profile**_ section).
 
-If the test connection for the mapped repository and branch fails, we recommend upgrading your password and altering the credential in the credential section, then retrying the connection.
+If the test connection for the mapped repository and branch fails, we recommend updating your password and altering the credential in the credential section, then retrying the connection.

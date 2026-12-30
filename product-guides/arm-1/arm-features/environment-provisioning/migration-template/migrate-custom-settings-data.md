@@ -5,14 +5,14 @@ When migrating a large number of Custom Settings from one sandbox to another and
 To migrate custom settings data from one Salesforce Org to another, follow the steps below:
 
 1. In the **Create Migration Template** screen, select the checkbox: **Migrate Custom Setting Data.**
-2. Give a Name to the **template** and as well as add a **short description**. Choose the **source Salesforce Org** from the dropdown menu and then click on **Select Objects**.
+2. Give the **template** a name and add a **short description**. Choose the **source Salesforce Org** from the dropdown menu and then click on **Select Objects**.
 3.  On the next screen, choose the required objects fields from the list of objects available in the source org. Use the quick search option to further filter the options.<br>
 
     <figure><img src="../../../../../.gitbook/assets/image (2672).png" alt=""><figcaption></figcaption></figure>
 
     <figure><img src="../../../../../.gitbook/assets/image (2673).png" alt=""><figcaption></figcaption></figure>
 4. Next, click on the **Fetch Fields** button.
-5. The next screen will fetch the fields available in the selected objects. The non-customizable objects will remain un-highlighted and you won’t be able to select that object.
+5. The next screen will fetch the fields available in the selected objects. The non-customizable objects will remain un-highlighted and you won’t be able to select those objects.
 6. Click on the **Show Fields** to display the list of fields available in the object.
 
 <figure><img src="../../../../../.gitbook/assets/image (942).png" alt=""><figcaption></figcaption></figure>
@@ -25,7 +25,7 @@ To migrate custom settings data from one Salesforce Org to another, follow the s
 
 <figure><img src="../../../../../.gitbook/assets/image (944).png" alt=""><figcaption></figcaption></figure>
 
-9. See your Summary report to validate once again and then click **Save**.
+9. Review your summary report once more, and then click **Save**.
 
 <figure><img src="../../../../../.gitbook/assets/image (945).png" alt="" width="563"><figcaption></figcaption></figure>
 

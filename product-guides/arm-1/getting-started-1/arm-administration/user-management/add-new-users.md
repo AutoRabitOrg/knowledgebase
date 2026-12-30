@@ -28,7 +28,7 @@ Only **Org Administrators** can create or modify users.
 You can edit most profile fields and permissions after creation—except **Username** and **Email** (they are immutable).
 
 1. Go to **Settings › Users** and locate the user.
-2.  Click on Actions and then **Edit** icon.<br>
+2.  Click on Actions and then on the **Edit** icon.<br>
 
     <figure><img src="../../../../../.gitbook/assets/users-04-actions-menu.png" alt=""><figcaption></figcaption></figure>
 3. Update fields as needed and click **Save**.

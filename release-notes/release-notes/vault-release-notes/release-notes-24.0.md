@@ -53,7 +53,7 @@
 
 **Release date:** 16 April 2025
 
-* **Common Child objects Selections:** Users can now select common child records like Files, attachments, Tasks, events, etc. shared across multiple parents during data operations without having to select them from the complex schema.
+* **Common Child Object Selection:** Users can now select common child records (such as files, attachments, tasks, and events) shared across multiple parents during data operations without having to select them from the complex schema.
 * **Updating Parent Records in Destination:** Parent records already present in the destination will no longer be updated during Restore/Replicate operations.
 
 ***
@@ -151,7 +151,7 @@
 
 **Release date:** 6 November 2024
 
-* **Addressed AutoRABIT** **Vault Restore Issues**: Enhanced restore functionality to ensure seamless performance while restoring records.
+* **Addressed AutoRABIT Vault Restore Issues**: Enhanced restore functionality to ensure seamless performance while restoring records.
 * **Addressed Issues in Archive Functionality**: Optimized archive functionality for enhanced performance and reliability.
 
 ***
@@ -225,7 +225,7 @@ AutoRABIT is thrilled to announce a series of significant enhancements to our pl
 **19 June 2024**
 
 1. **Mail Notification Issue**: Scheduled job notifications were being sent to deactivated Admin users. This issue has been addressed.
-2. **Duplicate Configuration Name Error**: When a duplicate name is entered in the connect section, an incorrect 500 internal server error was displayed.
+2. **Duplicate Configuration Name Error**: When a duplicate name was entered in the connect section, an incorrect 500 internal server error was displayed.
 3. **Updated Error Code**: The error code has been updated to correctly display a 400 series "Bad Request" status instead.
 
 ### AutoRABIT Vault 24.1.17
@@ -308,7 +308,7 @@ AutoRABIT is thrilled to announce a series of significant enhancements to our pl
 **03 Apr 2024**
 
 1. **Scheduled vs. Actual Job Date Mismatch:** A fix has been provided to resolve the mismatch between the scheduled dates and the actual dates when jobs are run.
-2. **Filter Modification Issue in Queries:** When filters are modified in a query, the changes were not being reflected. A fix has been implemented to ensure that filter modifications are properly applied in the query.
+2. **Filter Modification Issue in Queries:** When filters were modified in a query, the changes were not being reflected. A fix has been implemented to ensure that filter modifications are properly applied in the query.
 3. **Removal of Mobile Number Field:** The mobile number field has been removed from the user profile sections.
 
 ### AutoRABIT Vault 24.1.10
@@ -362,7 +362,7 @@ AWS KMS support has been added for encryption and decryption to the ingestion se
 
 1. **Restore and Replicate Workflow Issues:** Issues related to disabling and enabling workflows through Salesforce Metadata APIs during restore and replicate operations have been addressed.
 2. **Duplicate Parent IDs Restored:** A fix has been implemented to prevent the same parent IDs from being restored multiple times.
-3. **Missing Records Information in Backup/Archive:** When users select more 'Excluded Fields' for backups, the records information was not being displayed. This issue has been resolved.
+3. **Missing Records Information in Backup/Archive:** When users selected more 'Excluded Fields' for backups, the record information was not being displayed. This issue has been resolved.
 4. **Archive Job Failures with Filters:** Archive jobs were failing when filters were applied. A fix has been provided to resolve this issue.
 5. **Encrypted AutoRABIT Vault Connect Job Logs:** The downloaded file for AutoRABIT Vault Connect job logs was displaying in encrypted mode. This issue has been corrected.
 6. **AutoRABIT Vault Connect UI Data Alignment:** The data alignment on the AutoRABIT Vault Connect UI has been corrected as part of the recent fix deployment.
@@ -406,7 +406,7 @@ AWS KMS support has been added for encryption and decryption to the ingestion se
 2. **Backup Performance Issue:** The latest backup is taking longer, with FeedItem and EmailMessages processing for more than an hour.
 3. **S3 File Download Fix:** A fix has been implemented to allow clients to download files from S3.
 4. **OAuth Token Issue:** Restore failures were occurring because the OAuth token was null. This issue has been resolved.
-5. **New Flag for Child File Processing:** A new Boolean flag, `personAccountChecked`, has been added to ensure child files are processed
+5. **New Flag for Child File Processing:** A new Boolean flag, `personAccountChecked`, has been added to ensure child files are processed.
 
 ***
 

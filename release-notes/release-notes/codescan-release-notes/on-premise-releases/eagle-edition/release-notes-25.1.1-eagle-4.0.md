@@ -18,7 +18,7 @@ Component details are listed in their corresponding sections within this documen
 
 1\.     Enhanced rule “vf:AvoidJavaScriptScriptlets” by adding a new parameter to the rule
 
-Historically, CodeScan has offered our “Avoid JavaScript Scriptlets” rule to inspect customer’s code and flag where there JavaScript Scriplets.&#x20;
+Historically, CodeScan has offered our “Avoid JavaScript Scriptlets” rule to inspect customers’ code and flag where there are JavaScript Scriptlets.&#x20;
 
 With this release, a new parameter was introduced to allow users to choose whether to include or ignore violations related to code supporting the Lightning functions within script.
 
@@ -42,25 +42,25 @@ Verified the below scenarios for rule vf:AvoidJavaScriptScriptlets and report th
 
 Historically, CodeScan has deprecated rules over time.  However, we recognize that we can be clearer about why the rule is being deprecated.  In this release, we have initiated this practice (and plan to adhere to this practice in the future).
 
-1.Update the description of deprecated Apex Rule “Use System.assertEquals instead of System.assert“ and key”sf:UseAssertEqualsInsteadOfAssertEquality” with the following:
+1.Update the description of deprecated Apex Rule “Use System.assertEquals instead of System.assert” and key “sf:UseAssertEqualsInsteadOfAssertEquality” with the following:
 
 This rule detects unit test assertions in object references equality. Instead of using System.assert combined with "==" as an equality operator, these assertions should be made by more specific methods, like assertEquals.
 
 This rule has been deprecated, as Salesforce recommends using the Assert class for unit tests. Please remove this deprecated rule from your custom Quality Profile and instead add the rule sf:UseAreEqualInsteadOfAssertBoolean.
 
-2.Update the description of deprecated Apex Rule “Use System.assertEquals instead of System.assert“ and key”sf:UseAssertEqualsInsteadOfAssert” with the following:
+2.Update the description of deprecated Apex Rule “Use System.assertEquals instead of System.assert” and key “sf:UseAssertEqualsInsteadOfAssert” with the following:
 
 This rule detects Unit test assertions in object references equality. Instead of using System.assert combined with ".equals()" as an equality check, these assertions should be made by more specific methods, like assertEquals.
 
 This rule has been deprecated, as Salesforce recommends using the Assert class for unit tests. Please remove this deprecated rule from your custom Quality Profile and instead add the rule sf:UseAreEqualInsteadOfIsTrue
 
-3.Update the description of deprecated Apex Rule “Use System.Assert instead of System.assertEquals“ and key”sf:UseAssertInsteadOfAssertEquals” with the following:
+3.Update the description of deprecated Apex Rule “Use System.Assert instead of System.assertEquals” and key “sf:UseAssertInsteadOfAssertEquals” with the following:
 
 When asserting a value is the same as a boolean literal, use System.assert, instead of System.assertEquals.
 
 This rule has been deprecated, as Salesforce recommends using the Assert class for unit tests. Please remove this deprecated rule from your custom Quality Profile and instead add the rule sf:UseIsTrueInsteadOfAreEqual
 
-4.Update the description of deprecated Apex Rule “Unnecessary Parentheses“ and key”sf:UnnecessaryParentheses” with the following:
+4.Update the description of deprecated Apex Rule “Unnecessary Parentheses” and key “sf:UnnecessaryParentheses” with the following:
 
 Sometimes expressions are wrapped in unnecessary parentheses, making them look like function calls.
 
@@ -86,9 +86,9 @@ More details regarding the Network class can be found here: [Salesforce Develope
 
 1\.     Enhanced rule “Avoid Untrusted/Unescaped Variables in DML Query" to account for potential SOQL injections when “queryWithBinds” is used.
 
-Historically, CodeScan has offered our “Avoid Untrusted/Unescaped Variables in DML Query” rule to inspect customer’s code and flag where there are SOQL Injection possibilities.  Recently, one of our customers had performed a test and expected this rule to flag an issue in their code, but it did not.  We determined that the rule should be enhanced for when “queryWithBinds” is used.
+Historically, CodeScan has offered our “Avoid Untrusted/Unescaped Variables in DML Query” rule to inspect customers’ code and flag where there are SOQL Injection possibilities.  Recently, one of our customers performed a test and expected this rule to flag an issue in their code, but it did not.  We determined that the rule should be enhanced for when “queryWithBinds” is used.
 
-Our engineering team utilized specifications within Salesforce documentation (specifically,  [Help And Training Community](https://help.salesforce.com/s/articleView?id=release-notes.rn_apex_bind_var_soql.htm\&release=242\&type=5)) in order to consider only the query for executed with queryWithBinds() for vulnerability check and violation, avoiding the other parameters such as: (Map, accessLevel) .\
+Our engineering team utilized specifications within Salesforce documentation (specifically,  [Help And Training Community](https://help.salesforce.com/s/articleView?id=release-notes.rn_apex_bind_var_soql.htm\&release=242\&type=5)) in order to consider only the query executed with queryWithBinds() for vulnerability check and violation, avoiding the other parameters such as: (Map, accessLevel).\
 Database.queryWithBinds(query, bindVariablesMap, accessLevel)
 
 Example:
@@ -278,7 +278,7 @@ Using unescaped parameters can be a security risk. c:\* and apex:\* attributes a
 
 In Visualforce, escape methods such as JSENCODE can be used to sanitize variables as shown below.
 
-For Aura components, sepcifically aura:unescapedHtml, make sure to sanitize variables in controllers before using them. This component is intended to output properly sanitized HTML from a trusted source. If properly handled, mark the issue as Resolved: False Positive/Won't Fix.
+For Aura components, specifically aura:unescapedHtml, make sure to sanitize variables in controllers before using them. This component is intended to output properly sanitized HTML from a trusted source. If properly handled, mark the issue as Resolved: False Positive/Won't Fix.
 
 2\. Added the following Aura Example Bad Scenario:
 
@@ -326,7 +326,7 @@ Some customers were reporting that they were
 
 receiving deprecation warnings in their scans indicating that the use of sonar.login is deprecated, and that instead, going forward, authentication should be done using sonar.token.
 
-This issue has been remediated in this release.  CodeScan now supports both sonar.login and sonar.token for authentication during Codescan analyses. Top of Form
+This issue has been remediated in this release.  CodeScan now supports both sonar.login and sonar.token for authentication during CodeScan analyses.
 
 Verified the below plugins by using sonar.token and sonar.login parameters in the sonar command and sfdx; both scenarios are working as expected.
 
@@ -353,7 +353,7 @@ Also, the description will be updated from “Each class should declare at least
 
 Verified rule: sf:AtLeastOneConstructor for the below scenarios, and confirmed users are able to see the violations as expected\
 \
-Below are the scenarios for which violations should be throw as per the rule\
+Below are the scenarios for which violations should be thrown as per the rule\
 1\. Missing constructor with all non-static methods
 
 <figure><img src="../../../../../.gitbook/assets/image (2392).png" alt=""><figcaption></figcaption></figure>
@@ -368,7 +368,7 @@ Below are the scenarios which should be ignored as per the rule
 2. Enum with constant values\
    ![](<../../../../../.gitbook/assets/image (2394).png>)
 
-Below are the scenarios for which violations should not throw
+Below are the scenarios for which violations should not be thrown
 
 1.  Missing constructor, but all methods and fields are static (utility class)<br>
 
@@ -383,7 +383,7 @@ We have discovered that the issues flagged disappear on different lines; we have
 
 These 2 issues are remediated in this release.
 
-Verified the SOQL Injection rule and confirm users are able to see the violations for the rule as expected.
+Verified the SOQL Injection rule and confirmed that users are able to see the violations for the rule as expected.
 
 <figure><img src="../../../../../.gitbook/assets/image (2397).png" alt=""><figcaption></figcaption></figure>
 
@@ -458,7 +458,7 @@ This has been remediated in this release.  The updated rule logic now handles th
 
 We have verified the fix across related and existing test cases and edge conditions by confirming that if a method of an object is invoked within another method, and both methods share the same name, the user will not see the violation (as it is false positive).
 
-Verified the the rule sf:AvoidSoqlInLoops confirming that if a method of an object is invoked within another method, and both methods share the same name, the user will not see the violation as it is false positive.
+Verified the rule sf:AvoidSoqlInLoops, confirming that if a method of an object is invoked within another method, and both methods share the same name, the user will not see the violation as it is a false positive.
 
 <figure><img src="../../../../../.gitbook/assets/image (2405).png" alt=""><figcaption></figcaption></figure>
 
@@ -518,7 +518,7 @@ No Violations Expected for the below scenarios
 
 &#x20;
 
-1\.     Fixed issue ARM users recieving an error: “Component can't be null” while running a CodeScan analysis from ARM.
+1\.     Fixed issue where ARM users were receiving an error: “Component can't be null” while running a CodeScan analysis from ARM.
 
 &#x20;
 
@@ -551,7 +551,7 @@ sfmeta:nCinoFieldHistoryTracking
 
 Verified by committing only specific fields and triggering SCA analysis — violations appeared as expected.
 
-Ran analysis for the entire Salesforce org, including objects — violations were also detected."
+Ran analysis for the entire Salesforce org, including objects — violations were also detected.
 
 <figure><img src="../../../../../.gitbook/assets/image (2416).png" alt=""><figcaption></figcaption></figure>
 

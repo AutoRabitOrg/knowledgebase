@@ -9,7 +9,7 @@ Invite user to the organization:
 
 a. **`User Name`** - Name of the user
 
-b. **`User Email`** - Email of the user. User should sign-in using the account linked to same email id
+b. **`User Email`** - Email of the user. The user should sign in with the account linked to the same email address
 
 3. Choose the roles to be assigned to the user
 

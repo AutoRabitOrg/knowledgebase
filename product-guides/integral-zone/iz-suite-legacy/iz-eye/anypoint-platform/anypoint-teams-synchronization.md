@@ -17,7 +17,7 @@ This section provides a detailed guide on how to synchronize users and permissio
 
 1. Navigate to **`Schedules`** -> **`Schedules`**
 2. Filter **`Anypoint Sync`** Job Type
-3. There would be a recurring schedules created by default as part of the initial setup which runs every 12 hours once.
+3. A recurring schedule is created by default as part of the initial setup. It runs once every 12 hours.
 4. Optional - To update the default recurring schedule -
    1. Click on **`Configure Schedule`** and select **`Anypoint Sync`** job type
    2. Select `Scan on a recurring/regular basis` and select the schedule at which the Teams Sync should be performed
@@ -28,7 +28,7 @@ This section provides a detailed guide on how to synchronize users and permissio
 
 1. Navigate to **`Settings`** -> **`Global Settings`**
 2. Search for **`Anypoint Teams Role Mapping`** and click on **`Edit`** action
-3. The mapping is defined using JSON. Below table describes the default/built-in mapping between **`Anypoint Teams`** and **`IZ Suite`** Permissions
+3. The mapping is defined using JSON. The table below describes the default/built-in mapping between **`Anypoint Teams`** and **`IZ Suite`** Permissions
 4. The JSON can be updated based on the specific requirements of the organization
 
 | Anypoint Team Permission Name                   | Anypoint Team Permission Key                       | IZ Suite Permission Key .13+                        |

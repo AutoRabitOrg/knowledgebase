@@ -24,12 +24,12 @@
 3. On the next screen, give the process a **name** and a brief **description**.
 4. In the **Source** section, select **Deployment From** as **Template**.
 5. Select the template **Feature Type,** i.e., Standard or Community Template.
-6. Select your **template** and its **version** of it.
+6. Select your **template** and its **version**.
 7. Based on your template selection, the object configuration section will render the selected objects and apply filters and mappings.
 
 <figure><img src="../../../../../.gitbook/assets/image (1144).png" alt=""><figcaption></figcaption></figure>
 
-8. Choose your **destination environment**. It can be your target salesforce org or commit to your version control branch.
+8. Choose your **destination environment**. It can be your target Salesforce org or commit to your version control branch.
 9. To deploy into a Salesforce Org, select the **Deploy To** checkbox and choose your **Destination Org**. To commit to a branch, select the **Commit To** box, enter your **Repository/Branch** details, and **comment** (if any).
 
 <figure><img src="../../../../../.gitbook/assets/image (1145).png" alt=""><figcaption></figcaption></figure>
@@ -58,7 +58,7 @@ In this section, you can use an external ID in place of a related record's Sales
 {% hint style="info" %}
 **Important Note (About Applied Mappings)**:
 
-1. Since the source for Deployment via **Template** or **Version Control** is a CSV file rather than a Salesforce Org, all fields, regardless of the External ID supported, will be fetched and displayed in the **Source** column. However, the relevant fields will be shown under the Destination column since the target org is a salesforce org.
+1. Since the source for Deployment via **Template** or **Version Control** is a CSV file rather than a Salesforce Org, all fields, regardless of the External ID supported, will be fetched and displayed in the **Source** column. However, the relevant fields will be shown under the Destination column since the target org is a Salesforce org.
 2. AutoRABIT External ID fields are not supported for the **Upsert** operation.
 {% endhint %}
 
@@ -86,7 +86,7 @@ Such filters will be displayed here if any filter is applied to the objects.
 
 Based on your destination selection, you will have different deployment buttons to choose from:
 
-* **Deploy:** Deploying to the salesforce org only
+* **Deploy:** Deploying to the Salesforce org only
 * **Commit:** Committing to the version control branch only
 * **Commit & Deploy:** Committing and deployment together.
 
@@ -96,8 +96,8 @@ For deploying to the destination org, you will find the list of deployment crite
 
 **Deployment Filters**
 
-1. **Disable Workflow Rules:** This option will deactivate the workflow rules associated with objects part of the deployment.
-2. **Disable Validation Rules:** This option will deactivate the validation rules associated with objects part of the deployment.
+1. **Disable Workflow Rules:** This option will deactivate the workflow rules associated with objects that are part of the deployment.
+2. **Disable Validation Rules:** This option will deactivate the validation rules associated with objects that are part of the deployment.
 3. **Insert/update with Null Values:** This will either insert or update record field values with null in the destination org (if the value is null in the source org).
 4. **Use UTF-8 file encoding for file read and write operations:** Use UTF-8 as the internal representation of strings. Text is transcoded from the local encoding to UTF-8 when data is written to or read from a file. UTF-8 must be enabled if your data exclusively contains English alphabets. UTF-8 must be disabled if your data contains non-English alphabets. UTF-8 should be enabled by default in accordance with Salesforce.
 
@@ -108,4 +108,4 @@ Click **OK** to complete the feature deployment process.
 You'll be redirected to the following:
 
 * [Commit History](../feature-commits.md) page if you have opted for the commit process to run.
-* [Feature Deployment Summary](feature-deployment-summary.md) page if you have opted for deployment. It is where you can view detailed deployment reports or re-deploy the nCino objects to your salesforce org/version control once again.
+* [Feature Deployment Summary](feature-deployment-summary.md) page if you have opted for deployment. It is where you can view detailed deployment reports or re-deploy the nCino objects to your Salesforce org/version control once again.

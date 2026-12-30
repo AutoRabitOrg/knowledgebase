@@ -30,7 +30,7 @@ A CodeScan license key can be entered via the following ways:
 
 ### Proxy Errors <a href="#proxy-errors" id="proxy-errors"></a>
 
-The most common problem with licensing problems are when your network has a proxy. This can cause licensing problems including:
+The most common cause of licensing problems is a network proxy. This can cause errors including:
 
 ```
 

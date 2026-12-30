@@ -4,9 +4,9 @@
 
 An issue can have the following statuses:
 
-* **Open**: This is the initial status assigned by CodeScan when a new issue is detected during an analysis. (**Reopened:** A user can reopen a False positive, Accept Issues. If a fixed issue still exists after the next analysis, CodeScan automatically reopens it, indicating that the fix was unsuccessful.)
+* **Open**: This is the initial status assigned by CodeScan when a new issue is detected during an analysis. (**Reopened:** A user can reopen a False Positive or Accepted issue. If a fixed issue still exists after the next analysis, CodeScan automatically reopens it, indicating that the fix was unsuccessful.)
 * **Accept (Won’t Fix)**: Select if the user decides not to fix the issue and thinks the rule is irrelevant in this context.
-* **False Positive (Analysis is mistaken):** Set by an authorized user if the analysis is mistaken. (This issue can be suppressed if it was not raised accurately.). CodeScan ignores false-positive issues in the quality reports and code ratings.
+* **False Positive (Analysis is mistaken):** Set by an authorized user if the analysis is mistaken. (This issue can be suppressed if it was not raised accurately.) CodeScan ignores false-positive issues in the quality reports and code ratings.
 * **Confirmed (deprecated)**: An issue is moved to Confirmed when a user manually validates it as a valid issue that needs to be addressed.
 
 Note: CodeScan ignores confirmed issues in the code ratings but displays the number of confirmed issues in various analysis snapshots in the UI.

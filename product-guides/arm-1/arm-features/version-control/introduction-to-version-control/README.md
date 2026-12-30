@@ -36,14 +36,14 @@ There are many high-quality, free commercial hosting options that can be used fo
 Without version control, there are many impacts including:&#x20;
 
 * No merge process, leading to overwriting of code&#x20;
-* If org is the source of truth, overwritten changes can not be recaptured&#x20;
+* If org is the source of truth, overwritten changes cannot be recaptured&#x20;
 * The team is limited in its toolbox
 
 #### Benefits of Version Control <a href="#benefits-of-version-control" id="benefits-of-version-control"></a>
 
 With version control, there are many benefits including:&#x20;
 
-* Address merge conflicts upfront and prevents overwriting of code
+* Address merge conflicts upfront and prevent overwriting of code
 * Complete Code Reviews&#x20;
 * At one point in time, [Salesforce development](https://knowledgebase.autorabit.com/docs/salesforce-deployment-best-practices) will not just be declarative&#x20;
 * Improve the quality of work.

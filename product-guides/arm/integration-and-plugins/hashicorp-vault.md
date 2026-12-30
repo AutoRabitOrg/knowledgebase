@@ -23,14 +23,14 @@ HashiCorp Vault is a secrets management solution that brokers access for both hu
 
 #### Install Consul
 
-Consul is a highly scalable and distributed service discovery and configuration system. You can coordinate Consul Storage as a backend to Vault to ensure the software is highly available and fault-tolerant.
+Consul is a highly scalable, distributed service discovery and configuration system. You can coordinate Consul Storage as a backend to Vault to ensure the software is highly available and fault-tolerant.
 
 The first step is to install and configure Consul on Ubuntu 18.04.
 
 1. Start by navigating to the [Consul webpage](https://www.consul.io/) and clicking on the **Download** icon.
 2. The browser then takes you to the Download page with all the available packages. Search for the Linux section and right-click on the 32 or 64-bit version. Copy the link location, as you will need it in the next step.
 3. Open the terminal (**Ctrl**+**Alt**+**T**) and use the **wget** command to download the Consul package: **wget** [https://releases.hashicorp.com/consul/1.6.1/consul\_1.6.1\_linux\_amd64.zip](https://releases.hashicorp.com/consul/1.6.1/consul_1.6.1_linux_amd64.zip)
-4. Next, unzip the package with the command: **unzip consul\_1.6.1\_linux\_amd64.zip**Note:To download unzip software, use the command: **sudo apt install unzip –y**.
+4. Next, unzip the package with the command: **unzip consul\_1.6.1\_linux\_amd64.zip** Note: To download unzip software, use the command: **sudo apt install unzip –y**.
 5. Then, move the installation package by typing the following command: **sudo mv consul /usr/bin**
 6. End by verifying the installation with the command: **consul**
 7. The output should list all available consul commands, as in the image below:
@@ -90,7 +90,7 @@ The first step is to install and configure Consul on Ubuntu 18.04.
 9. Run the command for **starting** the service: **systemctl start consul**
 10. Then, **enable** it by using: **systemctl enable consul**
 11. Verify that the service is up and running with the command: **journalctl –f –u consul**
-12. This followed by opening a web browser and navigating to the URL: **vault.admintome.lab:8500/ui/**
+12. Next, open a web browser and navigate to the URL: **vault.admintome.lab:8500/ui/**
 13. This opens HashiCorp’s online management platform and displays available services. If you see consul as a service, you have successfully set up the software.
 
 #### Installing Vault on Ubuntu
@@ -235,7 +235,7 @@ As you have already installed Consul to serve as the back-end storage, you’ll 
 ### Steps for Installing Vault on Windows
 
 1. Install **Chocolatey** (free and open-source package management system for Windows).
-2. Open PowerShell with Admin privileges
+2. Open PowerShell with Admin privileges.
 3.  Enter the below command:ActionScript
 
     ```actionscript
@@ -248,7 +248,7 @@ As you have already installed Consul to serve as the back-end storage, you’ll 
 
 **Vault Server**
 
-Vault operates as a client/server application. The Vault server is the only piece of the Vault architecture that interacts with the data storage and backends. All operations are done via the Vault CLI interact with the server over a TLS connection.
+Vault operates as a client/server application. The Vault server is the only piece of the Vault architecture that interacts with the data storage and backends. All operations are done via the Vault CLI and interact with the server over a TLS connection.
 
 **Starting the Dev Server**
 
@@ -272,10 +272,10 @@ Vault operates as a client/server application. The Vault server is the only piec
 
 ## HashiCorp Vault- Basic Commands
 
-Once you start the server (as mentioned in the section: **Starting the Dev Server**), the server will be on sealed mode, by default. Therefore, it is required to initialize the server first.
+Once you start the server (as mentioned in the section: **Starting the Dev Server**), the server will be in sealed mode by default. Therefore, it is required to initialize the server first.
 
 {% hint style="info" %}
-**Important Note:** Step to initialize the server is not required for dev mode server.
+**Important Note:** The step to initialize the server is not required for a dev mode server.
 {% endhint %}
 
 #### Initialize the server
@@ -288,11 +288,11 @@ This command cannot be run against an already-initialized Vault cluster: **vault
 
 <figure><img src="../../../.gitbook/assets/image (1666).png" alt=""><figcaption></figcaption></figure>
 
-Default it will generate 5 share keys and a master token.
+By default, it will generate 5 share keys and a master token.
 
 #### Verify the Server is Running
 
-Check for the server is running successfully by using the command: **vault status**
+Check that the server is running successfully by using the command: **vault status**
 
 <figure><img src="../../../.gitbook/assets/image (1667).png" alt=""><figcaption></figcaption></figure>
 
@@ -327,7 +327,7 @@ An existing version 1 kv can be upgraded to a version 2 KV store with the CLI co
 <figure><img src="../../../.gitbook/assets/image (1670).png" alt=""><figcaption></figcaption></figure>
 
 {% hint style="info" %}
-**Note:** Above all steps are one-time setup only.
+**Note:** All the steps above are one-time setup only.
 {% endhint %}
 
 #### Commands to add or get secrets from Vault
@@ -352,7 +352,7 @@ The **kv get** command retrieves the value from K/V secrets engine at the given 
 
 ## Adding HashiCorp Credential into AutoRABIT
 
-Follow the below steps to integrate HashiCorp Vault with AutoRABIT:
+Follow the steps below to integrate HashiCorp Vault with AutoRABIT:
 
 1. Go to **Admin > Credentials** and click on **Create Credential**
 2. On the next pop-up screen, give a **Credential Name**.
@@ -360,7 +360,7 @@ Follow the below steps to integrate HashiCorp Vault with AutoRABIT:
 4. Choose the **Credential Scope**. The Credential Scope lets you specify exactly what type of access you need.
    * **Global:** Credential can be accessed within the team
    * **Private:** Credential to be used for private usage
-5. Fill in the below details:
+5. Fill in the details below:
    * **Vault Server URL:** Enter the Vault server to configure with AutoRABIT. The Vault dev server defaults to running at **http://127.0.0.1:8200**. The server is initialized and unsealed.
    *   **Authentication Method AWS:** This checkbox will be selected by default. After you enter the remaining details, the Vault token will automatically be generated through the AWS login authentication method whenever the existing token expires.
 
@@ -376,4 +376,4 @@ Follow the below steps to integrate HashiCorp Vault with AutoRABIT:
 
 ## TLS Support for Hashicorp Vault Integration
 
-Hashicorp Vault integration runs on **TLS 1.2** version.
+HashiCorp Vault integration runs on **TLS 1.2** version.

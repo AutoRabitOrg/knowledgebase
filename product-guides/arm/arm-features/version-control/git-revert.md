@@ -16,7 +16,7 @@ The following users will have the privilege to revert commits in AutoRABIT:&#x20
 
 To revert a commit, simply click on three dots at the end of any commit from the **Commits** page and select **Revert Commit** from the drop-down. After that, you'll be asked to confirm that you want to reverse the commit and if you say yes, the commits will be reversed.
 
-The **New EZ-Commit** screen is best viewed when the zoom setting is set to **75%** on your chrome/firefox browser.
+The **New EZ-Commit** screen is best viewed when the zoom setting is set to **75%** on your Chrome/Firefox browser.
 
 <figure><img src="../../../../.gitbook/assets/image (1390).png" alt=""><figcaption></figcaption></figure>
 

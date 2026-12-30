@@ -6,13 +6,13 @@ You must have a SonarQube™ server currently running in your environment. If yo
 
 ### Hardware Requirements <a href="#hardware-requirements" id="hardware-requirements"></a>
 
-1. At least **8GB of RAM** to run efficiently. If you are installing an instance for a large teams or Enterprise, do consider the additional recommendations of **16GB of RAM**.
+1. At least **8GB of RAM** to run efficiently. If you are installing an instance for a large team or enterprise, consider the additional recommendations of **16GB of RAM**.
 2. **2 CPU cores** (equivalent to AWS t2.large)
 3. **100GB** of disk space.
 4. CodeScan must be installed on hard drives that have excellent read & write performance.
 
 {% hint style="info" %}
-**Note:** Depending on your use case, this may be way too much or too little. As SonarQube™ stores all snapshots for a long time, the data can build up for a large project. Additionally, heavy usage for users would cause more load.
+**Note:** Depending on your use case, this may be way too much or too little. As SonarQube™ stores all snapshots for a long time, the data can build up for a large project. Additionally, heavy usage by users would cause more load.
 {% endhint %}
 
 ### Supported Platforms <a href="#supported-platforms" id="supported-platforms"></a>

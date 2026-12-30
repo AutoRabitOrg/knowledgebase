@@ -14,10 +14,10 @@ To check your Admin access in AutoRABIT Vault, go to **Manage Users > Users** an
 
 ### How to enable SSO <a href="#how-to-enable-sso" id="how-to-enable-sso"></a>
 
-To enable SSO for AutoRABIT Vault, you need to perform the below steps:
+To enable SSO for AutoRABIT Vault, follow these steps:
 
 1. Configure SSO settings in your identity provider.
-2. Login to your AutoRABIT Vault account.
+2. Log in to your AutoRABIT Vault account.
 3. Go to **Settings > SSO Configuration.**
 4. Fill out the SSO fields:
    1. Give a unique name that identifies your instance in the **Single Sign-on** field.
@@ -30,8 +30,8 @@ To enable SSO for AutoRABIT Vault, you need to perform the below steps:
 
 ### How to log in when SSO is enabled <a href="#how-to-log-in-when-sso-is-enabled" id="how-to-log-in-when-sso-is-enabled"></a>
 
-When SSO is enabled, you can sign in by going to the AutoRABIT Vault log-in page, click on **Login with SSO**, and providing your custom domain.
+When SSO is enabled, you can sign in by going to the AutoRABIT Vault login page, clicking **Login with SSO**, and providing your custom domain.
 
 <figure><img src="../../../../.gitbook/assets/Screenshot 2026-08-14 at 6.05.23 PM.png" alt=""><figcaption></figcaption></figure>
 
-Here is a sample doc from OKTA on how to setup network zones that restrict access to apps registered in OKTA: [https://help.okta.com/oie/en-us/content/topics/security/network/network-zones.htm](https://help.okta.com/oie/en-us/content/topics/security/network/network-zones.htm).
+Here is a sample document from Okta on how to set up network zones that restrict access to apps registered in Okta: [https://help.okta.com/oie/en-us/content/topics/security/network/network-zones.htm](https://help.okta.com/oie/en-us/content/topics/security/network/network-zones.htm).

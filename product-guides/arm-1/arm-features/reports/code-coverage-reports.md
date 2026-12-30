@@ -2,7 +2,7 @@
 
 The code coverage report provides information about the Apex tests that are run, the covered classes, the assertions that have failed, and the percentage of the code covered by the test execution for an org.
 
-* To view the code coverage report, it needs to generate first.
+* To view the code coverage report, it needs to be generated first.
 * Also, it's a good idea to delete the existing Apex class data from your Salesforce org before performing the code coverage.
 
 ### Generating the code coverage report <a href="#generating-the-code-coverage-report" id="generating-the-code-coverage-report"></a>

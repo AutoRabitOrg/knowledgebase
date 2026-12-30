@@ -24,7 +24,7 @@ Provides a centralized view of all IDE developer keys associated with a subscrip
 2. Monitor usage against key-specific allocations
 3. Identify keys that are fully utilized, underutilized, or unassigned
 
-There are 2 actions associated for each developer keys:
+There are 2 actions for each developer key:
 
 1. **`Assign User`** - Assign a user for the Developer key for reference
 2. **`View Scanned Projects`** - View the list of projects scanned against the developer key

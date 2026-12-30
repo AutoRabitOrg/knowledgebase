@@ -82,7 +82,7 @@ To create an Authorization Policy, go to the Authorization Policies section in A
 1. Choose whether to create an Authorization Policy based on permissions _or_ permission sets.
 2. Provide a descriptive name for the Authorization Policy, such as "Authorization Policy for Admin Permissions."
 3. Choose the Authorization Type:
-   1. Based on criteria. (You'll set-up the criteria on the next page).
+   1. Based on criteria. (You'll set up the criteria on the next page).
    2. Specific users. Use this option if you already know who or what you want to monitor.&#x20;
 4. Select the Salesforce org from the drop-down list. This is where the policy will be applied.
 5. Now configure your policy.&#x20;
@@ -91,8 +91,8 @@ To create an Authorization Policy, go to the Authorization Policies section in A
    3. If you're using criteria, now set how you'd like to choose the users _allowed_ to access the selected permissions.
       1. You can do this based on one or more of Profile, Role, Company Name, Email Domain and License Type.&#x20;
       2. Add a field to set another AND criteria.
-      3. And a group to create a stacked set of criterion, where OR is between each group. You can only stack to one level (i.e. you can't have a group within a group).&#x20;
-      4. Select the Operator NOT IN when building complex sets of criterion, to exclude the entered values from the policy.&#x20;
+      3. Add a group to create a stacked set of criteria, with OR between each group. You can only stack to one level (i.e. you can't have a group within a group).&#x20;
+      4. Select the Operator NOT IN when building complex sets of criteria to exclude the entered values from the policy.&#x20;
 6. Now set the remediation action.
    1. Auto-Revert and Notify: Violations trigger an automatic revert, as well as a notification.
    2. Notify only: A notification is sent to the users specified, for manual remediation.
@@ -100,7 +100,7 @@ To create an Authorization Policy, go to the Authorization Policies section in A
 
 ### Activate and Monitor
 
-* Save and Activate: After configuring the Authorization Policies, save it and activate it.
+* Save and Activate: After configuring the Authorization Policy, save it and activate it.
 * Real-Time Monitoring: Guard will continuously monitor your Salesforce org every five minutes, ensuring that any violations are detected and acted upon in real time.
 
 ## How Authorization Policy Violations Are Detected and Handled

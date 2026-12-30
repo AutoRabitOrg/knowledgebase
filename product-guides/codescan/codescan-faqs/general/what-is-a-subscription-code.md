@@ -6,11 +6,11 @@ When downloading [CodeScan plugins](https://www.codescan.io/products/editor-plug
 
 * Enter your name
 * Enter your email address
-* Enter the subscription code or, your [CodeScan license key](https://knowledgebase.autorabit.com/codescan/docs/what-is-a-codescan-license-key)
+* Enter the subscription code or your [CodeScan license key](https://knowledgebase.autorabit.com/codescan/docs/what-is-a-codescan-license-key)
 * Accept the CodeScan [Terms of Service](https://www.codescan.io/tos/self-hosted/)
 
 <figure><img src="../../../../.gitbook/assets/image (3030).png" alt="" width="563"><figcaption></figcaption></figure>
 
-After completing these steps, click on **`Request License`** to begin with the plugin download.
+After completing these steps, click on **`Request License`** to start the plugin download.
 
 If you do not have your license key or subscription code, please contact [support@autorabit.com](mailto:support@autorabit.com).

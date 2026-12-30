@@ -2,7 +2,7 @@
 
 ## Overview <a href="#overview" id="overview"></a>
 
-This details the step-by-step process to create a standard/community nCino migration template.
+This page details the step-by-step process to create a standard/community nCino migration template.
 
 ## What is a Feature Migration Template?&#x20;
 
@@ -32,7 +32,7 @@ Community templates, just like the Standard ones, are designed to be long-lastin
 
 <figure><img src="../../../../../.gitbook/assets/image (2932).png" alt=""><figcaption></figcaption></figure>
 
-4. You'll be taken to the record-based configuration section, where you will find three tabs that need completed to proceed ahead:
+4. You'll be taken to the record-based configuration section, where you will find three tabs that need to be completed before you proceed:
    * **Metadata Configuration**
    * **Record Configuration and**
    * **Preview and Save**
@@ -83,7 +83,7 @@ Under the **Salesforce Org** **Details** section, do the following:
 
 ### Record Configuration <a href="#record-configuration" id="record-configuration"></a>
 
-This section allows users to configure nCino records. The nCino platform that will be available to your end users solely depends on how the records are configured. Every record of nCino that the end user interacts with, you can configure a different outcome for the same. The entire platform’s behavior lies on these Record-Based Configurations (RBCs).&#x20;
+This section allows users to configure nCino records. The nCino platform that will be available to your end users solely depends on how the records are configured. You can configure a different outcome for every nCino record that the end user interacts with. The entire platform’s behavior depends on these Record-Based Configurations (RBCs).&#x20;
 
 1.  **Selected List**&#x20;
 
@@ -151,7 +151,7 @@ Once done, click **Next** to proceed to the **Preview and Save** screen.
 **Important Note:**
 
 1. If your nCino objects include an Attachment object, users must confirm whether they want to fetch the Attachment dataset.
-2. Check the number of attachments pulled for the job once the attachment object is selected for the data deployment. For each API call, Salesforce returns at least one and a maximum of five attachments based on the size of the attachments. More APIs calls will get triggered for more attachments, which may result in the APIs limit being exceeded and the application reporting an error.
+2. Check the number of attachments pulled for the job once the attachment object is selected for the data deployment. For each API call, Salesforce returns at least one and a maximum of five attachments based on the size of the attachments. More API calls will get triggered for more attachments, which may result in the API limit being exceeded and the application reporting an error.
 {% endhint %}
 
 #### Preview and Save <a href="#preview-and-save" id="preview-and-save"></a>
@@ -161,7 +161,7 @@ This is the summary page for the Feature Migration template you're about to crea
 <figure><img src="../../../../../.gitbook/assets/image (2949).png" alt="" width="563"><figcaption><p>Summary Page</p></figcaption></figure>
 
 {% hint style="info" %}
-**Important Note:** **Related List** section will display only if the **Attachment** object is part of the Feature Migration Template.&#x20;
+**Important Note:** The **Related List** section will display only if the **Attachment** object is part of the Feature Migration Template.&#x20;
 {% endhint %}
 
-Click **Save,** and you will be redirected to the [Feature Migration Summary](feature-migration-summary-page.md) screen, where you can track your template recently created.
+Click **Save,** and you will be redirected to the [Feature Migration Summary](feature-migration-summary-page.md) screen, where you can track your recently created template.

@@ -32,7 +32,7 @@ Once you are done with your development, you need to migrate your code from your
     * A hotfix build is created to fix a critical production issue.
     * You want to reuse the same build artifact across environments.
     * A deployment fails due to environment configuration issues.
-* **Deploy from Package.xml:** A package .xml file controls which metadata types and members are retrieved and deployed from the source org to the destination org. This type of file is also known as a project manifest. Using this type of control file allows you to initiate a deployment without manually selecting metadata components to be included in the deployment.
+* **Deploy from Package.xml:** A package.xml file controls which metadata types and members are retrieved and deployed from the source org to the destination org. This type of file is also known as a project manifest. Using this type of control file allows you to initiate a deployment without manually selecting metadata components to be included in the deployment.
 * **Deploy from Metadata Zip:** Upload the zip file and deploy to the [sandbox](https://www.autorabit.com/blog/the-impact-of-automation-in-salesforce-sandbox-management/) using the Metadata Zip facility.
 *   **Deploy from Version Control (Full Profiles):** Deploy from Version Control (Full Profiles) allows you to deploy complete Salesforce profile metadata directly from the version control repository to a target org. It retrieves the entire profile, including all permissions, object access, field permissions, and settings, instead of deploying only selected parts. This ensures the profile is deployed exactly as it exists in the repository.
 
@@ -43,7 +43,7 @@ Once you are done with your development, you need to migrate your code from your
 * **Deploy from Revision Range:** Deployment based on a range of committed revisions.
 * **Deploy from Release label:** Deploy using the Release Labels. A release label is simply a group of single revisions combined.
 * **Deploy from Commit Label:** Deploy the EZ-Commit labels to your target sandbox. The commit label will send the entire file from the latest commit, rather than utilizing a delta approach.
-* **Deploy from Validate & Commit Label:** Deploy from Validate & Commit Label” allows teams to deploy commit labels that have already been successfully validated against a target org. Instead of validating the same changes again, you can directly promote a pre-validated commit label to the destination environment.\
+* **Deploy from Validate & Commit Label:** “Deploy from Validate & Commit Label” allows teams to deploy commit labels that have already been successfully validated against a target org. Instead of validating the same changes again, you can directly promote a pre-validated commit label to the destination environment.\
   Example: A developer creates a commit label for a set of changes and runs validation against the UAT org. The validation completes successfully with no errors. Later, the release manager selects that validated commit label from the Deployment module and deploys it to Production. This ensures that only pre-validated and approved changes are promoted. This option is useful in the following scenarios:
   * You want to deploy only changes that have already passed validation.
   * Multiple commit labels exist, and you need to promote a specific validated one.
@@ -52,7 +52,7 @@ Once you are done with your development, you need to migrate your code from your
   * You want controlled promotion of tested changes across environments.
 * **Deploy from Previous Deployment Labels:** Redeploy a previously used deployment label to your destination org.
 * **Deploy from Packages:** Deploy using the Salesforce DX unlocked package.
-* **Deploy from Tag:** Deploy using the version control GIT tags.
+* **Deploy from Tag:** Deploy using the version control Git tags.
 * **Deploy from Vlocity Components:** Deploy the Vlocity components to your target org.
 
 ### Types of Deployment <a href="#types-of-deployment" id="types-of-deployment"></a>
@@ -97,7 +97,7 @@ In the Deployment Status page, deploy a recent validation by clicking **Quick De
 3. AutoRABIT creates a random Asynchronous Id for every validation and deployment in the destination environment. However, Asynchronous Id which is older than 4 days (96 hours) cannot be used for Quick deployment. Under the **Asynchronous Id** field, you have two options to choose from:
    * **AutoRABIT generated:** You can select the Asynchronous Id from the drop-down that was generated for the target environment.
    * **Custom:** As the name suggests, you can manually enter the Asynchronous Id of your choice.
-4. Select the **Take Backup** checkbox, if you would like to preserve the snapshot of members before deployment to ensure roll backing the deployment if any issues arise.
+4. Select the **Take Backup** checkbox, if you would like to preserve the snapshot of members before deployment so that you can roll back the deployment if any issues arise.
 5. Next, before running the quick deployment, you may like to run the functional test cases in order to test the functionality of the code being deployed to the destination environment. For example, If you would like to fetch the test cases from [AccelQ](https://www.autorabit.com/blog/autorabit-and-accelq-partner-to-achieve-a-complete-continuous-delivery-solution/), select **AccelQ** under **Fetch Test Cases From** drop-down.
 
 <figure><img src="../../../../.gitbook/assets/image (1207).png" alt="" width="473"><figcaption></figcaption></figure>

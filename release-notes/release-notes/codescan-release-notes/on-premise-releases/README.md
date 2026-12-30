@@ -22,7 +22,7 @@ Separately, for customers running older versions of SonarQube (prior to Dec 2024
 
 We do intend to keep as much feature parity with the editions as possible; however, there will be slight variances. Please review our release notes for detailed information regarding each edition’s respective capabilities.
 
-Please see our corresponding [Legacy SonarQube Compatibility Matrix ](https://knowledgebase.autorabit.com/product-guides/codescan/system-requirements-and-installation/installing-codescan-self-hosted#sonarqube-tm-download-1)for detailed guidance.
+Please see our corresponding [Legacy SonarQube Compatibility Matrix](https://knowledgebase.autorabit.com/product-guides/codescan/system-requirements-and-installation/installing-codescan-self-hosted#sonarqube-tm-download-1) for detailed guidance.
 
 Additionally, the following diagram provides more detailed information regarding release versioning and release dates.
 

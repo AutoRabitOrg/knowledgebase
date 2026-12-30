@@ -24,7 +24,7 @@
 
 5. Click on **`Submit`** to configure the schedule
 
-All the Apex classes and Triggers created in the selected Organizations and Environments will be scheduled for continues scans.
+All the Apex classes and Triggers created in the selected Organizations and Environments will be scheduled for continuous scans.
 
 ### See Also
 

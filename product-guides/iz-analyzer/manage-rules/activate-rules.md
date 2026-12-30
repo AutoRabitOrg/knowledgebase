@@ -12,7 +12,7 @@ Before creating a custom rule, make sure you have:
 
 ### Create Custom Quality Profile:
 
-1. Browse to **`[IZ Analyzer](https://analyzer.integralzone.com/)`** -> **`Login with your credentials`** -> click on your profile icon -> Select your organization under **`My Organizations`** -> click on **`Quality Profiles`** menu -> Search for **`Mule Profiles`**. +
+1. Browse to **`[IZ Analyzer](https://analyzer.integralzone.com/)`** -> **`Login with your credentials`** -> click on your profile icon -> Select your organization under **`My Organizations`** -> click on **`Quality Profiles`** menu -> Search for **`Mule Profiles`**.
    * NOTE: There should be one **`Built In`** rule named **`IZ Mule Rules`**, which is the default profile. Rules cannot be activated or de-activated on the **`Built In`** profile. We need to clone/extend the **`Built In`** profile and then activate or de-activate rules.
 2.  Click on the **`Settings`** -> **`Copy`**, if not already done <br>
 
@@ -23,7 +23,7 @@ Before creating a custom rule, make sure you have:
 
 ### Activate Rules:
 
-1.  Click on the created new profile **`Custom - IZ Mule Rules`** <br>
+1.  Click on the newly created profile **`Custom - IZ Mule Rules`** <br>
 
     <figure><img src="../../../.gitbook/assets/sonar_server_new_profile_click.png" alt=""><figcaption></figcaption></figure>
 2.  Click on **`Activate More`** to activate rules which are deactivated <br>

@@ -25,7 +25,7 @@ The **ALM Management** page (added in ARM 21.6) lives under **Settings** and let
     <figure><img src="../../../../../.gitbook/assets/admin-18-alm-list.png" alt=""><figcaption></figcaption></figure>
 4.  Fill the form:
 
-    **IBM RTC, CA Agile Central, Salesforce, ServiceNow VersionOne, or Azure DevOps**\
+    **IBM RTC, CA Agile Central, Salesforce, ServiceNow, VersionOne, or Azure DevOps**\
     \
     ![](../../../../../.gitbook/assets/admin-19-register-alm-types.png)<br>
 
@@ -140,7 +140,7 @@ Branches and repos you **can’t** access won’t appear in the dropdowns.
 
 1. Log in to ARM as an administrator.
 2. Navigate to Settings **› ALM**.
-3. Click **Register ALM**.\\
+3. Click **Register ALM**.
 
 <figure><img src="../../../../../.gitbook/assets/admin-24-alm-header.png" alt=""><figcaption></figcaption></figure>
 
@@ -173,7 +173,7 @@ g. Comment Field Select the custom field where commit-related comments should be
 * ALM Project: Pick the project or module name (e.g., User Story, Bug).
 * ALM Work item: Select the Work Item ID you wish to update.
 * ALM Work Item Status: Choose the new status you want to set (e.g., To Do, In Progress, Done).
-*   Current Status: Shows the status of the item (e.g., In Testing).\\
+*   Current Status: Shows the status of the item (e.g., In Testing).
 
     ![](https://knowledgebase.autorabit.com/~gitbook/image?url=https%3A%2F%2F1912836914-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252F9vAxMuDrkUkB4OXlH9CL%252Fuploads%252FKvHx2ZEBlAb77Vz4EAcI%252Fimage.png%3Falt%3Dmedia%26token%3D1a66279e-12b8-4862-b8ff-ffb6b58cdd0a\&width=768\&dpr=3\&quality=100\&sign=716a9e77\&sv=2)
 

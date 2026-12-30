@@ -74,7 +74,7 @@ We have now made it possible to search backups for records selectively using a t
 
 #### Description field for backup and archive configurations
 
-Users need to understand the details of the config created, and it is helpful for any new member to understand the configs setup and why they were created. As a result, we included the **Description** box on the **Configuration** page so that you may describe why you created the backup and archiving configurations. This description field can also be seen on the **Config Summary** screen.&#x20;
+Users need to understand the details of the config created, and it is helpful for any new member to understand how the configs are set up and why they were created. As a result, we included the **Description** box on the **Configuration** page so that you may describe why you created the backup and archiving configurations. This description field can also be seen on the **Config Summary** screen.&#x20;
 
 #### Enhancements
 
@@ -127,7 +127,7 @@ _**AutoRABIT Vault v23.1.8**_
 This is a maintenance release. The following items were fixed and/or added:
 
 1. Fixed an issue where the AutoRABIT Vault archival failed with **`"No Records Archived"`** status in the AutoRABIT Vault UI.
-2. Fixed an issue where replicating the **Assest records** from the source to the destination org ran for a few hours, but no records were picked up.
+2. Fixed an issue where replicating the **Asset records** from the source to the destination org ran for a few hours, but no records were picked up.
 3. Fixed an issue where the scheduled backups failed for production orgs.
 
 #### 26 April 2023
@@ -175,9 +175,9 @@ _**AutoRABIT Vault v23.1.3**_
 
 This is a maintenance release. The following items were fixed and/or added:
 
-1. Fixed an issue where users were trying to map case records which were eventually restored but not properly mapped.
+1. Fixed an issue where case records that users were trying to map were eventually restored but not properly mapped.
 2. Fixed an issue where the users could not use the SSO feature to log in to their AutoRABIT Vault account.
-3. Fixed an issue where users, while changing the password, the users were unable to see the `Save` button.
+3. Fixed an issue where users were unable to see the `Save` button while changing the password.
 
 #### 15 March 2023
 
@@ -185,9 +185,9 @@ _**AutoRABIT Vault v23.1.2**_
 
 This is a maintenance release. The following items were fixed and/or added:
 
-1. Fixed an issue where the restore operation was stuck for hours, and in the end, the status threw as failed.
+1. Fixed an issue where the restore operation was stuck for hours, and in the end, the status showed as failed.
 2. Fixed an issue where the replicate job failed with no error in the log.
-3. Fixed an issue where the replicate Job is not replicating `ContentVersion` and `ContentDocumentLink` objects.
+3. Fixed an issue where the replicate job did not replicate `ContentVersion` and `ContentDocumentLink` objects.
 4. Fixed an issue where the hierarchical and archival-child objects were not processed using EZ-restore and EZ-replicate.
 5. Fixed an issue for the EZ- Replicate, where the file upload count was incorrect.
 
@@ -197,5 +197,5 @@ _**AutoRABIT**_ _**Vault v23.1.1**_
 
 This is a maintenance release. The following items were fixed and/or added:
 
-1.  Handling Salesforce session timeout in restore/replicate improved and performance improvement in the `updateOldIdsWithNewIds method.`
+1.  Improved the handling of Salesforce session timeouts in restore/replicate and improved the performance of the `updateOldIdsWithNewIds method.`
 

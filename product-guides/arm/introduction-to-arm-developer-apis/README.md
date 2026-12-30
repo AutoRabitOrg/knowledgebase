@@ -6,7 +6,7 @@ ARM provides a comprehensive set of APIs for developers and product managers to 
 
 The ARM API is organized around [REST](https://en.wikipedia.org/wiki/Representational_state_transfer). Our API has predictable resource-oriented URLs, accepts [form-encoded](https://en.wikipedia.org/wiki/POST_\(HTTP\)#Use_for_submitting_web_forms) request bodies, returns [JSON-encoded](https://www.json.org/json-en.html) responses, and uses standard HTTP response codes, authentication, and verbs.
 
-For all APIs as `<BASE-ORG-URL>`, please use the URL of the [ARM](https://www.autorabit.com/products/automated-release-management/) organization instance where you want to integrate your data.
+For all APIs, as `<BASE-ORG-URL>`, use the URL of the [ARM](https://www.autorabit.com/products/automated-release-management/) organization instance where you want to integrate your data.
 
 **For example:** if you are using **https://pilot.autorabit.com**, your `<BASE-ORG-URL>` will be **pilot.autorabit.com**
 

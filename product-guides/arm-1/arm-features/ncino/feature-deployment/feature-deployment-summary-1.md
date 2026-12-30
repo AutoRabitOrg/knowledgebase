@@ -13,7 +13,7 @@ The following flow provides detailed information about the "Feature Deployment H
 
     <figure><img src="../../../../../.gitbook/assets/1 - Feature Deployment History Page.png" alt=""><figcaption></figcaption></figure>
 3. Observe the following options available on the "Deployment History" page:
-   1. The following are the filters through which the required deployments can be searched by.
+   1. Use the following filters to search for deployments.
       1.  **Deployed By**: Allows you to filter the deployment history by the user who executed the deployment.
 
           * **All** – Shows deployments by all users.
@@ -21,7 +21,7 @@ The following flow provides detailed information about the "Feature Deployment H
           * **Others** – Displays deployments performed by other users.
 
           <figure><img src="../../../../../.gitbook/assets/2 - Feature Deployment History Page.png" alt=""><figcaption></figcaption></figure>
-   2. **Label Name**: Input the lable name to search the deployments through the label names
+   2. **Label Name**: Enter the label name to search for deployments by label.
    3. **Status**: A dropdown to filter deployments by their execution status (e.g., Success, Failure, In Progress).
    4.  **Filters**: The **Filters** panel allows you to refine and narrow down the list of feature deployments based on specific criteria.
 

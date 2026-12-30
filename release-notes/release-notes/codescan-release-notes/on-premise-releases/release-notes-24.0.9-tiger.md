@@ -83,11 +83,11 @@ System.debug('Doing something in OtherClass');\
    New Rule to Enforce Sharing Rules in Classes\
    Summary:  Enforce security best practices on classes by ensuring that sharing settings ('with sharing', 'without sharing', or 'inherited sharing') are explicitly declared. This prevents accidental data exposure and enhances code maintainability and compliance with security policies.
 3. **New Rule for APEX: “IsBlankForNullChecks”**\
-   This is a new rule that leverages the built-in \{{isBlank\}} and \{{isNotBlank\}} methods instead of the \{{!=\}} and \{{==\}} operators to check for null or empty values.\
+   This is a new rule that leverages the built-in isBlank and isNotBlank methods instead of the != and == operators to check for null or empty values.\
    \
-   This approach is especially relevant in programming environments and languages where \{{IsBlank\}} or equivalent methods are provided for more readable, maintainable, and less error-prone code.  Using the \{{IsBlank\}} method for null checks improves code clarity, reduces the likelihood of bugs, and enhances maintainability compared to using the \{{!=\}} operator. \
+   This approach is especially relevant in programming environments and languages where IsBlank or equivalent methods are provided for more readable, maintainable, and less error-prone code.  Using the IsBlank method for null checks improves code clarity, reduces the likelihood of bugs, and enhances maintainability compared to using the != operator. \
    \
-   Developers are less likely to encounter unexpected behavior due to differences in how null and empty values are handled.  Additionally, built-in methods like \{{IsBlank\}} are optimized and tested to handle various edge cases, reducing the potential for errors compared to using the \{{!=\}} operator. It also makes the code easier to read and understand.
+   Developers are less likely to encounter unexpected behavior due to differences in how null and empty values are handled.  Additionally, built-in methods like IsBlank are optimized and tested to handle various edge cases, reducing the potential for errors compared to using the != operator. It also makes the code easier to read and understand.
 
 ### Fixes
 
@@ -100,14 +100,14 @@ System.debug('Doing something in OtherClass');\
     The root causes of these issues were identified, and the following enhancements were added:
 
     * Top of Form
-    * Added condition to check if the method call is matching to the Method name; if not, do not flag as a violationBottom of Form\
+    * Added condition to check if the method call matches the method name; if not, it is not flagged as a violation\
       \
       Top of Form
     * When checking the nested method call, if the method name matches, only then will it throw a violation.
     * Bottom of Form
     * Top of Form
     * Avoid false positives when a recursive call happens without matching the method name.
-2.  Fixed issue in rule “sf:AvoidPublicFields”, where issues being flagged on private classes(which are false positives).\
+2.  Fixed issue in rule “sf:AvoidPublicFields”, where issues were being flagged on private classes (which are false positives).\
     \
     The rule sf:AvoidPublicFields identifies when public fields are used, and flags them as issues. Two of the three reasons this rule is important are:
 

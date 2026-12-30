@@ -17,7 +17,7 @@ The following section describes the steps required to configure the IZ HTTP MCP 
 * Open the preferences and search for MCP
 * Click on **`MCP: Add Server`** -> **`HTTP (HTTP or Server-side Events)`**
 * Enter the URL (Eg: http(s)://\<YOUR\_HOST\_NAME>/mcp and click enter) and name as **`iz-suite-mcp-server`**
-* A mcp.json file with the entered details will be opened
+* An mcp.json file with the entered details will be opened
 * Add the following headers **`x-falcon-service-url`**, **`x-falcon-access-token`**
 * To generate a token, refer token generation
 * The final configuration should look something like

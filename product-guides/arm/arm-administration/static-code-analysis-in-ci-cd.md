@@ -100,7 +100,7 @@ Apex PMD ships with a comprehensive default rule set, but you can supply your ow
 
 **Optional Setup Behavior**
 
-* The configuration is not mandatory. only optional.
+* The configuration is optional.
 * If skipped, ARM follows the normal scanning process—scans will run in the default CodeScan project/branch setup.
 * Once mappings are configured, all future scans will run in the specified project/branch instead of creating new ones.
 

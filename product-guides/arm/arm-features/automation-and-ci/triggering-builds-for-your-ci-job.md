@@ -1,7 +1,7 @@
 # Triggering Builds for your CI Job
 
 {% hint style="info" %}
-The **CI JOBS** screen is best viewed when the zoom setting is set to **80%** on your chrome/firefox browser.
+The **CI JOBS** screen is best viewed when the zoom setting is set to **80%** in your Chrome/Firefox browser.
 {% endhint %}
 
 ### Overview <a href="#overview" id="overview"></a>

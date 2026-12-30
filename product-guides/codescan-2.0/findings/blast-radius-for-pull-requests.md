@@ -16,7 +16,7 @@ The blast radius is worked out by the deterministic engine. No AI is involved an
 
 ## Navigation:
 
-Select a Pull Request scan to review, see **`Blast Radius`**:
+Select a Pull Request scan to review, and see **`Blast Radius`**:
 
 <figure><img src="../../../.gitbook/assets/Screenshot 2026-10-16 at 15.50.17.png" alt=""><figcaption></figcaption></figure>
 

@@ -36,7 +36,7 @@ Refer to the following Salesforce screens to update the details under **Deploy >
 
 <figure><img src="../../../../../.gitbook/assets/image (910).png" alt=""><figcaption></figcaption></figure>
 
-14. From the dropdown, select the **Production Org in which the selected Sandbox** exists.
+14. From the dropdown, select the **Production Org** in which the selected Sandbox exists.
 
 {% hint style="info" %}
 **Note:** Production must be registered in AutoRABIT.

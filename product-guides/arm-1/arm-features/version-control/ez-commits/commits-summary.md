@@ -11,8 +11,8 @@ In AutoRABIT ARM, the **Commits Summary** screen provides detailed information a
 
 ## Viewing Commits
 
-* To view all commits (including those by teammates), Click the **Created by me** switch to the left.
-* To filter commits pending reviewer approval, Click the **Pending approvals** tab.
+* To view all commits (including those by teammates), click the **Created by me** switch to the left.
+* To filter commits pending reviewer approval, click the **Pending approvals** tab.
 *   Use the search field and Filters to filter commits by Commit type, Board, Created by and Created date range, revision number, or comment. _Note: Search is case-sensitive._\
     <br>
 
@@ -89,7 +89,7 @@ The detailed view includes:
 
 ## Code Analysis File
 
-Static Code Analysis (SCA) is part of the security development lifecycle. Tools include ApexPMD, Checkmarx, Salesforce Scanner, and CodeScan. Violations are displayed by file and line<br>
+Static Code Analysis (SCA) is part of the security development lifecycle. Tools include ApexPMD, Checkmarx, Salesforce Scanner, and CodeScan. Violations are displayed by file and line.<br>
 
 <figure><img src="../../../../../.gitbook/assets/image (2467).png" alt=""><figcaption><p>Sample Static Code Analysis Report in EZ Commit details</p></figcaption></figure>
 

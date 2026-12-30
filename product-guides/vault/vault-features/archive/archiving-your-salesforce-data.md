@@ -178,8 +178,8 @@ Validate your query to see whether the criteria set is correct and view the numb
         13. Confirm Archive
             1. The archive job schema will be deleted from the backend once the retention period elapses.
             2. Once the job run is completed, the Archive data will be retained for a period of “7 days”.
-            3. As the retentions period elapses, the “Confirm Archive” button will be disabled and grayed out subsequently.
-            4.  While creating a Config, if the user selects the Notify option then this note will be displayed :
+            3. When the retention period elapses, the “Confirm Archive” button will be disabled and grayed out subsequently.
+            4.  While creating a Config, if the user selects the Notify option then this note will be displayed:
 
                 **Note:** This option creates a backup of the specified data for archival purposes and then waits for user confirmation—up to a maximum of 7 days —before proceeding with data deletion from Salesforce.
 
@@ -217,7 +217,7 @@ This provision is useful in filtering the “backed up” and archived records. 
 
 **Step-By-Step Guide:**
 
-1. Follow the following flow for the backup records download:
+1. Follow this flow to download backup records:
 2. Go to the backup module of the Vault application
 3. Click on the “Label Name” to open the backup details
 4.  On landing on the backup details section, click on the “Records”

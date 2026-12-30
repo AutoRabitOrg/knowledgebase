@@ -16,7 +16,7 @@
 8. Assign unique IDs to those with data access
 9. Limit physical access to data storage
 10. Develop and monitor access logs
-11. Runs tests on security systems regularly
+11. Run tests on security systems regularly
 12. Implement documented policies to follow
 
 ### AutoRABIT Vault Is PCI Compliant

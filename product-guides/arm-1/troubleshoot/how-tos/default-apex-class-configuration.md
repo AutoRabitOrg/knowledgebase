@@ -21,12 +21,12 @@ To configure the default **Apex Test Class** for your Salesforce org, follow the
 
 * Delete: You can delete the Apex Test Class from the Default Apex Test Class Configuration.
 * Edit: You can add or delete Apex Class/Trigger for the Apex Test Class.
-* Checkbox: This for selecting the Apex Test Class as part of the Default Apex Test Class, and you can click on save.
+* Checkbox: This is for selecting the Apex Test Class as part of the Default Apex Test Class, and you can click on save.
 * Clear: This will clear your Default Apex Test Class Configuration for your Salesforce Org.
 
 4. Different options to choose from:
 
-&#x20;    **`a. Fetch Current Set:`** This option fetches Apex and Test classes dependency. From the list     fetched, select the required Apex Test Class that you would like to configure and run into the Destination Org.
+&#x20;    **`a. Fetch Current Set:`** This option fetches Apex and test class dependencies. From the list     fetched, select the required Apex Test Class that you would like to configure and run in the Destination Org.
 
 <figure><img src="../../../../.gitbook/assets/image (4166).png" alt=""><figcaption></figcaption></figure>
 
@@ -76,5 +76,5 @@ Once you have added an Apex test class or classes, you can perform various actio
 <figure><img src="../../../../.gitbook/assets/image (4173).png" alt=""><figcaption></figcaption></figure>
 
 {% hint style="info" %}
-**Important Note:** For each code coverage operation executed for your Salesforce org, AutoRABIT will either update or append the Apex Test Class mapping dynamically. Therefore, to view the added or modified Apex Test classes once the code coverage operation is performed, the user must ensure to refresh its Salesforce org from the [**`Salesforce Org Management`**](../../../arm/registration/salesforce-org/salesforce-org-management.md) section.
+**Important Note:** For each code coverage operation executed for your Salesforce org, AutoRABIT will either update or append the Apex Test Class mapping dynamically. Therefore, to view the added or modified Apex Test classes once the code coverage operation is performed, the user must refresh their Salesforce org from the [**`Salesforce Org Management`**](../../../arm/registration/salesforce-org/salesforce-org-management.md) section.
 {% endhint %}

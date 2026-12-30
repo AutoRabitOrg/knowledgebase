@@ -4,7 +4,7 @@ A quality profile comprises a set of rules that are employed during the process 
 
 ### Deactivate Rule in Quality Profile
 
-1.  Navigate to **`Quality Control`** -> **`Quality Profiles`** and select the language specific profile. E.g.: Mule Rule Profiles, API Rule Profiles<br>
+1.  Navigate to **`Quality Control`** -> **`Quality Profiles`** and select the language-specific profile. E.g.: Mule Rule Profiles, API Rule Profiles<br>
 
     <figure><img src="../../../../../.gitbook/assets/mule-quality-profile.png" alt=""><figcaption></figcaption></figure>
 2. Click on **`View Rules`** action to view the list of available rules in the profile
@@ -14,7 +14,7 @@ A quality profile comprises a set of rules that are employed during the process 
 
 ### Activate Rule in Quality Profile
 
-1.  Navigate to **`Quality Control`** -> **`Quality Profiles`** and select the language specific profile. E.g.: Mule Rule Profiles, API Rule Profiles<br>
+1.  Navigate to **`Quality Control`** -> **`Quality Profiles`** and select the language-specific profile. E.g.: Mule Rule Profiles, API Rule Profiles<br>
 
     <figure><img src="../../../../../.gitbook/assets/mule-quality-profile.png" alt=""><figcaption></figcaption></figure>
 2. Click on **`View Rules`** action to view the list of available rules in the profile

@@ -234,7 +234,7 @@ The Commit L2 Approvals dialog captures the final commit approval decision and c
 
 ### Confirm deployment approval completion
 
-The Deploy Status indicator changes to Approved after all required deployment approvals are completed. The tooltip confirms that deployment approval has been approved.
+The Deploy Status indicator changes to Approved after all required deployment approvals are completed. The tooltip confirms that the deployment has been approved.
 
 ![](<../../../../.gitbook/assets/Unknown image (228)>)
 
@@ -288,7 +288,7 @@ When deployment is triggered, a processing overlay displays Please wait... and T
 
 ### Monitor deployment processing
 
-When commit is triggered, a processing overlay displays Please wait... and Triggering commit.... This indicates that the system has accepted the commit request and is initiating processing
+When commit is triggered, a processing overlay displays Please wait... and Triggering commit.... This indicates that the system has accepted the commit request and is initiating processing.
 
 ![](<../../../../.gitbook/assets/Unknown image (305)>)
 

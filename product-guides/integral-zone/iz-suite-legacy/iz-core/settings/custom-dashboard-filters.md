@@ -2,7 +2,7 @@
 
 ## Configuring Dashboard Filters
 
-Dashboard filters are preconfigured by default as part of the builtin setup. In addition to these, custom filters can be defined and managed through the dashboard filter settings.
+Dashboard filters are preconfigured by default as part of the built-in setup. In addition to these, custom filters can be defined and managed through the dashboard filter settings.
 
 ### Configuring Custom Dashboard Filters
 
@@ -55,7 +55,7 @@ Dashboard filters are preconfigured by default as part of the builtin setup. In 
 }
 ```
 
-\| options | Dropdown values which to be displayed for the filter. Applicable for **`select_multi`** and **`select`** option types. | |
+\| options | Dropdown values to be displayed for the filter. Applicable for **`select_multi`** and **`select`** option types. | |
 
 ```json
 {
@@ -65,7 +65,7 @@ Dashboard filters are preconfigured by default as part of the builtin setup. In 
 }
 ```
 
-* NOTE: The name of the filter **`key`** should be same as the value of the **`filterKeys`**
+* NOTE: The name of the filter **`key`** should be the same as the value of the **`filterKeys`**
 
 Complete example:
 

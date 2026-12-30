@@ -17,11 +17,11 @@ To configure the default **Apex Test Class** for your Salesforce org, follow the
 
 <figure><img src="../../../../../../.gitbook/assets/image (4790).png" alt=""><figcaption></figcaption></figure>
 
-**`a. Fetch current set:`** This option fetches Apex and Test classes dependency. From the list fetched, select the required Apex Test Class that you would like to configure and run into the Destination Org
+**`a. Fetch current set:`** This option fetches the Apex and test class dependencies. From the list fetched, select the required Apex Test Class that you would like to configure and run in the destination org.
 
 <figure><img src="../../../../../../.gitbook/assets/image (4790).png" alt=""><figcaption></figcaption></figure>
 
-**`b. Auto populate:`** This option will run all local tests and get the complete dependency map
+**`b. Auto populate:`** This option will run all local tests and get the complete dependency map.
 
 <figure><img src="../../../../../../.gitbook/assets/image (4792).png" alt=""><figcaption></figcaption></figure>
 
@@ -66,7 +66,7 @@ Once you have added an Apex test class or classes, you can perform various actio
     ![Edit or Delete](<../../../../../../.gitbook/assets/unknown (29).webp>)
 
 {% hint style="info" %}
-**Important Note:** For each code coverage operation executed for your Salesforce org, AutoRABIT will either update or append the Apex Test Class mapping dynamically. Therefore, to view the added or modified Apex Test classes once the code coverage operation is performed, the user must ensure to refresh their Salesforce org from the [**`Salesforce Org Management`**](../../../../../arm/registration/salesforce-org/salesforce-org-management.md) section.
+**Important Note:** For each code coverage operation executed for your Salesforce org, AutoRABIT will either update or append the Apex Test Class mapping dynamically. Therefore, to view the added or modified Apex Test classes once the code coverage operation is performed, the user must refresh their Salesforce org from the [**`Salesforce Org Management`**](../../../../../arm/registration/salesforce-org/salesforce-org-management.md) section.
 {% endhint %}
 
 ## Bulk Management of Apex Test Mappings (New UI)

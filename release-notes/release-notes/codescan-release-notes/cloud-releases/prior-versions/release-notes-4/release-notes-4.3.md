@@ -24,7 +24,7 @@
 #### Enhancements
 
 * SonarQube™ Ant task has been updated to **2.6.0.1**
-* SOQL Injection Rule updated and improved.(**v4.3.11**)
+* SOQL Injection Rule updated and improved. (**v4.3.11**)
 * Open Redirect Rule updated and improved. (**v4.3.11, v4.3.12**)
 
 #### Fixes

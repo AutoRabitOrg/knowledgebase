@@ -6,7 +6,7 @@
 
 _Multi-level Deployment and Commit Approval Flow_
 
-This guide describes the CI Job approval workflow from approval configuration through build execution, approval processing, deployment and commit execution, and final build review. a
+This guide describes the CI Job approval workflow from approval configuration through build execution, approval processing, deployment and commit execution, and final build review.
 
 ## 1. Configure Approval Settings
 
@@ -382,7 +382,7 @@ The Build Information panel provides a centralized audit view of the completed b
 
 ## CI Jobs: Rerun Builds and Manage Approvals
 
-The following flow follows the CI Job through a new build submission and the resulting approval status review. It explains how the deployment type determines which approval selections are relevant, and how the submitted build is monitored from CI Job History.
+This section follows the CI Job through a new build submission and the resulting approval status review. It explains how the deployment type determines which approval selections are relevant, and how the submitted build is monitored from CI Job History.
 
 ## Start a new build from CI Job History
 

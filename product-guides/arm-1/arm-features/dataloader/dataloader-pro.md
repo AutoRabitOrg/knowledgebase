@@ -257,9 +257,9 @@ DataLoader Pro plays a crucial role in migrating data from a source sandbox to a
 
     <figure><img src="../../../../.gitbook/assets/24 - DL PRO.png" alt=""><figcaption></figcaption></figure>
 27. **Field Extraction**\
-    Data Loader Pro retrieves only the fields explicitly mapped by the user, avoiding unnecessary data fetches. When checking for `AutorabitExtId__c`, the system validates that it is marked as both **External ID** and **Unique**; if not, these attributes are set automatically. Newly identified objects are saved to the database to improve processing efficiency.
+    DataLoader Pro retrieves only the fields explicitly mapped by the user, avoiding unnecessary data fetches. When checking for `AutorabitExtId__c`, the system validates that it is marked as both **External ID** and **Unique**; if not, these attributes are set automatically. Newly identified objects are saved to the database to improve processing efficiency.
 28. **External ID Field Mapping**\
-    This feature allows using an external ID instead of a Salesforce record ID to establish relationships between records during the Data Loader Pro operation. For example, if Object B has a lookup to Object A, the values in a field marked as an External ID on Object A can be used to relate the two.
+    This feature allows using an external ID instead of a Salesforce record ID to establish relationships between records during the DataLoader Pro operation. For example, if Object B has a lookup to Object A, the values in a field marked as an External ID on Object A can be used to relate the two.
     * **Source Field:** Select the source org containing the values to populate the destination external ID field.
     * **Destination Field:** Select the destination org where these values remain unique across all records.
 29. **Open Masking**\
@@ -310,7 +310,7 @@ DataLoader Pro plays a crucial role in migrating data from a source sandbox to a
 38. Click "Delete" to delete the rule created
 
     <figure><img src="../../../../.gitbook/assets/32 - DL PRO.png" alt=""><figcaption></figcaption></figure>
-39. Observe the rule deleted
+39. Observe that the rule is deleted
 
     <figure><img src="../../../../.gitbook/assets/33 - DL PRO.png" alt=""><figcaption></figcaption></figure>
 40. Open the Schedule step
@@ -369,7 +369,7 @@ DataLoader Pro plays a crucial role in migrating data from a source sandbox to a
     * Your new job now appears in the list.
 
     <figure><img src="../../../../.gitbook/assets/41 - DL PRO.png" alt=""><figcaption></figcaption></figure>
-47. Click on the "Summary" to view the job summary
+47. Click on the "Summary" to view the job summary.
 
     <figure><img src="../../../../.gitbook/assets/42 - DL PRO.png" alt=""><figcaption></figcaption></figure>
 
@@ -440,7 +440,7 @@ DataLoader Pro plays a crucial role in migrating data from a source sandbox to a
     1. Open **Summary → Ancestor Objects**.
     2. For each ancestor object, click the **Success** 🔍 or **Failure** 🔍 icons to view details.
     3. Use the **download** icon to export results if required.
-    4. The toggle **Skip Records** is in "inactive" state as the records are not choosen to be skipped while creating the job.
+    4. The toggle **Skip Records** is in "inactive" state because the records were not chosen to be skipped while creating the job.
 
     <figure><img src="../../../../.gitbook/assets/53 - DL PRO.png" alt=""><figcaption></figcaption></figure>
 59. Review Child Object Results

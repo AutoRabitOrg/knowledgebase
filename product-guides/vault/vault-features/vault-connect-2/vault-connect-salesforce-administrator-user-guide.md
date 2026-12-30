@@ -72,7 +72,7 @@ The **Vault Connect Admin** permission set lets the user see the Vault Connect a
 
 2\. Go to the Vault Connect Tab.
 
-3\. Select token management tab and click Generate API Token.
+3\. Select the token management tab and click Generate API Token.
 
 4\. Generate the API Token for this Salesforce org and copy it.
 
@@ -128,7 +128,7 @@ The **Vault Connect Admin** permission set lets the user see the Vault Connect a
 
 &#x20;                                                        Available Fields and Save Changes
 
-4\. After the configuration done for the desired objects click **Go to Configured Objects** to see the configured object list.
+4\. After you configure the desired objects, click **Go to Configured Objects** to see the configured object list.
 
 <figure><img src="../../../../.gitbook/assets/image (5561).png" alt=""><figcaption></figcaption></figure>
 

@@ -2,7 +2,7 @@
 
 ### What is EZ-Merge? <a href="#what-is-ezmerge" id="what-is-ezmerge"></a>
 
-Merging is simply putting a forked history back together again. Say you have a new branch feature based on the master branch. You now want to merge this feature branch into the master. Using the merge process in ARM will merge the specified branch feature into the current branch...we'll assume the master.
+Merging is simply putting a forked history back together again. Say you have a new feature branch based on the master branch. You now want to merge this feature branch into the master. The merge process in ARM will merge the specified feature branch into the current branch (here, we'll assume the master).
 
 ### Before you begin <a href="#before-you-begin" id="before-you-begin"></a>
 
@@ -49,7 +49,7 @@ The merge process is generally performed when a feature is ready for user testin
 
 **A. Entire Branch**
 
-This option will merge the entire change from one branch to another branch.
+This option will merge all changes from one branch to another.
 
 **Different options for `"Entire Branch"` merge type**
 
@@ -65,7 +65,7 @@ Merge a Single Revision from the Commits that you have performed. You can either
 
 <figure><img src="../../../../../.gitbook/assets/image (1551).png" alt="" width="563"><figcaption><p>Select Revisions</p></figcaption></figure>
 
-**`Get Latest HEAD`** points out the last commit in the current checkout branch.
+**`Get Latest HEAD`** points to the last commit in the current checkout branch.
 
 There could be a situation where you have entered an incorrect revision number and hit the **`Search`** button. In this case, an error message indicates that the revision number entered is incorrect.
 
@@ -185,7 +185,7 @@ This allows you to choose and promote the ALM user stories to a higher or lower 
 
 <figure><img src="../../../../../.gitbook/assets/image (1561).png" alt="" width="360"><figcaption><p>Commit Label</p></figcaption></figure>
 
-5. **Create a GIT Tag:** GIT tags are a simple and effective way to ensure you can keep track of the different versions of your code and the critical quality of Git's version control. GIT Tag operation allows meaningful names to a specific version in the repository.
+5. **Create a GIT Tag:** GIT tags are a simple and effective way to ensure you can keep track of the different versions of your code and the critical quality of Git's version control. GIT Tag operation allows you to give meaningful names to a specific version in the repository.
 6. **Skip Layout/Profile/Perm. Set Access-Setting Duplicity Check:** If you do not want ARM to list all duplicate entries for your layout/profile/permission sets, please select this checkbox. ([Learn More](merge-conflicts.md))
 7. **Review Artifact:** Select this checkbox to see the list of the changed files staged for commit (during merge conflicts). This allows you to preview the changes, review them or edit the files before pushing them into your version control. ([Learn More](merge-conflicts.md))
 
@@ -283,7 +283,7 @@ Select Org 2 by clicking on the drop-down of destination:
 2. Users with the **'Merge Review Overridable'** role have special permission to check or uncheck the pre-validate option. However, each time they try to commit to the branch, a notification alert mail gets triggered to the email ID as specified in **My Account > Merge Settings**.
 3. **Prevalidate Merge** section will not be displayed for Version control repositories registered in the **'SFDX'** structure.
 4. Suppose the meta-XML file does not exist in the Destination Branch and is available in the Source Branch. The meta-XML file is copied from the source to the destination branch before committing to the remote repository. The newly added meta-XML file will be added to the files list, committed to the remote repository, and added to the **Validate Deployment** package.
-5. Based on the permission assigned by your Admin, you will see the options in the active state. Suppose your Admin has assigned you permission to run a static code analysis tool only to review your code before merging them. In that case, the **Run Static Code Analysis** option will remain inactive, while other options will remain disabled or won't be seen.
+5. Based on the permission assigned by your Admin, you will see the options in the active state. Suppose your Admin has assigned you permission to run a static code analysis tool only to review your code before merging it. In that case, the **Run Static Code Analysis** option will remain inactive, while other options will remain disabled or won't be seen.
 6. Based on the Approval Reviewer level set in '**Merge Settings'** (under the **My Account** section), you need to specify the email address of the reviewers for a given proposed code change and to approve merge requests.
 
 ### ALM Integration <a href="#alm-integration" id="alm-integration"></a>
@@ -314,7 +314,7 @@ You can update the status of the ALM work item through the **ALM Integration** s
 
 ### Troubleshooting <a href="#troubleshooting" id="troubleshooting"></a>
 
-For merge labels that are either in progress or have some conflicts, in such a scenario, you will find a popup that will appear as shown below when you press the **Validate & Merge** button. _**These merge conflict statuses will only be shown for the merges created within seven days**._
+For merge labels that are in progress or have conflicts, the popup shown below appears when you press the **Validate & Merge** button. _**These merge conflict statuses will only be shown for the merges created within seven days**._
 
 <figure><img src="../../../../../.gitbook/assets/image (1575).png" alt=""><figcaption><p>In-Progress Merge Labels</p></figcaption></figure>
 
@@ -324,11 +324,11 @@ For merge labels that are either in progress or have some conflicts, in such a s
 
 #### While performing an EZ-Merge, inaccurate file changes are being merged into the destination branch.
 
-**Issue references in stackoverflow link:** [https://stackoverflow.com/questions/63365836/git-is-showing-a-file-as-moved-on-bitbucket-i-want-it-as-a-new-file-for-pull-r](https://stackoverflow.com/questions/63365836/git-is-showing-a-file-as-moved-on-bitbucket-i-want-it-as-a-new-file-for-pull-r)
+**Related Stack Overflow discussion:** [https://stackoverflow.com/questions/63365836/git-is-showing-a-file-as-moved-on-bitbucket-i-want-it-as-a-new-file-for-pull-r](https://stackoverflow.com/questions/63365836/git-is-showing-a-file-as-moved-on-bitbucket-i-want-it-as-a-new-file-for-pull-r)
 
 **What do I need to do outside of ARM?**
 
-1. Checkout to the target branch.
+1. Check out the target branch.
 2. Merge the branch by executing the command shown in the ‘applying merge’ log.
 3. Check the results for the modified files.
 4. If the result matches the ARM file changes, then this is a Git behavior.

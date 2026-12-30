@@ -30,9 +30,9 @@ layout:
 {% step %}
 ### Pre-req: get your Callback URL (redirect URI)
 
-For AutoRABIT’s ARM ECA setup, you need **the callback URL**
+For AutoRABIT’s ARM ECA setup, you need **the callback URL**.
 
-Callback URL is depending on the instance:
+The callback URL depends on the instance:
 
 ```
 {$instancename}/oauth/_callback
@@ -48,7 +48,7 @@ https://arm-qan5.autorabit.com/oauth/_callback
 {% step %}
 ### Create the External Client App (ECA) in your Salesforce Org
 
-1. Login into Salesforce
+1. Log in to Salesforce
 
 <figure><img src="../../../.gitbook/assets/image (95).png" alt=""><figcaption></figcaption></figure>
 
@@ -72,7 +72,7 @@ https://arm-qan5.autorabit.com/oauth/_callback
 
 {% step %}
 {% hint style="info" %}
-**Important Note**: After creating the ECA in Salesforce, there may be a replication delay on the Salesforce side. If you encounter the error error=invalid\_client\_id\&error\_description=client%20identifier%20invalid while attempting to connect or register the org, please wait 30 minutes, then try again to allow the Salesforce configuration to sync completely
+**Important Note**: After creating the ECA in Salesforce, there may be a replication delay on the Salesforce side. If you encounter the error error=invalid\_client\_id\&error\_description=client%20identifier%20invalid while attempting to connect or register the org, please wait 30 minutes, then try again to allow the Salesforce configuration to sync completely.
 {% endhint %}
 {% endstep %}
 
@@ -80,7 +80,7 @@ https://arm-qan5.autorabit.com/oauth/_callback
 ### Enable OAuth + set callback URL + scopes <a href="#arm-3-enableoauthsetcallbackurlscopes" id="arm-3-enableoauthsetcallbackurlscopes"></a>
 
 1. Click **Enable OAuth** (or expand **API (Enable OAuth Settings)** and check **Enable OAuth**).
-2. Set \*_Callback URL_
+2. Set **Callback URL**
 
 The URL you collected in step 1.
 
@@ -108,7 +108,7 @@ The URL you collected in step 1.
 {% step %}
 ### Security toggles (common defaults) <a href="#arm-5-securitytoggles-commondefaults" id="arm-5-securitytoggles-commondefaults"></a>
 
-In the **Security** section the next options should be enabled:
+In the **Security** section, the following options should be enabled:
 
 * **Require secret for Web Server Flow**
 * **Require secret for Refresh Token Flow**
@@ -125,11 +125,11 @@ In the **Security** section the next options should be enabled:
 
 <figure><img src="../../../.gitbook/assets/d27e1bed-b3fa-4eaf-8853-49349a61c8d1.png" alt=""><figcaption></figcaption></figure>
 
-When you click the button for Consumer Key and Secret a code will be sent to the registered email for the user creating the configuration
+When you click the button for Consumer Key and Secret, a code will be sent to the registered email for the user creating the configuration.
 
 <figure><img src="../../../.gitbook/assets/5117773e-24dc-490e-bd4a-bfb39742eb18.png" alt=""><figcaption></figcaption></figure>
 
-After getting the code and verify in Salesforce the Consumer Key (CliendID) and Consumer Secret (Client Secret) will be displayed.
+After you get the code and verify it in Salesforce, the Consumer Key (Client ID) and Consumer Secret (Client Secret) will be displayed.
 
 **IMPORTANT: STORE THIS VALUE IN A SAFE PLACE WHERE IT CAN BE EASILY USED FOR FUTURE REFERENCE.**
 
@@ -157,13 +157,13 @@ Also, the internal direction is to be clear that **one ECA per customer org** ca
 
 ***
 
-After the configuration in Salesforce is complete, and you have obtained the ClientID and Client Secret, we can go to ARM to create the connection
+After the configuration in Salesforce is complete, and you have obtained the Client ID and Client Secret, go to ARM to create the connection.
 
 In the menu Click in Salesforce org and click in register Salesforce org
 
 <figure><img src="../../../.gitbook/assets/45539562-22e5-43c8-a071-1c4c8c29187c.png" alt=""><figcaption></figcaption></figure>
 
-Create the connections filling the required information obtained from Salesforce.
+Create the connection by filling in the required information obtained from Salesforce.
 
 <figure><img src="../../../.gitbook/assets/5202c6a0-6bef-4a59-a0d0-9e108b4ca0e0.png" alt=""><figcaption></figcaption></figure>
 
@@ -173,7 +173,7 @@ Once the Validate and save button is clicked, a Salesforce login is shown to log
 
 <figure><img src="../../../.gitbook/assets/2ee0edd6-fd45-4ca0-9114-356995ca5351.png" alt=""><figcaption></figcaption></figure>
 
-A message from Salesforce will show to require granted permissions for the user to use the scopes defined in the ECA, Click Allow
+Salesforce will display a message asking you to grant the user permission to use the scopes defined in the ECA. Click Allow.
 
 <figure><img src="../../../.gitbook/assets/8a32ee01-7c38-48fd-9325-ec712724d6c7.png" alt=""><figcaption></figcaption></figure>
 

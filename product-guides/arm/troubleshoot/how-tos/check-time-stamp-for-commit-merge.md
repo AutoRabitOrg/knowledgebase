@@ -5,7 +5,7 @@ How can I view the precise date an EZ-Commit/Merge was triggered, instead of the
 
 **Resolution:**
 
-1. Log into your ARM account.
+1. Log in to your ARM account.
 2. Go to **Version Control > Commits**.
 3. Select any **EZ-Commit/Merge** and hover the mouse over the icon where it says **XX days ago**.
 4. The exact time stamp when the EZ-Commit or EZ-Merge was triggered is visible.

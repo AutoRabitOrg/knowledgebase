@@ -61,7 +61,7 @@ Log in to GitLab and navigate to:
    * **write\_repository** – Provides write access to the GitLab repository.
 6. Click **Save application**.
 
-Use this updated note:
+
 
 > **Note:** The **api, read\_user, read\_repository, and write\_repository** scopes are mandatory for the GitLab OAuth integration with ARM. Any additional scopes can be selected based on the **customer’s specific requirements and organizational security policies**.
 

@@ -8,11 +8,11 @@ List of all the Vulnerable applications in the system.
 
 * Navigate to **`IZ Lens`** -> **`Vulnerable Apps`**.
 * **`Name`** - Name of the application using Vulnerable libraries
-* **`Organization`** - Organization to which the application belongs to
+* **`Organization`** - Organization to which the application belongs
   * **`Name`** - Name of the Vulnerable library
   * **`OSV ID`** - Link to OSV asset
   * **`Metadata`** - Complete group id and asset id of the library.
-  * **`Value`** - Indicated the vulnerable version used
+  * **`Value`** - Indicates the vulnerable version used
 
 <figure><img src="../../../../.gitbook/assets/vulnerable_apps.png" alt=""><figcaption></figcaption></figure>
 

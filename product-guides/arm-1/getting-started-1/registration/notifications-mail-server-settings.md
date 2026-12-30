@@ -17,11 +17,11 @@ You’ll then be presented with a screen divided into **Mail Settings,** **Send 
 
 #### Mail Settings <a href="#mail-settings" id="mail-settings"></a>
 
-To set up a mail client, it’s necessary to configure the server that will take care of the delivery of your emails. And here’s the standard procedure of mail configuration and adding the right parameters in the **Mail Settings** section
+To set up a mail client, it’s necessary to configure the server that will take care of the delivery of your emails. Here’s the standard procedure for configuring mail and adding the right parameters in the **Mail Settings** section.
 
 <figure><img src="../../../../.gitbook/assets/image (4746).png" alt=""><figcaption></figcaption></figure>
 
-Fill in the required details as listed below (mandatory fields are marked with an asterisk (\*) mark.
+Fill in the required details as listed below (mandatory fields are marked with an asterisk (\*)).
 
 1. **Host Name:** Your incoming mail server name. _Ex- smtp.office365.com_
 2. **Port:** The port number your incoming mail server uses. _Ex- Port 25_

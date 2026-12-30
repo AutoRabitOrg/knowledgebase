@@ -50,12 +50,12 @@ Follow these steps to enable Anypoint CloudHub SSO:
 
        <figure><img src="../../../../.gitbook/assets/iz_web_connected_app.png" alt=""><figcaption></figcaption></figure>
 2. Sign-in to IZ Suite application
-3. After signing to the application, navigate to **`Global Settings`** -> **`Settings`**
+3. After signing in to the application, navigate to **`Global Settings`** -> **`Settings`**
 4. Search for **`Anypoint Auth`** and click on **`Edit`** action item
    1. Update the value of **`isEnabled`** to **`true`**
    2. Update the Anypoint Connected App’s Client Id and Client Secret in respective fields
    3. Click on Submit
-5. Log out of the application and Sign-in with CloudHub option should be enabled.
+5. Log out of the application. The Sign-in with CloudHub option should now be enabled.
 
 {% hint style="warning" %}
 A tenant onboarded by a platform administrator starts with **`Anypoint Auth`**, **`Google Auth`** and **`Azure Auth`** disabled and without credentials. Configure the provider of your choice as described above before disabling IZ Token sign-in
@@ -67,7 +67,7 @@ By default every user must be invited before signing in. To let users who authen
 
 ### Disable `Signin with IZ Token` Option
 
-`Signin with IZ Token` feature is intended only for initial system setup and should be disabled once one of the `Single Sign-on` options is isEnabled.
+`Signin with IZ Token` feature is intended only for initial system setup and should be disabled once one of the `Single Sign-on` options is enabled.
 
 Generate admin login token
 

@@ -37,7 +37,7 @@ This feature is currently available for the following CI Jobs:
    * **Scope (optional):** Specifies the level of access that the AutoRABIT application is requesting.
    * **Grant Type (required)**: Client Credentials auto-selected by default.
    * **Version (required):** Enter the version here.
-3. Click **Test Connection** to check if the connection has been authenticated or not. A success message is displayed after the authentication is completed.
+3. Click **Test Connection** to check whether the connection has been authenticated. A success message is displayed after the authentication is completed.
 4.  The **Content-Type** header describes the format in which the body of your request is being sent. For example, the body of your requests can be sent as **JSON** or **XML**.
 
     * To send **JSON** in a request, use **application/json** and add your content in the body provided.
@@ -58,15 +58,15 @@ This feature is currently available for the following CI Jobs:
 **Note:** You must specify values for dynamic parameters before executing the query, and the types of the specified values must match the expected types.
 {% endhint %}
 
-6. **Request API Version (required):** Enter the API versions.
-7. To add a custom header, click on the **Add Header** button and enter the keys and the value to it. Multiple adding of keys and values are allowed.&#x20;
+6. **Request API Version (required):** Enter the API version.
+7. To add a custom header, click on the **Add Header** button and enter the keys and the value to it. You can add multiple keys and values.&#x20;
 
 <figure><img src="../../../../.gitbook/assets/image (1374).png" alt=""><figcaption></figcaption></figure>
 
-Default headers is set as _**"Accept" :"application/json", "Content-Type":"application/json"**_&#x20;
+The default headers are set as _**"Accept" :"application/json", "Content-Type":"application/json"**_&#x20;
 
 8. **Poll Duration (Mins):** This allows you to define the polling duration in minutes for the job execution. This field is mandatory. AutoRABIT will perform the HTTP request based on the poll duration chosen and if a 200 OK is returned, it will continue with the next step. If the 200 response code is not seen within the given time frame, you will be shown a timeout message in the log file.
-9. **Poll Interval (Mins):** Time-bound between two consecutive API calls, for example, 1 minute, 5 minutes. This field is mandatory.&#x20;
+9. **Poll Interval (Mins):** The time between two consecutive API calls, for example, 1 minute, 5 minutes. This field is mandatory.&#x20;
 10. Click on **Save**.
 
 <figure><img src="../../../../.gitbook/assets/image (1375).png" alt="" width="563"><figcaption></figcaption></figure>

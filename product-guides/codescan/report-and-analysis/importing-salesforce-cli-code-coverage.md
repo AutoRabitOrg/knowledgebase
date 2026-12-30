@@ -17,6 +17,6 @@ If you have a Git project created in CodeScan Cloud:
 When you are generating your coverage file with the Salesforce CLI, the JSON file name will be generated dynamically.  Rename this file after it is created to make sure it can be referenced consistently.
 {% endhint %}
 
-After the analysis completes you will be able to view the coverage percentage on your project overview.
+After the analysis completes, you will be able to view the coverage percentage on your project overview.
 
 <figure><img src="../../../.gitbook/assets/image (4600).png" alt=""><figcaption></figcaption></figure>

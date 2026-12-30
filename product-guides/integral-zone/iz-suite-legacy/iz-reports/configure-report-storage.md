@@ -8,7 +8,7 @@ Reports can currently be configured to be stored in any of the following cloud s
 
 * Navigate to **`S3`**, click on **`Create Bucket`**, follow the default instructions and click on **`Create`**
 * Navigate to **`IAM`** -> **`Policies`**
-* Create a new policy select JSON policy editor and paste the following contents (Make sure the **`BUCKET_NAME`** keyword is replace with actual bucket name created in the previous step):
+* Create a new policy, select the JSON policy editor, and paste the following contents (Make sure the **`BUCKET_NAME`** keyword is replaced with the actual bucket name created in the previous step):
 
 ```json
 {
@@ -44,7 +44,7 @@ Reports can currently be configured to be stored in any of the following cloud s
 1. Navigate to **`Global Settings`** -> **`Settings`**
 2. Search for **`Reporting Config`** and click on **`Edit`** action item
 3. Value for **`PROVIDER`** should be **`AWS S3`**
-4. Value for **`REGION`** should be the value in which the bucket was created
+4. Value for **`REGION`** should be the region in which the bucket was created
 5. Value for **`BUCKET_NAME`** should be the exact bucket name
 6. Value for **`CLIENT_ID`** should be the value of **`Access Key`** generated earlier
 7. Value for **`CLIENT_SECRET`** should be the value of **`Secret Access key`** generated earlier
@@ -57,13 +57,13 @@ Reports can currently be configured to be stored in any of the following cloud s
    3. Navigate to **`IAM & Admin`** -> **`Service Accounts`**
    4. Click on **`Create Service Account`** -> Enter the name, description and click on **`Create and Continue`**
    5. Add **`Storage Object Creator`** & **`Storage Object Viewer`** roles and create the service account
-   6. Click on the newly create service account and navigate to **`Keys`** tab.
+   6. Click on the newly created service account and navigate to **`Keys`** tab.
    7. Click on **`Add Key`** -> **`Create New Key`** -> **`JSON`**, to download the private key Json.
 2. In IZ
    1. Navigate to **`Global Settings`** -> **`Settings`**
    2. Search for **`Reporting Config`** and click on **`Edit`** action item
    3. Value for **`PROVIDER`** should be **`GCS`**
-   4. Value for **`REGION`** should be the value in which the bucket was created
+   4. Value for **`REGION`** should be the region in which the bucket was created
    5. Value for **`BUCKET_NAME`** should be the exact bucket name
    6. Value for **`SECURE_VALUE_1`** should be contents of the JSON private key file downloaded earlier
 

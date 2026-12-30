@@ -80,7 +80,7 @@ The CodeScan login screen allows you to log in to your instance.
 **Note:** If you do not know your instance's URL or login credentials, please contact your system administrator for assistance.
 {% endhint %}
 
-5. The CodeScan welcome screen appear.
+5. The CodeScan welcome screen appears.
 
 <figure><img src="../../../.gitbook/assets/image (459).png" alt="" width="543"><figcaption></figcaption></figure>
 
@@ -104,7 +104,7 @@ The following sections will include links to articles to help you set up CodeSca
 
 CodeScan comes out-of-the-box with some predefined rule sets. These represent our recommended minimums for your security and quality.
 
-However, these rule sets are completely customizable. Define what you would like to see and how important it is by creating your own custom rule sets. [Click here to learn how customizable rule](https://knowledgebase.autorabit.com/codescan/docs/customising-quality-profiles).
+However, these rule sets are completely customizable. Define what you would like to see and how important it is by creating your own custom rule sets. [Click here to learn how to customize rules](https://knowledgebase.autorabit.com/codescan/docs/customising-quality-profiles).
 
 Defining an expected level of quality is also very important. The highest-level quality indicator of your code is a hard pass or fail. [Click here to learn how to set these standards](https://knowledgebase.autorabit.com/codescan/docs/customising-quality-gates).
 

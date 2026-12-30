@@ -5,7 +5,7 @@ We recommend installing **`IZ Scan`** Anypoint Studio plugin instead of **`IZ An
 
 **`IZ Scan`** not only supports all functionalities provided by **`IZ Analyzer`**, but it also ensures compatibility with future updates. Henceforth, all updates and enhancements will be exclusively published for **`IZ Scan`**.
 
-The latest Anypoint Studio plugin update site is [https://plugins.integralzone.com/v4](https://plugins.integralzone.com/v4). Users can still continue to use the old plugin update site [https://plugins.integralzone.com/v2](https://plugins.integralzone.com/v2), but all the new updated will only be published to [https://plugins.integralzone.com/v4](https://plugins.integralzone.com/v4).
+The latest Anypoint Studio plugin update site is [https://plugins.integralzone.com/v4](https://plugins.integralzone.com/v4). Users can still continue to use the old plugin update site [https://plugins.integralzone.com/v2](https://plugins.integralzone.com/v2), but all new updates will only be published to [https://plugins.integralzone.com/v4](https://plugins.integralzone.com/v4).
 
 * Refer to [Install Analyzer Suite](../../iz-suite-legacy/iz-scan/anypoint-studio/installation/install-iz-analyzer-studio.md) to install the latest plugin
 * Refer to [Analyzer Configuration](../../iz-suite-legacy/iz-scan/anypoint-studio/configuration/iz-analyzer-configuration.md) to configure IZ Analyzer plugin

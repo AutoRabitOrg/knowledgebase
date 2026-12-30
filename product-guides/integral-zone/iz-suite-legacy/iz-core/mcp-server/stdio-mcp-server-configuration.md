@@ -11,7 +11,7 @@ The following section describes the steps required to configure the IZ STDIO MCP
 * Open the preferences and search for MCP
 * Click on **`Add Server`** -> **`Command (stdio)`**
 * Enter the command (Eg: npx) and name as **`iz-scan-mcp-server`**
-* A mcp.json file with the entered details will be opened
+* An mcp.json file with the entered details will be opened
 * Add the following arguments **`accesstoken`**, **`serverurl`**.
 * To generate a token, refer token generation
 * The final configuration should look something like
@@ -82,7 +82,7 @@ The following section describes the steps required to configure the IZ STDIO MCP
 * To generate a token, refer token generation.
 * Save the **`claude_desktop_config.json`** file.
 * Restart Claude Desktop
-* Navigate to **`Settings`** -> **`Developer`** and if every thing is configured correctly, the status should be **`running`**.
+* Navigate to **`Settings`** -> **`Developer`** and if everything is configured correctly, the status should be **`running`**.
 
 <figure><img src="../../../../../.gitbook/assets/claude_mcp.png" alt=""><figcaption></figcaption></figure>
 

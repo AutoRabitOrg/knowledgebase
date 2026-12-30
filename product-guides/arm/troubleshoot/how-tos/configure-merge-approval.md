@@ -1,6 +1,6 @@
 # Configure Merge Approval
 
-You can enforce this workflow using merge approvals to ensure one or more people approve every merge. Merge approvals allow you to set the necessary approvals that will need to approve every merge in a project.
+You can enforce this workflow using merge approvals to ensure one or more people approve every merge. Merge approvals allow you to set the approvals that are required for every merge in a project.
 
 ### Use Cases <a href="#use-cases" id="use-cases"></a>
 
@@ -11,8 +11,8 @@ You can enforce this workflow using merge approvals to ensure one or more people
 
 To configure the merge approvals:
 
-1. Login to ARM with the admin credentials.
-2. Navigate to **Admin > My Account** and expand the **Merge Settings**
+1. Log in to ARM with the admin credentials.
+2. Navigate to **Admin > My Account** and expand the **Merge Settings** section.
 3. Tick the **Enable criteria-based Review Process** checkbox.
 4. Select the **Enable Merge Approver** checkbox.
 5. Set the minimum number of required approvals under the **Approval Level** box. _The minimum **Approval Level** can be **1**._
@@ -33,7 +33,7 @@ To configure the merge approvals:
 2. The org admin can approve their merges even if the **Disable Merge Self Approval** checkbox is selected.
 3. The **EZ-Merge Approver** _(non-admin user)_ cannot approve their merges if the **Disable Merge Self Approval** checkbox is selected.
 4. No more approval is needed if the approval level is set to 2 and the org admin approves the merge.
-5. The L1 and L2 approver email ids cannot be the same when the approval level is set to 2.
+5. The L1 and L2 approver email IDs cannot be the same when the approval level is set to 2.
 
 ### More Information <a href="#more-informations" id="more-informations"></a>
 

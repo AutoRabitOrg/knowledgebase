@@ -1,6 +1,6 @@
 # Execute Anonymous Apex
 
-Test new solutions, debug your code, or work with your organization using the Anonymous Apex with all the code editing features you are used to using with this template.
+Use this template to run Anonymous Apex to test new solutions, debug your code, or work with your organization, with all the code editing features you are used to.
 
 To create this template, follow the steps below:
 

@@ -44,11 +44,11 @@ For detailed steps, please refer to [Customizing Quality Profiles](../quality-pr
 
 #### Error: Background Tasks Failing
 
-This error either occurs if it’s out of memory or when multiple analyses have been triggered at the same time. The one triggered last gets completed first.
+This error occurs either if it’s out of memory or when multiple analyses have been triggered at the same time. The one triggered last gets completed first.
 
 #### Error: Not Able to Download Code from SF in the Project Analysis Page
 
-Check to see whether CodeScan is blocked in Salesforce (Setup > Connected Apps > CodeScan). If it's blocked, unblocked it. If it's already unblocked, yet you are still seeing the error, uninstall then reinstall, block it, and then unblock it.
+Check to see whether CodeScan is blocked in Salesforce (Setup > Connected Apps > CodeScan). If it's blocked, unblock it. If it's already unblocked, yet you are still seeing the error, uninstall and reinstall it, block it, and then unblock it.
 
 #### Error(s): Expired Access/Refresh Token or Authentication Failure
 

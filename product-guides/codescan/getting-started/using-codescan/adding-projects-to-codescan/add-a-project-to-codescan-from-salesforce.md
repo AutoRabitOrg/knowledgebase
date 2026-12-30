@@ -4,9 +4,9 @@
 **PLEASE NOTE:** As of September 2025, Salesforce has started to enforce restrictions on the use of Connected Apps. These changes impact AutoRABIT products that connect to your Salesforce environments using the OAuth 2.0 Client Credentials Flow (including CodeScan). [Please see here about how to adjust to these changes.](https://knowledgebase.autorabit.com/fundamentals/announcements/preparing-for-salesforce-connected-app-usage-restrictions)
 {% endhint %}
 
-This document guides how to add a Salesforce project to your [CodeScan cloud](https://www.codescan.io/products/cloud/) account and run the analysis.
+This document explains how to add a Salesforce project to your [CodeScan cloud](https://www.codescan.io/products/cloud/) account and run the analysis.
 
-1. Login into your CodeScan account.
+1. Log in to your CodeScan account.
 2. Once you log into your CodeScan account, click the **`+`** icon in the top right corner and select **`Analyze new project`**.
 
 <figure><img src="../../../../../.gitbook/assets/AnalyzeProzect 5.9.png" alt=""><figcaption></figcaption></figure>
@@ -25,7 +25,7 @@ This document guides how to add a Salesforce project to your [CodeScan cloud](ht
 
 6. Next, choose the environment from the dropdown between _**Production/Developer**, **My own domain**, and **Sandbox**_.
 
-* **`Production/Developer:`** Production/Developer refers authenticating users to Salesforce.com for a Developer account and/or a Production account using the username and password at [_login.salesforce.com_](https://login.salesforce.com/)_._
+* **`Production/Developer:`** Production/Developer refers to authenticating users to Salesforce.com for a Developer account and/or a Production account using the username and password at [_login.salesforce.com_](https://login.salesforce.com/)_._
 * **`Sandbox:`** Sandboxes are test environments that provide a way to copy and create metadata from a production org (above). It is a separate environment where you can test (including seeding with data). There are four different types of sandboxes, accessed at [_test.salesforce.com_](https://test.salesforce.com/)_._
 * **`My own domain:`** Choose this if you have set up your domain or custom URL to access your Salesforce org rather than [_https://login.salesforce.com_](https://login.salesforce.com/). Next, specify the Salesforce login URL in the text box. For example, _https://mydomainname.my.salesforce.com_. Companies and admins can better manage login and authentication for their Salesforce orgs by creating a custom domain.
 
@@ -38,18 +38,18 @@ This document guides how to add a Salesforce project to your [CodeScan cloud](ht
 8. You will be redirected back to the CodeScan app.
 9.  In **CodeScan**, on **`Add a new project`** screen, fill in the below details:
 
-    * The **`project key`** and the **`project name`** are auto-assigned. You can edit the fields as per your need.Note:To know where to find the project key, refer to our document on how to do it by clicking [HERE](../../setting-up-a-codescan-cloud-organization/finding-your-project-key.md).
+    * The **`project key`** and the **`project name`** are auto-assigned. You can edit the fields as per your need. Note: To know where to find the project key, refer to our document on how to do it by clicking [HERE](../../setting-up-a-codescan-cloud-organization/finding-your-project-key.md).
     * Enter the project version under the **`Default Project Version`** field.
-    * Choose the **`Unit Test Mode`** from the dropdown. This allows you to configure which unit tests are run by the analysis. Example, _Run Unit Tests, Use Previous Run, or_ keep it in _disabled_ mode
+    * Choose the **`Unit Test Mode`** from the dropdown. This allows you to configure which unit tests are run by the analysis. For example, _Run Unit Tests, Use Previous Run, or_ keep it in _disabled_ mode
     * Under **`Scheduling`**, you can set the time frame for the analysis to run. You can run the project automatically by selecting _Daily_ or manually by selecting _Manual_. If you select _Daily_, another field named _Schedule_ has to be selected by choosing the time you want the automatic analysis to be triggered.
 
     <figure><img src="../../../../../.gitbook/assets/Add SF Project.png" alt="" width="375"><figcaption></figcaption></figure>
-10. Click **`Add and Run Now`**. This triggers the project analysis and the added project under your [CodeScan](https://www.codescan.io/) organization.
+10. Click **`Add and Run Now`**. This triggers the project analysis and adds the project under your [CodeScan](https://www.codescan.io/) organization.
 11. You'll be redirected to the **`Project Analysis`** screen to view the status of your analysis triggered.
 
 <figure><img src="../../../../../.gitbook/assets/SF Analysis 6.6 .png" alt=""><figcaption></figcaption></figure>
 
-12. View the log report by clicking on more icon drop-down and selecting **`Logs`**.
+12. View the log report by clicking on the more icon drop-down and selecting **`Logs`**.
 
 <figure><img src="../../../../../.gitbook/assets/SF Logs 6.7.png" alt="" width="563"><figcaption></figcaption></figure>
 

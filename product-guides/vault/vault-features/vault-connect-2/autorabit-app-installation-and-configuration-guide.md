@@ -5,7 +5,7 @@ description: Salesforce Package Installation • OAuth Setup • Connector Regis
 # AutoRABIT App Installation and Configuration Guide
 
 {% hint style="info" %}
-SALESFORCE UI COMPATIBILITY NOTICE The Autorabit package is a Second-Generation Managed Package (2GP) designed for Salesforce administrators to perform a one-time setup operation. It is supported exclusively in Salesforce Lightning Experience and is not compatible with Salesforce Classic. Please ensure that your Salesforce org is using Lightning Experience before proceeding with the Autorabit package installation and configuration. Customers using Salesforce Classic must switch to Lightning Experience to complete the setup, as supporting Salesforce Classic is not technically feasible for this 2GP package.
+SALESFORCE UI COMPATIBILITY NOTICE The AutoRABIT package is a Second-Generation Managed Package (2GP) designed for Salesforce administrators to perform a one-time setup operation. It is supported exclusively in Salesforce Lightning Experience and is not compatible with Salesforce Classic. Please ensure that your Salesforce org is using Lightning Experience before proceeding with the AutoRABIT package installation and configuration. Customers using Salesforce Classic must switch to Lightning Experience to complete the setup, as supporting Salesforce Classic is not technically feasible for this 2GP package.
 {% endhint %}
 
 **PURPOSE** This guide walks administrators through installing the AutoRABIT Salesforce package, configuring the Salesforce OAuth settings required by the connector, authorizing inbound and outbound connections, enabling licensed products, assigning the AutoRABIT Vault permission set, and completing product-side Salesforce org registration for Vault.
@@ -515,7 +515,7 @@ Under “App Policies,” find “Select Profiles.” In the Available Profiles 
 <p align="center"><em>The profile moved into Selected Profiles. Select Permission Sets remains empty.</em></p>
 
 {% hint style="info" %}
-<mark style="color:blue;">**WHY PROFILES, NOT A PERMISSION SET JWT**</mark> Bearer Flow authenticates as a specific Salesforce user and relies on that user's own Profile and permissions. Adding the integration user's Profile to Selected Profiles is what authorizes the External Client App to act on behalf of that user; no separate permission set assignment is required on this page for this flow.
+<mark style="color:blue;">**WHY PROFILES, NOT A PERMISSION SET**</mark> JWT Bearer Flow authenticates as a specific Salesforce user and relies on that user's own Profile and permissions. Adding the integration user's Profile to Selected Profiles is what authorizes the External Client App to act on behalf of that user; no separate permission set assignment is required on this page for this flow.
 {% endhint %}
 
 7\. Disable the other OAuth flows for this app
@@ -544,14 +544,14 @@ Return to the AutoRABIT Connector app and open Configuration → System Connecti
 
 10\. Choose the Salesforce user
 
-In the Username field, search for and select the SAME Salesforce user whose Profile you added to Selected Profiles in step 6.
+In the Username field, search for and select the same Salesforce user whose Profile you added to Selected Profiles in step 6.
 
 <figure><img src="../../../../.gitbook/assets/image (543).png" alt=""><figcaption></figcaption></figure>
 
 <p align="center"><em>Searching for and selecting the integration user under JWT Bearer Flow — the same user (“TEST Team”) whose profile was added to Selected Profiles.</em></p>
 
 {% hint style="info" %}
-<mark style="color:blue;">ABOUT THIS FLOW JWT</mark> Bearer Flow lets AutoRABIT authenticate as the selected Salesforce user without an interactive login, using a signed token in place of a username/password prompt or an OAuth consent screen. AutoRABIT Connector manages the certificate and key pair used to sign these tokens, so no separate certificate upload is required on this screen.
+<mark style="color:blue;">ABOUT THIS FLOW</mark> JWT Bearer Flow lets AutoRABIT authenticate as the selected Salesforce user without an interactive login, using a signed token in place of a username/password prompt or an OAuth consent screen. AutoRABIT Connector manages the certificate and key pair used to sign these tokens, so no separate certificate upload is required on this screen.
 {% endhint %}
 
 {% hint style="info" %}
@@ -778,7 +778,7 @@ The newly registered org now appears in the Salesforce Orgs List.
 
 ## 10. Completion Checklist
 
-Before handing the configuration over for use, verify each item below.
+Before you start using the integration, verify each item below.
 
 ☐ AutoRABIT package installation completed successfully in the intended Salesforce org.
 

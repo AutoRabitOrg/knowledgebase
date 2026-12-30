@@ -2,7 +2,7 @@
 
 ### Introduction
 
-Using this feature, users can perform the deployments to the Orgs selected on the post-deployment activities.
+Using this feature, users can deploy to the orgs selected in the post-deployment activities.
 
 ### Feature Overview
 
@@ -35,7 +35,7 @@ Using this feature, users can perform the deployments to the Orgs selected on th
 
 <figure><img src="../../../../../../.gitbook/assets/image (1096).png" alt=""><figcaption></figcaption></figure>
 
-8. The post-deployment Org details can also be verified by clicking open the build, as shown below.
+8. The post-deployment Org details can also be verified by opening the build, as shown below.
 
 <figure><img src="../../../../../../.gitbook/assets/image (1097).png" alt=""><figcaption></figcaption></figure>
 

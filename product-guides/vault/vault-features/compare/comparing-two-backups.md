@@ -9,7 +9,7 @@ To compare two backup activities of a Salesforce org:
 
 #### Step-By-Step Guide:
 
-1. Click on the “Job Configs” section under the “Compare” module to observer the list of backups available for compare operations.
+1. Click on the “Job Configs” section under the “Compare” module to observe the list of backups available for compare operations.
 2.  Select the required backup(s) from the list of backups available to perform a “Backup-to-Backup” compare operation.
 
     <figure><img src="../../../../.gitbook/assets/image (2588).png" alt=""><figcaption></figcaption></figure>
@@ -19,7 +19,7 @@ To compare two backup activities of a Salesforce org:
 4. Snapshot 1 represents the older backup among the selected backups for the comparison to be performed.
 5. Snapshot 2 represents the latest among the backups selected.
 6. Snapshot 1 will be compared against Snapshot 2.
-7. After selecting the required backup. Click “COMPARE” to initiate the compare operation.
+7. After selecting the required backup, click “COMPARE” to initiate the compare operation.
 8.  The compare operation will fetch and display the objects that are part of the backups in the next screen.
 
     <figure><img src="../../../../.gitbook/assets/image (2590).png" alt=""><figcaption></figcaption></figure>
@@ -37,7 +37,7 @@ To compare two backup activities of a Salesforce org:
     <figure><img src="../../../../.gitbook/assets/image (2594).png" alt=""><figcaption></figcaption></figure>
 
     <figure><img src="../../../../.gitbook/assets/image (2595).png" alt=""><figcaption></figcaption></figure>
-13. The “Clickable Object” and the “Fields To Compare” is useful to specify the fields that should be part of the compare operation.
+13. The “Clickable Object” and the “Fields To Compare” are useful to specify the fields that should be part of the compare operation.
     1. Only the fields selected under these will be part of the compare operation.
 14. Click on the “COMPARE” button to initiate the compare operation.
 
@@ -46,9 +46,9 @@ To compare two backup activities of a Salesforce org:
 
     <figure><img src="../../../../.gitbook/assets/image (2598).png" alt=""><figcaption></figcaption></figure>
 16. **Observe the following fields on the screen:**
-    1. **Label(required field):** Enter a label for the job
+    1. **Label (required field):** Enter a label for the job
     2. **Preserve the result for:** Will specify the retention period for the compare results. _The minimum retention period is for “7 Days” and the maximum retention period for the compare results will be for “30 Days” only._
-    3. **Description:** Allows to enter a fitting description for the job.
+    3. **Description:** Allows you to enter a fitting description for the job.
 17. Click “SAVE” on entering all the required details.
 18. Clicking “SAVE” will show a pop-up saying, “Comparison is initiated successfully. Notification will be sent to your email once the comparison is completed.”
     1. Once the Compare job is completed, an email will be triggered to the user.
@@ -63,7 +63,7 @@ To compare two backup activities of a Salesforce org:
     <figure><img src="../../../../.gitbook/assets/image (2601).png" alt=""><figcaption></figcaption></figure>
 
     <figure><img src="../../../../.gitbook/assets/image (2603).png" alt=""><figcaption></figcaption></figure>
-22. Once the jobs run is completed successfully, a blue tick”![Tick with solid fill](data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAsAAAAPCAYAAAAyPTUwAAAAAXNSR0IArs4c6QAAAHhlWElmTU0AKgAAAAgABQESAAMAAAABAAEAAAEaAAUAAAABAAAASgEbAAUAAAABAAAAUgEoAAMAAAABAAIAAIdpAAQAAAABAAAAWgAAAAAAAACQAAAAAQAAAJAAAAABAAKgAgAEAAAAAQAAAAugAwAEAAAAAQAAAA8AAAAA0dUkjgAAAAlwSFlzAAAWJQAAFiUBSVIk8AAAAPdJREFUKBVjYBgFJISA284X3A77/7OAtDDh05d87ru8jLDAfAXOT25gxQ3//zOFrrrKhq4p7sI36f8M/ycxMv2XZ2RjegBWfPfEc3U+JaXIpCOveWEa0s580mD+/X/W/3//Of//ZYycb8R7DSTHwsTGz/Xv3590Bk5uneRjH9t/szHp/2ZkbmRg/H+N4S9j6zwzjscwQ1i+GXFd4Dr9ZQIzw/8yRnb2/8z//+gxMPy/8+fP787F5gJwhSANjCAC5O4HJz7YMbNzdf7782sH059/E+da8b8DySEDsGKQAEjD4+sfZH/9FnizWJ/xK7IirGyQBqwSUEEAnmpeCMrHoKEAAAAASUVORK5CYII=)” will be displayed at the status of the triggered job.
+22. Once the job run is completed successfully, a blue tick”![Tick with solid fill](data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAsAAAAPCAYAAAAyPTUwAAAAAXNSR0IArs4c6QAAAHhlWElmTU0AKgAAAAgABQESAAMAAAABAAEAAAEaAAUAAAABAAAASgEbAAUAAAABAAAAUgEoAAMAAAABAAIAAIdpAAQAAAABAAAAWgAAAAAAAACQAAAAAQAAAJAAAAABAAKgAgAEAAAAAQAAAAugAwAEAAAAAQAAAA8AAAAA0dUkjgAAAAlwSFlzAAAWJQAAFiUBSVIk8AAAAPdJREFUKBVjYBgFJISA284X3A77/7OAtDDh05d87ru8jLDAfAXOT25gxQ3//zOFrrrKhq4p7sI36f8M/ycxMv2XZ2RjegBWfPfEc3U+JaXIpCOveWEa0s580mD+/X/W/3//Of//ZYycb8R7DSTHwsTGz/Xv3590Bk5uneRjH9t/szHp/2ZkbmRg/H+N4S9j6zwzjscwQ1i+GXFd4Dr9ZQIzw/8yRnb2/8z//+gxMPy/8+fP787F5gJwhSANjCAC5O4HJz7YMbNzdf7782sH059/E+da8b8DySEDsGKQAEjD4+sfZH/9FnizWJ/xK7IirGyQBqwSUEEAnmpeCMrHoKEAAAAASUVORK5CYII=)” will be displayed at the status of the triggered job.
 
     <figure><img src="../../../../.gitbook/assets/image (2604).png" alt=""><figcaption></figcaption></figure>
 23. Click on the “Compare Label” to navigate to the compare results screen.
@@ -138,7 +138,7 @@ To compare two backup activities of a Salesforce org:
     4.  Allows enabling or disabling fields using checkboxes to customize the comparison criteria.
 
         <figure><img src="../../../../.gitbook/assets/image (2616).png" alt=""><figcaption></figcaption></figure>
-    5. Ensures essential fields remain selected and non-editable when required (.g., ID field).
+    5. Ensures essential fields remain selected and non-editable when required (e.g., ID field).
     6. Includes Apply and Cancel actions to confirm or discard field-selection changes.
     7. Once applied, updates the comparison results grid to display and compare only the selected fields.
 33. **Change View**

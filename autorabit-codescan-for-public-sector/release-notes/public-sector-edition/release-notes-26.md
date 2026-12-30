@@ -318,7 +318,7 @@ The API is expected to give a 200 response and return the details of the created
 *   Reproduced the original 500 internal server error when calling the Create Rule API.
 
     <figure><img src="../../../.gitbook/assets/image (102).png" alt=""><figcaption></figcaption></figure>
-*   Post-fix, the API call executes successfully; is able to create custom rules via the API without errors.<br>
+*   Post-fix, the API call executes successfully; users are able to create custom rules via the API without errors.<br>
 
     <figure><img src="../../../.gitbook/assets/image (103).png" alt=""><figcaption></figcaption></figure>
 *   Verified the created custom rule is functional; issues are triggered as expected when the custom rule is activated.<br>
@@ -461,7 +461,7 @@ After successfully creating the connection with the GitHub Enterprise account, u
 
 **1) GitHub Apps Authentication Flow Change:**
 
-After implementing the GitHub Apps feature, the flow of authorization has changed for the user. For the first-time user, they will be navigated to the GitHub apps installation page, where they need to Authorize and Install the app. Then, the user will be navigated to the CodeScan GitHub Integration pop-up to run the analysis.
+After implementing the GitHub Apps feature, the flow of authorization has changed for the user. First-time users will be navigated to the GitHub Apps installation page, where they need to Authorize and Install the app. Then, the user will be navigated to the CodeScan GitHub Integration pop-up to run the analysis.
 
 &#x20;**2) GitHub Apps - Token Refresh:**
 
@@ -482,7 +482,7 @@ We have introduced a new **Exception** status in the issue lifecycle that allows
 
 When an issue is moved to the **Exception** status, CodeScan captures and stores the justification for auditing and tracking purposes. The status appears alongside existing issue statuses and is visible in issue details, filters, and reports.
 
-**NOTE**: The following description has been added to the Exception status: “The issue has an approved exception and will be re-reviewed until mitigated or upon exception expiry.“
+**NOTE**: The following description has been added to the Exception status: “The issue has an approved exception and will be re-reviewed until mitigated or upon exception expiry.”
 
 **Benefit**\
 Users are provided with a dedicated **Exception** status, allowing them to clearly differentiate between resolved issues and intentionally accepted risks. This improves issue tracking, compliance transparency, and auditability.
@@ -562,7 +562,7 @@ Validated that users are able to receive the email notifications for pre/post an
 
 We have included the ability for users to Enable / Disable Subscription for Analysis Failure Notifications, so users can manage whether they need to receive failure alerts based on chosen preferences.
 
-The system will leverage the **existing subscription-specific UI,** i.e., _**Profile> My Account>Notifications> Overall Notifications,**_ to allow users to opt in or opt out of analysis failure notifications.
+The system will leverage the **existing subscription-specific UI,** i.e., _**Profile > My Account > Notifications > Overall Notifications,**_ to allow users to opt in or opt out of analysis failure notifications.
 
 <figure><img src="../../../.gitbook/assets/image (12).png" alt=""><figcaption></figcaption></figure>
 
@@ -583,7 +583,7 @@ then notifications will be **more relevant at an individual level**, reducing al
 * The **“Project analysis execution failures”** checkbox is available under **Overall Notifications** for all users.
 * Users can **enable or disable** the checkbox to manage their personal subscription.
 * The checkbox state **reflects the user’s current saved preference** on page load.
-* Any change to the checkbox is **persisted immediatel**y via the notification subscription APIs.
+* Any change to the checkbox is **persisted immediately** via the notification subscription APIs.
 * Subscription changes take effect **without page refresh**.
 * Only users with the checkbox **enabled receive email notifications** when a project analysis execution failure occurs.
 * Users with the checkbox **disabled do not receive** analysis execution failure notifications.
@@ -606,7 +606,7 @@ When an intermittent project analysis failure is detected, the system will **tri
 
 **Benefit**
 
-Subscribed users are notified immediately when intermittent analysis failures occur; teams can quickly **identify and address failures faster**, reducing downtime, re-runs, and uncertainty around analysis results.
+Subscribed users are notified immediately when intermittent analysis failures occur; teams can **identify and address failures faster**, reducing downtime, re-runs, and uncertainty around analysis results.
 
 **Value / Purpose**
 
@@ -1130,7 +1130,7 @@ The following scenarios have been verified and are working as expected:
   * Logged in using the new user.
   * Result: Login was successful as a **Standard User**.
 
-Further, we verified the behavior for the previous user also, and it is working as expected via SAML authentication.&#x20;
+Further, we verified the behavior for the previous user, and it is also working as expected via SAML authentication.&#x20;
 
 
 
@@ -1159,7 +1159,7 @@ Verified the Cursor IDE Usage on CodeScan in the 'IDE USAGE' page of the Adminis
 
 **Description**
 
-When exporting Security Hotspots, if the user chooses a list of filters that do not match any security hotspots, the current message displayed was: **"Security Hotspots not found."**
+When exporting Security Hotspots, if the user chooses a list of filters that do not match any security hotspots, the message displayed was: **"Security Hotspots not found."**
 
 We have updated the message to provide greater clarity: **"No Security Hotspots have been found with the current filters."**
 
@@ -1339,7 +1339,7 @@ Improved handling of Apex data-flow analysis scenarios that could previously res
 
 * _LocaleInOldApiRule Stability_&#x20;
 
-Improved handling of chained method invocations such as DateTime.now().format()to prevent internal rule execution errors while analyzing valid Apex code.&#x20;
+Improved handling of chained method invocations such as DateTime.now().format() to prevent internal rule execution errors while analyzing valid Apex code.&#x20;
 
 * _Defensive Null Handling Across Rule Execution_&#x20;
 
@@ -1404,7 +1404,7 @@ and other organization-specific fields that may contain regulated personal infor
 
 **Outcomes**&#x20;
 
-* Improves understanding of the rules' purpose and scope. &#x20;
+* Improves understanding of the rule's purpose and scope. &#x20;
 * Provides clearer guidance for identifying and protecting sensitive data. &#x20;
 * Helps organizations extend detection coverage to custom fields. &#x20;
 * Supports privacy, security, and compliance initiatives through improved rule documentation.&#x20;
@@ -1599,7 +1599,7 @@ c. Commit Status Reporting&#x20;
 {% hint style="info" %}
 **GitHub App Permission Update**
 
-**As** part of this release, we have updated the permissions required by the CodeScan GitHub App. GitHub will send a permission update request to any account or organization that has the CodeScan GitHub App installed.
+As part of this release, we have updated the permissions required by the CodeScan GitHub App. GitHub will send a permission update request to any account or organization that has the CodeScan GitHub App installed.
 
 \
 The account or organization Owner should review and approve this request in GitHub:\
@@ -2245,7 +2245,7 @@ Component details are listed in their corresponding sections within this documen
 
 **Description**
 
-Enhanced the Issues CSV export to include a separate column called “**Status Marked By**” that shows the user name of the person who marked the current status of an issue, so that audit/user can clearly understand who last set or changed the issue’s status when reviewing exported data.
+Enhanced the Issues CSV export to include a separate column called “**Status Marked By**” that shows the user name of the person who marked the current status of an issue, so that auditors and users can clearly understand who last set or changed the issue’s status when reviewing exported data.
 
 **Hypothesis**
 
@@ -2270,7 +2270,7 @@ Verified the following scenarios and confirmed that all are working as expected.
 
 **Description**
 
-Enhanced the Security Hotspot CSV export to include a separate column called “**Status Marked By**” that shows the user name of the person who marked the current status of an hotspot, so that audit/user can clearly understand who last set or changed the hotspot’s status when reviewing exported data.
+Enhanced the Security Hotspot CSV export to include a separate column called “**Status Marked By**” that shows the user name of the person who marked the current status of a hotspot, so that auditors and users can clearly understand who last set or changed the hotspot’s status when reviewing exported data.
 
 **Hypothesis**
 
@@ -2334,7 +2334,7 @@ If CSV reports include detailed closed statuses (Closed, Removed), users will ga
 * Improves reporting accuracy and transparency.
 * Supports audit and compliance requirements with clear issue disposition tracking.
 
-The enhancement for including closed issue statuses in CSV reports has been validated successfully
+The enhancement for including closed issue statuses in CSV reports has been validated successfully.
 
 1. **Status: FIXED**
    * When an issue status is manually changed to **FIXED** in the Issues view, the exported CSV report correctly displays the status as **FIXED** in the **Status** column.
@@ -2417,7 +2417,7 @@ The rule sf:LocaleInOldApi was validated for the following methods:
 
 We remediated these issues with this fix, greatly improving the value of the data flow logic in tracing the vulnerability from sink to source.
 
-Verified the following scenarios and confirmed that the are all working as expected.
+Verified the following scenarios and confirmed that they are all working as expected.
 
 * Verified error duplications are thrown - resolved (earlier)
 * Verified whether a parameter is sanitized using escapeSingleQuotes but still flagged or not - after sanitized, no issue was thrown.
@@ -2472,7 +2472,7 @@ Validated the fix for the Sf:testclassnaming rule by verifying the following sce
 * Able to see the configurable parameter allowedPatterns (comma-separated regex list) to support custom naming conventions.
 * Default behavior remains unchanged.
 * Validation ensures parameter cannot be empty.
-* Particular Reg expressions given in the allowed parameters skips the violations accordingly.
+* The regular expressions given in the allowed parameters skip the violations accordingly.
 
 <figure><img src="../../../.gitbook/assets/image (34).png" alt=""><figcaption></figcaption></figure>
 
@@ -2502,10 +2502,10 @@ Also verified that users who login with SAML are unblocked, which we confirmed b
 
 ### Summary
 
-AutoRABIT CodeScan PubSec 26.0.1. is comprised of the following 4 components:
+AutoRABIT CodeScan PubSec 26.0.1 is comprised of the following 4 components:
 
 * 1 New Feature
-* 1 Application Enhancements
+* 1 Application Enhancement
 * 2 Fixes
 
 Component details are listed in their corresponding sections within this document.
@@ -2520,7 +2520,7 @@ Since Cursor is built on top of VS Code, this integration can leverage existing 
 
 **Feature Description**
 
-For developers who are using Cursor as their primary IDE, they can now run CodeScan
+Developers who use Cursor as their primary IDE can now run CodeScan in it.
 
 What Problem Are We Solving?
 
@@ -2578,7 +2578,7 @@ Member Comment Export
 
 ### &#x20;Fixes
 
-&#x20;**1.     Fixed three issue with CodeScan User Licenses**
+&#x20;**1.     Fixed three issues with CodeScan User Licenses**
 
 Several customers reported that they were not able to activate all their team members, even though they had proper licensing. It appears that CodeScan was consuming 1 license spot.
 
@@ -2588,7 +2588,7 @@ Upon detailed research, we identified 3 issues that needed to be fixed:
 2. Member count query was not taking into account inactive users.
 3. When AutoRABIT SRO creates a new org, the root admin user used to create the org was being automatically added to that organization as a member. Thus, the root user was taking up a standard user slot in customer’s license limit (unless explicitly removed).
 
-We have addressed all of these issue in this release.
+We have addressed all of these issues in this release.
 
 We have verified all the fixes related to user license counting and orphan member cleanup via the following scenarios
 
@@ -2605,7 +2605,7 @@ We have verified all the fixes related to user license counting and orphan membe
       1. Organization → Members page
       2. Administration → Billing page
 3. Orphan (Hanging) organization\_members Entries Cleanup
-   1. Identified orphan entries in organization\_members table (no corresponding users users\_table entry).
+   1. Identified orphan entries in organization\_members table (no corresponding users\_table entry).
    2. Executed dev-provided cleanup SQL query.
    3. Confirmed Orphan entries were successfully deleted.
 
@@ -2617,7 +2617,7 @@ We have verified all the fixes related to user license counting and orphan membe
 
 **2.     Fixed an issue with “Issues” assignment and status update, where filters are not working (as "Bulkchange and Bulkassign" API returns 500 Internal error)**
 
-Several customers reported issue with “Bulk Issue Assignments.”  We identified 2 main causes:
+Several customers reported issues with “Bulk Issue Assignments.”  We identified 2 main causes:
 
 * Issue 1: Main Branch – Unable to Roll Back Issue Status to Open
 * Issue 2: PR Branch – Unable to Assign Issues

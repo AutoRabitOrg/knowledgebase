@@ -25,7 +25,7 @@ ARM offers an easy and centralized solution for a **Registered User** of your or
        <figure><img src="../../../.gitbook/assets/Screenshot 2025-08-16 at 9.32.42 PM.png" alt=""><figcaption></figcaption></figure>
 
 {% hint style="info" %}
-**Important Note**: By default, ARM considers you as part of a team, and if the subscription available denotes 'zero', it means you completely utilize the entire team subscription for your team only.
+**Important Note**: By default, ARM considers you as part of a team, and if the available subscription count is zero, your team is using the entire team subscription.
 {% endhint %}
 
 ### Adding and Configuring Teams <a href="#adding-and-configuring-teams" id="adding-and-configuring-teams"></a>
@@ -46,7 +46,7 @@ This section is about creating the teams and assigning members to those teams. T
 {% hint style="info" %}
 **Important Notes**:
 
-* Only the **delegated** or **released users** list will be displayed in the **Team Administrator** dropdown field. For more information on delegated or released users, please refer [HERE](../../arm/arm-administration/user-management/delegate-approvals-to-another-user.md).
+* Only the **delegated** or **released users** list will be displayed in the **Team Administrator** dropdown field. For more information on delegated or released users, please see [HERE](../../arm/arm-administration/user-management/delegate-approvals-to-another-user.md).
 * **Users** assigned to a team are **not** allowed to join another **team**.
 {% endhint %}
 
@@ -95,7 +95,7 @@ Click on **`Choose File`** and upload the **`license key`** (.l4j file format). 
 
 The total subscription counts will be changed based on the user's license specified in the key.
 
-ErrorIf an incorrect file is selected, a notification popup stating that the file is incorrect is displayed. Click on the **Reset** button and select the correct file.
+Error: If an incorrect file is selected, a notification popup stating that the file is incorrect is displayed. Click on the **Reset** button and select the correct file.
 
 **Step 2: Updating Allotted Subscriptions**
 
@@ -152,7 +152,7 @@ AutoRABIT Support and Operations teams do not have visibility into which users s
 
 1. Sign in with an administrator account.
 2. Navigate to Settings › Users.
-3.  Locate the user you want to modify<br>
+3.  Locate the user you want to modify.<br>
 
     <figure><img src="../../../.gitbook/assets/image (2533).png" alt=""><figcaption></figcaption></figure>
 

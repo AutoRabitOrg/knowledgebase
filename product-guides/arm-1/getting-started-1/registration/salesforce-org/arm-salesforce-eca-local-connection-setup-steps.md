@@ -30,7 +30,7 @@ layout:
 {% step %}
 ### Prereq: Get your Callback URL (redirect URI)
 
-For AutoRABIT’s ARM ECA setup, you need **the callback URL**
+For AutoRABIT’s ARM ECA setup, you need **the callback URL**.
 
 The callback URL depends on the instance:
 
@@ -48,7 +48,7 @@ https://arm-qan5.autorabit.com/oauth/_callback
 {% step %}
 ### Create the External Client App (ECA) in your Salesforce Org
 
-1. Login into Salesforce
+1. Log in to Salesforce
 
 <figure><img src="../../../../../.gitbook/assets/image (95).png" alt=""><figcaption></figcaption></figure>
 
@@ -72,7 +72,7 @@ https://arm-qan5.autorabit.com/oauth/_callback
 
 {% step %}
 {% hint style="info" %}
-**Important Note**: After creating the ECA in Salesforce, there may be a replication delay on the Salesforce side. If you encounter the error error=invalid\_client\_id\&error\_description=client%20identifier%20invalid while attempting to connect or register the org, please wait 30 minutes, then try again to allow the Salesforce configuration to sync completely
+**Important Note**: After creating the ECA in Salesforce, there may be a replication delay on the Salesforce side. If you encounter the error error=invalid\_client\_id\&error\_description=client%20identifier%20invalid while attempting to connect or register the org, please wait 30 minutes, then try again to allow the Salesforce configuration to sync completely.
 {% endhint %}
 {% endstep %}
 
@@ -80,7 +80,7 @@ https://arm-qan5.autorabit.com/oauth/_callback
 ### Enable OAuth + set callback URL + scopes <a href="#arm-3-enableoauthsetcallbackurlscopes" id="arm-3-enableoauthsetcallbackurlscopes"></a>
 
 1. Click **Enable OAuth** (or expand **API (Enable OAuth Settings)** and check **Enable OAuth**).
-2. Set \*_Callback URL_
+2. Set _Callback URL_
 
 The URL you collected in step 1.
 
@@ -129,7 +129,7 @@ In the **Security** section, the following options should be enabled:
 
 <figure><img src="../../../../../.gitbook/assets/d27e1bed-b3fa-4eaf-8853-49349a61c8d1.png" alt=""><figcaption></figcaption></figure>
 
-When you click the button for Consumer Key and Secret, a code will be sent to the registered email for the user creating the configuration
+When you click the button for Consumer Key and Secret, a code will be sent to the registered email for the user creating the configuration.
 
 <figure><img src="../../../../../.gitbook/assets/5117773e-24dc-490e-bd4a-bfb39742eb18.png" alt=""><figcaption></figcaption></figure>
 
@@ -161,7 +161,7 @@ Also, the internal direction is to be clear that **one ECA per customer org** ca
 
 ***
 
-After the configuration in Salesforce is complete, and you have obtained the ClientID and Client Secret, we can go to ARM to create the connection
+After the configuration in Salesforce is complete, and you have obtained the Client ID and Client Secret, go to ARM to create the connection.
 
 In the menu, go to Settings > Salesforce Org and click Register Salesforce org.
 

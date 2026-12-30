@@ -1,6 +1,6 @@
 # Delete Contact Roles
 
-**DeleteContactRoles** template automatically deletes existing case contact role value from the picklist.
+**DeleteContactRoles** template automatically deletes existing case contact role values from the picklist.
 
 To create this template, follow the steps below:
 
@@ -11,7 +11,7 @@ To create this template, follow the steps below:
 5. Give the template a **name** and a **short description** of it.
 6. Select the **DeleteContactRoles** checkbox available under **Case Contact Roles.**
 7. Click **Add**.
-8.  On the next screen, you will find a **Test Case Name** appear automatically by default. To add the custom test data, click on **Add** button. You will have the following options to check:
+8.  On the next screen, a **Test Case Name** appears automatically by default. To add the custom test data, click on **Add** button. You will have the following options to check:
 
     * **Delete Values**
     * **Replace With**
@@ -21,7 +21,7 @@ To create this template, follow the steps below:
     <figure><img src="../../../../../../.gitbook/assets/image (965).png" alt=""><figcaption></figcaption></figure>
 
     <figure><img src="../../../../../../.gitbook/assets/image (966).png" alt=""><figcaption></figcaption></figure>
-9. Next, Click **Save** to save the template.
+9. Next, click **Save** to save the template.
 10. Once the template is successfully created, you'll be redirected to the **Environment Provisioning History** screen.
 11. Click on the **Run** button to run the current template on your destination org.
 12. Select your **destination org** from the dropdown and enter the **email address(es)** to receive an email notification whenever the template is run.

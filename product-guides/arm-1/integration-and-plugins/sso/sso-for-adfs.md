@@ -29,7 +29,7 @@ To set up the ADFS connection with AutoRABIT using a Relying Party Trust (RPT), 
 <figure><img src="../../../../.gitbook/assets/image (1683).png" alt="" width="485"><figcaption></figcaption></figure>
 
 8. On the next screen, check the box labeled: **Enable support for the SAML 2.0 WebSSO protocol**.
-9. Enter the service URL. **For ex-** _pg.autorabit.com/saml/SSO_
+9. Enter the service URL. **For example:** _pg.autorabit.com/saml/SSO_
 
 <figure><img src="../../../../.gitbook/assets/image (1684).png" alt=""><figcaption></figcaption></figure>
 
@@ -55,7 +55,7 @@ To set up the ADFS connection with AutoRABIT using a Relying Party Trust (RPT), 
 
 Once the Relying Party Trust exists, you can create the claim rules and update the Relying Party Trust with minor changes that are not set by the wizard.
 
-1. By default, the Claim Rules editor opens once you created the trust.
+1. By default, the Claim Rules editor opens once you create the trust.
 2. To create a new rule, click on **Add Rule**.
 
 <figure><img src="../../../../.gitbook/assets/image (1689).png" alt="" width="386"><figcaption></figcaption></figure>
@@ -102,14 +102,14 @@ Now that your ADFS SSO implementation is set up, you’ll need to follow just a 
 1. Log in to your AutoRABIT account.
 2. Hover your mouse over the **Admin** module and select the option: **My Account**
 3. On the **My Account** page, go to the **SSO Configuration** section.
-4. Browse for the metadata XML file that you have downloaded previously in your local machine and upload them.
+4. Browse for the metadata XML file that you have downloaded previously to your local machine and upload it.
 
 <figure><img src="../../../../.gitbook/assets/image (1697).png" alt=""><figcaption></figcaption></figure>
 
 5. Sign out from your AutoRABIT account.
-6. Go to the AutoRABIT login page. This time you need to login via SSO, so, therefore, click on the option: **Single Sign On.**
+6. Go to the AutoRABIT login page. This time you need to log in via SSO, so click the option: **Single Sign On.**
 
 <figure><img src="../../../../.gitbook/assets/image (1698).png" alt=""><figcaption></figcaption></figure>
 
 7. Enter the domain name and click on **Go**.
-8. Next, you will be redirected to your custom domain URL where you need to enter the **username** and **password** to access the AutoRABIT.
+8. Next, you will be redirected to your custom domain URL where you need to enter the **username** and **password** to access AutoRABIT.

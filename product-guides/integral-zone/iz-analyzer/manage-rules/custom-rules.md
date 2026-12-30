@@ -52,7 +52,7 @@ Rules should be activated in at least one of the custom **`Quality Profiles`** f
    4. Minor
    5. Info
 5. **`Implementation`** - Actual groovy script for the rule definition
-6. **`Description`** - Description of the rule. Markdown syntax can be used to describe the rule. Few examples include
+6. **`Description`** - Description of the rule. Markdown syntax can be used to describe the rule. A few examples:
 
 | Write                                              | To Display                                       |
 | -------------------------------------------------- | ------------------------------------------------ |

@@ -4,7 +4,7 @@
 
 ### Before You Begin <a href="#before-you-begin" id="before-you-begin"></a>
 
-While performing **DataLoader Pro** on objects for the first time, ensure you perform [DataLoader Configuration](dataloader-configuration.md) among the same orgs on all the objects included in your DataLoader Pro job. This is a one-time operation.
+While performing **DataLoader Pro** on objects for the first time, ensure you perform [DataLoader Configuration](dataloader-configuration.md) between the same orgs on all the objects included in your DataLoader Pro job. This is a one-time operation.
 
 DataLoader plays an essential role in data migration from source sandbox to destination sandbox. However, in this data migration process, the chances of duplicate records being created always exist. To avoid this, ARM has developed a new feature that allows synchronizing between the orgs with the help of the ARM external ID **AutorabitExtid\_\_c** field.
 
@@ -43,7 +43,7 @@ For each object displayed, users can view the list of fields related to the corr
 
 ### **Filters**
 
-You can extract records within a specified limit using specifying criteria in the **`Filters`** section. You can even filter the details via **`Date`** or **`Date Literals`**. A date literal is a fixed expression representing a relative range of time, such as last month, this week, or next year. (Refer [here](https://developer.salesforce.com/docs/atlas.en-us.soql_sosl.meta/soql_sosl/sforce_api_calls_soql_select_dateformats.htm) for the list of data literals supported).
+You can extract records within a specified limit by specifying criteria in the **`Filters`** section. You can even filter the details via **`Date`** or **`Date Literals`**. A date literal is a fixed expression representing a relative range of time, such as last month, this week, or next year. (Refer [here](https://developer.salesforce.com/docs/atlas.en-us.soql_sosl.meta/soql_sosl/sforce_api_calls_soql_select_dateformats.htm) for the list of date literals supported).
 
 Upload the **`CSV`** file (if required) if there is a large amount of data and it requires the filter for those records. The max file size supported is **10 MB**. Once the CSV is uploaded, click **`Auto-Populate`**. The filters are auto-populated for the selected field and operator based on the values of the chosen field in the uploaded CSV file.
 
@@ -57,7 +57,7 @@ For more information, see [Preparing the CSV file for DataLoader](preparing-the-
 
 <figure><img src="../../../../.gitbook/assets/image (1840).png" alt=""><figcaption></figcaption></figure>
 
-The **`Record Count Limit`** box limits the number of records extracted from the source, giving a value in this field.
+The **`Record Count Limit`** box limits the number of records extracted from the source. Enter a value in this field.
 
 Click **`Validate`** to fetch the number of records transferred from the source sandbox to the destination sandbox. Finally, click **`Apply`**.
 
@@ -221,7 +221,7 @@ In the **`Masking Form`** screen, do the following:
 
 #### Process Schedule <a href="#process-schedule" id="process-schedule"></a>
 
-In the Scheduling procedure, the user can schedule the process it must run.
+In the Scheduling procedure, the user can schedule when the process must run.
 
 1. **`Daily:`** The process will run every day at the scheduled or set time interval.
 2. **`Weekly:`** The process will run weekly on the scheduled day and time.
@@ -245,7 +245,7 @@ Finally, click on **`Save`** to complete the initial process. You will be redire
 <figure><img src="../../../../.gitbook/assets/image (865).png" alt=""><figcaption></figcaption></figure>
 
 4. Any changes made while running the job will only affect that individual job run.
-5. To permanently change the configured settings during the job creation, the user has to edit the created job and change the settings and save the job.
+5. To permanently change the configured settings during the job creation, the user has to edit the created job, change the settings, and save the job.
 
 ### Running the DataLoader Pro Job
 
@@ -261,7 +261,7 @@ The table below lists the configurations to choose from, along with their descri
 | ------------- | -------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | 1             | **`Disable workflows`**                                                    | The workflows of the Salesforce objects are deactivated, and the data is transferred from the source to the destination sandbox. Once the migration is complete, workflows are reactivated.                                                                                                                                                                                                                                                                                                                                                                  |
 | 2             | **`Disable validation rules`**                                             | Validation rules verify that the data a user enters in a record meets the criteria you specify before the user can save the record. On selection, all the validation rules of the Salesforce objects are deactivated, and the data is transferred from the source to the destination sandbox. Once the migration is complete, validation rules are reactivated.                                                                                                                                                                                              |
-| 3             | **`Use Bulk API`**                                                         | <p>The Bulk API is based on REST principles and optimized for inserting, updating, and deleting large data sets.</p><p>You can use the Bulk API to process jobs in serial or parallel mode. Processing batches serially means running them one after another, while processing batches in parallel means running multiple batches simultaneously.</p><p><strong>Note</strong>: When you run a Bulk API job, processing more batches in parallel means giving that job a higher degree of parallelism, providing your overall run better data throughput.</p> |
+| 3             | **`Use Bulk API`**                                                         | <p>The Bulk API is based on REST principles and optimized for inserting, updating, and deleting large data sets.</p><p>You can use the Bulk API to process jobs in serial or parallel mode. Processing batches serially means running them one after another, while processing batches in parallel means running multiple batches simultaneously.</p><p><strong>Note</strong>: When you run a Bulk API job, processing more batches in parallel means giving that job a higher degree of parallelism, giving your overall run better data throughput.</p> |
 | 4             | **`Insert/update with null values`**                                       | Insert/update with null values                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
 | 5             | **`Minimize multiple references between the same objects`**                | When there are multiple references between the same objects, unnecessary API calls are not triggered upon selecting this option.                                                                                                                                                                                                                                                                                                                                                                                                                             |
 | 6             | **`Automatically apply master object filter on other dependency objects`** | All objects in the hierarchy are calculated based on the Master Object filters; this option avoids extra records addition due to self-references and multiple references.                                                                                                                                                                                                                                                                                                                                                                                    |

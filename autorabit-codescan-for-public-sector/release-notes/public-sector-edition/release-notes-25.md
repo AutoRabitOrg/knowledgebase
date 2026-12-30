@@ -120,7 +120,7 @@ Sanitize input to avoid possible resource injection. Data Flow Trace -
 
 ### Fixes
 
-**1.     Fixed an issue in the APEX rule “Field-Level Security Vulnerabilities**”
+**1.     Fixed an issue in the APEX rule “Field-Level Security Vulnerabilities”**
 
 {Rule ID: sf:FieldLevelSecurity}
 
@@ -183,7 +183,7 @@ Once an organization is deleted:
 * The deleted org is in a disabled state and cannot be accessed, modified, or used in any IDE integrations.
 * Instance-level Admins can restore the organization within 30 days of deletion.
 * After 30 days, the organization is permanently deleted unless restored.
-* Customers can notify us in writing to forgo the 30 days and have the instance deleted immediately, which we will perform at their request
+* Customers can notify us in writing to forgo the 30 days and have the instance deleted immediately, which we will perform at their request.
 
 **Value / Purpose**
 
@@ -201,7 +201,7 @@ Note: Instance-level Admins and Org Admins (customers) are able to manage delete
 
 **1.     Fixed issue where the IDE usage was not being captured properly**
 
-Several customers have reported that Admins are not able to see any details in the IDE Usage screen in their Org, while others reported that while they see the records, they do not see the records in Order.
+Several customers have reported that Admins are not able to see any details in the IDE Usage screen in their Org, while others reported that while they see the records, they do not see the records in order.
 
 We have determined the root cause to be a JDBC exception and have fully remediated both of these issues with this fix.
 
@@ -225,7 +225,7 @@ We have verified the fix via the following scenarios and confirm that Admins are
 
 **2.     Fix to AvoidAbsoluteURL Rule**
 
-We have witnessed that, periodically, this rule does not seem to pick up new Salesforce URLs. As such, we updated the rule logic to detect and violate URLs matching the following patterns: \{{\*.salesforce.com\}} \{{\*.force.com\}} \{{\*.site.com\}} \{{\*.documentforce.com\}} \{{\*.marketingcloudapis.com\}}.
+We have witnessed that, periodically, this rule does not seem to pick up new Salesforce URLs. As such, we updated the rule logic to detect and flag URLs matching the following patterns: \*.salesforce.com, \*.force.com, \*.site.com, \*.documentforce.com, \*.marketingcloudapis.com.
 
 We have verified the fix of the AvoidAbsoluteURL rule via the following:
 
@@ -267,7 +267,7 @@ AutoRABIT CodeScan can now generate prompts for LLMs, including Agentforce, Copi
 
 **Requirements:**
 
-Your \environment must be running version 25.0.1 (or higher).  In addition, you need to be running the latest version of the CodeScan VS Code extension (v 2.1.1), which can be downloaded here:  [https://marketplace.visualstudio.com/items?itemName=codescansf.codescan-vscode](https://marketplace.visualstudio.com/items?itemName=codescansf.codescan-vscode)
+Your environment must be running version 25.0.1 (or higher).  In addition, you need to be running the latest version of the CodeScan VS Code extension (v 2.1.1), which can be downloaded here:  [https://marketplace.visualstudio.com/items?itemName=codescansf.codescan-vscode](https://marketplace.visualstudio.com/items?itemName=codescansf.codescan-vscode)
 
 **What Problem Are We Solving?**
 
@@ -373,7 +373,7 @@ In this release, the following improvements were added:
 AutoRABIT CodeScan now allows admins to define the user type when inviting or adding a member (either "Standard User" or "Platform Integration User").  This ensures that each user is onboarded with the appropriate role, purpose, and permissions.
 
 \
-Since the system now allows for the designation of users as either Standard Users or Platform Integration Users during the invitation or member addition process, admins are now able to manage users more effectively (and thereby Ensuring Standard Users have the appropriate access (All the features of CodeScan), and Platform Integration Users are recognized distinctly for integration IDE purposes (or similar integration purposes).
+Since the system now allows for the designation of users as either Standard Users or Platform Integration Users during the invitation or member addition process, admins are now able to manage users more effectively (thereby ensuring that Standard Users have the appropriate access to all the features of CodeScan, and that Platform Integration Users are recognized distinctly for IDE integration or similar integration purposes).
 
 **Value / Purpose:**
 
@@ -423,11 +423,11 @@ Verified the ability to define User Type While Inviting or Adding Member by vali
 
 1. &#x20;Add ESLint rules from @lwc/eslint-plugin-lwc
 
-AutoRABIT CodeScan has traditionally provided ESLint rules within our Rules library.  Separately, Salesforce has an official ESLint plugin to analyze LWC code:[https://github.com/salesforce/eslint-plugin-lwc](https://github.com/salesforce/eslint-plugin-lwc).
+AutoRABIT CodeScan has traditionally provided ESLint rules within our Rules library.  Separately, Salesforce has an official ESLint plugin to analyze LWC code: [https://github.com/salesforce/eslint-plugin-lwc](https://github.com/salesforce/eslint-plugin-lwc).
 
 The rules in this plugin are different to our current set and expand on it; expanding the rules in our LWC set is vital to support the needs of our customers using Lightning Web Components.
 
-Our aim was to include all rules from the GitHub - salesforce/eslint-plugin-lwc:
+Our aim was to add all the rules from the salesforce/eslint-plugin-lwc GitHub repository (Official ESLint rules for LWC) to our current list.
 
 Official ESLint rules for LWC repository added to our current list.  However, there are a few rules from this plugin that were not included.
 
@@ -443,18 +443,18 @@ Additionally, we did not include these 3 rules because of the Complex Parameter 
 
 Note that all of these LWC  rules were added to our Salesforce Lightning Quality Profile.
 
-Verified the Add Eslint rules from @lwc/eslint-plugin-lwc for the below scenarios:
+Verified the addition of the ESLint rules from @lwc/eslint-plugin-lwc for the scenarios below:
 
 * Verified the 21 rules from the [GitHub - salesforce/eslint-plugin-lwc: Official ESLint rules for LWC](https://github.com/salesforce/eslint-plugin-lwc) repository added to our Salesforce Lightning Quality Profile of javascript language.
 * Verified the Description, Rule Details, Type of issue, Remediation function, Severity for all the rules.
-* Verified that new rules is not included in the default Quality Profile.
+* Verified that new rules are not included in the default Quality Profile.
 * Verified that violation is thrown for all the 21 rules.
 
 <figure><img src="../../../.gitbook/assets/image (63).png" alt="" width="503"><figcaption></figcaption></figure>
 
 2. &#x20;**Enhancement to Apex rule “Unused Formal Parameter” {sf:UnusedFormalParameter}**
 
-CodeScan has offered this rule since Dec 2017.  Recently a customer reported that Unused Formal parameter doesn’t find when variables used in SOQL. We replicated this issue where CodeScan flagged a variable as an unused variable, even though it is used in the SOQL string.
+CodeScan has offered this rule since Dec 2017.  Recently, a customer reported that Unused Formal Parameter doesn’t detect when variables are used in SOQL. We replicated this issue where CodeScan flagged a variable as an unused variable, even though it is used in the SOQL string.
 
 We have enhanced this rule to detect additional cases where string parameters are part of SOQL.  The rule now detects cases where string params are used as part of building SOQL query.
 
@@ -465,7 +465,7 @@ Now, this is correctly detected as usage — no violation.
 
 <figure><img src="../../../.gitbook/assets/image (64).png" alt="" width="563"><figcaption></figcaption></figure>
 
-2. Also verified below cases all are working as expected Verified:&#x20;
+2. Also verified that all the cases below are working as expected:&#x20;
    * Parameter used in SOQL with bind variable (:encounterIds) — no violation&#x20;
    * Verified: Parameter used via clause string assembly — no violation&#x20;
    * Verified: Parameter incorrectly concatenated into SOQL string — violation&#x20;
@@ -475,7 +475,7 @@ Now, this is correctly detected as usage — no violation.
 
 ### Fixes&#x20;
 
-1. **Fixed issue ARM users recieving an error: “Component can't be null” while running a CodeScan analysis from ARM.**
+1. **Fixed issue where ARM users received an error: “Component can't be null” while running a CodeScan analysis from ARM.**
 
 The issue is occurring in the SFDX retrieval. From ARM, when the user commits only the fields (or, for example, lookup fields), the .object-meta.xml is not retrieved. As a result, the retrieved file structure differs from what was expected. After analysing the rule’s implementation, it was found that the rule does not check if the .object-meta.xml file exists first and forcibly tries to throw the violation on the file. Hence, the "component can't be null" error is thrown. This required an engineering fix in the rule.
 
@@ -505,7 +505,7 @@ sfmeta:nCinoFieldHistoryTracking
 
 Verified by committing only specific fields and triggering SCA analysis — violations appeared as expected.
 
-**Ran analysis for the entire Salesforce org, including objects — violations were also detected."**
+**Ran analysis for the entire Salesforce org, including objects — violations were also detected.**
 
 <figure><img src="../../../.gitbook/assets/image (67).png" alt=""><figcaption></figcaption></figure>
 
@@ -518,7 +518,7 @@ Some users were reporting that after a user is deactivated, the user is still di
 **Detailed Solution**
 
 1. Made changes in the codebase to remove the user from members table when the user is deactivated.
-2. Enusresd that using “search” on the Members page only active users are retrieved.
+2. Ensured that, when using “search” on the Members page, only active users are retrieved.
 3. The user is no longer able to login via SAML
 
 Verified the below scenarios regarding users being displayed in Members page, and all scenarios are working as expected.
@@ -539,7 +539,7 @@ The root cause of the false positives is that when a method of an object is invo
 
 This had been remediated in a previous release.  The updated rule logic now handles these edge cases by checking for method image to be exactly the same (method != diffObj.method).
 
-However, there’s more to this issue and fix!  A scenario which was earlier covered stopped working as expected as a result of the fix made above.  This new issue was reported to us, and has been fully remediated in this release by adding additional logic to the rule implementation was made to accommodate both scenarios (the pre-existing condition but also indefinite stack loop trace).
+However, there’s more to this issue and fix!  A scenario which was earlier covered stopped working as expected as a result of the fix made above.  This new issue was reported to us, and has been fully remediated in this release by adding logic to the rule implementation to accommodate both scenarios (the pre-existing condition but also indefinite stack loop trace).
 
 Verified the Fix for rule sf:AvoidSoqlInLoops via several scenarios, including:
 

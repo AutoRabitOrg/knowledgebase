@@ -38,7 +38,7 @@ Component details are listed in their corresponding sections within this documen
 
 **1. Data Flow Analysis**
 
-CodeScan has implanted new logic in some of our rules that detect vulnerabilities. This advanced logic provides precise visibility into where unsafe data originates and how it propagates, helping developers fix vulnerabilities at their source rather than applying superficial patches at the output stage.
+CodeScan has implemented new logic in some of our rules that detect vulnerabilities. This advanced logic provides precise visibility into where unsafe data originates and how it propagates, helping developers fix vulnerabilities at their source rather than applying superficial patches at the output stage.
 
 In this first release, we have added this advanced “source to sink” logic in 3 rules:
 
@@ -50,7 +50,7 @@ You can find specific details about each of these rules in the “Rule Enhanceme
 
 **2. COMING SOON: New GitLeaks Rules in CodeScan**
 
-CodeScan has implanted new logic within the Rules Engine that can detect GitLeaks vulnerabilities. GitLeaks is a tool for detecting secrets like passwords, API keys, and tokens. We have extended this logic to cover Salesforce specific languages and components including:
+CodeScan has implemented new logic within the Rules Engine that can detect GitLeaks vulnerabilities. GitLeaks is a tool for detecting secrets like passwords, API keys, and tokens. We have extended this logic to cover Salesforce-specific languages and components including:
 
 * GitLeaks Secret Detection in Apex source files
 * GitLeaks Secret Detection in Salesforce Metadata Files
@@ -66,7 +66,7 @@ Implement a GitLeaks rule that triggers scans specifically on Salesforce files, 
 
 Implementing GitLeaks rules within CodeScan provides tremendous value to our customers, enabling them to automatically scan Salesforce files and ensure:
 
-* Any secrets or sensitive credentials hardcoded in Apex classes or triggers(\*.cls, \*.trigger), Visualforce pages, Lightning components, etc. will be detected early.
+* Any secrets or sensitive credentials hardcoded in Apex classes or triggers (\*.cls, \*.trigger), Visualforce pages, Lightning components, etc. will be detected early.
 * Developers will see security issues integrated into their existing CodeScan reports without needing to run GitLeaks separately.
 
 **Value / Purpose**
@@ -139,7 +139,7 @@ public class ClassAbc {
 
 DECLARATION (ClassAbc.Foo line: 3)
 
-The rule behavior was validated by testing multiple scenarios involving URL parameters retrieved using ApexPages.currentPage().getParameters().get(...). on Preview Instance.
+The rule behavior was validated by testing multiple scenarios involving URL parameters retrieved using ApexPages.currentPage().getParameters().get(...) on the Preview instance.
 
 Verified scenarios:
 
@@ -463,9 +463,9 @@ With this enhancement, the rule will:
 
 Verified the following scenarios and confirmed that the updated rule logic is working as expected.
 
-_“vf:RequireConfirmationToken” getting triggered only_ when the corresponding meta.xml has false for ConfirmationToken tag .
+_“vf:RequireConfirmationToken” getting triggered only_ when the corresponding meta.xml has false for ConfirmationToken tag.
 
-* Verified the rule behavior using by uploading only page file and then with corresponding meta.xml file with true and meta.xml file with false.
+* Verified the rule behavior by uploading only the page file and then with corresponding meta.xml file with true and meta.xml file with false.
 
 <figure><img src="../../../../.gitbook/assets/image (2577).png" alt=""><figcaption></figcaption></figure>
 
@@ -477,7 +477,7 @@ _“vf:RequireConfirmationToken” getting triggered only_ when the correspondin
 
 Some customers have reported that this rule throws out of bounds exceptions. Upon investigation, we determined that this is caused by an empty switch statement, which manifests as a parser error when this class is added in Salesforce.
 
-The aim of fix is to make sure that the CodeScan parser sees empty switch statements as syntax errors.
+The aim of this fix is to make sure that the CodeScan parser sees empty switch statements as syntax errors.
 
 Verified that the below scenarios are working as expected.
 
@@ -496,7 +496,7 @@ This fix remediates that issue in full.
 
 Verified the below scenarios and validated that the fix is working as expected.
 
-* Verified that the “author name” filed does not overlap with the “action taken” field.
+* Verified that the “author name” field does not overlap with the “action taken” field.
 * Verified with different actions (Updated, Activated, Deactivated).
 
 <figure><img src="../../../../.gitbook/assets/image (2581).png" alt=""><figcaption></figcaption></figure>
@@ -542,7 +542,7 @@ _NOTE: We implemented advanced logic to Ignore Violations on Dummy/Masked data a
 
 **Value/Purpose:**
 
-The purpose of this user story is to enhance data privacy and security within our Salesforce organization. By identifying potential sensitive PII fields, we can Improve data governance and minimize the chances of data breaches.
+The purpose of this user story is to enhance data privacy and security within our Salesforce organization. By identifying potential sensitive PII fields, we can improve data governance and minimize the chances of data breaches.
 
 **Acceptance Criteria**
 
@@ -589,7 +589,7 @@ Value / Purpose:
 
 * Enables users to adjust thresholds to better match their codebase.
 * Improves usability and flexibility of the rule.
-* Increases adoption by making the rule adaptable to various team standards.Bottom of Form
+* Increases adoption by making the rule adaptable to various team standards.
 
 <figure><img src="../../../../.gitbook/assets/image (4180).png" alt=""><figcaption></figcaption></figure>
 
@@ -624,7 +624,7 @@ Example:
 
 <figure><img src="../../../../.gitbook/assets/image (4184).png" alt=""><figcaption></figcaption></figure>
 
-Verified these rule updated by confirming that users are able to see the updated description and the example.
+Verified these rule updates by confirming that users are able to see the updated description and the example.
 
 <figure><img src="../../../../.gitbook/assets/image (4185).png" alt=""><figcaption></figcaption></figure>
 
@@ -644,7 +644,7 @@ Consequently:
 * In order to convey semantics, the \<b> and \<i> tags shall never be used,
 * In order to convey styling information, the \<b> and \<i> should be avoided and CSS should be used instead.
 
-Verified the rule description and confirmed that the updated description which is displayed as expected.
+Verified the rule description and confirmed that the updated description is displayed as expected.
 
 <figure><img src="../../../../.gitbook/assets/image (4186).png" alt=""><figcaption></figcaption></figure>
 
@@ -681,7 +681,7 @@ Verified the Rule Deprecation for cs-vf:no-octal-escape and cs-js:no-octal-escap
 
 **1. Fixed project deletion issues occurring on WEBHOOK type projects with SFDX/Sonar-Scanner**
 
-Several customers have reported unexpected issue under the specific circumstance of:
+Several customers have reported an unexpected issue under the specific circumstance of:
 
 1\. Create a WEBHOOK type empty project.
 
@@ -721,7 +721,7 @@ We have detected this issue under the following circumstance:
 
 From the Project Management page, deleting a single project after a completed analysis works correctly. However, when multiple analyzed projects are selected and deleted in bulk, the deletion operation fails and throws error as "error": "org.hibernate.TransientPropertyValueException: object references an unsaved transient instance."
 
-This issue has been remediated fully, so that all selected projects (analyzed) are deleted successfully (and the system shows proper confirmation messages (if required).
+This issue has been remediated fully, so that all selected projects (analyzed) are deleted successfully (and the system shows proper confirmation messages, if required).
 
 Verified the Bulk delete option for all project integrations, including comparison branches and regular branches. Confirmed via the following scenarios that users are now able to successfully delete multiple projects at once.
 
@@ -837,7 +837,7 @@ Updated Description:
 
 This rule detects ESLint rule references written in code comments that are not currently recognized by the plugin. It helps identify placeholder or upcoming rules that may be added in future updates.
 
-We have verified the Rule Description Updates on “CodeScan Other Rules (cs-vf:unknown and cs-js:unknown) and confirmed that users are able to see the updated descriptions.
+We have verified the Rule Description Updates on “CodeScan Other Rules” (cs-vf:unknown and cs-js:unknown) and confirmed that users are able to see the updated descriptions.
 
 <figure><img src="../../../../.gitbook/assets/image (1953).png" alt=""><figcaption></figcaption></figure>
 
@@ -898,7 +898,7 @@ Once an organization is deleted:
 * The deleted org is in a disabled state and cannot be accessed, modified, or used in any IDE integrations.
 * Instance-level Admins can restore the organization within 30 days of deletion.
 * After 30 days, the organization is permanently deleted unless restored.
-* Customers can notify us in writing to forgo the 30 days and have the instance deleted immediately, which we will perform at their request
+* Customers can notify us in writing to forgo the 30 days and have the instance deleted immediately, which we will perform at their request.
 
 **Value / Purpose**
 
@@ -916,7 +916,7 @@ Note: Instance-level Admins and Org Admins (customers) are able to manage delete
 
 **1. Fixed issue where the IDE usage was not being captured properly**
 
-Several customers have reported that Admins are not able to see any details in the IDE Usage screen in their Org, while others reported that while they see the records, they do not see the records in Order.
+Several customers have reported that Admins are not able to see any details in the IDE Usage screen in their Org, while others reported that while they see the records, they do not see the records in order.
 
 We have determined the root cause to be a JDBC exception and have fully remediated both of these issues with this fix.
 
@@ -936,7 +936,7 @@ We have verified the fix via the following scenarios and confirm that Admins are
 
 **2. Fix to AvoidAbsoluteURL Rule**
 
-We have witnessed that, periodically, this rule does not seem to pick up new Salesforce URLs. As such, we updated the rule logic to detect and violate URLs matching the following patterns: \{{\*.salesforce.com\}} \{{\*.force.com\}} \{{\*.site.com\}} \{{\*.documentforce.com\}} \{{\*.marketingcloudapis.com\}}.
+We have witnessed that, periodically, this rule does not seem to pick up new Salesforce URLs. As such, we updated the rule logic to detect and flag URLs matching the following patterns: \*.salesforce.com, \*.force.com, \*.site.com, \*.documentforce.com, \*.marketingcloudapis.com.
 
 We have verified the fix of the AvoidAbsoluteURL rule via the following:
 
@@ -1030,7 +1030,7 @@ The new parameter is “allowedTriggerFrameworks.”
 
 Description: A comma separated list of Trigger frameworks to allow. Violations will still be reported if complex logic is present within the allowed parameters.
 
-For more information, please review an overview of triggerframeworks: [https://www.saasguru.co/salesforce-trigger-frameworks-guide/?srsltid=AfmBOopNA\_BxSsI\_tjZ1EGP3n59fi-\_TW5Q-TQaoFFv1tIIYKZEyDJ5f](https://www.saasguru.co/salesforce-trigger-frameworks-guide/?srsltid=AfmBOopNA_BxSsI_tjZ1EGP3n59fi-_TW5Q-TQaoFFv1tIIYKZEyDJ5f)
+For more information, please review an overview of trigger frameworks: [https://www.saasguru.co/salesforce-trigger-frameworks-guide/?srsltid=AfmBOopNA\_BxSsI\_tjZ1EGP3n59fi-\_TW5Q-TQaoFFv1tIIYKZEyDJ5f](https://www.saasguru.co/salesforce-trigger-frameworks-guide/?srsltid=AfmBOopNA_BxSsI_tjZ1EGP3n59fi-_TW5Q-TQaoFFv1tIIYKZEyDJ5f)
 
 Details of the new parameter:
 
@@ -1148,7 +1148,7 @@ Component details are listed in their corresponding sections within this documen
 
 ### New features
 
-1. CodeScan now imposes verification logic on email signup to enhance security. Previously, users were able to register and log in without verifying their email. We recognize that this could potentially lead to the creation of fake or fraudulent accounts. In this release, we have implemented an email verification via unique links to a one-time verification link. Additionally, we have added logic that restricts access to functionalities for unverified accounts.\
+1. CodeScan now imposes verification logic on email signup to enhance security. Previously, users were able to register and log in without verifying their email. We recognize that this could potentially lead to the creation of fake or fraudulent accounts. In this release, we have implemented email verification via a unique, one-time verification link. Additionally, we have added logic that restricts access to functionalities for unverified accounts.\
    \
    Verified the Migrate email verification Rule to Action in Auth0 via the following scenarios:\
    After signing up, the user receives a verification email. Only after successfully verifying the account, the user is able to log in to the instance as expected.
@@ -1320,7 +1320,7 @@ Component details are listed in their corresponding sections within this documen
 
 1. Enhancement to Suppress Warnings Rule
 
-Our rule TrackSuppressWarnings had logic to find @SuppressWarnings, but the logic didn’t include find @suppresswarnings.
+Our rule TrackSuppressWarnings had logic to find @SuppressWarnings, but the logic didn’t find @suppresswarnings.
 
 This suppression tag works in any case and we recognized that our TrackSuppressWarnings rule needs to do the same (meaning the rule needs to be case insensitive.)
 
@@ -1385,7 +1385,7 @@ Verified the rule sf:UnusedFormalParameter and validated the following condition
 
 1. Fixed issue with CodeScan rule detecting SOQL Injections, which was causing analyses to break.
 
-Previously, while analyzing for SOQL Injection, if a local variable is declared using a class-level variable of same name, then CodeScan analyses were erroring with StackOverflowError as it was stuck in a loop while resolving the reference.
+Previously, while analyzing for SOQL Injection, if a local variable is declared using a class-level variable of the same name, then CodeScan analyses were erroring with StackOverflowError as it was stuck in a loop while resolving the reference.
 
 Example:
 
@@ -1425,7 +1425,7 @@ Component details are listed in their corresponding sections within this documen
 
 ### Fixes
 
-1. Fixed issue where CodeScan Project Analysis jobs getting stuck at "finalizing" stage.
+1. Fixed issue where CodeScan Project Analysis jobs were getting stuck at "finalizing" stage.
 
 Previously, CodeScan project analysis jobs were getting stuck at "finalizing" stage, and not returning the result to GitHub PR, thus blocking all PRs.
 
@@ -1443,7 +1443,7 @@ Verified the category "PROJECT\_ANALYSIS" and checked the below details that are
 * Created date
 * First analysis date
 
-Also, Verified the category Quality Gates and checked the below details which are stored in the logs all are appearing as expected.
+Also verified the category Quality Gates and checked the below details which are stored in the logs all are appearing as expected.
 
 * operation": "UPDATE",
 * propertyValue": "Failed/Passed”
@@ -1504,7 +1504,7 @@ _NOTE: This feature is only available to customers who have a dedicated Instance
 
 1. **Fixed Broken Documentation Link in Status Module**
 
-It has been reported that the "Status" module in all CodeScan application contains a broken documentation link:\
+It has been reported that the "Status" module in all CodeScan applications contains a broken documentation link:\
 [https://knowledgebase.autorabit.com/user-guide/issues/solution-overview/#life-cycle](https://knowledgebase.autorabit.com/user-guide/issues/solution-overview/#life-cycle)
 
 This link provides users with detailed information on the lifecycle of issue statuses but currently leads to a nonexistent page. The correct, working link should be:\
@@ -1916,7 +1916,7 @@ In this release, the following improvements were added:
 CodeScan now allows admins to define the user type when inviting or adding a member (either "Standard User" or "Platform Integration User"). This ensures that each user is onboarded with the appropriate role, purpose, and permissions.
 
 \
-Since the system now allows for the designation of users as either Standard Users or Platform Integration Users during the invitation or member addition process, admins are now able to manage users more effectively (and thereby Ensuring Standard Users have the appropriate access (All the features of CodeScan), and Platform Integration Users are recognized distinctly for integration IDE purposes (or similar integration purposes).
+Since the system now allows for the designation of users as either Standard Users or Platform Integration Users during the invitation or member addition process, admins are now able to manage users more effectively (thereby ensuring that Standard Users have the appropriate access to all the features of CodeScan, and that Platform Integration Users are recognized distinctly for IDE integration or similar integration purposes).
 
 Value / Purpose:
 
@@ -1966,11 +1966,11 @@ Verified the ability to define User Type While Inviting or Adding Member by vali
 
 1. Add ESLint rules from @lwc/eslint-plugin-lwc
 
-CodeScan has traditionally provided ESLint rules within our rules library. Separately, Salesforce has an official ESLint plugin to analyze LWC code:[https://github.com/salesforce/eslint-plugin-lwc](https://github.com/salesforce/eslint-plugin-lwc).
+CodeScan has traditionally provided ESLint rules within our rules library. Separately, Salesforce has an official ESLint plugin to analyze LWC code: [https://github.com/salesforce/eslint-plugin-lwc](https://github.com/salesforce/eslint-plugin-lwc).
 
 The rules in this plugin are different to our current set and expand on it; expanding the rules in our LWC set is vital to support the needs of our customers using Lightning Web Components.
 
-Our aim was to include all rules from the GitHub - salesforce/eslint-plugin-lwc:
+Our aim was to add all the rules from the salesforce/eslint-plugin-lwc GitHub repository (Official ESLint rules for LWC) to our current list.
 
 Official ESLint rules for LWC repository added to our current list. However, there are a few rules from this plugin that were not included.
 
@@ -1991,16 +1991,16 @@ Verified the Add Eslint rules from @lwc/eslint-plugin-lwc for the below scenario
 1\. Verified the 21 rules from the [GitHub - salesforce/eslint-plugin-lwc: Official ESLint rules for LWC](https://github.com/salesforce/eslint-plugin-lwc) repository added to our Salesforce Lightning Quality Profile of javascript language.\
 \
 2\. Verified the Description, Rule Details, Type of issue, Remediation function, Severity for all the rules.\
-3\. Verified that new rules is not included in the default Quality Profile.\
+3\. Verified that new rules are not included in the default Quality Profile.\
 4\. Verified that violation is thrown for all the 21 rules.
 
 <figure><img src="../../../../.gitbook/assets/image (3331).png" alt="" width="503"><figcaption></figcaption></figure>
 
 2. Enhancement to Apex rule “Unused Formal Parameter” {sf:UnusedFormalParameter}
 
-CodeScan has offered this rule since Dec 2017. Recently a customer reported that Unused Formal parameter doesn’t find when variables used in SOQL. We replicated this issue where CodeScan flagged a variable as an unused variable even though it is used in the SOQL string.
+CodeScan has offered this rule since Dec 2017. Recently a customer reported that Unused Formal parameter doesn’t detect when variables are used in SOQL. We replicated this issue where CodeScan flagged a variable as an unused variable even though it is used in the SOQL string.
 
-We have enhanced this rule to detect additional cases where string parameters are part of SOQL. The rule now detects cases where string params are used as part of building soql query.
+We have enhanced this rule to detect additional cases where string parameters are part of SOQL. The rule now detects cases where string params are used as part of building a SOQL query.
 
 Verified the enhanced logic of rule “UnusedFormalParameter” via the following scenarios.\
 \
@@ -2015,7 +2015,7 @@ Now, this is correctly detected as usage — no violation.
 
 ### Fixes
 
-1. **Fixed issue ARM users recieving an error: “Component can't be null” while running a CodeScan analysis from ARM.**
+1. **Fixed issue where ARM users received an error: “Component can't be null” while running a CodeScan analysis from ARM.**
 
 The issue is occurring in the SFDX retrieval. From ARM, when the user commits only the fields (or, for example, lookup fields), the .object-meta.xml is not retrieved. As a result, the retrieved file structure differs from what was expected. After analysing the rule’s implementation, it was found that the rule does not check if the .object-meta.xml file exists first and forcibly tries to throw the violation on the file. Hence, the "component can't be null" error is thrown. This required an engineering fix in the rule.
 
@@ -2045,7 +2045,7 @@ sfmeta:nCinoFieldHistoryTracking
 
 Verified by committing only specific fields and triggering SCA analysis — violations appeared as expected.
 
-**Ran analysis for the entire Salesforce org, including objects — violations were also detected."**
+**Ran analysis for the entire Salesforce org, including objects — violations were also detected.**
 
 <figure><img src="../../../../.gitbook/assets/image (3335).png" alt=""><figcaption></figcaption></figure>
 
@@ -2058,7 +2058,7 @@ Some users were reporting that after a user is deactivated, the user is still di
 **Detailed Solution**
 
 1. Made changes in the codebase to remove the user from members table when the user is deactivated.
-2. Enusresd that using “search” on the Members page only active users are retrieved.
+2. Ensured that, when using “search” on the Members page, only active users are retrieved.
 3. The user is no longer able to login via SAML
 
 Verified the below scenarios regarding users being displayed in Members page, and all scenarios are working as expected.
@@ -2125,7 +2125,7 @@ Violations Expected for the below scenarios
 
 4. **Fixed issue regarding restricted access for CodeScan Platform Integration Users**
 
-Some users were reporting that their platform integration users has the same accessibility to CodeScan as their standard users. This issue is remediated in this release.
+Some users were reporting that their platform integration users have the same accessibility to CodeScan as their standard users. This issue is remediated in this release.
 
 As a PIU (Platform Integration User) with restricted access in the CodeScan platform, PIU should only be able to view the Account section after logging in. All other features like Project Analysis, Project View, Issues View, and Search etc. (All except Account Section) should be inaccessible. Within the Account section, PIU should see the following tabs:
 
@@ -2202,7 +2202,7 @@ Verified Restricted Access for CodeScan Platform Integration User by validating 
 
 CodeScan 25.1.4 is comprised of the following 6 components:
 
-* 1 New Features
+* 1 New Feature
 * 3 Enhancements
 * 2 Fixes
 
@@ -2344,13 +2344,13 @@ Component details are listed in their corresponding sections within this documen
 
 **1. New Banner in billing when license entitlements exceeded**
 
-In this release, we created a new banner to inform admins when their licenses entitlements have been exceeded. It advises the admins to contact their account team to get their entitlements amended.
+In this release, we created a new banner to inform admins when their license entitlements have been exceeded. It advises the admins to contact their account team to get their entitlements amended.
 
 Separately, the AutoRABIT account team will be notified directly as well.
 
 <figure><img src="../../../../.gitbook/assets/image (2130).png" alt=""><figcaption></figcaption></figure>
 
-In the example shown, Customer X is licensed for 2 Platform Users, but currently have 4 Platform Users activated in their Org. As such, the banner appears to advise the admins of this discrepancy.
+In the example shown, Customer X is licensed for 2 Platform Users, but currently has 4 Platform Users activated in their Org. As such, the banner appears to advise the admins of this discrepancy.
 
 Additionally, this new banner is coupled with additional billing logic (detailed in the next note) aimed to ensure that user operations are not disrupted when license entitlements are exceeded, providing a better user experience for our customers.
 
@@ -2380,7 +2380,7 @@ _Verified that the 4 scenarios below are working as expected_
 
 <figure><img src="../../../../.gitbook/assets/image (2133).png" alt=""><figcaption></figcaption></figure>
 
-3.4 - Able to receive the project reports via email for all the above three case
+3.4 - Able to receive the project reports via email for all the above three cases
 
 <figure><img src="../../../../.gitbook/assets/image (2134).png" alt=""><figcaption></figcaption></figure>
 
@@ -2406,7 +2406,7 @@ Some customers were reporting that they were
 
 receiving deprecation warnings in their scans indicating that the use of sonar.login is deprecated, and that instead, going forward, authentication should be done using sonar.token.
 
-This issue has been remediated in this release. CodeScan now supports both sonar.login and sonar.token for authentication during Codescan analyses.
+This issue has been remediated in this release. CodeScan now supports both sonar.login and sonar.token for authentication during CodeScan analyses.
 
 Verified the below plugins by using sonar.token and sonar.login parameters in the sonar command and sfdx; both scenarios are working as expected.
 
@@ -2485,7 +2485,7 @@ Verified below scenarios, all are working as expected\
 
 <figure><img src="../../../../.gitbook/assets/image (2145).png" alt=""><figcaption></figcaption></figure>
 
-6. Able to invite users to the codescan organization
+6. Able to invite users to the CodeScan organization
 
 <figure><img src="../../../../.gitbook/assets/image (2146).png" alt=""><figcaption></figcaption></figure>
 
@@ -2517,7 +2517,7 @@ Verified the Restricting Platform Integration User Access for Standard Users via
 
 1\. Enhanced rule “vf:AvoidJavaScriptScriptlets” by adding a new parameter to the rule
 
-Historically, CodeScan has offered our “Avoid JavaScript Scriptlets” rule to inspect customer’s code and flag where there JavaScript Scriplets.
+Historically, CodeScan has offered our “Avoid JavaScript Scriptlets” rule to inspect customers’ code and flag where there are JavaScript Scriptlets.
 
 With this release, a new parameter was introduced to allow users to choose whether to include or ignore violations related to code supporting the Lightning functions within script.
 
@@ -2552,25 +2552,25 @@ We validated the fix by:
 
 Historically, CodeScan has deprecated rules over time. However, we recognize that we can be clearer about why the rule is being deprecated. In this release, we have initiated this practice (and plan to adhere to this practice in the future).
 
-**1.Update the description of deprecated Apex Rule “Use System.assertEquals instead of System.assert“ and key”sf:UseAssertEqualsInsteadOfAssertEquality” with the following:**
+**1. Update the description of deprecated Apex Rule “Use System.assertEquals instead of System.assert” and key “sf:UseAssertEqualsInsteadOfAssertEquality” with the following:**
 
 This rule detects unit test assertions in object references equality. Instead of using System.assert combined with "==" as an equality operator, these assertions should be made by more specific methods, like assertEquals.
 
 This rule has been deprecated, as Salesforce recommends using the Assert class for unit tests. Please remove this deprecated rule from your custom Quality Profile and instead add the rule sf:UseAreEqualInsteadOfAssertBoolean.
 
-**2.Update the description of deprecated Apex Rule “Use System.assertEquals instead of System.assert“ and key”sf:UseAssertEqualsInsteadOfAssert” with the following:**
+**2. Update the description of deprecated Apex Rule “Use System.assertEquals instead of System.assert” and key “sf:UseAssertEqualsInsteadOfAssert” with the following:**
 
 This rule detects Unit test assertions in object references equality. Instead of using System.assert combined with ".equals()" as an equality check, these assertions should be made by more specific methods, like assertEquals.
 
 This rule has been deprecated, as Salesforce recommends using the Assert class for unit tests. Please remove this deprecated rule from your custom Quality Profile and instead add the rule sf:UseAreEqualInsteadOfIsTrue
 
-**3.Update the description of deprecated Apex Rule “Use System.Assert instead of System.assertEquals“ and key”sf:UseAssertInsteadOfAssertEquals” with the following:**
+**3. Update the description of deprecated Apex Rule “Use System.Assert instead of System.assertEquals” and key “sf:UseAssertInsteadOfAssertEquals” with the following:**
 
 When asserting a value is the same as a boolean literal, use System.assert, instead of System.assertEquals.
 
 _This rule has been deprecated, as Salesforce recommends using the Assert class for unit tests. Please remove this deprecated rule from your custom Quality Profile and instead add the rule sf:UseIsTrueInsteadOfAreEqual_
 
-**4.Update the description of deprecated Apex Rule “Unnecessary Parentheses“ and key”sf:UnnecessaryParentheses” with the following:**
+**4. Update the description of deprecated Apex Rule “Unnecessary Parentheses” and key “sf:UnnecessaryParentheses” with the following:**
 
 Sometimes expressions are wrapped in unnecessary parentheses, making them look like function calls.
 
@@ -2752,7 +2752,7 @@ Verified the below scenarios are all working as expected
 
 <figure><img src="../../../../.gitbook/assets/image (2174).png" alt=""><figcaption></figcaption></figure>
 
-_NOTE: This implementation currently addresses the most common scenarios related to resource injection and SSRF vulnerabilities. However, due to the dynamic and context-dependent nature of these issues, specially when influenced by external inputs, indirect references, or complex backend behaviors—there may be edge cases that are not readily identifiable or testable. These may only surface under specific configurations or data conditions._
+_NOTE: This implementation currently addresses the most common scenarios related to resource injection and SSRF vulnerabilities. However, due to the dynamic and context-dependent nature of these issues, especially when influenced by external inputs, indirect references, or complex backend behaviors—there may be edge cases that are not readily identifiable or testable. These may only surface under specific configurations or data conditions._
 
 ### Fixes
 
@@ -2760,7 +2760,7 @@ _NOTE: This implementation currently addresses the most common scenarios related
 
 We detected that some nCino projects are unable to export to CSV. The issue occurs after 500 records are returned (where the request does not contain the necessary data).
 
-This issue is remediated in this release. We verified the fix and are now able to export the issues exceeding 500 records for all ncino projects (as expected)
+This issue is remediated in this release. We verified the fix and are now able to export the issues exceeding 500 records for all nCino projects (as expected)
 
 **2. Fixed 2 issues with our SOQL Injection rule**
 
@@ -2770,7 +2770,7 @@ These 2 issues are remediated in this release.
 
 **3. Fixed issue with the rule “Page layout name contains special characters” (sfmeta:PageLayoutNaming)**
 
-Some customers were reporting that CodeScan was flagging that their Page layout name contains special character even though they didn't add any special characters.
+Some customers were reporting that CodeScan was flagging that their Page layout name contains special characters even though they didn't add any special characters.
 
 This issue has been remediated in this release.
 
@@ -2796,7 +2796,7 @@ Using unescaped parameters can be a security risk. c:\* and apex:\* attributes a
 
 In Visualforce, escape methods such as JSENCODE can be used to sanitize variables as shown below.
 
-For Aura components, sepcifically aura:unescapedHtml, make sure to sanitize variables in controllers before using them. This component is intended to output properly sanitized HTML from a trusted source. If properly handled, mark the issue as Resolved: False Positive/Won't Fix.
+For Aura components, specifically aura:unescapedHtml, make sure to sanitize variables in controllers before using them. This component is intended to output properly sanitized HTML from a trusted source. If properly handled, mark the issue as Resolved: False Positive/Won't Fix.
 
 **2. Added the following Aura Example Bad Scenario:**
 
@@ -2970,14 +2970,14 @@ We have verified the below scenarios and report that all are working as expected
 3. Verified the analysis when the tags are not assigned. If there are any new violations the user is unable to see any tags for the violations (which is expected).
 4. **Fixed Error: \[CS] API GET status code: 404 when users try to generate Sarif File on their environment**
 
-Several customers reported the following error “Error: \[CS] API GET status code: 404 “when users try to generate Sarif File on their environment.
+Several customers reported the following error “Error: \[CS] API GET status code: 404” when users try to generate Sarif File on their environment.
 
 This fix corrects this issue and will allow users to generate Sarif files on their environment.
 
 We have verified the below scenarios for GitHub Actions SARIF report on TEST environment and are able to generate SARIF reports successfully.
 
 1. Analysis is getting “success” and able to get the SARIF report where the results are same in the report and on CodeScan UI
-2. Validated the Pull request analysis in GitHub actions we are able see that the PR analysis is happening for the changed files.
+2. Validated the Pull request analysis in GitHub Actions; we are able to see that the PR analysis is happening for the changed files.
 
 * Validated the Commit request analysis.
 * Validated the PR analysis.
@@ -3014,7 +3014,7 @@ Component details are listed in their corresponding sections within this documen
 
 ### New User Interface
 
-In this release, we have updated the CodeScan User Interface order to provide four key benefits:
+In this release, we have updated the CodeScan User Interface in order to provide four key benefits:
 
 * Easier navigation, which provides both an improved, intuitive experience for more advanced users, while reducing the learning curve for new users
 * Consistency in screen layout, providing a more cohesive experience throughout the application
@@ -3029,7 +3029,7 @@ Please note: CodeScan documentation pages will have new images to reflect the la
 
 ### Technical Architecture Improvements
 
-* The CodeScan 25.1.0 contains various technical architecture improvements and upgrades to various libraries. We have also included several enhancements to CodeScan’s security architecture.
+* CodeScan 25.1.0 contains various technical architecture improvements and upgrades to various libraries. We have also included several enhancements to CodeScan’s security architecture.
 
 ### Fixes
 

@@ -6,7 +6,7 @@ This section summarizes the deployment limits that ARM users should consider:
 
 1. **Unable to remove Field Level Security (FLS) in Profiles while performing destructive changes on fields**- As of now, ARM does not support the deletion of references from Profile on a branch level. But it is on our roadmap, and the development team is already working on it.
 2. While performing deployment from one sandbox to another sandbox, there are certain metadata types, such as Email Template, Reports, Dashboards, Documents, etc., for which the selected folder path metadata will not get retrieved in the **Compare Metadata and Deploy** screen.
-3. The **Compare Metadata & Deploy** functionality for **Profile** metadata will not show the correct difference since the source side displayed delta changes while the destination side retrieved the entire profile from the destination org.
+3. The **Compare Metadata & Deploy** functionality for **Profile** metadata will not show the correct difference since the source side displays delta changes while the destination side retrieves the entire profile from the destination org.
 4. **AccelQ** applies only to the deployment of a Salesforce Org and not Vlocity.
 5. Rollback initiated for a successful deployment shows **No Changes** status in the build.
 6. **Pre-destructive changes and deployment changes run in separate threads in ARM, but the status of the deployment changes is only seen:** Pre-destructive changes and deployment will be sent to Salesforce as part of the same request, and Salesforce will treat them as separate actions. To check the status of pre-destructive changes in ARM, click on your **Deployment Label,** then go to **Deleted Components** tab.
@@ -16,7 +16,7 @@ This section summarizes the deployment limits that ARM users should consider:
 10. In **Compare Org and Deploy functionality**, a file diff will not be generated between the source and the target for **Bot Version files**.
 11. If a user uses the **SFDX extension** in a **non-SFDX repository** for any metadata type, then it will not be displayed in UI as a **metadata change** and won't be picked up for deployment in **package.XML**, but the file contents will stay in the promotional **ZIP** file.&#x20;
 12. When dealing with the limitations of integrating Salesforce DX (SFDX) with Vlocity components, several key considerations must be taken into account to ensure effective management and deployment of these components. Below are the **compatibility issues** that must be considered for this feature:
-    * **Metadata Types**: Understand the differences in metadata types between SFDX and Vlocity. SFDX does not natively support Vlocity-specific metadata, which requires using specialized tools like the Vlocity Build Tool.
+    * **Metadata Types**: Understand the differences in metadata types between SFDX and Vlocity. SFDX does not natively support Vlocity-specific metadata, which requires specialized tools like the Vlocity Build Tool.
     * **Deployment Methods**: SFDX deployment methods (e.g., packages, change sets) are not fully compatible with Vlocity DataPacks, necessitating alternative deployment strategies.
     * **Hybrid Approach**:&#x20;
       * Maintain separate repositories for SFDX and Vlocity components.&#x20;

@@ -103,7 +103,7 @@ Date (ISO Format) SIEM:Version|Device Vendor|Device Product|Device Version|Threa
     **session\_id**='\<session\_id>' username='\<username>' user\_id='\<user\_id>' customer\_id=‘\<customer\_id>’ action=‘\<event message >’ status=‘\<event status(success/failure)>’ src\_ip=‘\<source ip>' server\_ip='\<server ip>' user\_agent=‘\<useragent>’
 
 **Example:**\
-2025-06-24T05:06:19.333Z CEF:0|AutoRABIT|Vault|25.1.2-RELEASE|http-nio-8080-exec-10|LOGON|Low|session\_id='20fc6d469e47457d958f9f9e632335ed' username='ct@mailinator.com' user\_id='82e43155-236f-488c-9ec7-d0ef2fe1964d' customer\_id='Coachtopia-1' action='Login by password' status='success' src\_ip='49.37.150.251' server\_ip='192.168.29.167' user\_agent='Mozilla/5.0 (Macintosh; Intel Mac OS X 10\_15\_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36'
+2025-06-24T05:06:19.333Z CEF:0|AutoRABIT|Vault|25.1.2-RELEASE|http-nio-8080-exec-10|LOGON|Low|session\_id='20fc6d469e47457d958f9f9e632335ed' username='jane.doe@example.com' user\_id='82e43155-236f-488c-9ec7-d0ef2fe1964d' customer\_id='Customer-1' action='Login by password' status='success' src\_ip='203.0.113.10' server\_ip='192.168.29.167' user\_agent='Mozilla/5.0 (Macintosh; Intel Mac OS X 10\_15\_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36'
 
 The following table describes the fields of the SIEM log structure.
 

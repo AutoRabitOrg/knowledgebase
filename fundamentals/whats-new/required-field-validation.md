@@ -72,10 +72,6 @@ Tooltips explain why the **Add Extension** or **Save** button is unavailable.
 
 <figure><img src="../../.gitbook/assets/image (872).png" alt=""><figcaption></figcaption></figure>
 
-You can add this enhancement as **Section 7 – Plugin Configuration** under the **Supported Workflows** section of the existing **Required Field Validation** KB.
-
-The overview, common validation behavior, benefits, and availability sections can remain unchanged.
-
 #### **7. Plugin Configuration**
 
 ARM has enhanced required field validation in the **Global Settings → My Account → Plugins → Configure Plugin** workflow.

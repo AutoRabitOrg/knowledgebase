@@ -143,7 +143,7 @@ For the **Extract** operation, users have the option to edit the query correspon
 
 **(ARM 22.3.51)**
 
-<table data-full-width="true"><thead><tr><th width="118">Module</th><th width="263">Summary</th><th width="111" align="center">Version(s)</th><th width="130" align="center">Resolution</th><th align="center">Cause</th></tr></thead><tbody><tr><td>nCino</td><td>User is unable to do nCino Feature Deployments<br>* Requires documentation</td><td align="center">23.1, 22.3</td><td align="center">Code Fix</td><td align="center">Use Case</td></tr><tr><td>Admin</td><td>Getting ‘null parameters’ error when clicking on save in the user’s section.</td><td align="center">23.1, 22.3</td><td align="center">Code Fix</td><td align="center">Use Case</td></tr></tbody></table>
+<table data-full-width="true"><thead><tr><th width="118">Module</th><th width="263">Summary</th><th width="111" align="center">Version(s)</th><th width="130" align="center">Resolution</th><th align="center">Cause</th></tr></thead><tbody><tr><td>nCino</td><td>User is unable to do nCino Feature Deployments</td><td align="center">23.1, 22.3</td><td align="center">Code Fix</td><td align="center">Use Case</td></tr><tr><td>Admin</td><td>Getting ‘null parameters’ error when clicking on save in the user’s section.</td><td align="center">23.1, 22.3</td><td align="center">Code Fix</td><td align="center">Use Case</td></tr></tbody></table>
 
 #### 3 December 2023
 
@@ -312,7 +312,7 @@ This is a maintenance release. The following items were enhanced, fixed, or adde
 1. As part of this fix deployment, one of the feature flags, '**RUN\_PACKAGE\_JOB\_ENTIRE\_BRANCH\_78757**,' has been provided. Enabling this feature flag only applies to one specific customer.
 2. Implemented a code fix associated with the **version control** module for a use-case error in which **ALM working items were not loading**.
 3. Implemented a code fix for a use-case error pertaining to the **version control** module for an **approval email notification error**.
-4. As a result of a use-case error relating to a **feature template migration** issue, a new **feature flag** has been provided, '**MERGE\_CONFLICTS\_AUTORESOLVE\_CONFIGFILES\_USINGSOURCE,'** which must be enabled for one specific customer only: More details are provided in the ticket itself.
+4. As a result of a use-case error relating to a **feature template migration** issue, a new **feature flag** has been provided, '**MERGE\_CONFLICTS\_AUTORESOLVE\_CONFIGFILES\_USINGSOURCE,'** which must be enabled for one specific customer only.
 5. Implemented a code fix related to a use-case error where the **AutoRABIT deployment** **initiated using Org Synchronization fails**. This error pertains to the **Version Control** module.
 6.  Implemented a code fix related to the **CI Jobs** module related to setting up **SFDX deployment, with the Feature Flag:**
 
@@ -320,7 +320,7 @@ This is a maintenance release. The following items were enhanced, fixed, or adde
     | -------------------------------------------- |
 
     Regarding one ticket, '**Setting up SFDX Deployment'**:\
-    Only for the '**Create and Install an Unlocked/Managed Package Version from a Version Control Branch'** CI type in the CI Job configuration. When selecting the 'Trigger build on commit' option, we have hidden the '**Process commit revision received via hook only**' sub-option. This change will be incorporated into our documentation. Further details are available in the ticket itself.
+    Only for the '**Create and Install an Unlocked/Managed Package Version from a Version Control Branch'** CI type in the CI Job configuration. When selecting the 'Trigger build on commit' option, we have hidden the '**Process commit revision received via hook only**' sub-option.
 7.  Implemented a code fix related to the **nCino** module error:
 
     | **LLC\_BI\_\_Schedule\_Section\_\_c migration issue#1** |
@@ -345,10 +345,10 @@ This is a maintenance release. The following items were enhanced, fixed, or adde
 This is a maintenance release. The following items were enhanced, fixed, or added:
 
 * **Error: "Merging from Devint branch to Developer branch (Back merge) is getting Auto Rejected":** Code fix to Version Control module on user merging from **Devint branch to Developer branch (Back merge) getting Auto Rejected**.
-* Implemented a **UI change** to include the **“Ignore Warnings”** option in both the **prevalidation commit** and **merge flows**. This requires a documentation change. See ticket for more details.
+* Implemented a **UI change** to include the **“Ignore Warnings”** option in both the **prevalidation commit** and **merge flows**.
 * **Error: “\[Client] getting frequent page unresponsive errors in ARM":**\
   Introduced a UI change to support Salesforce orgs and the **previous label deployment type** in the deployment module.
-* Performed a code fix affecting the Deployments module related to a use-case error with the client **getting frequent page unresponsive errors** in ARM. This also requires an update in our documentation. Further information is in the ticket.
+* Performed a code fix affecting the Deployments module related to a use-case error with the client **getting frequent page unresponsive errors** in ARM.
 * **Error: “Branching baseline is not picking all components from production":** Based on the customer-confirmed downtime window, it was necessary to enable the "**METADATA\_API\_TO\_DX\_CONVERSION**" **feature flag** for this fix deployment.
 * Performed a code fix concerning the Admin module due to an error with a branching baseline not picking all components from production with feature flag error: **‘METADATA\_API\_TO\_DX\_CONVERSION’**.
 * Error in **CodeScan Plugin pop-up window** where the user was **unable to type text in Org key drop-down selection field**, which required a code fix to the Admin module. (Internal ticket)
@@ -431,7 +431,7 @@ This is a maintenance release. The following items were fixed and/or added:
 * Fixed a specified metadata type is unsupported: **\[processflowmigration]** error in CI Jobs.
 * Set up the **SFDX Deployment** in CI Jobs.
 * Fixed an error with a **CI Job** not identifying changes.
-* Fixed an error related to BHG with **CI Job webhooks** failing to trigger.
+* Fixed an error with **CI Job webhooks** failing to trigger.
 * Performed **nCino AR template** updates.
 
 #### 23 July 2023
@@ -946,7 +946,7 @@ This is a maintenance release. The following items were fixed and/or added:
 * Fixed an issue where a user was trying to deploy only the **Documents** from the branch to Org, but the deployment failed and the **Asynch ID** was not generated ([#57263](https://support.autorabit.com/support/autorabit/ShowHomePage.do#Cases/dv/241415000092661381)).
 * Fixed an issue where a user was trying to deploy **login hours**. First they merged them to the target branch, but once the CI job was triggered, the login hours were not deployed to the target org ([#57359](https://support.autorabit.com/support/autorabit/ShowHomePage.do#Cases/dv/241415000092880015)).
 * Fixed multiple issues where the user was having trouble creating **new package version** from **previous ancestor** version ([#55707](https://support.autorabit.com/support/autorabit/ShowHomePage.do#Cases/dv/241415000090251366)).
-* Fixed an issue where **Merge** was **failing** with the following error: `failed to push some refs to 'https://github.com/salesforce-align/SFDX.git'` ([#55939](https://support.autorabit.com/support/autorabit/ShowHomePage.do#Cases/dv/241415000090999346)).
+* Fixed an issue where **Merge** was **failing** with the following error: `failed to push some refs to 'https://github.com/your-org/your-repo.git'` ([#55939](https://support.autorabit.com/support/autorabit/ShowHomePage.do#Cases/dv/241415000090999346)).
 * Fixed an issue where the **Standard Field Account.name** is displayed in the deleted components list ([#57396](https://support.autorabit.com/support/autorabit/ShowHomePage.do#Cases/dv/241415000092927781)).
 * Fixed an issue where the **prevalidation commit** failed at **delta** stage ([#55763](https://support.autorabit.com/support/autorabit/ShowHomePage.do#Cases/dv/241415000090435979)).
 * Fixed an issue where the user was unable to create a **commit label** for the same repository a second time, and branches were not displayed (internal ticket).
@@ -1368,7 +1368,7 @@ This is a maintenance release. The following items were fixed and/or added:
 * Fixed an issue where a user was trying to deploy only the **Documents** from the branch to Org, but the deployment failed and the **Asynch ID** was not generated ([#57263](https://support.autorabit.com/support/autorabit/ShowHomePage.do#Cases/dv/241415000092661381)).
 * Fixed an issue where a user was trying to deploy **login hours**. First they merged them to the target branch, but once the CI job was triggered, the login hours were not deployed to the target org ([#57359](https://support.autorabit.com/support/autorabit/ShowHomePage.do#Cases/dv/241415000092880015)).
 * Fixed multiple issues where the user was having trouble creating **new package version** from **previous ancestor** version ([#55707](https://support.autorabit.com/support/autorabit/ShowHomePage.do#Cases/dv/241415000090251366)).
-* Fixed an issue where **Merge** was **failing** with the following error: `failed to push some refs to 'https://github.com/salesforce-align/SFDX.git'` ([#55939](https://support.autorabit.com/support/autorabit/ShowHomePage.do#Cases/dv/241415000090999346)).
+* Fixed an issue where **Merge** was **failing** with the following error: `failed to push some refs to 'https://github.com/your-org/your-repo.git'` ([#55939](https://support.autorabit.com/support/autorabit/ShowHomePage.do#Cases/dv/241415000090999346)).
 * Fixed an issue where the **Standard Field Account.name** is displayed in the deleted components list ([#57396](https://support.autorabit.com/support/autorabit/ShowHomePage.do#Cases/dv/241415000092927781)).
 * Fixed an issue where the **prevalidation commit** failed at **delta** stage ([#55763](https://support.autorabit.com/support/autorabit/ShowHomePage.do#Cases/dv/241415000090435979)).
 * Fixed an issue where the user was unable to create a **commit label** for the same repository a second time, and branches were not displayed (internal ticket).
@@ -1504,7 +1504,7 @@ This is a maintenance release. The following items were fixed and/or added:
 This is a maintenance release. The following items were fixed and/or added:
 
 * Fixed an issue where triggering a **CI Job** in **Objects** was resulting in an ambiguous error in the **CI Job Build** ([#53066](https://support.autorabit.com/support/autorabit/ShowHomePage.do#Cases/dv/241415000087190013), [#52955](https://support.autorabit.com/support/autorabit/ShowHomePage.do#Cases/dv/241415000087099268), [#53631](https://support.autorabit.com/support/autorabit/ShowHomePage.do#Cases/dv/241415000087579265)).
-* Fixed an issue where all **CI Jobs** were failing and throwing the error: `Validation Checking failed Version Control Mappings not found for Repo: SA Repo and Branch: bugfix/Bugfix_PQT_Rel_Validation` ([#52945](https://support.autorabit.com/support/autorabit/ShowHomePage.do#Cases/dv/241415000087098136), [#52950](https://support.autorabit.com/support/autorabit/ShowHomePage.do#Cases/dv/241415000087101272), [#52757](https://support.autorabit.com/support/autorabit/ShowHomePage.do#Cases/dv/241415000086925007)).
+* Fixed an issue where all **CI Jobs** were failing and throwing the error: `Validation Checking failed Version Control Mappings not found for Repo: <repository> and Branch: <branch>` ([#52945](https://support.autorabit.com/support/autorabit/ShowHomePage.do#Cases/dv/241415000087098136), [#52950](https://support.autorabit.com/support/autorabit/ShowHomePage.do#Cases/dv/241415000087101272), [#52757](https://support.autorabit.com/support/autorabit/ShowHomePage.do#Cases/dv/241415000086925007)).
 * Fixed a UI bug on the **CI Jobs** page for **Install an Unlocked or Managed Package from a Version Control Branch** type where the old **Dev Hub** dropdown list was displayed in the **Deploy** section (internal ticket).
 * Fixed an issue with **AccelQ** where running a test execution was successful even before the jobs were completed in AccelQ, but the status was always showing as **Not Run** instead of **Success** or **Failure** even if the jobs had been successfully completed ([#50181](https://support.autorabit.com/support/autorabit/ShowHomePage.do#Cases/dv/241415000084509148)).
 * Fixed a **Page Unresponsive** issue while creating a new **Release Label** by adding a feature to list limited results on each page ([#48563](https://support.autorabit.com/support/autorabit/ShowHomePage.do#Cases/dv/241415000082627224)).
@@ -1728,7 +1728,7 @@ This is a maintenance release. The following items were fixed and/or added:
 * Fixed an issue where a user was trying to deploy only the **Documents** from the branch to Org, but the deployment failed and the **Asynch ID** was not generated ([#57263](https://support.autorabit.com/support/autorabit/ShowHomePage.do#Cases/dv/241415000092661381)).
 * Fixed an issue where a user was trying to deploy **login hours**. First they merged them to the target branch, but once the CI job was triggered, the login hours were not deployed to the target org ([#57359](https://support.autorabit.com/support/autorabit/ShowHomePage.do#Cases/dv/241415000092880015)).
 * Fixed multiple issues where the user was having trouble creating **new package version** from **previous ancestor** version ([#55707](https://support.autorabit.com/support/autorabit/ShowHomePage.do#Cases/dv/241415000090251366)).
-* Fixed an issue where **Merge** was **failing** with the following error: `failed to push some refs to 'https://github.com/salesforce-align/SFDX.git'` ([#55939](https://support.autorabit.com/support/autorabit/ShowHomePage.do#Cases/dv/241415000090999346)).
+* Fixed an issue where **Merge** was **failing** with the following error: `failed to push some refs to 'https://github.com/your-org/your-repo.git'` ([#55939](https://support.autorabit.com/support/autorabit/ShowHomePage.do#Cases/dv/241415000090999346)).
 * Fixed an issue where the **Standard Field Account.name** is displayed in the deleted components list ([#57396](https://support.autorabit.com/support/autorabit/ShowHomePage.do#Cases/dv/241415000092927781)).
 * Fixed an issue where the **prevalidation commit** failed at **delta** stage ([#55763](https://support.autorabit.com/support/autorabit/ShowHomePage.do#Cases/dv/241415000090435979)).
 * Fixed an issue where the user was unable to create a **commit label** for the same repository a second time, and branches were not displayed (internal ticket).
@@ -1851,7 +1851,7 @@ This is a maintenance release. The following items were fixed and/or added:
 This is a maintenance release. The following items were fixed and/or added:
 
 * Fixed an issue where triggering a **CI Job** in **Objects** was resulting in an ambiguous error in the **CI Job Build** ([#53066](https://support.autorabit.com/support/autorabit/ShowHomePage.do#Cases/dv/241415000087190013), [#52955](https://support.autorabit.com/support/autorabit/ShowHomePage.do#Cases/dv/241415000087099268), [#53631](https://support.autorabit.com/support/autorabit/ShowHomePage.do#Cases/dv/241415000087579265)).
-* Fixed an issue where all **CI Jobs** were failing and throwing the error: `Validation Checking failed Version Control Mappings not found for Repo: SA Repo and Branch: bugfix/Bugfix_PQT_Rel_Validation` ([#52945](https://support.autorabit.com/support/autorabit/ShowHomePage.do#Cases/dv/241415000087098136), [#52950](https://support.autorabit.com/support/autorabit/ShowHomePage.do#Cases/dv/241415000087101272), [#52757](https://support.autorabit.com/support/autorabit/ShowHomePage.do#Cases/dv/241415000086925007)).
+* Fixed an issue where all **CI Jobs** were failing and throwing the error: `Validation Checking failed Version Control Mappings not found for Repo: <repository> and Branch: <branch>` ([#52945](https://support.autorabit.com/support/autorabit/ShowHomePage.do#Cases/dv/241415000087098136), [#52950](https://support.autorabit.com/support/autorabit/ShowHomePage.do#Cases/dv/241415000087101272), [#52757](https://support.autorabit.com/support/autorabit/ShowHomePage.do#Cases/dv/241415000086925007)).
 * Fixed a UI bug on the **CI Jobs** page for **Install an Unlocked or Managed Package from a Version Control Branch** type where the old **Dev Hub** dropdown list was displayed in the **Deploy** section (internal ticket).
 * Fixed an issue with **AccelQ** where running a test execution was successful even before the jobs were completed in AccelQ, but the status was always showing as **Not Run** instead of **Success** or **Failure** even if the jobs had been successfully completed ([#50181](https://support.autorabit.com/support/autorabit/ShowHomePage.do#Cases/dv/241415000084509148)).
 * Fixed a **Page Unresponsive** issue while creating a new **Release Label** by adding a feature to list limited results on each page ([#48563](https://support.autorabit.com/support/autorabit/ShowHomePage.do#Cases/dv/241415000082627224)).
@@ -2188,7 +2188,7 @@ This is a maintenance release. The following items were fixed and/or added:
 This is a maintenance release. The following items were fixed and/or added:
 
 * Fixed an issue where the **Spread Template** in the **nCino** module was not working as expected ([#45078](https://support.autorabit.com/support/autorabit/ShowHomePage.do#Cases/dv/241415000076003188)).
-* Fixed an issue where the user was getting `"field integrity exception: unknown (CreatedByID(0051X00000BbMIR) is not in org"` for the records that were available in the destination org.
+* Fixed an issue where the user was getting `"field integrity exception: unknown (CreatedByID(005XXXXXXXXXXXX) is not in org"` for the records that were available in the destination org.
 * Fixed the issue where the **Disable Workflow** template in the **Environment Provisioning** module was not working as expected ([#46195](https://support.autorabit.com/support/autorabit/ShowHomePage.do#Cases/dv/241415000078049157)).
 * Fixed an issue where the creation of a scratch org was failing. The fix has been deployed in this weekly release ([#46021](https://support.autorabit.com/support/autorabit/ShowHomePage.do#Cases/dv/241415000077690007)).
 * Fixed an issue where the users were unable to use the **release label** for deployment ([#45415](https://support.autorabit.com/support/autorabit/ShowHomePage.do#Cases/dv/241415000076584626)).

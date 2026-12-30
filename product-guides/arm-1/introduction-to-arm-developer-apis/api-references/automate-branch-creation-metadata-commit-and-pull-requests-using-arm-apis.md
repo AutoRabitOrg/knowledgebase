@@ -57,7 +57,7 @@ Navigate to **Body → raw → JSON** in Postman.
 {
   "packageManifest": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><Package xmlns=\"http://soap.sforce.com/2006/04/metadata\"><types><members>AccountController</members><members>AccountControllerTest</members><name>ApexClass</name></types><types><members>AccountTrigger</members><name>ApexTrigger</name></types><types><members>Account.Customer_Tier__c</members><name>CustomField</name></types><types><members>accountSummary</members><name>LightningComponentBundle</name></types><version>62.0</version></Package>",
   "orgName": "100GB-SANDBOX",
-  "repoName": "Thiru GitHub OAuth",
+  "repoName": "Sample GitHub Repo",
   "baseBranch": "main",
   "branchName": "feature/test-branch-pr",
   "jiraKey": "",

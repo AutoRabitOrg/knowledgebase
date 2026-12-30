@@ -106,7 +106,7 @@ Select “Log In & Install,” then authenticate to the Sandbox in which the pac
 
 #### 4.  Install for Admins Only
 
-When the Salesforce package installation screen opens, select “Install for Admins Only,” then click “Install.” This is the installation scope shown in the source procedure.
+When the Salesforce package installation screen opens, select “Install for Admins Only,” then click “Install.” This is the installation scope shown in this guide.
 
 <figure><img src="../../../../.gitbook/assets/image (2966).png" alt=""><figcaption><p>Figure 12. Package installation scope set to “Install for Admins Only.”</p></figcaption></figure>
 
@@ -281,7 +281,7 @@ Back in ARM, reopen the “Select Salesforce Org” dropdown from step 3. The or
 Once the org is selected, click “Add Org” in ARM to complete the registration.
 
 {% hint style="info" %}
-**ABOUT THIS SECTION** ARM's registration panel doesn't show a separate first-time “welcome” screen the way some other AutoRABIT products do — the same panel is used whether this is the first org or an additional one. If ARM does expose a distinct first-time flow, let me know and I'll split this into first-time / adding-another-org subsections to match the source procedure's pattern exactly.
+**ABOUT THIS SECTION** ARM's registration panel doesn't show a separate first-time “welcome” screen the way some other AutoRABIT products do — the same panel is used whether this is the first org or an additional one.
 {% endhint %}
 
 ## 8.  Enable Products and Assign Permissions
@@ -296,7 +296,7 @@ After system connection registration is complete, close Configuration and open t
 
 For products with valid licenses, the connector displays an enable/disable toggle. Enabled products can see the registered Salesforce org in the related AutoRABIT application. If the toggle is off, that product cannot use the org in its configuration.
 
-<figure><img src="../../../../.gitbook/assets/image (2946).png" alt=""><figcaption><p>Figure 36. Example of a licensed product enabled with its toggle (a different AutoRABIT product is shown here as the illustrative example from the source procedure; ARM's own toggle appears the same way when licensed).</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/image (2946).png" alt=""><figcaption><p>Figure 36. Example of a licensed product enabled with its toggle (a different AutoRABIT product is shown here; ARM's own toggle appears the same way when licensed).</p></figcaption></figure>
 
 {% hint style="info" %}
 **DEFAULT BEHAVIOR** After the org is registered, available licensed products are enabled by default in the flow shown. Turn off a product only when the org should not be exposed to that application.
@@ -306,7 +306,7 @@ For products with valid licenses, the connector displays an enable/disable toggl
 
 If there is no valid license for a product, the product page displays that no valid licenses are available instead of an active enablement toggle.
 
-<figure><img src="../../../../.gitbook/assets/image (2947).png" alt=""><figcaption><p>Figure 37. Example of a product with no valid licenses available (shown for a different product in the source procedure; this guide assumes ARM itself is licensed).</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/image (2947).png" alt=""><figcaption><p>Figure 37. Example of a product with no valid licenses available (shown for a different product; this guide assumes ARM itself is licensed).</p></figcaption></figure>
 
 #### 4.  Open Licensing & Permissions
 

@@ -126,7 +126,7 @@ Select “Log In & Install”, then authenticate to the Sandbox in which the pac
 
 4\. Install for Admins Only
 
-When the Salesforce package installation screen opens, select “Install for Admins Only”, then click “Install”. This is the installation scope shown in the source procedure.
+When the Salesforce package installation screen opens, select “Install for Admins Only”, then click “Install”. This is the installation scope shown in this guide.
 
 <figure><img src="../../../../.gitbook/assets/image (192).png" alt=""><figcaption></figcaption></figure>
 
@@ -586,7 +586,7 @@ For products with valid licenses, the connector displays an enable/disable toggl
 
 <figure><img src="../../../../.gitbook/assets/image (571).png" alt=""><figcaption></figcaption></figure>
 
-<p align="center"><em>Example of a licensed product enabled with its toggle (a different AutoRABIT product is shown here as the illustrative example from the source procedure; Vault's own toggle appears the same way when licensed).</em></p>
+<p align="center"><em>Example of a licensed product enabled with its toggle (a different AutoRABIT product is shown here; Vault's own toggle appears the same way when licensed).</em></p>
 
 {% hint style="info" %}
 **DEFAULT BEHAVIOR** After the org is registered, available licensed products are enabled by default in the flow shown. Turn off a product only when the org should not be exposed to that application.
@@ -598,7 +598,7 @@ If there is no valid license for a product, the product page displays that no va
 
 <figure><img src="../../../../.gitbook/assets/image (599).png" alt=""><figcaption></figcaption></figure>
 
-<p align="center"><em>Example of a product with no valid licenses available (shown for a different product in the source procedure; this guide assumes Vault itself is licensed).</em></p>
+<p align="center"><em>Example of a product with no valid licenses available (shown for a different product; this guide assumes Vault itself is licensed).</em></p>
 
 4\. Open Licensing & Permissions
 

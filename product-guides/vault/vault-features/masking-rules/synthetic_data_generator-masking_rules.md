@@ -26,17 +26,17 @@ SAVE remains inactive until the mandatory configuration is completed. CANCEL clo
 
 The rule scope is defined by selecting the Salesforce object and the field type. The Select Object list displays the available objects for the selected Salesforce org. After an object is selected, Field Type is used to narrow the field list to the required type of field.
 
-![](<../../../../.gitbook/assets/Unknown image (377)>)
+![](<../../../../.gitbook/assets/synthetic-masking-config-info.png>)
 
 ![](<../../../../.gitbook/assets/Unknown image (378)>)
 
-![](<../../../../.gitbook/assets/Unknown image (379)>)
+![](<../../../../.gitbook/assets/synthetic-masking-config-list.png>)
 
 ## Select the Synthetic Data Masking Style
 
 Masking Style is set to Synthetic Data. This masking style replaces selected field values with generated synthetic values that align with the selected masking strategy.
 
-![](<../../../../.gitbook/assets/Unknown image (380)>)
+![](<../../../../.gitbook/assets/synthetic-masking-config-details.png>)
 
 ## Select Fields and Configure Masking Strategy
 
@@ -46,13 +46,13 @@ Each selected field displays configuration options for Masking Strategy and Samp
 
 Generate Sample Value can be used to shuffle through generated sample values. The value can be regenerated until an acceptable sample appears for the selected field.
 
-![](<../../../../.gitbook/assets/Unknown image (381)>)
+![](<../../../../.gitbook/assets/synthetic-masking-config-notes.png>)
 
-![](<../../../../.gitbook/assets/Unknown image (382)>)
+![](<../../../../.gitbook/assets/synthetic-masking-config-summary.png>)
 
-![](<../../../../.gitbook/assets/Unknown image (383)>)
+![](<../../../../.gitbook/assets/synthetic-masking-config-created.png>)
 
-![](<../../../../.gitbook/assets/Unknown image (384)>)
+![](<../../../../.gitbook/assets/synthetic-masking-config-saved.png>)
 
 ![](<../../../../.gitbook/assets/Unknown image (385)>)
 

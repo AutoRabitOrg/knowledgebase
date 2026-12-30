@@ -291,7 +291,7 @@ Ensure that the webhook is configured to notify ARM whenever the Change Request 
 
 For example, if the Gate Status is configured as **Authorize**, ServiceNow must notify ARM when the Change Request reaches that state.
 
-**Important:** The exact ServiceNow outbound notification configuration and webhook request payload are not shown in the provided screenshots. Work with your ServiceNow administrator and refer to the supported ARM webhook configuration details to complete this setup.
+**Important:** This page does not cover the exact ServiceNow outbound notification configuration or webhook request payload. Work with your ServiceNow administrator and refer to the supported ARM webhook configuration details to complete this setup.
 
 ***
 

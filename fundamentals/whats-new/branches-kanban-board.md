@@ -174,8 +174,6 @@ Click the expand icon on a branch card to view additional information without le
 
 <figure><img src="../../.gitbook/assets/image (504).png" alt=""><figcaption></figcaption></figure>
 
-Illustrative expanded branch card based on the provided screenshot.
-
 _Screenshot 8: Expanded branch card displaying detailed branch information._
 
 The expanded card provides the following information:

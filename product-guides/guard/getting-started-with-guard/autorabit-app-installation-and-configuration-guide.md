@@ -109,7 +109,7 @@ Select “Log In & Install,” then authenticate to the Sandbox in which the pac
 
 4\. Install for Admins Only.
 
-When the Salesforce package installation screen opens, select “Install for Admins Only,” then click “Install.” This is the installation scope shown in the source procedure.
+When the Salesforce package installation screen opens, select “Install for Admins Only,” then click “Install.” This is the installation scope shown in this guide.
 
 <figure><img src="../../../.gitbook/assets/image (2820).png" alt=""><figcaption></figcaption></figure>
 
@@ -324,7 +324,7 @@ Click “Authorize” in AutoRABIT Connector to complete the outbound connection
 {% hint style="info" %}
 **Other Products**
 
-The source procedure names CodeScan, Vault, and ARM as additional product paths but does not include separate screenshots for retrieving their connector values. Use the product-specific location that exposes the same Subdomain, Client ID, and Client Secret required by the Outbound Connection.
+This guide names CodeScan, Vault, and ARM as additional product paths but does not include separate screenshots for retrieving their connector values. Use the product-specific location that exposes the same Subdomain, Client ID, and Client Secret required by the Outbound Connection.
 {% endhint %}
 
 ## Enable Products and Assign Permissions

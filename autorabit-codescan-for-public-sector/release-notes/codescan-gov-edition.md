@@ -194,7 +194,7 @@ CodeScan Release 25.1.3 is comprised of the following 8 components:
 
 #### Technical Enhancements
 
-* IDE Usage not being captured for {specific} Dedicated cloud customer
+* IDE Usage not being captured for a Dedicated cloud customer
 * Billing issue regarding standard and platform users
 * Restrict SaaS users to map only to SAML org via IDP group mapping
 

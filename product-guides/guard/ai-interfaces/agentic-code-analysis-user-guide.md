@@ -42,7 +42,7 @@ Only users with Guard administration permissions can access API Keys. Keys are t
 #### How to generate an API key <a href="#how-to-generate-an-api-key" id="how-to-generate-an-api-key"></a>
 
 1. Sign in to **AutoRABIT Guard** (e.g. `https://fc-dev.autorabit.com` for dev).
-2. Open **Settings** → **API Keys** (or **Integrations** → **API Keys**, per your build).
+2. Open **Settings** → **API Keys** (or **Integrations** → **API Keys**, depending on your version).
 3. Click **Create API Key** (or **Generate key**).
 4. Enter a **descriptive name** (e.g. `bitbucket-pipeline-prod`, `developer-laptop-jane`).
 5. Confirm creation.

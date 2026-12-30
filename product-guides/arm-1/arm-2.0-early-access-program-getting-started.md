@@ -15,7 +15,7 @@ Welcome, and thank you for joining the ARM 2.0 Early Access Program (EAP). ARM 2
 * You get your own ARM 2.0 instance. It is separate from your current ARM, and your users and data stay private to your team.
 * Your current ARM keeps working as normal during the program.
 * Connect sandboxes only during the program. Do not connect production orgs.
-* Share feedback at any time through the [ARM 2.0 EAP feedback form](https://autorabit.atlassian.net/jira/core/form/ce3884d9-4108-44af-be7e-c6830b93fc4c). You can submit it as often as you like.
+* Share feedback at any time through your Customer Success Manager or AutoRABIT Support. You can submit it as often as you like.
 * At the end of the program, our product team would like to meet with you to hear about your overall experience.
 
 ### Finding your way around
@@ -137,7 +137,7 @@ Open **Reports** to see the Deployment Component Audit report, which shows which
 * Anything that did not work as you expected, with the steps you took and the page you were on.
 * Screenshots, if they help explain what you saw.
 
-Share it through the [ARM 2.0 EAP feedback form](https://autorabit.atlassian.net/jira/core/form/ce3884d9-4108-44af-be7e-c6830b93fc4c).
+Share it through your Customer Success Manager or AutoRABIT Support.
 
 ### Before you start
 

@@ -444,6 +444,52 @@ redirects:
     codescan/docs/copado: product-guides/codescan/codescan-integration/copado.md
     codescan/docs/codescan-support: product-guides/codescan/codescan-support.md
     product-guides/codescan/codescan-support/reattaching-bitbucket-projects: fundamentals/faq/codescan-faqs/codescan-cloud-issues/reattaching-bitbucket-projects.md
+    product-guides/codescan-2.0: product-guides/codescan/README.md
+    product-guides/codescan-2.0/ai-features: product-guides/codescan/README.md
+    product-guides/codescan-2.0/ai-features/ai-credits: product-guides/codescan/README.md
+    product-guides/codescan-2.0/ai-features/ai-reviewer: product-guides/codescan/README.md
+    product-guides/codescan-2.0/ai-features/test-quality-and-coverage: product-guides/codescan/README.md
+    product-guides/codescan-2.0/codescan-cli-install-and-run: product-guides/codescan/README.md
+    product-guides/codescan-2.0/cursor-extension-install-and-run: product-guides/codescan/README.md
+    product-guides/codescan-2.0/developer-tools: product-guides/codescan/README.md
+    product-guides/codescan-2.0/developer-tools/ai-coding-agents: product-guides/codescan/README.md
+    product-guides/codescan-2.0/developer-tools/connect-the-cli: product-guides/codescan/README.md
+    product-guides/codescan-2.0/developer-tools/vs-code-connection: product-guides/codescan/README.md
+    product-guides/codescan-2.0/findings: product-guides/codescan/README.md
+    product-guides/codescan-2.0/findings/accept-a-finding: product-guides/codescan/README.md
+    product-guides/codescan-2.0/findings/ai-pull-request-review: product-guides/codescan/README.md
+    product-guides/codescan-2.0/findings/blast-radius-for-pull-requests: product-guides/codescan/README.md
+    product-guides/codescan-2.0/findings/create-a-pr-fix: product-guides/codescan/README.md
+    product-guides/codescan-2.0/findings/false-positives: product-guides/codescan/README.md
+    product-guides/codescan-2.0/findings/suggested-fixes-and-patches: product-guides/codescan/README.md
+    product-guides/codescan-2.0/findings/understanding-findings: product-guides/codescan/README.md
+    product-guides/codescan-2.0/getting-started: product-guides/codescan/README.md
+    product-guides/codescan-2.0/getting-started/project-configuration: product-guides/codescan/README.md
+    product-guides/codescan-2.0/getting-started/register-a-repository: product-guides/codescan/README.md
+    product-guides/codescan-2.0/getting-started/register-a-repository/register-a-bitbucket-repository: product-guides/codescan/README.md
+    product-guides/codescan-2.0/getting-started/register-a-repository/register-a-github-repository: product-guides/codescan/README.md
+    product-guides/codescan-2.0/getting-started/register-a-repository/register-a-gitlab-repository: product-guides/codescan/README.md
+    product-guides/codescan-2.0/getting-started/sign-up-and-sign-in: product-guides/codescan/README.md
+    product-guides/codescan-2.0/getting-started/sign-up-and-sign-in/create-and-manage-api-keys: product-guides/codescan/README.md
+    product-guides/codescan-2.0/getting-started/sign-up-and-sign-in/users-roles-and-permissions: product-guides/codescan/README.md
+    product-guides/codescan-2.0/getting-started/start-a-scan: product-guides/codescan/README.md
+    product-guides/codescan-2.0/getting-started/system-requirements: product-guides/codescan/README.md
+    product-guides/codescan-2.0/kiro-extension-install-and-run: product-guides/codescan/README.md
+    product-guides/codescan-2.0/overview: product-guides/codescan/README.md
+    product-guides/codescan-2.0/overview/how-a-scan-works: product-guides/codescan/README.md
+    product-guides/codescan-2.0/overview/security-and-data-handling: product-guides/codescan/README.md
+    product-guides/codescan-2.0/overview/supported-languages-and-file-types: product-guides/codescan/README.md
+    product-guides/codescan-2.0/quality-gate: product-guides/codescan/README.md
+    product-guides/codescan-2.0/reports: product-guides/codescan/README.md
+    product-guides/codescan-2.0/reports/analysis-dashboards: product-guides/codescan/README.md
+    product-guides/codescan-2.0/reports/reports-and-export: product-guides/codescan/README.md
+    product-guides/codescan-2.0/rules: product-guides/codescan/README.md
+    product-guides/codescan-2.0/rules/supported-languages-and-file-types: product-guides/codescan/README.md
+    product-guides/codescan-2.0/rules/tune-built-in-rules: product-guides/codescan/README.md
+    product-guides/codescan-2.0/supply-chain: product-guides/codescan/README.md
+    product-guides/codescan-2.0/supply-chain/dependency-and-container-analysis: product-guides/codescan/README.md
+    product-guides/codescan-2.0/supply-chain/software-bill-of-materials: product-guides/codescan/README.md
+    product-guides/codescan-2.0/vs-code-extension-install-and-run: product-guides/codescan/README.md
     codescan: product-guides/codescan/codescan-overview.md
     codescan/en: product-guides/codescan/codescan-overview.md
     codescan/docs/security-reports: product-guides/codescan/report-and-analysis/scheduled-reports.md

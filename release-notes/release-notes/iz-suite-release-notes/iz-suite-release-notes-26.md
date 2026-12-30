@@ -35,9 +35,9 @@
 * **Mule project model**: Mule scanning now builds a model of the whole project (configuration, properties, DataWeave scripts and expressions) before the rules run.
 * **DataWeave parser**: Inline `#[ ]` expressions, Transform Message scripts and `.dwl` files are parsed with a full DataWeave 1.0 and 2.x grammar, so findings in DataWeave are more precise and fewer are missed.
 * **Existing rules rewritten**: The 181 existing Mule rules keep their IDs, names, severities and categories, and now read the project model. You may see additional findings where the old text matching missed a case.
-* **162 new rules** for injection (SQL, SOQL, OS command, LDAP, XPath and code injection), secrets and secure properties, TLS and HTTP security, authorisation, error handling, DataWeave correctness, Anypoint MQ, database and Salesforce connectors, and Mule 3 projects. Each has compliant and non-compliant examples.
+* **162 new rules** for injection (SQL, SOQL, OS command, LDAP, XPath and code injection), secrets and secure properties, TLS and HTTP security, authorization, error handling, DataWeave correctness, Anypoint MQ, database and Salesforce connectors, and Mule 3 projects. Each has compliant and non-compliant examples.
 * **New rules are opt-in**: They are not added to any quality profile, so existing scans and quality gates do not change until a profile owner adds them under Quality Control.
-* **Security references and fixes**: 114 Mule rules carry CWE and OWASP API Security Top 10 (2023) references, and 146 can be fixed automatically. M00189 (SQL built from concatenated input) now rewrites the query into named parameters for Mule 4 and a parameterised query for Mule 3.
+* **Security references and fixes**: 114 Mule rules carry CWE and OWASP API Security Top 10 (2023) references, and 146 can be fixed automatically. M00189 (SQL built from concatenated input) now rewrites the query into named parameters for Mule 4 and a parameterized query for Mule 3.
 * **Scan status**: A Mule scan fails with a clear message when the project model cannot be built; a single file that cannot be parsed marks the model as partial and the other files are still scanned.
 
 ### Code Analysis
@@ -73,7 +73,7 @@
 ### Dependency Insights
 
 * Vulnerability sources now name the advisory publisher (for example, GitHub Advisory Database) and its license, and EPSS scores credit FIRST.
-* Common license names and URLs are recognised as their SPDX identifiers instead of showing as unknown.
+* Common license names and URLs are recognized as their SPDX identifiers instead of showing as unknown.
 
 ### Compliance
 
@@ -141,7 +141,7 @@
 | IZ Suite server and web      | 26.4.3  | Salesforce, SBOM, Compliance, SIEM export, Export / Import, business processes, AI review fixes                                           |
 | Agent and job executors      | 26.4.3  | Mule project model and DataWeave parser, Salesforce collection, new connections                                                           |
 | IZ Scan CLI and Maven plugin | 26.4.3  | Downloads the scan engine matching the server                                                                                             |
-| IDE Plugins                  | 26.4.3  | Published to their respective update sites                                                                                                      |
+| IDE Plugins                  | 26.4.3  | Published to their respective update sites                                                                                                |
 | IZ Suite seeding             | 26.4.3  | Mule (343), Salesforce Org (54), Salesforce Metadata (41), JavaScript (118), PHP (64), Dockerfile (60) and AWS account posture (25) rules |
 
 ***
@@ -299,5 +299,5 @@ A finding can be marked a false positive or an accepted risk, approved by someon
 | ------------------------------------------ | ------- | --------------------------------------------------- |
 | IZ Suite server and web                    | 26.4.2  | Modern experience and the features above            |
 | Agent and job executors                    | 26.4.2  | Change Assurance, AI reviews and job fixes          |
-| Command-line scanner and Maven plugin      | 26.4.2  | Adds `pullRequestTargetBranch`                     |
+| Command-line scanner and Maven plugin      | 26.4.2  | Adds `pullRequestTargetBranch`                      |
 | IZ Suite Seed (rules, standards, starters) | 26.4.2  | Adds compliance standards and 16 starter dashboards |

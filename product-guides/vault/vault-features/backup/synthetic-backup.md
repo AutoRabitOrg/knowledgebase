@@ -31,7 +31,7 @@ Synthetic backup captures deltas (changes) from the last backup. If 150 records 
 
 * If “Exclude Deleted Records” is not enabled, the deleted records will be part of the backup.
 * If excluded, the records may still be recoverable for a short period (e.g., 24 hours via API, if they exist in the Recycle Bin).
-* Verification of deleted records should be done before the demo/restore process to confirm their availability.
+* Verification of deleted records should be done before the restore process to confirm their availability.
 
 
 
@@ -67,7 +67,7 @@ The backup system ensures only new or changed attachments are included (no dupli
 
 Yes, you can switch back to full backups at any point based on your operational or compliance needs.
 
-* The team has discussed and agreed that both backup types will remain available, and you can choose full backups if a scenario demands a more complete restore baseline or addresses automation-related deletion challenges.
+* Both backup types will remain available, and you can choose full backups if a scenario demands a more complete restore baseline or addresses automation-related deletion challenges.
 
 ## Understanding Synthetic Backup Performance
 

@@ -181,7 +181,7 @@ Users can now delete DigitalExperience metadata in the EZ-Commit module. Additio
 
 #### Subscription Extension via Super Admin
 
-Super Admin users can now successfully extend subscription counts for active accounts. The issue causing an empty notification pop-up when attempting to increase subscriptions has been resolved. Impacted Module: SuperAdmin - Extend Customer tab. Found in QA.
+Super Admin users can now successfully extend subscription counts for active accounts. The issue causing an empty notification pop-up when attempting to increase subscriptions has been resolved. Impacted Module: SuperAdmin - Extend Customer tab.
 
 #### Vlocity Deployment Visibility in Deployment History
 

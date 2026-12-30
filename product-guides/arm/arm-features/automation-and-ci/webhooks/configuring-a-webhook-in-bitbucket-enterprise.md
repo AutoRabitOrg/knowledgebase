@@ -15,9 +15,9 @@ As of 9 September 2025, app username and passwords have been deprecated as a typ
 3.  Once the API token is generated, the customer should use the Bitbucket repository URL while configuring the connection.
 
     **Example:**\
-    Repo URL: [`https://bitbucket.org/pavankumar_kodange/arm-test.git`](https://bitbucket.org/pavankumar_kodange/arm-test.git)
+    Repo URL: `https://bitbucket.org/your-workspace/your-repository.git`
 
-    * **Username:** `pavankumar_kodange`
+    * **Username:** `your_bitbucket_username`
     * **Password:** _(API token generated from Atlassian Account Settings → Security → API tokens with scope)_
 
 

@@ -276,7 +276,7 @@ The following example illustrates the expected configuration after updating the 
 }
 ```
 
-> **Note:** The sample response is illustrative. The actual response structure depends on the implemented API specification.
+> **Note:** This is a sample response. The structure of the actual response can differ.
 
 ### Validation and Error Handling
 

@@ -103,7 +103,7 @@ Select “Log In & Install,” then authenticate to the Sandbox in which the pac
 
 #### 4.  Install for Admins Only
 
-When the Salesforce package installation screen opens, select “Install for Admins Only,” then click “Install.” This is the installation scope shown in the source procedure.
+When the Salesforce package installation screen opens, select “Install for Admins Only,” then click “Install.” This is the installation scope shown in this guide.
 
 <figure><img src="../../../.gitbook/assets/image (3004).png" alt=""><figcaption><p>Figure 12. Package installation scope set to “Install for Admins Only.”</p></figcaption></figure>
 
@@ -277,7 +277,7 @@ After system connection registration is complete, close Configuration and open t
 
 For products with valid licenses, the connector displays an enable/disable toggle. Enabled products can see the registered Salesforce org in the related AutoRABIT application. If the toggle is off, that product cannot use the org in its configuration.
 
-<figure><img src="../../../.gitbook/assets/image (3027).png" alt=""><figcaption><p><em>Figure 34. Example of a licensed product enabled with its toggle (a different AutoRABIT product is shown here as the illustrative example from the source procedure; AutoRABIT Vault's own toggle appears the same way when licensed).</em></p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (3027).png" alt=""><figcaption><p><em>Figure 34. Example of a licensed product enabled with its toggle (a different AutoRABIT product is shown here; AutoRABIT Vault's own toggle appears the same way when licensed).</em></p></figcaption></figure>
 
 {% hint style="info" %}
 DEFAULT BEHAVIOR After the org is registered, available licensed products are enabled by default in the flow shown. Turn off a product only when the org should not be exposed to that application.
@@ -287,7 +287,7 @@ DEFAULT BEHAVIOR After the org is registered, available licensed products are en
 
 If there is no valid license for a product, the product page displays that no valid licenses are available instead of an active enablement toggle.
 
-<figure><img src="../../../.gitbook/assets/image (3028).png" alt=""><figcaption><p><em>Figure 35. Example of a product with no valid licenses available (shown for a different product in the source procedure; this guide assumes AutoRABIT Vault itself is licensed).</em></p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (3028).png" alt=""><figcaption><p><em>Figure 35. Example of a product with no valid licenses available (shown for a different product; this guide assumes AutoRABIT Vault itself is licensed).</em></p></figcaption></figure>
 
 #### 4.  Open Licensing & Permissions
 

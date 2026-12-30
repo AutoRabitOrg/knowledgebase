@@ -91,46 +91,26 @@ If you have questions or face login issues after the rotation:
 
 ## Azure Hosting Migration
 
-To our valued Customer,&#x20;
+This section applies if AutoRABIT is moving your ARM instance from Azure hosting to its standard AWS hosting. AutoRABIT will provide a login URL for the new instance and set up a meeting with you, closer to the migration date, to review and coordinate the steps below. The instance is unavailable while the migration is completed.
 
-AutoRABIT is working to modernize and standardize our infrastructure to provide a better experience for you, as we to innovate in our ARM product. &#x20;
+**Before the migration (if applicable)**
 
-As part of that effort, we are deprecating our Azure hosting option in September in favor of our standard AWS hosting offering, now that AWS provides service in the UAE, and will be migrating all the services (which will impact your tenant).&#x20;
+If you have whitelisting in place for the current instance (for security purposes, or if required for your Salesforce, GitHub, GitLab, or similar access), whitelist the IP addresses of the new instance too. Contact AutoRABIT Support to get the addresses for your instance.
 
-This migration activity is planned for Sunday, September 28 (with a backup date of October 5), at 8:30AM (Dubai local time). The instance will be unavailable for up to 10 hours as we complete this activity.  &#x20;
+**Your actions in the new instance**
 
-We will also need your assistance to complete this migration. &#x20;
-
-_**Your action (right away – if applicable) :**_&#x20;
-
-Whitelist the following IP addresses for the new instance &#x20;
-
-o        IP Addresses:&#x20;
-
-_3.28.164.9_ \
-&#xNAN;_&#x35;1.112.70.124_&#x20;
-
-§     _Only needed if you have whitelisting in place for the current instance (for security purposes, or if required for your **Salesforce and GitHub, Gitlab, etc. related access)**_&#x20;
-
-We will be providing a new login URL for the new instance; the following will need to be done in the new instance, closer to the migration date.:&#x20;
-
-**Your Actions in the new instance**&#x20;
-
-* Re-setup SSO if you are currently using it to access your account ([KB article](https://knowledgebase.autorabit.com/product-guides/arm/integration-and-plugins/sso))&#x20;
-* Re-setup your webhooks for the new URL ([KB Article](https://knowledgebase.autorabit.com/product-guides/arm/arm-features/webhooks))&#x20;
-* Reauthenticate your Salesforce Org ([KB Article](https://knowledgebase.autorabit.com/product-guides/arm/registration/salesforce-org/salesforce-org-re-authentication))&#x20;
-* Share the new instance URL with your team&#x20;
+* Re-setup SSO if you are currently using it to access your account ([KB article](https://knowledgebase.autorabit.com/product-guides/arm/integration-and-plugins/sso))
+* Re-setup your webhooks for the new URL ([KB Article](https://knowledgebase.autorabit.com/product-guides/arm/arm-features/webhooks))
+* Reauthenticate your Salesforce Org ([KB Article](https://knowledgebase.autorabit.com/product-guides/arm/registration/salesforce-org/salesforce-org-re-authentication))
+* Share the new instance URL with your team
 
 After the migration, they will need to use the new link to access their accounts.
 
-**What you need to know:**&#x20;
+**What you need to know**
 
 * There is no change to the application, nor will your data/configurations be impacted.
-* During and post the migration activity, all data will stay in the UAE.
-* We will set up a meeting, closer to the migration date, to review and coordinate the activities we identified.&#x20;
-* If you need any help with preparing for this change: &#x20;
-  * Technical assistance with completing any of the above activities, please submit a ticket via the support portal.
-* Questions or concerns about the migration, please contact your Account Manager. &#x20;
+* If you need technical assistance with any of these steps, submit a ticket via the support portal.
+* If you have questions or concerns about the migration, or about where your data is stored, contact your Account Manager.
 
 ### How do I register GitHub repositories with two-factor authentication? <a href="#register-github-repositories-with-twofactor-authentication" id="register-github-repositories-with-twofactor-authentication"></a>
 

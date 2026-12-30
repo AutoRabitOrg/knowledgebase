@@ -13,7 +13,7 @@ Using this feature, users can deploy to the orgs selected in the post-deployment
 
 1. Users can select multiple Orgs, as shown on the screenshot below, to deploy to while creating the config for CI Jobs.
 
-<figure><img src="../../../../../../.gitbook/assets/image (1091).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/ncino-post-deployment-activities.png" alt=""><figcaption></figcaption></figure>
 
 2. Once the Job is created, users can open the job created.
 

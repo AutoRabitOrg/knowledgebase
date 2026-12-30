@@ -152,7 +152,7 @@ POST https://app.codescan.io/_codescan/audit/logs?p=1&ps=10
 {
   "category": "GROUP_PERMISSION",
   "operation": "ADD",
-  "userLogin": "thammisetti-vanaja-priya79347",
+  "userLogin": "jane-doe12345",
   "userTriggered": true,
   "newValue": {
     "permission": "codeviewer",

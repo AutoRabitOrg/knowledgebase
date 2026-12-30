@@ -141,7 +141,7 @@ Examples:
 | -------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------ |
 | [app.codescan.io](http://app.codescan.io/)                           | [https://github.com/apps/app-codescan-io](https://github.com/apps/app-codescan-io)                           |
 | [app-eu.codescan.io](http://app-eu.codescan.io/)                     | [https://github.com/apps/app-eu-codescan-io](https://github.com/apps/app-eu-codescan-io)                     |
-| [bank-codescan.autorabit.com](http://penfed-codescan.autorabit.com/) | [https://github.com/apps/bank-codescan-autorabit-com](https://github.com/apps/penfed-codescan-autorabit-com) |
+| bank-codescan.autorabit.com (example)                                | https://github.com/apps/bank-codescan-autorabit-com (example)                                                |
 
 2. **Step 2: Open the Link**
 3. **Step 3: Choose the org / account for Installation**

@@ -257,7 +257,7 @@ Setting up Vault Connect in a Salesforce org takes two parts, done in order: ins
 
 | **Part**               | **What you do**                                                                          | **Where it's documented**                              |
 | ---------------------- | ---------------------------------------------------------------------------------------- | ------------------------------------------------------ |
-| 1. AuthHub package     | Install and configure the AuthHub package                                                | AuthHub Package Installation Guide (PDF, linked below) |
+| 1. AuthHub package     | Install and configure the AuthHub package                                                | AuthHub Package Installation Guide (PDF, see below)    |
 | 2. Vault Connect setup | Assign access, connect using the API Token from the Vault Application, configure objects | This page                                              |
 
 This guide is for Salesforce administrators who set up Vault Connect in a customer or internal org.
@@ -274,7 +274,7 @@ Check that you have these before you start Part 1.
 
 Vault Connect depends on AuthHub, so install and configure AuthHub before anything else.
 
-1\. Open the **AuthHub Package Installation Guide:** [https://autora-my.sharepoint.com//g/personal/harshit%5Fkumar%5Fautorabit%5Fcom/IQDc4XFjjKq2RpASpz8IHFaqAbhw1GSbpMEaV%5FSLzaliiHA?e=uSbEmo](https://autora-my.sharepoint.com/:b:/g/personal/harshit_kumar_autorabit_com/IQDc4XFjjKq2RpASpz8IHFaqAbhw1GSbpMEaV_SLzaliiHA?e=uSbEmo) Restricted content
+1\. Open the **AuthHub Package Installation Guide**. To get the guide, contact AutoRABIT Support.
 
 2\. Complete every step in that guide, including the configuration steps after installation.
 

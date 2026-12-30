@@ -17,25 +17,25 @@ Let’s assume you have the following commit log in the branch you want to merge
 ```
 $ git log
 commit d65ac9eaaa5a9f92cc2182ccd3cb6e930981842b (HEAD -> master, origin/master)
-Author: dipender <dipender.s@autorabit.com>
+Author: Jane Doe <jane.doe@example.com>
 Date:   Sun Feb 6 17:57:12 2022 +0530
 
     seventh commit
 
 commit b6fa7c63c0a8563aff9b7b70f526003b7842e62f
-Author: dipender <dipender.s@autorabit.com>
+Author: Jane Doe <jane.doe@example.com>
 Date:   Sun Feb 6 17:56:54 2022 +0530
 
     sixth commit
 
 commit ab176dfc5d096a51bc9e63effc280f348b714581
-Author: dipender <dipender.s@autorabit.com>
+Author: Jane Doe <jane.doe@example.com>
 Date:   Sun Feb 6 17:55:47 2022 +0530
 
     fifth commit
 
 commit 64710907985cd4a2c331686d7fb0d24b9aabf2b0
-Author: dipender <dipender.s@autorabit.com>
+Author: Jane Doe <jane.doe@example.com>
 Date:   Sun Feb 6 14:34:35 2022 +0530
 
     bugfix branch
@@ -52,7 +52,7 @@ This results in a single commit with a commit message that is a concatenation of
 ```
 $ git log
 commit 315373283dcbe1c7561e93a32969fbab0943ad37 (HEAD -> master, origin/master)
-Author: dipender <dipender.s@autorabit.com>
+Author: Jane Doe <jane.doe@example.com>
 Date:   Sun Feb 6 17:55:47 2022 +0530
 
     fifth commit
@@ -62,7 +62,7 @@ Date:   Sun Feb 6 17:55:47 2022 +0530
     seventh commit
 
 commit 64710907985cd4a2c331686d7fb0d24b9aabf2b0
-Author: dipender <dipender.s@autorabit.com>
+Author: Jane Doe <jane.doe@example.com>
 Date:   Sun May 6 14:34:35 2022 +0530
 
     bugfix branch

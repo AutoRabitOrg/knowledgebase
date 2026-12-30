@@ -257,7 +257,7 @@ This error is generated when the required user permissions are missing in Salesf
 
 1. Click on Replicate/restore job summary-> Click on Failure records-> download details-> view error in 'Error' column.
 2. Decrease the batch size or execute the job in serial mode instead of parallel mode to help prevent interdependent records in different batches from being inserted into Salesforce in parallel and causing the error.
-3. For more information, go to[![](file:///C:/Users/shannan.zerance/AppData/Local/Packages/oice_16_974fa576_32c1d314_278d/AC/Temp/msohtmlclip1/01/clip_image001.png)Feed Item Detail | Salesforce Trailblazer Community](https://developer.salesforce.com/forums/?id=906F0000000D9CuIAK)&#x20;
+3. For more information, go to [Feed Item Detail | Salesforce Trailblazer Community](https://developer.salesforce.com/forums/?id=906F0000000D9CuIAK)&#x20;
 
 ***
 

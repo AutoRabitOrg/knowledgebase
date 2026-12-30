@@ -82,8 +82,6 @@ These rules run GitLeaks on Salesforce source files to detect hardcoded secrets 
 
 **1. Updated the Apex rule “Unescaped Error Message XSS” to include data flow analysis logic {Rule ID: sf:UnescapedOutput}**
 
-([https://autorabit.atlassian.net/browse/CD-7383](https://autorabit.atlassian.net/browse/CD-7383))
-
 **Description**
 
 1\. Reimplement the sf:UnescapedOutput rule to include data flow tracing for variables passed to addError() (e.g., addError(html, false)).
@@ -105,8 +103,6 @@ Verified the data flow tracking logic for unescaped output in Apex is working an
 <figure><img src="../../../../.gitbook/assets/image (3542).png" alt=""><figcaption></figcaption></figure>
 
 **2. Updated the Apex rule “URL Parameters should be Escaped/Sanitized” to include data flow analysis logic {Rule ID: sf:UnescapedSource}**
-
-([https://autorabit.atlassian.net/browse/CD-7384](https://autorabit.atlassian.net/browse/CD-7384))
 
 **Description**
 
@@ -156,8 +152,6 @@ For all violating cases, the rule correctly reported the issue with an appropria
 <figure><img src="../../../../.gitbook/assets/image (3544).png" alt=""><figcaption></figcaption></figure>
 
 **3. Updated the Apex rule “Avoid Calling SOQL and DML Inside Loops” message to include detailed data flow analysis logic {Rule ID: sf:AvoidSoqlInLoops}**
-
-([https://autorabit.atlassian.net/browse/CD-7388](https://autorabit.atlassian.net/browse/CD-7388))
 
 **Description**
 
@@ -2657,7 +2651,7 @@ _NOTE: The implementation currently addresses the most common scenarios related 
 
 Prior to this new rule, CodeScan did not catch resource injection in Apex.
 
-This is very similar to [our new rule “Server Side Request Forgery”](https://autorabit.atlassian.net/browse/CD-6437) (also included in this release)
+This is very similar to our new rule “Server Side Request Forgery” (also included in this release)
 
 However, there are some basic things that make it resource injection and not SSRF.
 

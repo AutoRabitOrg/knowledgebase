@@ -112,7 +112,7 @@ _Screenshot: Clone API request and successful response in Postman._
 }
 ```
 
-The error code and HTTP status are documented in the guide; the message and details wording are illustrative.
+This is a sample response. The wording of the message and details can differ.
 
 ### **Common Error Codes**
 

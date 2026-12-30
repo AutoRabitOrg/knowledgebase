@@ -1703,7 +1703,7 @@ Flag if:
 * \*SSN\*
 * \*Password\*
 
-This is your PII exposure condition
+This is the PII exposure condition
 
 C. Apex Class Access (Public Logic Exposure)
 

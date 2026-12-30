@@ -83,7 +83,7 @@ Change Monitoring enhances this raw event into a detailed object like this:
 
 `{`\
 &#x20; `"detail": "Changed permission set Admin : Account Perms: AccountOwnership Apex class access was enabled",`\
-&#x20; `"login": "`[`uat@pablogonzalez.io`](mailto:uat@pablogonzalez.io)`",`\
+&#x20; `"login": "jane.doe@example.com",`\
 &#x20; `"auditTrailId": "0YmWy000004AydKKAS",`\
 &#x20; `"date": "2024-10-10T09:30:47.000+0000",`\
 &#x20; `"error": "",`\

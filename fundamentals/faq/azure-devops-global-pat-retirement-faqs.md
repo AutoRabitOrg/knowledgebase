@@ -70,7 +70,7 @@ Keep the token out of email, chat, and screenshots. The documentation supports s
 
 ### 8. Should I update repository and ALM connections separately?&#x20;
 
-Yes. Check them independently. As clarified in the supplied thread, repository and ALM connections are configured separately and may use different credentials. Updating one does not establish that the other has been migrated.&#x20;
+Yes. Check them independently. Repository and ALM connections are configured separately and may use different credentials. Updating one does not establish that the other has been migrated.&#x20;
 
 Review Admin > Repository Manager, Admin > ALM Management, user-specific settings in Admin > User Management, and personal repository credentials in your profile. Update every location still using an affected credential. [AutoRABIT Knowledge Base](https://knowledgebase.autorabit.com/fundamentals/announcements/azure-devops-global-personal-access-token-retirement-on-december-1-2026)&#x20;
 

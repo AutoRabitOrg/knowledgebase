@@ -2,6 +2,8 @@
 
 <figure><img src="../../../.gitbook/assets/image.avif" alt=""><figcaption></figcaption></figure>
 
+{% @mailchimp/mailchimpSubscribe listId="a085e26e7e" cta="Sign up to receive IZ Suite updates!" %}
+
 ## IZ Suite 26.4.3
 
 **Release date:** 02 December 2026

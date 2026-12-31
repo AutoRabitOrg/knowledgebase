@@ -15,3 +15,7 @@ Configuration to control the projects that are being scanned from the IDE
 ### See Also
 
 * [Code Analysis In Server](../manage-server-plugin/install-server-plugin.md)
+
+***
+
+[SonarQube™](https://www.sonarqube.org) is a trademark belonging to SonarSource SA. For further information, please visit [www.sonarqube.org](https://www.sonarqube.org).

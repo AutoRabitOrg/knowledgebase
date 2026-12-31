@@ -7,12 +7,11 @@ Before analyzing the source code using **`[SonarScanner™](https://docs.sonarqu
 
 * Downloaded and installed **`[SonarScanner™](https://docs.sonarqube.org/latest/analysis/scan/sonarscanner/)`** CLI plugin. Refer to [Installing Sonar Scanner](../../iz-suite-legacy/iz-scan/anypoint-studio/installation/install-iz-analyzer-studio.md)
 * Follow the instructions [here](../../iz-suite-legacy/iz-scan/anypoint-studio/installation/install-iz-analyzer-studio.md) to generate a security token
-* For on-premises instances, please use your organization-specific service URL instead of [https://analyzer.integralzone.com](https://analyzer.integralzone.com/)
 {% endhint %}
 
-There are 2 ways in which the projects can be analyzed.&#x20;
+There are 2 ways in which the projects can be analyzed.
 
-* By creating and adding required properties in sonar-project.properties file in the parent directory of the project.&#x20;
+* By creating and adding required properties in sonar-project.properties file in the parent directory of the project.
 * By directly passing all the properties as command line arguments
 
 The steps below use the command line approach
@@ -39,7 +38,7 @@ The steps below use the command line approach
       -Dsonar.organization=\
       -Dsonar.sources=.\
       -Dsonar.exclusions=target\
-      -Dsonar.host.url=https://analyzer.integralzone.com\
+      -Dsonar.host.url=\<Your IZ Analyzer instance URL>\
       -Dsonar.login= \\
    2. Using IZ Analyzer on-prem instance PROJECT\_ROOT\_DIR> sonar-scanner # -Dsonar.projectKey=xxx\
       -Dsonar.projectName=xxx\
@@ -82,7 +81,7 @@ Before analyzing the source code using **`Maven Plugin`**, make sure you have:
      -Dsonar.organization=\
      -Dsonar.exclusions=target\
      -Dsonar.sources=.\
-     -Dsonar.host.url=https://analyzer.integralzone.com\
+     -Dsonar.host.url=\<Your IZ Analyzer instance URL>\
      -Dsonar.login=
    * Using IZ Analyzer on-prem instance PROJECT\_ROOT\_DIR> mvn sonar:sonar\
      -Dsonar.projectKey=xxx\

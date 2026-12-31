@@ -6,10 +6,6 @@
 
 Various metrics will be calculated by IZ Analyzer for the mule application on successful analysis. Below are the details of available metrics.
 
-{% hint style="info" %}
-* `Metric Key` in the below table will be useful for querying the data using [APIs](https://analyzer.integralzone.com/web_api/api/measures/component).
-{% endhint %}
-
 | **`Metric Name`**        | **`Metric Key`**           | **`Description`**                                                                                                                                                         |
 | ------------------------ | -------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Flows                    | `iz_component_flows`       | Total Number of flows in the mule application                                                                                                                             |
@@ -32,7 +28,7 @@ Various metrics will be calculated by IZ Analyzer for the mule application on su
 | Global Exception Handler | `iz_global_exception_conf` | Indicates if Global Exception handling is configured in the application                                                                                                   |
 | Scripting Components     | `iz_scripting_components`  | Total Number of Scripting Components used in the mule application                                                                                                         |
 | MUnit Exists ?           | `iz_muit_exists`           | Indicates if the Mule project has MUnit test cases                                                                                                                        |
-| Mule Version             | `iz_mule_version`          | Indicates the Mule project version                                                                                                                                     |
+| Mule Version             | `iz_mule_version`          | Indicates the Mule project version                                                                                                                                        |
 | Project Score            | `iz_project_score`         | Total score of the mule project based on number of Blocker, Major, Critical, Minor, Info issues. Details of how the project score will be calculated can be found below - |
 | Project Grade            | `iz_project_score`         | Rating of the Mule project based on project score                                                                                                                         |
 
@@ -51,7 +47,7 @@ Various metrics will be calculated by IZ Analyzer for the mule application on su
    1. Project score is calculated based on number of Blocker, Major, Critical, Minor, Info issues.
    2. Each of the above issue types will be given a default weightage (Organization can customize the default weightage)
    3. Each project in the organization has a graded average calculated from the weightage set and the individual metrics
-   4. Project Score is also represented as a project grade as below:&#x20;
+   4. Project Score is also represented as a project grade as below:
 
 | **`Score Range`** | **`Grade`** |
 | ----------------- | ----------- |

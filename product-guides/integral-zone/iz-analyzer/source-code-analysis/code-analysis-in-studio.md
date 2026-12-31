@@ -85,10 +85,14 @@ This step assumes that the server details are configured well in advance as ment
 3.  Detailed logs of upload/scanner process will be displayed in **`console`** view<br>
 
     <figure><img src="../../../../.gitbook/assets/studio_upload_soanr_qube.png" alt=""><figcaption></figcaption></figure>
-4.  Results of analysis can be further explored in https://analyzer.integralzone.com/IZ Analyzer] dashboard<br>
+4.  Results of analysis can be further explored in IZ Analyzer dashboard<br>
 
     <figure><img src="../../../../.gitbook/assets/sonar_server_results.png" alt=""><figcaption></figcaption></figure>
 
 ### See Also
 
 * [Code Analysis In Server](../manage-server-plugin/install-server-plugin.md)
+
+***
+
+[SonarQube™](https://www.sonarqube.org) is a trademark belonging to SonarSource SA. For further information, please visit [www.sonarqube.org](https://www.sonarqube.org).

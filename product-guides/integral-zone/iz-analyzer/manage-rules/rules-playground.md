@@ -66,3 +66,7 @@ Before publishing a custom rule, make sure you have:
 * For Managing custom rules in server - [Custom Rules](custom-rules.md)
 * For Activating rules - [Activate Rules](activate-rules.md)
 * For Deactivating rules - [Deactivate Rules](deactivate-rules.md)
+
+***
+
+[SonarQube™](https://www.sonarqube.org) is a trademark belonging to SonarSource SA. For further information, please visit [www.sonarqube.org](https://www.sonarqube.org).

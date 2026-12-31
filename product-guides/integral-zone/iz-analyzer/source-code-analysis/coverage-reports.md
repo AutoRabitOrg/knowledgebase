@@ -18,12 +18,10 @@
    1. Mule 3 **`target/munit-reports/coverage-json/report.json`**
    2. Mule 4 **`target/site/munit/coverage/munit-coverage.json`**
 3. After a successful analysis, the coverage report should be uploaded to the server with the following statistics -
-   1.  Overall coverage percentage\
-       &#x20;
+   1.  Overall coverage percentage<br>
 
        <figure><img src="../../../../.gitbook/assets/munit-coverage_overall.png" alt=""><figcaption></figcaption></figure>
-   2.  File level coverage percentage\
-       &#x20;
+   2.  File level coverage percentage<br>
 
        <figure><img src="../../../../.gitbook/assets/munit-coverage-file-level.png" alt=""><figcaption></figcaption></figure>
    3.  Flow level coverage details\
@@ -34,3 +32,7 @@
 ## See Also
 
 * [Code Analysis In Server](../manage-server-plugin/install-server-plugin.md)
+
+***
+
+[SonarQube™](https://www.sonarqube.org) is a trademark belonging to SonarSource SA. For further information, please visit [www.sonarqube.org](https://www.sonarqube.org).

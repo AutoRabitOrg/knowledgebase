@@ -16,7 +16,6 @@ Before installing and using IZ Anypoint Studio Plugin, make sure you have:
 
 * Purchased a valid license.
 * Business Group/Organization associated with the issued license.
-* For on-premises instances, please use your organization-specific service URL instead of [https://analyzer.integralzone.com](https://analyzer.integralzone.com/)
 {% endhint %}
 
 ### Install Plugin
@@ -28,10 +27,10 @@ Before installing and using IZ Anypoint Studio Plugin, make sure you have:
    1. In case of Anypoint Studio, choose **`IZ Mule Analysis`**
    2. In case of WSO2 Integration Studio, choose **`IZ WSO2 Analysis`**
 3. Restart Anypoint Studio after installation
-4.  Log in to [https://analyzer.integralzone.com/](https://analyzer.integralzone.com/). Click on your Profile icon and navigate to **`My Account`**. Select the **`Security`** tab and generate a new token by providing a token name.<br>
+4.  Log in to your IZ Analyzer Instance -> click on your Profile icon and navigate to **`My Account`**. Select the **`Security`** tab and generate a new token by providing a token name.<br>
 
     <figure><img src="../../../../.gitbook/assets/sonar-cloud-generate-token.png" alt=""><figcaption></figcaption></figure>
-5. Go to **`Window`** -> **`Preferences`** -> **`IZ Preferences`**, provide the `Service Url` and enter the access token generated in the previous step for the `Access Token` field. `Service Url` for cloud users will be [https://analyzer.integralzone.com/](https://analyzer.integralzone.com/) and for on-premises installations, please use your organization-specific URL.
+5. Go to **`Window`** -> **`Preferences`** -> **`IZ Preferences`**, provide the `Service Url` and enter the access token generated in the previous step for the `Access Token` field. Use your organization-specific URL provided by the support team for `Service Url`.
    1. Click on **`Test Connection`** to ensure connection is successful.
    2. Click on **`Sync Metadata`** to sync the `Organization` and available `Quality Profiles` -
       1. `Organization` -> Organization feature is applicable only if connecting to IZ Analyzer cloud.
@@ -44,3 +43,7 @@ Before installing and using IZ Anypoint Studio Plugin, make sure you have:
 
 * [Update IZ Analyzer Studio Plugin](../../iz-suite-legacy/iz-scan/anypoint-studio/installation/update-iz-analyzer-studio.md)
 * [Remove IZ Analyzer Studio Plugin](../../iz-suite-legacy/iz-scan/anypoint-studio/installation/remove-iz-analyzer-studio.md)
+
+***
+
+[SonarQube™](https://www.sonarqube.org) is a trademark belonging to SonarSource SA. For further information, please visit [www.sonarqube.org](https://www.sonarqube.org).

@@ -63,13 +63,13 @@ IZ Analyzer supports all versions of Mule from 3.x to 4.x.
 
 ### Does IZ Analyzer have a trial version?
 
-IZ Analyzer has a free open-source version available for every interested Muley to try. Called the Community Edition, it is made available at no charge under its applicable open-source license. Community Edition is provided as-is, without warranty, service-level commitment, or support obligation.&#x20;
+IZ Analyzer has a free open-source version available for every interested Muley to try. Called the Community Edition, it is made available at no charge under its applicable open-source license. Community Edition is provided as-is, without warranty, service-level commitment, or support obligation.
 
 For Enterprise inquiries, you can request a trial and also an exclusive free demo by following the link: [Book Online Demo](https://integralzone.com/book-online-demo).
 
 ### Can IZ Analyzer functionality be scripted and/or invoked from command-line or via web APIs?
 
-Yes, IZ Analyzer REST APIs can be used to invoke any of the functionality from scripts. The list of supported REST APIs can be found [here](https://analyzer.integralzone.com/web_api/api/authentication).
+Yes, IZ Analyzer REST APIs can be used to invoke any of the functionality from scripts. Please raise a support ticket to get access to the REST APIs.
 
 ### Are Issues generated based on the rules defined in the IZ Analyzer?
 
@@ -82,13 +82,6 @@ Yes, IZ Analyzer can be invoked to scan your Mule projects by invoking a simple 
 ### Can the users of IZ Analyzer create their own dashboards?
 
 Creating custom dashboards is not supported by IZ Analyzer yet. This feature is in our future roadmap.
-
-### How does IZ Analyzer define private project and public project?
-
-Public and private projects are applicable only for the Cloud version of [IZ Analyzer](https://analyzer.integralzone.com).
-
-1. `Public Projects` - Public projects will be accessible to any user. Any user will be able to access the project’s analysis report, issues, dashboard etc.
-2. `Private Projects` - Private projects will only be visible to members of the organization. All the project analysis report, issues, dashboard will be accessible only to the members of the organization.
 
 ### Can I use the IZ Analyzer Anypoint Studio plug-in during my trial?
 

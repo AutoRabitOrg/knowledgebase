@@ -36,3 +36,7 @@ In the example below, only api\_1.raml and api\_2.raml will be considered during
 ### See Also
 
 * [Code Analysis In Server](../manage-server-plugin/install-server-plugin.md)
+
+***
+
+[SonarQube™](https://www.sonarqube.org) is a trademark belonging to SonarSource SA. For further information, please visit [www.sonarqube.org](https://www.sonarqube.org).

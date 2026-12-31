@@ -30,3 +30,7 @@ All built-in API rules will now be available as part of API plugin under Quality
 
 * [Update IZ Analyzer Anypoint Studio Plugin](manage-anypoint-studio-plugin/update-plugin.md)
 * [Remove IZ Analyzer Anypoint Studio Plugin](manage-anypoint-studio-plugin/remove-plugin.md)
+
+***
+
+[SonarQube™](https://www.sonarqube.org) is a trademark belonging to SonarSource SA. For further information, please visit [www.sonarqube.org](https://www.sonarqube.org).

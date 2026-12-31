@@ -9,22 +9,22 @@ IZ Analyzer suite consists of Mule and API components for implementing enterpris
 ### Marketplace Listing
 
 1. Navigate to **`AWS Marketplace`** - https://aws.amazon.com/marketplace
-2.  Search for **`IZ Analyzer`** <br>
+2.  Search for **`IZ Analyzer`**<br>
 
     <figure><img src="../../../../.gitbook/assets/aws-search (1).png" alt=""><figcaption></figcaption></figure>
 
 ### How To Subscribe
 
-1.  Click on `Continue to Subscribe` <br>
+1.  Click on `Continue to Subscribe`<br>
 
     <figure><img src="../../../../.gitbook/assets/aws-subscribe (1).png" alt=""><figcaption></figcaption></figure>
-2.  Click on `Continue to Configure` <br>
+2.  Click on `Continue to Configure`<br>
 
     <figure><img src="../../../../.gitbook/assets/aws-configure (1).png" alt=""><figcaption></figcaption></figure>
-3.  Select the software version, Fulfillment option, region and click on `Continue to Launch` <br>
+3.  Select the software version, Fulfillment option, region and click on `Continue to Launch`<br>
 
     <figure><img src="../../../../.gitbook/assets/aws-launch (1).png" alt=""><figcaption></figcaption></figure>
-4.  Select the instance type, VPC Setting, Subnet Setting, Security Group and click on `Launch` <br>
+4.  Select the instance type, VPC Setting, Subnet Setting, Security Group and click on `Launch`<br>
 
     <figure><img src="../../../../.gitbook/assets/aws-instance-type (1).png" alt=""><figcaption></figcaption></figure>
 5. A new EC2 instance will be created in the selected region
@@ -38,14 +38,13 @@ IZ Analyzer suite consists of Mule and API components for implementing enterpris
 
 1. Login to AWS management console. https://aws.amazon.com/console/
 2. Navigate to **`Services`** -> **`RDS`** and click on **`Create Database`**
-3.  Select **`PostgreSQL`** engine type, username, password, storage, backup options and click on `Create Database` <br>
+3.  Select **`PostgreSQL`** engine type, username, password, storage, backup options and click on `Create Database`<br>
 
     <figure><img src="../../../../.gitbook/assets/rds (1).png" alt=""><figcaption></figcaption></figure>
-4.  Click on the created RDS database instance and copy the endpoint <br>
+4.  Click on the created RDS database instance and copy the endpoint<br>
 
     <figure><img src="../../../../.gitbook/assets/falcon-suite-rds.png" alt=""><figcaption></figcaption></figure>
-5.  Click on **`Actions`** -> **`Setup EC2 Connection`**. Select the EC2 Instance created earlier and click on `Continue` to set up the connection between EC2 and RDS.\
-    &#x20;
+5.  Click on **`Actions`** -> **`Setup EC2 Connection`**. Select the EC2 Instance created earlier and click on `Continue` to set up the connection between EC2 and RDS.<br>
 
     <figure><img src="../../../../.gitbook/assets/setup-ec2-connection (1).png" alt=""><figcaption></figcaption></figure>
 
@@ -61,3 +60,7 @@ IZ Analyzer suite consists of Mule and API components for implementing enterpris
    1. ./sonar.sh start
 5. This will run the server in background
 6. Navigate to **`http://<publicip>:9000`** in the browser
+
+***
+
+[SonarQube™](https://www.sonarqube.org) is a trademark belonging to SonarSource SA. For further information, please visit [www.sonarqube.org](https://www.sonarqube.org).

@@ -23,3 +23,7 @@ Once the development is complete, projects can be uploaded to the Server for mai
 
 * [Activate Rules](../manage-rules/activate-rules.md)
 * [Deactivate Rules](../manage-rules/deactivate-rules.md)
+
+***
+
+[SonarQube™](https://www.sonarqube.org) is a trademark belonging to SonarSource SA. For further information, please visit [www.sonarqube.org](https://www.sonarqube.org).

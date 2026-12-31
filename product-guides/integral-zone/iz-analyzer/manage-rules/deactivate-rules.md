@@ -2,16 +2,9 @@
 
 ## Manage Rules in Server
 
-{% hint style="warning" %}
-In case of an On-Premises or Hybrid installation model:
-
-* Navigate to your organization-specific service URL instead of [https://analyzer.integralzone.com](https://analyzer.integralzone.com/)
-* Choosing an organization will not be required after login
-{% endhint %}
-
 ### Create Custom Quality Profile
 
-1. Browse to **`[IZ Analyzer](https://analyzer.integralzone.com/)`** -> **`Login with your credentials`** -> click on your profile icon -> Select your organization under **`My Organizations`** -> click on **`Quality Profiles`** menu -> Search for **`Mule Profiles`**.
+1. Navigate to your IZ Analyzer instance -> **`Login with your credentials`** -> click on your profile icon -> Select your organization under **`My Organizations`** -> click on **`Quality Profiles`** menu -> Search for **`Mule Profiles`**.
    * NOTE: There should be one **`Built In`** rule named **`IZ Mule Rules`**, which is the default profile. Rules cannot be activated or de-activated on the **`Built In`** profile. We need to clone/extend the **`Built In`** profile and then activate or de-activate rules.
 2.  Click on the **`Settings`** -> **`Copy`**, if not already done<br>
 
@@ -39,3 +32,7 @@ In case of an On-Premises or Hybrid installation model:
 ### See Also
 
 * [Activate Rules](activate-rules.md)
+
+***
+
+[SonarQube™](https://www.sonarqube.org) is a trademark belonging to SonarSource SA. For further information, please visit [www.sonarqube.org](https://www.sonarqube.org).

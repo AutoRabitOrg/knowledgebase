@@ -18,3 +18,7 @@
 
 * [Install IZ Analyzer Studio Plugin](../../iz-suite-legacy/iz-scan/anypoint-studio/installation/install-iz-analyzer-studio.md)
 * [Update IZ Analyzer Studio Plugin](../../iz-suite-legacy/iz-scan/anypoint-studio/installation/update-iz-analyzer-studio.md)
+
+***
+
+[SonarQube™](https://www.sonarqube.org) is a trademark belonging to SonarSource SA. For further information, please visit [www.sonarqube.org](https://www.sonarqube.org).

@@ -73,6 +73,7 @@
 
 * [Release Notes](release-notes/release-notes/README.md)
   * [ARM Release Notes](release-notes/release-notes/arm-release-notes/README.md)
+    * [ARM Release Notes 27](release-notes/release-notes/arm-release-notes/arm-release-notes-27.md)
     * [ARM Release Notes 26](release-notes/release-notes/arm-release-notes/arm-release-notes-26.md)
     * [ARM Release Notes 25](release-notes/release-notes/arm-release-notes/release-notes-25.2.md)
     * [ARM Release Notes 24](release-notes/release-notes/arm-release-notes/release-notes-24.4.5.md)

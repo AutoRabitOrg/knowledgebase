@@ -1,6 +1,6 @@
 # AutoRABIT Vault Release Notes 26.0
 
-<figure><img src="/broken/files/qz78m5azLmHMNWukXKsS" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/Vault_Banner_1920x1080 (1).png" alt=""><figcaption></figcaption></figure>
 
 {% @mailchimp/mailchimpSubscribe cta="Sign up to receive AutoRABIT Vault updates!" listId="a085e26e7e" %}
 

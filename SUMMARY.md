@@ -161,6 +161,7 @@
   * [Data Gen By Vault - Beta](release-notes/release-notes/data-gen-by-vault-beta/README.md)
     * [Data Gen - Beta](release-notes/release-notes/data-gen-by-vault-beta/data-gen-beta.md)
   * [IZ Suite Release Notes](release-notes/release-notes/iz-suite-release-notes/README.md)
+    * [IZ Suite Release Notes 27](release-notes/release-notes/iz-suite-release-notes/iz-suite-release-notes-27.md)
     * [IZ Suite Release Notes 26](release-notes/release-notes/iz-suite-release-notes/iz-suite-release-notes-26.md)
 
 ## Product Guides
